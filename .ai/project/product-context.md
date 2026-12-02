@@ -60,7 +60,16 @@ decisions explicitly distinguishable.
 - Do not expose private information or private AI workflow files.
 - Keep project documentation in English. This does not decide the website's
   language strategy.
-- Current authorization covers only initialization of `product-context.md`,
-  `decisions.md`, and `roadmap.md` in this directory. Website implementation,
-  technology selection, implementation issues, and reusable workflow changes
-  are outside this task.
+- Initialization was limited to the three project context files. The next
+  authorized change prepares research planning documentation and context links;
+  it does not execute discovery or authorize website implementation, technology
+  selection, implementation issues, or reusable workflow changes.
+
+## Research and discovery
+
+The proposed [Research & Discovery Plan](../../docs/research/research-discovery-plan.md)
+links the 184-question discovery instrument, literature and standards review,
+reproducible website benchmark, evidence templates, phase dependencies, and
+completion criteria, with Essential and Extended execution profiles to scale
+effort to decision risk. The plan is prepared for review; research findings and
+product choices remain pending evaluation and explicit approval.
