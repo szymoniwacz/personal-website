@@ -22,7 +22,7 @@ and record actual work with the [templates](evidence-templates.md).
 4. Check whether a claim is normative, empirical, a framework, an anecdote, or
    marketing. Seek primary studies or standards behind consequential claims.
    Record disagreement and negative evidence rather than counting citations.
-5. Produce at least one applicability note per required book: useful ideas to
+5. Produce at least one applicability note per book actually reviewed: useful ideas to
    test, ideas that may not transfer, conflicting evidence, and related Q/HYP IDs.
    A book may be reviewed without yielding a recommendation.
 6. Synthesize across sources into candidate research methods and later decision
@@ -35,7 +35,22 @@ and record actual work with the [templates](evidence-templates.md).
 Reading priority is a proposed sequence, not a judgment of source quality. The
 focus and outputs are questions for the review, not summaries of unread books.
 Links identify author/publisher starting points. Exact editions remain to be
-registered when access is confirmed.
+registered when access is confirmed. All 12 remain in the research queue.
+
+Under [Essential research](research-discovery-plan.md#research-execution-profiles),
+triage the full queue and select relevant, lawfully accessible sections from at
+least three sources collectively covering discovery, UX and positioning/content.
+For example, L02, L01/L03 and L04/L05 could address those needs; this is a suggested
+route, not a required purchase or full-book reading assignment. Record why a
+source was chosen, what was actually read and what remains queued. An inventory
+row or table-of-contents inspection is not an applicability finding.
+
+Extended broadens relevant-section review across all 12 books, and investigates
+conflicts/primary evidence in depth where they could affect a decision. Required
+official streams O01–O04 apply to both profiles: Essential records at least one
+current, applicable source/criterion note per stream (or an explicit applicability
+gap), while Extended deepens topic and test coverage. O05 is investigated only
+when technical options become relevant at the appropriate roadmap stage.
 
 | ID / priority | Required source and primary reference | Planned reading questions | Planned output and limitation to examine |
 |---|---|---|---|
@@ -96,9 +111,17 @@ or leave the claim unresolved. Books and guidance cannot verify Szymon's work.
 
 ## Literature phase completion
 
-P1 in the main plan is complete only when all 12 books have traceable review notes
-or individually owner-accepted access deferrals; all four required official
-streams have current source inventories and applicability notes; source quality
-and contradictions are recorded; and the synthesis identifies candidate tests
-without converting recommendations into decisions. Report exactly what was read
-and what was not. Newer editions are not presumed read or automatically selected.
+P1 completion follows the selected execution profile. Essential requires the
+12-book triage inventory, scoped notes from at least three sources covering the
+three needs above, applicable notes for all four required official streams, and a
+brief synthesis of implications, contrary evidence and unresolved risks. Unread
+books remain explicitly queued; they do not each require a separate access-deferral
+approval. A material access or applicability gap must still be recorded and
+accepted by the owner or block the dependent recommendation.
+
+Extended requires traceable relevant-section notes across all 12 books or explicit
+accepted gaps, expanded official-source coverage for its scoped questions, and
+resolution or bounded uncertainty for consequential conflicts. Both profiles report
+exactly what was read and what was not, preserve claim/source locators, and keep
+recommendations distinct from approved decisions. Neither full-book coverage nor
+citation count proves that the project should adopt an idea.

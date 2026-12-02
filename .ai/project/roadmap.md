@@ -8,9 +8,10 @@ planned direction, not implementation authorization or fixed delivery dates.
 
 - **4. Research and literature review — planning only; research not started.**
   Prepare the [Research & Discovery Plan](../../docs/research/research-discovery-plan.md)
-  for review. It includes a 128-question discovery instrument, the required
+  for review. It includes an 184-question discovery instrument, the required
   literature and official-source queue, a benchmark protocol, evidence templates,
-  and phase gates. Reference lookup during planning is not completion of research.
+  and phase gates, with proposed Essential and Extended execution profiles.
+  Reference lookup during planning is not completion of research.
 
 ## Completed
 

@@ -68,7 +68,8 @@ decisions explicitly distinguishable.
 ## Research and discovery
 
 The proposed [Research & Discovery Plan](../../docs/research/research-discovery-plan.md)
-links the 128-question discovery instrument, literature and standards review,
+links the 184-question discovery instrument, literature and standards review,
 reproducible website benchmark, evidence templates, phase dependencies, and
-completion criteria. The plan is prepared for review; research findings and
+completion criteria, with Essential and Extended execution profiles to scale
+effort to decision risk. The plan is prepared for review; research findings and
 product choices remain pending evaluation and explicit approval.

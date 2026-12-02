@@ -18,15 +18,39 @@ Initial owner-requested candidates, subject to eligibility checks:
 |---|---|---|
 | Simon Willison | <https://simonwillison.net/> | Engineering identity, technical publishing, project evidence, archives and cross-linking. |
 | Julia Evans | <https://jvns.ca/> | Technical explanation, portfolio/publishing relationships, personal voice and topic discovery. |
-| Gergely Orosz | <https://blog.pragmaticengineer.com/> | Professional positioning, engineering writing, personal-brand and publication relationships. |
+| Gergely Orosz — personal website | <https://gergelyorosz.com/> | Personal identity and professional entry point; compare its relationship to the publication without assuming shared visitor goals. |
+| Gergely Orosz — The Pragmatic Engineer publication | <https://blog.pragmaticengineer.com/> | Professional positioning, engineering writing, personal-brand and publication relationships. |
 
-Proposed first sample: 12 distinct people/sites, with at least three examples
-primarily representing each of professional engineering websites, personal
-portfolios, technical blogs, and personal brands. Assign one primary stratum per
-site to avoid double counting, plus secondary tags. Include the three named
-candidates if eligible. Add smaller, less prominent, recently established, and
-maintenance-constrained examples; do not sample only successful publishers.
-If a candidate does not fit a stratum, document that rather than forcing it.
+## Profile-specific scope
+
+Use the [execution profiles](research-discovery-plan.md#research-execution-profiles)
+to freeze a practical scope before capture:
+
+- **Essential:** Four independent author/site groups with at least one primary
+  example in each category: engineering website, portfolio, technical blog and
+  personal brand. Inspect Simon Willison, Julia Evans, both Gergely Orosz URLs,
+  and one additional portfolio candidate. This is four independent groups and
+  five starting URLs; Gergely's related surfaces do not count as two independent
+  authors. Record cross-surface paths and differences separately. Use the fixed
+  tasks, capture manifest and qualitative dimension notes; scoring, aggregate
+  rankings, a second evaluator and lab performance runs are optional. If a
+  relevant technical claim needs measurement, define its metric/environment
+  and repeat at least three cold runs on the homepage and article or project
+  page relevant to that claim; report range and limits. Otherwise mark that
+  dimension unmeasured rather than inferring performance or conformance.
+- **Extended:** Twelve independent author/site groups, at least three primary
+  examples per category, plus related surfaces such as Gergely's publication.
+  Include smaller, less prominent, recently established and maintenance-constrained
+  examples; broaden markets/languages where justified. Use calibrated scoring,
+  the repeat-measurement and review settings below for the questions that need
+  that depth. Extra URLs do not increase the independent-group count.
+
+Assign one primary category per independent group, plus secondary tags. Do not
+force a candidate into a category to fill a quota; add or replace an example with
+a recorded reason. Both profiles are purposive comparisons, not representative
+industry surveys. Record related ownership/publication clusters to avoid treating
+similar patterns as independent corroboration. Proposed sample counts are study
+settings and do not establish sufficient evidence by themselves.
 
 Once market and language hypotheses exist, include examples relevant to them and
 record geographic/language uncertainty; a domain suffix is not proof of an
@@ -61,13 +85,16 @@ sample version with reason; preserve excluded results.
    record completion time, path/clicks, assistance, dead ends, and outcome.
    This cap is study administration, not a website acceptance target. Stop on
    access restrictions; do not simulate missing functionality as successful.
-5. Independently review observations before scoring. Use two evaluators where
-   feasible: both score two pilot sites, discuss rubric ambiguity, revise and
-   freeze the rubric, then independently double-score at least 25% of sites.
+5. Review observations before drawing conclusions. Essential may use one evaluator
+   with a delayed second pass and an explicit single-rater limitation. Extended
+   proposes two evaluators where feasible: both score two pilot sites, discuss
+   rubric ambiguity, revise and freeze it, then independently double-score at
+   least 25% of groups. A justified single-evaluator fallback is still allowed.
    Preserve original scores, disagreements, adjudication, and uncertainty. If
    only one evaluator is available, label single-rater bias and perform a
    delayed second pass; do not call it independent validation.
-6. Run comparable lightweight technical checks where authorized. For proposed
+6. Run comparable lightweight technical checks where authorized. Essential uses
+   only the targeted measurements defined above when needed. For Extended
    lab performance measurements, use a pinned tool/browser and explicit network
    and CPU settings on the homepage, frozen project/case-study page, and frozen
    article, with five cold runs each. Record absent page types as unavailable;
@@ -103,13 +130,16 @@ underlying task or mark a genuinely irrelevant dimension not applicable.
 
 ## Scoring rubric
 
-Use 0–4 ordinal scores per dimension. For every cell attach OBS evidence, a
-reason, confidence, and applicability. Base scores on sampled pages/tasks only.
+Essential may report qualitative notes per dimension with OBS evidence,
+confidence and applicability; no scoring appendix is required when no scores are
+produced. If either profile uses scores, use the 0–4 ordinal rubric below and
+attach OBS evidence, a reason, confidence and applicability to every cell. Base
+scores on sampled pages/tasks only.
 
 Before production scoring, publish a versioned calibration appendix with
 dimension-specific 0–4 anchors, exact inspection steps, selected performance
-metrics/reference bands, and worked examples from the two pilot sites. For
-non-task dimensions, anchors must describe observable metadata, privacy, lifecycle
+metrics/reference bands, and worked examples from one Essential pilot group or
+two Extended pilot groups. For non-task dimensions, anchors must describe observable metadata, privacy, lifecycle
 or measurement evidence rather than inferred task assistance. Freeze this
 appendix with the protocol after pilot review; retain pilot scores and rescore
 them under the frozen anchors. Without that appendix, production scoring is not
@@ -154,12 +184,20 @@ proposed study settings, not approved product quality targets.
 
 ## Output and completion criteria
 
-Deliver sample/search log; frozen page/task manifest; environment manifest;
-observations and raw measurements; frozen calibration appendix and worked pilot
-examples; scored matrix with evidence IDs; disagreement
-log; patterns, anti-patterns, counterexamples, transfer limits; and testable
-hypotheses for this project's discovery. Record benchmark completion date and
-protocol version. Proposed sample is complete when coverage meets the frozen
-sample design, every score is traceable, limitations and failed captures are
-reported, and owner accepts any sampling/access shortfall. No scores, comparative
-rankings, career outcomes, or adoption decisions exist at plan creation.
+For either profile, deliver a compact sample/search log, frozen URLs/tasks,
+environment settings, observations with locators, applicable dimension notes,
+limitations, counterexamples and testable hypotheses. These may share one register.
+Record profile, protocol/sample version, completion date and any sample shortfall.
+Essential is complete when its four-group/four-category scope and scoped tasks
+are covered (or a shortfall explicitly accepted), the consequential observations
+are checked, and unsupported claims remain unknown. No scores or full calibration
+appendix are required unless scoring was actually chosen.
+
+Extended additionally delivers raw measurements where performed, a frozen scoring
+calibration appendix, worked pilot examples and scored/coverage matrix when
+scoring is used, plus a disagreement log and broader transfer analysis. Its twelve-group sample
+and relevant depth settings must be met or a shortfall explicitly accepted.
+Any score or measurement in either profile must be traceable and reproducible
+within the recorded limits. Neither profile establishes full-site accessibility,
+security or career effectiveness. No scores, rankings, career outcomes or adoption
+decisions exist at plan creation.

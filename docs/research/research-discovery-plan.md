@@ -18,7 +18,7 @@ targets remain hypotheses until evaluated and explicitly approved.
 | Document | Responsibility |
 |---|---|
 | This plan | Objectives, methods, workstreams, sequencing, dependencies, phase gates and research completion. |
-| [Discovery questionnaire](discovery-questionnaire.md) | 128 substantive prompts across 16 areas, respondent routing and interview administration. |
+| [Discovery questionnaire](discovery-questionnaire.md) | 184 substantive prompts: 128 original questions plus 56 project-specific extensions, respondent routing and interview administration. |
 | [Literature and standards plan](source-review-plan.md) | Required books, official guidance, source selection, critical reading and synthesis. |
 | [Website benchmark protocol](website-benchmark-protocol.md) | Reproducible sample, capture environment, task procedure, scoring, bias controls and outputs. |
 | [Evidence templates](evidence-templates.md) | Empty source, observation, hypothesis, recommendation, metric, decision and closeout formats. |
@@ -78,6 +78,60 @@ approval. Do not select a solution simply because it appears in this table.
 | Performance, maintenance, costs / Q113–Q120 | Define representative content/devices/networks; estimate owner effort and total costs including renewals, tools, backups, traffic and overages. | Proposed budgets and cost scenarios, maintenance/recovery questions and ownership model. |
 | Validation and improvement / Q121–Q128 | Identify high-cost assumptions, test protocols, feedback channels and decision/review triggers. | Validation matrix, prioritized unresolved risks and continuous-improvement proposals. |
 
+The project-specific extension Q129–Q184 investigates Ruby versus broader
+engineering, AI-assisted work and possible Staff Engineer positioning, ruby.pl,
+CV/LinkedIn/GitHub consistency, photography and recommendations, project maturity,
+visual choices, page/navigation alternatives, candidate capabilities and delivery
+operations. These prompts refine the original workstreams, not the approved
+scope. No affiliation, seniority, expertise or feature need is inferred from them.
+
+## Research execution profiles
+
+Both profiles are proposed execution settings, not research already performed or
+approved product requirements. Recommend starting with **Essential research** for
+reversible initial decisions. Use **Extended research** selectively for a question
+when uncertainty, harm if wrong, or expected value warrants the effort; the whole
+project need not switch profiles. Record profile, decision scope, rationale,
+time/cost cap, gaps and escalation triggers at P0 and each phase closeout. The
+owner approves execution scope and material decisions, not every research note.
+
+| Dimension | Essential research — focused minimum | Extended research — depth when justified |
+|---|---|---|
+| Decision scope | One initial audience/market hypothesis and the highest-impact goal, credibility, privacy, content and usability questions. Review all questionnaire areas for relevance; ask only the prompts needed for those decisions. | Compare multiple audiences/markets, contested positioning, language needs or higher-cost capabilities with explicit incremental questions. |
+| Owner discovery | One focused owner interview and artifact walkthrough: priorities, factual claims, disclosure boundaries, cross-channel consistency, available content and maintenance capacity. | Follow-up interviews and deeper artifact/claim audits where contradictions, rights or attribution remain unresolved. |
+| Audience evidence | A pilot within 2–3 relevant evaluator interviews/task walkthroughs for the initial audience hypothesis; record recruitment bias and concrete behavior. This is directional evidence, not statistical validation. | Additional role/market/access-needs segments and iterative waves chosen to resolve specific gaps; use justified quantitative designs only for claims needing them. |
+| Literature | Inventory all 12 requested books; read relevant, lawfully accessible sections from at least three sources collectively addressing discovery, UX and positioning/content. Record unread items as queued, not reviewed. Check all four required official streams for applicable current guidance. | Review relevant sections across all 12 books, deepen primary-study checking and resolve consequential source conflicts; add specialized sources for the risk under study. |
+| Benchmark | Four independent author/site groups covering the four comparison categories; inspect all named starting candidates, including both Gergely Orosz surfaces as one related group, plus a portfolio example. Use fixed tasks and qualitative evidence; no aggregate ranking required. | Twelve independent author/site groups, at least three primarily in each category, with broader market/language variety, calibrated dimension scoring and targeted repeat measurements. |
+| Quality/feasibility | Check official accessibility/performance guidance and obvious disclosure, dependency, cost and maintenance risks. Compare viable approaches on paper at the appropriate roadmap stage; flag unknowns. | More device/access/language coverage, measured comparisons, specialist review and separately authorized experiments where decisions depend on them. |
+| Evidence and outputs | One compact research register can hold questions, dated sources, observations, hypotheses, alternatives, gaps and owner decisions with stable IDs. A brief synthesis and phase checklist can share the same file. | Use fuller templates, separate coded datasets, calibration appendices or dedicated reports only when they help scrutiny or reuse. |
+| Review and stopping | Review the synthesis and consequential recommendations; stop when the scoped decision has credible supporting and contrary evidence considered, no unmitigated blocker, and owner-approved choices or explicit deferrals. | Seek broader triangulation, independent rating/coding and additional waves until the predeclared high-risk uncertainty is resolved, bounded or explicitly deferred. |
+
+Essential is sufficient for a scoped initial decision when its applicable phase
+outputs meet the minimum above and an evidence-to-choice trail explains the
+remaining uncertainty. It does not require full-book reading, 12-site scoring,
+multiple interview waves, every questionnaire answer, or 11 separate reports.
+Aim for a short focused research cycle; agree its actual time/cost cap before
+execution and revisit it if evidence changes the risk. Missing audience access
+makes audience claims provisional; owner preference cannot substitute for direct
+audience evidence. Do not mark a claim validated because a sample count is met.
+
+Non-negotiable in both profiles: verify factual/achievement claims; use lawful
+sources; preserve consent, confidentiality and privacy boundaries; retain exact
+source/observation locators and contrary evidence; distinguish hypotheses from
+owner-approved decisions; investigate applicable accessibility/security risks;
+and block dependent commitments when a material unknown remains unresolved.
+Forms can be combined; these safeguards cannot be removed to save effort.
+
+Escalate only the affected question when evidence conflicts, a proposed Staff
+Engineer/AI/Ruby positioning claim lacks proof, ruby.pl or asset rights are unclear,
+audience/language differences affect the decision, sensitive data or a chatbot
+raises harm, an interactive demo adds operational risk, or integration/hosting
+costs could be hard to reverse. State the expected decision benefit, added method,
+exit test and resource cap. If Extended work cannot be justified or completed,
+choose a reversible simpler option or defer the dependent choice with owner
+approval; do not silently lower an acceptance test. Numeric counts in these
+profiles are proposed study settings, not product quality targets.
+
 ## Methods and recruitment design
 
 Use mixed evidence appropriate to each question, not a single survey of opinions:
@@ -106,8 +160,9 @@ Use mixed evidence appropriate to each question, not a single survey of opinions
   after requirements and constraints exist; no default framework or hosting
   assumption. Validate mutable specifications against official sources.
 
-Proposed audience recruitment begins with 2–3 pilot sessions, then 3–5 relevant
-participants per candidate priority role/market segment in iterative waves.
+For Essential, include a pilot in the proposed 2–3 relevant evaluator sessions.
+For Extended, begin with 2–3 pilots, then propose 3–5 relevant participants per
+additional priority role/market segment in iterative waves where useful.
 These are planning estimates, not statistical guarantees or approved spend.
 The owner is a separate stakeholder, not a substitute audience sample. Recruitment
 markets mean both career opportunity markets and the contexts from which study
@@ -126,9 +181,10 @@ access accommodations, and a recruitment coverage matrix. Avoid collecting
 sensitive characteristics simply to fill quotas. If a segment cannot be reached,
 record the gap rather than replacing it silently with convenient peers.
 
-After each wave, assess remaining high-impact unknowns, new themes, contradictions
-and coverage. Propose stopping when two consecutive waves add no new material
-high-risk themes within the studied context and necessary segments/tasks have
+For both profiles, check high-impact unknowns, contradictions and coverage after
+each session. Essential uses the scoped stopping rule above, not a saturation
+claim. For Extended wave-based studies, propose stopping when two consecutive
+waves add no new material high-risk themes within the studied context and necessary segments/tasks have
 coverage; owner and reviewer must accept remaining gaps. This is a practical
 qualitative stopping rule, not a statistical saturation claim. Expand, revise or
 defer where contradictory evidence persists; log time and spending caps before
@@ -136,6 +192,11 @@ starting. Quantitative prevalence/causal claims require a separately justified
 sampling/power design and instrument.
 
 ## Research phases, dependencies, deliverables and gates
+
+Apply the selected execution profile to each work package: its minimum replaces
+only the depth/sample requirements below. Stage order, evidence integrity, material
+approvals and blocker handling remain unchanged. Combine deliverables in one
+register when sufficient; full templates and separate phase reports are optional.
 
 These research work packages support roadmap phases 4–12 without completing them
 by writing a plan. The roadmap phase order remains unchanged. Later work packages
@@ -148,9 +209,9 @@ availability are known.
 | Package / roadmap stage | Entry dependencies | Methods and accountable role | Required deliverables | Completion criteria and next dependency |
 |---|---|---|---|---|
 | P0 — Research setup / entry to 4 | Context initialization merged; this plan reviewed; research execution authorized; owner availability and source access assessed. | Research lead and owner scope/ethics walkthrough. | Approved study scope, research backlog, recruitment/consent/storage proposals, access inventory, resource/time caps and question routing. | Owner approves collection boundaries and practical study settings; private collection waits for safe storage/consent. P1 can proceed on public sources if participant recruitment is not ready. |
-| P1 — Literature and official guidance / 4 | P0 public-source readiness and lawful source access. | Research lead critical review under source-review-plan.md. | Notes for all 12 books; NN/g, Search Central, W3C accessibility and performance streams; source-quality and contradiction log; literature synthesis. | Every required source is reviewed within declared access scope or individually deferred by owner with rationale; synthesis distinguishes claims from project inference. Enables P2 without adopting product choices. |
-| P2 — Website benchmark / 5 | P1 method synthesis; approved/frozen sample, rubric and environment; publicly accessible candidates. | Evaluator(s), standardized task/capture protocol. | Sample and search log, page manifest, observation set, raw metrics, rubric calibration, score/coverage matrix, comparative patterns and transfer limits. | Proposed 12-site/four-stratum coverage achieved or shortfall explicitly accepted; all scores traceable; disagreements and unavailable data retained. Enables P3. |
-| P3 — Product discovery / 6 | P1/P2 findings; P0 recruitment/privacy readiness; owner/participant consent and capacity. | Research lead interviews, evidence audit, audience task analysis and coding. | Questionnaire response summaries, candidate audience/market map, stakeholder/task needs, identity/privacy boundaries, claim evidence, hypothesis register. | All 16 question areas addressed by evidence or named gaps; candidate primary audiences have direct task evidence or remain unresolved; unsupported achievements excluded; owner accepts discovery gaps. Enables P4. |
+| P1 — Literature and official guidance / 4 | P0 public-source readiness and lawful source access. | Research lead critical review under source-review-plan.md. | All 12 books inventoried, profile-scoped reading notes; NN/g, Search Central, W3C accessibility and performance streams; source-quality and contradiction log; literature synthesis. | Selected profile reading coverage met; unread sources remain queued with reasons, and material access gaps are accepted or block dependent claims; synthesis distinguishes claims from project inference. Enables P2 without adopting product choices. |
+| P2 — Website benchmark / 5 | P1 method synthesis; approved/frozen sample, task protocol and environment; scoring rubric if used; publicly accessible candidates. | Evaluator(s), standardized task/capture protocol. | Sample and search log, page manifest, observation set, profile-scoped measurements/scoring if needed, comparative patterns and transfer limits. | Selected four- or twelve-group sample coverage achieved or shortfall explicitly accepted; observations and any scores traceable; disagreements and unavailable data retained. Enables P3. |
+| P3 — Product discovery / 6 | P1/P2 findings; P0 recruitment/privacy readiness; owner/participant consent and capacity. | Research lead interviews, evidence audit, audience task analysis and coding. | Questionnaire response summaries, candidate audience/market map, stakeholder/task needs, identity/privacy boundaries, claim evidence, hypothesis register. | All 24 questionnaire sections screened for relevance, then addressed by scoped evidence, reasoned exclusion or named gaps; candidate primary audiences have direct task evidence or remain unresolved; unsupported achievements excluded; owner accepts discovery gaps. Enables P4. |
 | P4 — Strategy and positioning / 7 | P3 goal, audience and identity evidence; P1/P2 comparative context. | Owner plus research lead compare positioning and value hypotheses using neutral comprehension prompts. | Strategy options, differentiators/proof, audience-priority proposals, outcome/metric candidates and decision proposals. | Alternatives and disconfirmation evidence presented; owner explicitly approves or defers material strategy choices in canonical decisions. Unresolved strategy blocks dependent commitments in P5. |
 | P5 — Requirements research / 8 | Sufficient P4 decisions; validated tasks; standards/risk evidence and owner constraints. | Research lead, owner and relevant specialists map needs, risks and failure paths. | Proposed functional/non-functional requirements, metric/baseline plan, security/privacy/accessibility scope, priority and acceptance-method matrix. | Every requirement links to need/evidence/decision and test method; numerical targets remain proposals until approved; blockers/deferrals have owners. Approved baseline enables P6/P7. |
 | P6 — Content audit and strategy / 9 | P5 content/task constraints, P3 authorized artifact access and disclosure boundaries. | Owner/content reviewer audit provenance, rights, contribution and maintenance. | Content inventory/gaps, portfolio rubric and candidate case studies, editorial voice/governance, publishing and localization options. | Proposed content set is evidence-backed and permission-aware; no unsupported claims; translation/editorial workload evaluated; owner approves strategy or records gaps. Enables P7. |
@@ -222,7 +283,7 @@ Controls are primary-source checks, varied samples, direct task evidence,
 contradiction logs, lawful access, sanitized records, dated revalidation and
 owner-approved resource caps. Remaining risk is recorded, not silently accepted.
 
-The plan PR is complete when all requested areas, 128 questions, 12 books, four
+The plan PR is complete when all requested areas, 184 questions, 12 books, four
 required official research streams, benchmark protocol, templates, dependencies
 and gates are present; links and document consistency pass review; approved
 project decisions remain intact; roadmap/context reflect planning status; and

@@ -1,6 +1,6 @@
 # Discovery Questionnaire
 
-Status: proposed research instrument; unanswered. These 128 questions do not
+Status: proposed research instrument; unanswered. These 184 questions do not
 assert facts about Szymon or select an audience, feature, market, or technology.
 Use alongside the [Research & Discovery Plan](research-discovery-plan.md) and
 [evidence templates](evidence-templates.md). Question IDs remain stable.
@@ -236,3 +236,107 @@ Respondents: owner, audience, maintainers, accessibility participants.
 - Q126: What review cadence and triggers should be evaluated for content accuracy, broken links, quality, privacy, and product outcomes?
 - Q127: Who should approve decisions and accept residual risks, and how should later changes be traced to new evidence?
 - Q128: What would constitute enough discovery to proceed responsibly, and which unresolved issues should block later implementation?
+
+## Project-specific extension
+
+Q001–Q128 above are preserved unchanged. Q129–Q184 extend the instrument with
+owner-requested possibilities; none asserts Szymon's experience, seniority,
+relationship to ruby.pl, AI practices, assets, or preferred feature set. Use the
+[execution profiles](research-discovery-plan.md#research-execution-profiles) to
+select decision-relevant prompts rather than administer the entire question bank.
+
+## 17 — Ruby, broader engineering, AI and career positioning
+
+Respondents: owner, technical evaluators and recruiters in candidate markets.
+
+- Q129: What evidence would support positioning around Ruby specifically, broader software engineering, or a combination, and which opportunities might each framing attract or exclude?
+- Q130: Which examples of engineering judgment beyond a particular language can be demonstrated publicly, and how should they be weighed against Ruby expertise?
+- Q131: What does Staff Engineer mean to evaluators in the investigated markets, and which actual examples of scope, influence, mentoring, or cross-team outcomes could substantiate that positioning if pursued?
+- Q132: Which evidence gaps or mismatches would make potential Staff Engineer positioning premature, and what alternative description would remain accurate?
+- Q133: If AI-assisted engineering is part of your practice, which real examples demonstrate judgment, verification, limitations, and accountability rather than tool familiarity alone?
+- Q134: How would Ruby-focused, broader engineering, and AI-assisted engineering narratives be tested for credibility without implying unsupported expertise or a preferred career level?
+
+## 18 — ruby.pl and consistency across professional channels
+
+Respondents: owner first, then relevant evaluators; ownership and permissions are unknown.
+
+- Q135: What relationship, if any, do you have with ruby.pl, and which responsibilities, ownership claims, or contributions could be verified and described publicly?
+- Q136: What distinct purpose should be investigated for the personal website relative to ruby.pl, and where might cross-linking, shared identity, or separation help or confuse visitors?
+- Q137: If material or branding were shared with ruby.pl, what permissions, attribution, editorial boundaries, and maintenance responsibilities would be needed?
+- Q138: Which facts, role descriptions, dates, and professional claims should be checked for consistency across the website, CV, LinkedIn, and GitHub?
+- Q139: Which channel should be the source of truth for each type of professional information, and how would corrections propagate without erasing useful channel-specific context?
+- Q140: When evaluators move between a CV, LinkedIn, GitHub, ruby.pl, and the website, which links or differences would need explanation to preserve trust?
+
+## 19 — Photography, storytelling, humor and recommendations
+
+Respondents: owner and audience, within approved disclosure boundaries.
+
+- Q141: What role, if any, could personal photography play in communicating identity, and which subjects, locations, people, and image metadata must remain private?
+- Q142: Which photographs are available with appropriate rights and consent, and what alternatives should be compared if photography adds little audience value?
+- Q143: Which verified personal or professional stories could illustrate engineering values without disclosing confidential work or overstating individual contribution?
+- Q144: Where might humor feel authentic and understandable to intended audiences, and where could it reduce clarity, credibility, inclusion, or translation quality?
+- Q145: Which professional recommendations or testimonials, if any, could be used with explicit permission, accurate attribution, date, and contextual limits?
+- Q146: How should a neutral audience test compare photography, stories, humor, and recommendations against a simpler presentation, including evidence that they distract or feel inauthentic?
+
+## 20 — Project maturity and demonstrations
+
+Respondents: owner, engineering evaluators and potential collaborators.
+
+- Q147: Which candidate projects are maintained products, completed work, experiments, prototypes, or abandoned explorations, and what evidence supports each maturity label?
+- Q148: How should an experiment or prototype explain what was learned, what remains unproven, and why it belongs in the portfolio?
+- Q149: For any published engineering benchmark, what code/data permissions, baseline, environment, method, reproducibility steps, and limitations would be required to support its claims?
+- Q150: What reader task could an interactive demonstration serve better than a case study, screenshot, video, or repository link?
+- Q151: What security, accessibility, hosting, cost, data-handling, and failure-mode constraints would make an interactive demonstration unsuitable?
+- Q152: How should project maturity, archived status, broken demonstrations, and outdated benchmark results be communicated and reviewed over time?
+
+## 21 — Specific visual identity choices
+
+Respondents: owner, design/accessibility reviewers and audience participants.
+
+- Q153: Would a logo, monogram, name-based identity, or no separate mark help recognition, and how could those options be tested without assuming a logo is necessary?
+- Q154: If a monogram or logo is explored, what meanings, confusion risks, small-size uses, ownership rights, and future changes should the research consider?
+- Q155: Which typography options fit the intended reading tasks, technical code samples, required character sets, font licenses, performance, and personal voice?
+- Q156: What should a color palette communicate, and how would contrast, color-vision differences, imagery, and credibility be evaluated before selecting it?
+- Q157: What actual reading contexts would justify investigating dark mode, and what additional design, testing, preference handling, and maintenance would it require?
+- Q158: Which proposed animations, if any, explain an interaction or strengthen identity rather than delay tasks, and how should reduced-motion behavior be evaluated?
+- Q159: How would typography, palette, logo or monogram, photography, dark mode, and animation be compared as coherent alternatives rather than separately liked details?
+- Q160: What evidence would justify keeping the visual system deliberately simple instead of investing in custom assets or additional display modes?
+
+## 22 — Homepage, page structure and mobile navigation
+
+Respondents: owner and evaluators using representative devices and access methods.
+
+- Q161: Which information should a homepage communicate first for each candidate audience, and what evidence should determine the order and depth of its sections?
+- Q162: How would a homepage introducing experience, projects, writing, identity, and contact be tested without assuming all five deserve equal prominence?
+- Q163: Which actual visitor tasks favor a single-page presentation, a multi-page structure, or a mixed approach, and what trade-offs arise for deeper links and growing content?
+- Q164: What would a mobile visitor need to find quickly, and which navigation alternatives should be tested for touch, keyboard, screen-reader use, and one-handed reach?
+- Q165: How should mobile navigation, long-page anchors, back behavior, focus changes, and entry from an article or project link preserve orientation?
+- Q166: What evidence would expose a homepage or navigation layout that looks compelling but hides professional proof or increases effort on smaller screens?
+
+## 23 — Candidate visitor and publishing capabilities
+
+Respondents: owner, audience and maintainers; no capability is approved by being listed.
+
+- Q167: What task would a downloadable CV serve beyond on-page experience and external profiles, and how would accessibility, file freshness, and private information be handled?
+- Q168: Would multilingual CV downloads address demonstrated market needs, and how would language versions stay consistent with each other and the website?
+- Q169: Which GitHub integrations, if any, would add useful evidence beyond curated links, and what attribution, API limits, freshness, privacy, and service-failure concerns would they introduce?
+- Q170: Which content could safely be updated automatically, what source would be authoritative, and when would human review or rollback be necessary?
+- Q171: What recurring need would scheduling serve, such as booking conversations or scheduling publication, and could a simpler contact or editorial process meet it with less operational burden?
+- Q172: What visitor problem could a chatbot solve, and how would factual accuracy, professional claims, privacy, abuse, accessibility, cost, and human escalation be validated against a simpler alternative?
+- Q173: Would RSS support how intended readers follow technical content, and what feed scope, language handling, and maintenance would be appropriate to investigate?
+- Q174: What evidence would justify a newsletter beyond RSS or existing channels, including sustainable editorial effort, consent, unsubscribe, data ownership, and delivery costs?
+- Q175: Which real retrieval tasks would need on-site search rather than navigation, topic links, or browser search, and how should relevance, empty results, and indexing privacy be tested?
+- Q176: Which portfolio selection tasks would benefit from project filtering, what vocabulary would readers use, and would the content volume justify the added interaction and maintenance?
+
+## 24 — Documentation, delivery, testing, analytics and maintenance
+
+Respondents: owner, maintainers and relevant quality reviewers.
+
+- Q177: What documentation would let you or another maintainer publish content, verify claims, deploy, recover, and understand decisions without relying on private workflow files?
+- Q178: Which CI/CD checks, preview controls, deployment permissions, and rollback steps would reduce actual risks without adding unnecessary complexity for a personal website?
+- Q179: Which failures justify automated tests, and which content, usability, accessibility, multilingual, or integration checks need manual review before publication?
+- Q180: What decision would analytics help make, and could voluntary feedback or aggregate measurements answer it with less data collection?
+- Q181: If analytics is considered, how should consent, retention, collection scope, accuracy, cost, access, and applicable obligations be evaluated before selecting a tool?
+- Q182: Which documentation and tests would be needed if automated content updates, scheduling, a chatbot, feeds, or GitHub integrations were later approved?
+- Q183: What ongoing maintenance time and ownership would each candidate feature consume, including moderation, content corrections, integration failures, and dependency updates?
+- Q184: What evidence and cost threshold should trigger simplifying, disabling, replacing, or retiring a capability that no longer serves the website's objectives?

@@ -34,6 +34,21 @@ approval ledger. Never overwrite D-001–D-008 or silently turn open choices int
 requirements. ADRs are for significant later architecture decisions, not a way
 to select technologies during plan preparation.
 
+## Proportionate recording
+
+Under [Essential research](research-discovery-plan.md#research-execution-profiles),
+one compact register can combine these templates. Keep ID/type, question/decision
+scope, date, exact source or observation locator, evidence versus interpretation,
+confidence/limitations, alternatives and approval status. Include test/context and
+privacy fields when applicable; mark unknowns explicitly. Do not require empty
+standalone files or irrelevant fields just to satisfy a template.
+
+Extended may separate records and add detailed coding, sampling, calibration or
+raw-measurement references for the specific uncertainty being investigated. Both
+profiles retain counterevidence, publication rights and confidentiality controls.
+Record execution profile and scope once per study/phase and reference it from
+individual entries; a single phase-closeout table can cover multiple packages.
+
 ## Source record
 
 ```text
@@ -159,7 +174,7 @@ Interpretation / transfer limitations / candidate HYP IDs:
 ```
 
 ```text
-Phase / accountable owner / date / status:
+Phase / execution profile / decision scope / accountable owner / date / status:
 Entry dependencies verified:
 Methods and scope actually executed (deviations from plan):
 Deliverables and evidence IDs:
