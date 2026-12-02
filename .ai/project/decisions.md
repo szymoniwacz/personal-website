@@ -16,6 +16,7 @@ completed research or discovery.
 | D-006 | Write project documentation in English; website language strategy remains open. | Owner's documentation constraint. |
 | D-007 | Follow the phase order in the [Roadmap](roadmap.md), keeping later choices open until relevant discovery is complete. | Owner's roadmap and open-decision constraints. |
 | D-008 | Limit this task to the three requested project context files; exclude website implementation, technology selection, implementation issues, and reusable workflow changes. | Owner's explicit task scope. |
+| D-009 | After context initialization is merged, prepare a separate Research & Discovery Plan PR and update roadmap/context links. This authorizes planning documentation, not research execution or product/technical choices. Keep that PR open for review. | Owner's follow-up research-planning brief. |
 
 ## Open decisions
 

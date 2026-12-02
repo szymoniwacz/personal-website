@@ -6,24 +6,28 @@ planned direction, not implementation authorization or fixed delivery dates.
 
 ## Current
 
-- **3. Project context initialization — current.** Initialize the three project
-  context files from the approved brief, record constraints and open decisions,
-  and validate and review the documentation. This update supplies that context;
-  it does not mark future discovery or website implementation as ready.
+- **4. Research and literature review — planning only; research not started.**
+  Prepare the [Research & Discovery Plan](../../docs/research/research-discovery-plan.md)
+  for review. It includes a 128-question discovery instrument, the required
+  literature and official-source queue, a benchmark protocol, evidence templates,
+  and phase gates. Reference lookup during planning is not completion of research.
 
 ## Completed
 
 1. Repository creation — completed (owner-reported).
 2. AI Workflow initialization — completed (owner-reported).
+3. Project context initialization — completed through
+   [PR #1](https://github.com/szymoniwacz/personal-website/pull/1).
 
 ## Next
 
-- **4. Research and literature review — not started.** Investigate relevant
-  literature, UX research, personal branding, and content strategy. Record
+- **4. Research and literature review — execution pending.** After plan approval
+  and research readiness, review the literature and official sources, recording
   sources, findings, limitations, and hypotheses separately.
-- **5. Existing website benchmark — not started.** Examine relevant engineering
-  websites for evidence and patterns to investigate; do not treat examples as
-  proof of suitability for this project.
+- **5. Existing website benchmark — not started.** Execute the proposed
+  [benchmark protocol](../../docs/research/website-benchmark-protocol.md) after
+  literature/method readiness. Named sites are candidates, not scored examples
+  or approved design references.
 
 ## Deferred
 
@@ -51,6 +55,8 @@ are intended outcomes, not findings, selected features, technologies, or designs
 Research and validation may reveal a need to revisit earlier work; record the
 evidence and any approved change before updating direction.
 
-This initialization creates no implementation issues and authorizes no work
-beyond the three project context files. Product principles and constraints live
-in [Product Context](product-context.md).
+The research plan maps work packages to these roadmap stages without changing
+their order or completing them by documenting a plan. Its proposals require
+evaluation and owner approval; implementation remains a later, separately
+authorized stage. No implementation issues are created. Product principles and
+constraints live in [Product Context](product-context.md).
