@@ -1,9 +1,13 @@
 # Personal Website — Research & Discovery Plan
 
-Status: proposed plan for owner review. No discovery interviews, literature
-synthesis, benchmark scoring, or website implementation have been completed by
-this document. Reference verification during drafting is bibliographic preparation,
-not completion of the planned research. All phases below are **not started**.
+Status: approved planning baseline merged in
+[PR #2](https://github.com/szymoniwacz/personal-website/pull/2). P0 public-source
+preparation and P1 Essential literature work have now been executed in the
+[research execution record](research-execution.md), with closeout submitted for
+owner review. Participant setup and P2–P10 remain unstarted. This plan itself is
+not evidence of research completion; its original proposed settings below are
+applied through the execution record. No product choices or implementation are
+approved by completing literature research.
 
 This plan supports Szymon Iwacz's approved vision: a professional, authentic,
 long-term personal website combining experience, engineering portfolio, technical
@@ -22,10 +26,13 @@ targets remain hypotheses until evaluated and explicitly approved.
 | [Literature and standards plan](source-review-plan.md) | Required books, official guidance, source selection, critical reading and synthesis. |
 | [Website benchmark protocol](website-benchmark-protocol.md) | Reproducible sample, capture environment, task procedure, scoring, bias controls and outputs. |
 | [Evidence templates](evidence-templates.md) | Empty source, observation, hypothesis, recommendation, metric, decision and closeout formats. |
+| [P0/P1 execution](research-execution.md) | Actual scope, search/access log, dependencies and closeout, linking the evidence register and synthesis. |
 
 These are project-specific research documents, not reusable workflow policy.
-They contain no questionnaire answers, participant identities, selected designs,
-product commitments, or invented professional achievements.
+The planning instruments contain no questionnaire answers or participant records;
+actual public-source findings and untested hypotheses live in the linked execution
+artifacts. No selected designs, product commitments or invented achievements are
+introduced.
 
 ## Objectives and proposed success measurement
 

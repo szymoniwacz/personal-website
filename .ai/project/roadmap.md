@@ -6,12 +6,14 @@ planned direction, not implementation authorization or fixed delivery dates.
 
 ## Current
 
-- **4. Research and literature review — planning only; research not started.**
-  Prepare the [Research & Discovery Plan](../../docs/research/research-discovery-plan.md)
-  for review. It includes an 184-question discovery instrument, the required
-  literature and official-source queue, a benchmark protocol, evidence templates,
-  and phase gates, with proposed Essential and Extended execution profiles.
-  Reference lookup during planning is not completion of research.
+- **4. Research and literature review — P0/P1 public-source work executed;
+  closeout pending owner review.** The
+  [execution record](../../docs/research/research-execution.md) links the
+  12-book access inventory, selected lawful readings, O01–O04 guidance notes,
+  evidence register, synthesis, contradictions and next-test proposals.
+  Essential coverage is met with bounded Extended primary-source follow-ups;
+  unread material remains queued. Participant setup is incomplete. No product
+  decisions are approved by this research.
 
 ## Completed
 
@@ -20,11 +22,15 @@ planned direction, not implementation authorization or fixed delivery dates.
 3. Project context initialization — completed through
    [PR #1](https://github.com/szymoniwacz/personal-website/pull/1).
 
+Research planning baseline: [PR #2](https://github.com/szymoniwacz/personal-website/pull/2)
+merged; the [plan](../../docs/research/research-discovery-plan.md) remains the
+method/dependency baseline, with execution status recorded separately.
+
 ## Next
 
-- **4. Research and literature review — execution pending.** After plan approval
-  and research readiness, review the literature and official sources, recording
-  sources, findings, limitations, and hypotheses separately.
+- **4. Research and literature review — closeout review.** Owner reviews actual
+  coverage, access limits and residual gaps. Additional reading is scoped to
+  dependent decisions; no full-book reading or audience validation is claimed.
 - **5. Existing website benchmark — not started.** Execute the proposed
   [benchmark protocol](../../docs/research/website-benchmark-protocol.md) after
   literature/method readiness. Named sites are candidates, not scored examples
@@ -57,7 +63,8 @@ Research and validation may reveal a need to revisit earlier work; record the
 evidence and any approved change before updating direction.
 
 The research plan maps work packages to these roadmap stages without changing
-their order or completing them by documenting a plan. Its proposals require
-evaluation and owner approval; implementation remains a later, separately
-authorized stage. No implementation issues are created. Product principles and
-constraints live in [Product Context](product-context.md).
+their order or completing them by documenting a plan. Actual P0/P1 output does
+not complete later phases. Research proposals require evaluation and owner
+approval; implementation remains a later, separately authorized stage. No
+implementation issues are created. Product principles and constraints live in
+[Product Context](product-context.md).

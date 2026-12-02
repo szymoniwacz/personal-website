@@ -1,10 +1,12 @@
 # Literature and Standards Research Plan
 
-Status: planned; no books have been read or synthesized and no project research
-findings are claimed. Reference lookup during plan preparation only checked
-starting points. The links below are a reading queue, not evidence that a
-particular approach suits this website. Follow the [main plan](research-discovery-plan.md)
-and record actual work with the [templates](evidence-templates.md).
+Status: approved procedure from PR #2. The Essential P1 public-source review is
+recorded in the [evidence register](literature-evidence.md) and
+[synthesis](literature-synthesis.md); scope and pending owner closeout are in the
+[execution record](research-execution.md). This file remains the reading plan,
+not the findings ledger. Reference lookup during its original preparation only
+checked starting points. Follow the [main plan](research-discovery-plan.md) and
+[evidence formats](evidence-templates.md).
 
 ## Review procedure
 
@@ -35,7 +37,8 @@ and record actual work with the [templates](evidence-templates.md).
 Reading priority is a proposed sequence, not a judgment of source quality. The
 focus and outputs are questions for the review, not summaries of unread books.
 Links identify author/publisher starting points. Exact editions remain to be
-registered when access is confirmed. All 12 remain in the research queue.
+registered when access is confirmed. Current access/read status for all 12 is
+tracked in the execution evidence register; unread sections remain queued.
 
 Under [Essential research](research-discovery-plan.md#research-execution-profiles),
 triage the full queue and select relevant, lawfully accessible sections from at
