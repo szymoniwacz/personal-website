@@ -33,12 +33,15 @@ outcomes, not an implemented website or validated research findings.
 - Approved decisions: The vision, principles, constraints, and phase order come
   from the owner's initialization brief; see [Project Decisions](decisions.md)
   and the [Roadmap](roadmap.md).
-- Hypotheses: None recorded yet. Future hypotheses must be labeled as untested
-  and include how they could be evaluated.
-- Recommendations: None selected yet. Future recommendations must state their
-  supporting evidence and remain distinct from approved decisions.
+- Hypotheses: Public-source research now proposes three untested hypotheses in
+  the [literature synthesis](../../docs/research/literature-synthesis.md), each
+  with comparison, disconfirmation and future validation notes.
+- Recommendations: Six research recommendations are proposed in that synthesis;
+  none is an approved product choice. Supporting source claims and limitations
+  are recorded separately in the evidence register.
 - Open questions: Audience, positioning, and delivery choices remain unresolved
-  in [Project Decisions](decisions.md). No research findings are claimed here.
+  in [Project Decisions](decisions.md). Literature findings do not establish
+  audience needs or verify personal achievements.
 
 Future research records should identify their sources and limitations and keep
 verified facts, hypotheses, recommendations, open questions, and approved
@@ -60,16 +63,21 @@ decisions explicitly distinguishable.
 - Do not expose private information or private AI workflow files.
 - Keep project documentation in English. This does not decide the website's
   language strategy.
-- Initialization was limited to the three project context files. The next
-  authorized change prepares research planning documentation and context links;
-  it does not execute discovery or authorize website implementation, technology
-  selection, implementation issues, or reusable workflow changes.
+- Initialization and research planning were separately completed. The current
+  owner brief authorizes P0/P1 public-source research using Essential depth and
+  selective Extended investigation. It excludes purchases, outreach and personal
+  data collection; website implementation, technology selection, implementation
+  issues and reusable workflow changes remain outside this task.
 
 ## Research and discovery
 
-The proposed [Research & Discovery Plan](../../docs/research/research-discovery-plan.md)
+The approved [Research & Discovery Plan](../../docs/research/research-discovery-plan.md)
 links the 184-question discovery instrument, literature and standards review,
 reproducible website benchmark, evidence templates, phase dependencies, and
 completion criteria, with Essential and Extended execution profiles to scale
-effort to decision risk. The plan is prepared for review; research findings and
-product choices remain pending evaluation and explicit approval.
+effort to decision risk. [P0/P1 execution](../../docs/research/research-execution.md)
+records actual reading, findings, access gaps and the owner-approved bounded
+P0/P1 Essential closeout (D-011). Literature gaps remain queued for targeted
+investigation before dependent positioning, personal branding and visual design
+decisions. Participant discovery and website benchmarking remain unstarted;
+product choices remain pending evidence and explicit approval.
