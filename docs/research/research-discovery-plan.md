@@ -3,9 +3,12 @@
 Status: approved planning baseline merged in
 [PR #2](https://github.com/szymoniwacz/personal-website/pull/2). P0 public-source
 preparation and P1 Essential literature work have now been executed in the
-[research execution record](research-execution.md), with closeout submitted for
-owner review. Participant setup and P2–P10 remain unstarted. This plan itself is
-not evidence of research completion; its original proposed settings below are
+[research execution record](research-execution.md). The owner approved the bounded
+P0/P1 Essential closeout and accepted literature access limitations for this phase
+only on 2026-12-02 (D-011). Outstanding literature gaps remain queued before
+dependent positioning, personal branding and visual design decisions. Participant
+setup and P2–P10 remain unstarted and are not authorized by this closeout. This
+plan itself is not evidence of research completion; its original proposed settings are
 applied through the execution record. No product choices or implementation are
 approved by completing literature research.
 

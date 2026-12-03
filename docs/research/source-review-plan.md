@@ -2,8 +2,8 @@
 
 Status: approved procedure from PR #2. The Essential P1 public-source review is
 recorded in the [evidence register](literature-evidence.md) and
-[synthesis](literature-synthesis.md); scope and pending owner closeout are in the
-[execution record](research-execution.md). This file remains the reading plan,
+[synthesis](literature-synthesis.md); scope and owner-approved bounded closeout
+are in the [execution record](research-execution.md). This file remains the reading plan,
 not the findings ledger. Reference lookup during its original preparation only
 checked starting points. Follow the [main plan](research-discovery-plan.md) and
 [evidence formats](evidence-templates.md).

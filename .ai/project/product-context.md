@@ -76,6 +76,8 @@ links the 184-question discovery instrument, literature and standards review,
 reproducible website benchmark, evidence templates, phase dependencies, and
 completion criteria, with Essential and Extended execution profiles to scale
 effort to decision risk. [P0/P1 execution](../../docs/research/research-execution.md)
-records actual reading, findings, access gaps and the literature closeout pending
-owner review. Participant discovery and website benchmarking remain unstarted;
+records actual reading, findings, access gaps and the owner-approved bounded
+P0/P1 Essential closeout (D-011). Literature gaps remain queued for targeted
+investigation before dependent positioning, personal branding and visual design
+decisions. Participant discovery and website benchmarking remain unstarted;
 product choices remain pending evidence and explicit approval.

@@ -1,8 +1,9 @@
 # Research & Literature Review — P0/P1 execution
 
-Status: public-source work executed; Essential coverage met, closeout submitted
-for owner review. Date: 2026-12-02. One researcher, with self-review and a separate
-read-only document review; no independent empirical replication or participant
+Status: bounded P0/P1 Essential closeout approved by the owner on 2026-12-02;
+documented literature access limitations accepted for this phase only. One
+researcher, with self-review and a separate read-only document review; no
+independent empirical replication or participant
 findings. Review corrections narrowed a study-reading locator and corrected the
 Krug subtitle; missing book-sample text was inspected before finalizing its scope.
 
@@ -106,11 +107,11 @@ for the actual edition, ISBN or explicitly unknown metadata.
 | ID / owner | Dependency or decision | Effect / recommendation and alternatives |
 |---|---|---|
 | GAP-001 / owner | Audience, market, language and recent evaluation tasks unknown. | Blocks audience/positioning decisions, not P1. Use authorized P2 then consented P3 evidence; alternative is explicit deferral of product choices. No questionnaire answers inferred. |
-| GAP-002 / owner | Seven books lack reviewed substantive text; others are partial excerpts. | No claim relies on an unread chapter. Continue with scoped accessible evidence; optionally supply lawful copies later. Purchases or subscription access require separate approval. No individual deferral approval requested for nonmaterial unread books under Essential. |
+| GAP-002 / owner | Seven books lack reviewed substantive text; others are partial excerpts. | Access limitations accepted for bounded P0/P1 closeout only (D-011). All unread/partial-source gaps remain queued in SRC-001–SRC-012 and SRC-029–SRC-032. Investigate relevant gaps before dependent positioning, personal branding or visual design decisions; acceptance does not waive that dependency. Purchases or subscription access still require separate approval. |
 | GAP-003 / owner | Recruitment, consent, retention, private store, accommodation needs and capacity unapproved. | Participant work remains closed. Before P3 agree recruitment route, voluntary consent, minimum role/task data, private access/retention/deletion rules and capacity. Alternative: continue desk work but keep audience claims unresolved. No outreach or collection now. |
 | GAP-004 / owner | Achievements, contribution attribution, ruby.pl relationship, testimonials and asset rights unverified. | Blocks public claims and asset reuse. Later authorized owner artifact audit; omit unsupported claims meanwhile. Literature cannot supply personal facts. |
 | GAP-005 / owner | WCAG scope/level, performance budgets, measurement/data collection and legal context undecided. | Review REC-004/005 at requirements stage. Normative criteria and industry reference bands are research findings; adopting them as project requirements needs approval. Legal applicability remains unassessed. |
-| GAP-006 / owner | P0/P1 residual gaps and future capacity. | Review this closeout; accept its bounded literature coverage or request targeted further reading. Additional participant or paid work needs a separate scope. No material gap is silently accepted here. |
+| GAP-006 / owner | P0/P1 closeout approved; future capacity remains unknown. | Owner accepted bounded Essential coverage and documented literature access limits on 2026-12-02 (D-011). Other dependencies remain open; participant, paid and later-phase work need separate scope/authorization. |
 
 ## Closeout against the approved plan
 
@@ -121,9 +122,12 @@ for the actual edition, ISBN or explicitly unknown metadata.
 | P1 at least three accessible sources across the required needs | Met: discovery via SRC-005 alignment and SRC-012 research stories; UX via SRC-001 scope and SRC-003 choices; content via SRC-005 and SRC-012. SRC-009 adds a limited preface note. |
 | P1 O01–O04 applicable notes | Met: NN/g evidence/method notes; search checklist; accessibility criterion/test candidates; performance reference and measurement distinctions. |
 | P1 synthesis and source-quality/contradiction log | Delivered in linked evidence and synthesis files; all recommendations remain proposed. Single-researcher bias and older/indirect evidence retained. |
-| Owner closeout / material gaps | Pending owner review. No target audience, identity, feature, numeric target or architecture choice approved by this work. |
+| Owner closeout / material gaps | Approved for bounded P0/P1 Essential scope on 2026-12-02 (D-011); literature access limitations accepted for this phase only. Outstanding gaps remain queued before dependent positioning, personal branding and visual design decisions. No product choice approved. |
 | P2 handoff | Literature/method input prepared. P2 execution remains unstarted; freeze sample, task protocol and environment under its own authorized scope. |
 
-Stop this cycle at review handoff. Reopen literature work for a specific dependent
-decision if owner/audience evidence conflicts with these sources, a rights issue
-emerges, an inaccessible section becomes necessary, or official guidance changes.
+The owner explicitly authorized self-correcting-review auto-merge for PR #3 only,
+including updating local main and verifying repository status. P2 and every later
+phase remain unstarted and are not authorized by this closeout. Preserve every
+outstanding source gap for targeted investigation before dependent positioning,
+personal branding and visual design decisions. Reopen only under a separately
+authorized scope; also recheck conflicting evidence, rights and mutable guidance.

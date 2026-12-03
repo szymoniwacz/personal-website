@@ -6,14 +6,16 @@ planned direction, not implementation authorization or fixed delivery dates.
 
 ## Current
 
-- **4. Research and literature review — P0/P1 public-source work executed;
-  closeout pending owner review.** The
+- **4. Research and literature review — bounded P0/P1 Essential closeout approved
+  by the owner on 2026-12-02 (D-011).** The
   [execution record](../../docs/research/research-execution.md) links the
   12-book access inventory, selected lawful readings, O01–O04 guidance notes,
   evidence register, synthesis, contradictions and next-test proposals.
   Essential coverage is met with bounded Extended primary-source follow-ups;
-  unread material remains queued. Participant setup is incomplete. No product
-  decisions are approved by this research.
+  literature access limitations are accepted for this phase only. Outstanding
+  gaps remain queued for targeted investigation before dependent positioning,
+  personal branding and visual design decisions. Participant setup is incomplete;
+  no product decisions or later-phase execution are approved by this closeout.
 
 ## Completed
 
@@ -28,13 +30,11 @@ method/dependency baseline, with execution status recorded separately.
 
 ## Next
 
-- **4. Research and literature review — closeout review.** Owner reviews actual
-  coverage, access limits and residual gaps. Additional reading is scoped to
-  dependent decisions; no full-book reading or audience validation is claimed.
-- **5. Existing website benchmark — not started.** Execute the proposed
-  [benchmark protocol](../../docs/research/website-benchmark-protocol.md) after
-  literature/method readiness. Named sites are candidates, not scored examples
-  or approved design references.
+- **5. Existing website benchmark — not started; execution not authorized by
+  this closeout.** The proposed
+  [benchmark protocol](../../docs/research/website-benchmark-protocol.md) awaits
+  separate execution authorization and frozen settings. Named sites are candidates,
+  not scored examples or approved design references.
 
 ## Deferred
 

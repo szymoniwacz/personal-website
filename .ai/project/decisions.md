@@ -18,6 +18,7 @@ completed research or discovery.
 | D-008 | Limit this task to the three requested project context files; exclude website implementation, technology selection, implementation issues, and reusable workflow changes. | Owner's explicit task scope. |
 | D-009 | After context initialization is merged, prepare a separate Research & Discovery Plan PR and update roadmap/context links. This authorizes planning documentation, not research execution or product/technical choices. Keep that PR open for review. | Owner's follow-up research-planning brief. |
 | D-010 | Execute P0 public-source preparation and P1 literature/official-guidance research under the merged PR #2 plan, using Essential research and selective Extended investigation for consequential uncertainty. Do not initiate paid purchases, external outreach or personal data collection. | Owner's research-execution brief, 2026-12-02. Execution scope and pending closeout: [research record](../../docs/research/research-execution.md). |
+| D-011 | Approve the bounded P0/P1 Essential research closeout and accept documented literature access limitations for this phase only. Preserve all outstanding literature gaps for targeted investigation before dependent positioning, personal branding and visual design decisions. Authorize self-correcting-review auto-merge for PR #3 only, local main update and repository verification; do not start P2 or subsequent phases. | Owner's explicit closeout approval and PR #3 merge authorization, 2026-12-02; [closeout](../../docs/research/research-execution.md#closeout-against-the-approved-plan). |
 
 ## Open decisions
 
@@ -46,5 +47,7 @@ Public-source findings are recorded in the
 The [synthesis](../../docs/research/literature-synthesis.md) proposes research
 recommendations and untested hypotheses; no audience, positioning, product,
 numeric quality target or technical architecture choice is approved by this work.
-Owner acceptance of the P0/P1 closeout is pending. Preserve the distinction
-between evidence, proposals and owner-approved decisions.
+The owner approved the bounded P0/P1 Essential closeout and phase-limited
+literature access gaps (D-011). All outstanding literature gaps remain queued
+before dependent positioning, personal branding and visual design decisions.
+Preserve the distinction between evidence, proposals and approved decisions.
