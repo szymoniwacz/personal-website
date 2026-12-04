@@ -7,10 +7,13 @@ preparation and P1 Essential literature work have now been executed in the
 P0/P1 Essential closeout and accepted literature access limitations for this phase
 only on 2026-12-02 (D-011). Outstanding literature gaps remain queued before
 dependent positioning, personal branding and visual design decisions. Participant
-setup and P3–P10 remain unstarted. P2 was separately authorized under D-012 and
-is now [executed with documented gaps](website-benchmark.md); its bounded
+setup remains incomplete. P3 now has a separately authorized
+[owner response import](product-discovery.md) under D-014; empirical discovery
+and full P3 closeout remain incomplete. P4–P10 remain unstarted. P2 was separately authorized under D-012
+and is now [executed with documented gaps](website-benchmark.md); its bounded
 Essential closeout and phase-limited limitations were accepted under D-013.
-P3 and later work remain outside the P2 authorization. This
+P3 and later work remain outside the P2 authorization; D-014 authorizes only
+the bounded P3 documentation import. This
 plan itself is not evidence of research completion; its original proposed settings are
 applied through the execution record. No product choices or implementation are
 approved by completing literature research.
@@ -19,9 +22,11 @@ This plan supports Szymon Iwacz's approved vision: a professional, authentic,
 long-term personal website combining experience, engineering portfolio, technical
 expertise, identity, and selected interests. Existing
 [project decisions](../../.ai/project/decisions.md) remain authoritative. Audiences,
-markets, positioning, domain, website languages, content structure, functionality,
+markets, positioning, website languages, content structure, functionality,
 visual identity, technology, hosting, implementation scope, and numerical quality
-targets remain hypotheses until evaluated and explicitly approved.
+targets remain hypotheses until evaluated and explicitly approved. The owner has
+now explicitly selected initial domain szymon.iwacz.pl in D-014; ownership/DNS are
+unverified and no domain operation is authorized.
 
 ## Document map
 
@@ -34,6 +39,7 @@ targets remain hypotheses until evaluated and explicitly approved.
 | [Evidence templates](evidence-templates.md) | Empty source, observation, hypothesis, recommendation, metric, decision and closeout formats. |
 | [P0/P1 execution](research-execution.md) | Actual scope, search/access log, dependencies and closeout, linking the evidence register and synthesis. |
 | [P2 execution](website-benchmark.md) | Frozen sample/method, comparative findings and closeout, linking task evidence and technical capture data. |
+| [P3 owner discovery](product-discovery.md) | Partial execution status, SRC-043 provenance, all-section screening, hypotheses, response/backlog/gap links and remaining gates. |
 
 These are project-specific research documents, not reusable workflow policy.
 The planning instruments contain no questionnaire answers or participant records;

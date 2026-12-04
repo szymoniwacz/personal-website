@@ -1,6 +1,10 @@
 # Discovery Questionnaire
 
-Status: proposed research instrument; unanswered. These 184 questions do not
+Status: research instrument; owner-approved paraphrased responses to Q001–Q184
+and additional Q001a priorities are imported in the [response record](discovery-responses.md).
+Question wording and IDs remain unchanged. Accepted proposals do not establish
+observed behaviour, verified claims or full P3 completion; see the
+[section screening and gaps](product-discovery.md). These 184 questions do not
 assert facts about Szymon or select an audience, feature, market, or technology.
 Use alongside the [Research & Discovery Plan](research-discovery-plan.md) and
 [evidence templates](evidence-templates.md). Question IDs remain stable.

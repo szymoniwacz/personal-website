@@ -6,9 +6,14 @@ planned direction, not implementation authorization or fixed delivery dates.
 
 ## Current
 
-- Bounded P2 Essential closeout approved on 2026-12-04 (D-013). Outstanding
-  research gaps remain preserved before dependent decisions. No subsequent
-  phase is started or authorized.
+- **6. Product discovery / P3 — partial**, owner response import authorized under
+  D-014 on 2026-12-04. [P3 record](../../docs/research/product-discovery.md): all
+  184 accepted responses plus Q001a, ratings, corrections, candidates and gaps
+  preserved; all 24 sections screened. Full P3 closeout remains unapproved.
+- Bounded P0/P1 and P2 Essential closeouts remain approved (D-011/D-013);
+  outstanding literature and benchmark gaps remain before dependent choices.
+- Direct audience evidence, owner artifact walkthrough and participant privacy/
+  consent/capacity readiness remain incomplete. P4 is not started or authorized.
 
 ## Completed
 
@@ -38,18 +43,26 @@ method/dependency baseline, with execution status recorded separately.
 
 - Preserve [P2 limitations](../../docs/research/website-benchmark.md#limitations-and-closeout)
   and literature gaps for separately authorized targeted investigation before
-  dependent decisions. Closeout approval does not authorize P3.
-- **6. Product discovery — not started.** Requires P1/P2 closeout, participant
-  consent/private-handling readiness and separate authorization. Proposed tests
-  and recommendations do not approve audiences, positioning, features or designs.
+  dependent decisions. P2 closeout alone did not authorize P3; D-014 supplies
+  the bounded import authority.
+- Resolve [P3 gaps](../../docs/research/discovery-gaps.md) under separately approved
+  scope: propose a focused owner artifact walkthrough and Essential evaluator
+  pilot plan, first agreeing private storage, consent/recruitment, retention/
+  deletion and capacity. No outreach or collection is authorized now.
+- P3 exit gates: direct task evidence or explicit unresolved audience status,
+  evidence-backed claims/permissions, owner review and acceptance of remaining
+  gaps and bounded closeout. Imported proposed answers do not satisfy empirical
+  questions. Preserve the [candidate backlog](../../docs/research/feature-backlog.md),
+  including the optional playground, without approving launch scope.
+- Strategy and positioning / P4 requires sufficient P3 evidence or explicit
+  scoped deferrals and separate authorization. Do not start it through this PR.
 
 ## Deferred
 
-All later phases are **not started** and follow research and benchmarking:
+All phases after the current partial P3 are **not started**:
 
 | Phase | Intended outcome |
 |---|---|
-| 6. Product discovery | Understand audience needs, owner goals, constraints, and unresolved questions. |
 | 7. Strategy and positioning | Establish evidence-informed direction for identity, value, and intended audience. |
 | 8. Functional and non-functional requirements | Define needed capabilities and measurable quality expectations. |
 | 9. Content audit and strategy | Verify available material, identify gaps, and plan authentic content. |
@@ -63,8 +76,10 @@ All later phases are **not started** and follow research and benchmarking:
 
 ## Decision boundaries
 
-The [open decisions](decisions.md#open-decisions) remain undecided until their
-relevant discovery work is complete and choices are approved. Phase descriptions
+The [open decisions](decisions.md#open-decisions) remain unresolved within their
+stated boundaries until relevant evidence and approval exist. D-014 records the
+selected initial domain and preferred language direction without approving final
+positioning, features, design, stack or provider. Phase descriptions
 are intended outcomes, not findings, selected features, technologies, or designs.
 Research and validation may reveal a need to revisit earlier work; record the
 evidence and any approved change before updating direction.
