@@ -10,7 +10,9 @@ outcomes, not an implemented website or validated research findings.
 - Purpose: Create a professional, authentic personal website combining
   professional experience, an engineering portfolio, personal identity,
   technical expertise, and selected interests beyond software development.
-- Users: Target audience remains undecided pending research and discovery.
+- Users: Owner-prioritized candidate audiences are recruiters, hiring managers and
+  technical leaders/CTOs, followed by engineers and potential clients. Actual
+  audience needs and final targeting remain unresolved pending direct evidence.
 - Primary outcome: Support career development, professional reputation,
   networking, and potential collaboration opportunities over the long term.
 
@@ -33,12 +35,17 @@ outcomes, not an implemented website or validated research findings.
 - Approved decisions: The vision, principles, constraints, and phase order come
   from the owner's initialization brief; see [Project Decisions](decisions.md)
   and the [Roadmap](roadmap.md).
-- Hypotheses: Public-source research now proposes three untested hypotheses in
+- Hypotheses: Public-source research proposes untested hypotheses in
   the [literature synthesis](../../docs/research/literature-synthesis.md), each
   with comparison, disconfirmation and future validation notes.
 - Recommendations: Six research recommendations are proposed in that synthesis;
   none is an approved product choice. Supporting source claims and limitations
   are recorded separately in the evidence register.
+- Owner discovery: [P3 import](../../docs/research/product-discovery.md) preserves
+  all 184 accepted responses plus Q001a, ratings and corrections as owner
+  preferences, candidate directions and gaps. They do not verify professional
+  claims or audience behaviour. Primary immediate goal: help finding work. Ruby
+  is central but not exclusive; broader and AI-assisted engineering matter.
 - Open questions: Audience, positioning, and delivery choices remain unresolved
   in [Project Decisions](decisions.md). Literature findings do not establish
   audience needs or verify personal achievements.
@@ -63,14 +70,18 @@ decisions explicitly distinguishable.
 - Do not expose private information or private AI workflow files.
 - Keep project documentation in English. This does not decide the website's
   language strategy.
-- Initialization and research planning were separately completed. The current
-  owner brief authorizes P2 public-source website benchmarking using Essential
-  depth with targeted extensions and a review-ready PR (D-012). It excludes
-  purchases, outreach and personal data collection; P3, product approval, website
-  implementation, technology selection, implementation issues, merging and
-  reusable workflow changes remain outside this task. The subsequent D-013
-  approval authorizes PR #4 self-correcting-review auto-merge and local main
-  synchronization only; P3 remains excluded.
+- D-014 authorizes importing the owner-approved P3 handoff, updating documentation
+  and roadmap, validation, independent review and a review-ready PR. P3 is partial;
+  outreach, recruitment, private-data collection, purchases, final product scope,
+  website implementation, technology selection, implementation issues, merging,
+  P4 and reusable workflow changes remain outside this task. D-011/D-013 prior
+  bounded closeouts and phase-limited gap acceptance remain intact.
+- Initial domain: szymon.iwacz.pl, explicitly owner-selected; ownership/DNS not
+  verified. No initial ruby.pl integration. English primary / Polish secondary is
+  the preferred direction, with evidence, scope and maintenance capacity open.
+- Publish only explicitly approved personal information; no home address or
+  private family details. Audit contributions, maturity, metrics, confidentiality
+  and asset/testimonial rights before any publication.
 
 ## Research and discovery
 
@@ -86,4 +97,10 @@ decisions. [P2 benchmarking](../../docs/research/website-benchmark.md) now recor
 seven author groups, comparative observations and proposed next tests, with
 bounded Essential closeout approved and documented limitations accepted for this
 phase only (D-013). Benchmark gaps remain open before dependent decisions.
-Participant discovery (P3) remains unstarted; product choices remain pending evidence and explicit approval.
+[P3 owner discovery](../../docs/research/product-discovery.md) now records a partial
+questionnaire import and all 24 sections screened. Direct evaluator evidence,
+owner artifact walkthrough, participant privacy readiness and full P3 closeout
+remain incomplete. The [candidate backlog](../../docs/research/feature-backlog.md)
+includes the owner-accepted Interactive Engineering Playground idea; every feature
+remains a candidate. The [gap register](../../docs/research/discovery-gaps.md)
+retains dependent evidence and approval gates. P4 is not started or authorized.
