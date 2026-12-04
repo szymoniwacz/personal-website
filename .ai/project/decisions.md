@@ -30,6 +30,8 @@ completed research or discovery.
 | D-020 | Adopt REQ-001–REQ-024 (BP-R01–BP-R24) with P0 core, P1 enhanced first release and P2 gated extensions; VAL-007–VAL-013 are unexecuted acceptance plans. WCAG 2.2 AA and field CWV are targets; asset budgets are provisional engineering constraints. No capability is delivered and no audience efficacy is validated. | Delegated stage 8 baseline, [canonical requirements](../docs/project-requirements.md); original FC/Q references retained. |
 | D-021 | Select Astro static output, strict TypeScript, semantic HTML/custom CSS and small native enhancements; no core server/database/auth, mandatory remote API or runtime AI. Playground and evidence navigator use deterministic local data with text fallbacks; live execution and LLM require separate gates. Exact versions and commands await authorized bootstrap. | Delegated stage 12 decision, [ADR-001](../architecture/adr-001-static-website.md), blueprint §12; publication/rights and private workflow boundaries unchanged. |
 | D-022 | Defer domain operation/ownership/DNS, hosting/provider selection, actual hosting costs and budget, production configuration and deployment until after building, returning with the owner before stage 15 launch. Retain D-014's initial domain szymon.iwacz.pl and no initial ruby.pl integration. No domain control, free-tier eligibility, paid commitment or deployment readiness is assumed. | Owner's explicit current deferral and SRC-097; does not block this documentation task or mandate deployment before local building. Stage 13 still needs separate authority/readiness. |
+| D-023 | Import SRC-103 into existing PR #8 at matched head 83aff8c, reconcile affected documentation, validate, independently review, sign a forward commit and push. Preserve D-001–D-022, source/claim/requirement/hypothesis IDs, research limitations and publication gates. Distinguish supplied private-material synthesis and failed npm probe from fresh public-source checks and recalculated token ratios. No merge, deployment, stage 13 code, outreach/collection or purchase. | Owner's explicit import/resume brief and [addendum](../../docs/planning/research-validation-addendum.md), 2026-12-04; earlier private analysis is reported, not independently inspected. |
+| D-024 | Under delegated design authority, refine REQ-013/G06 with two small prepared educational examples (Rails query/eager-loading and migration sequencing); retain existing demos, priority and G01–G08 order. Select contrast-safe button foregrounds, essential-border candidate, underlined inline links and adjacent-color focus checks from the addendum. Link RV-01–RV-10 desk scenarios and token/build checks to VAL-007/008/010/011. No user-tested design or live database/migration guarantee; larger labs stay optional. | SRC-103 sections 2–5; [requirements](../docs/project-requirements.md), [blueprint](../../docs/planning/preimplementation-blueprint.md); all eight HYP remain empirically untested. D-022 operational deferrals remain; separate stage 13 authority after merge and bootstrap readiness still required. |
 
 ## Open decisions
 
@@ -88,3 +90,15 @@ statements above that no product/technology choice was approved describe the
 P0–P3 imports at their dates. Current choices and explicit deferrals are recorded
 above; the imported research is not retroactively upgraded. HYP-001–HYP-008 remain
 untested. No P3 closeout, publication, stage 13 or merge is approved here.
+
+## Research validation addendum update
+
+D-023/D-024 add bounded source and mathematical/desk checks to the planning
+baseline; they do not amend any D-001–D-022 row. D-020's future product checks
+remain unexecuted even though specified palette pairs were recalculated.
+PE-027/034 gain narrow public support only; rights, credentials and other claims
+remain gated. A reported npm DNS failure in a separate environment is not Astro
+incompatibility or this repository's test result. Foundation readiness is still
+pending: G01 must resolve versions and run actual fixture-only build/typecheck/tests
+under separate authority after merge. Domain, cost and deployment investigations
+are not prerequisites to that local foundation; they remain D-022 release gates.

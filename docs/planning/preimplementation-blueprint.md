@@ -1,5 +1,10 @@
 # Personal website — pre-implementation blueprint
 
+> Current refinement — D-023/D-024 imports the [research validation addendum](research-validation-addendum.md).
+> It owns the bounded contrast calculation and RV desk-scenario record; sections
+> 11/12 and G01/G02/G06 below incorporate its selected refinements. Historical
+> source fingerprint and original import scope follow; the root source is unchanged.
+>
 > Import reconciliation — 2026-12-04, SRC-097, D-018–D-022.
 > Baseline verified: main `9172e44` (merged PR #7). Source SHA-256:
 > `5c28f1bb7e47c81449eaa7b1cf529ee3f4be9cb7e7e77b273a10c916b4c0f0f1`. The root source is preserved locally and is not committed.
@@ -61,7 +66,9 @@ Local IDs BP-Rxx, reconcile canonical REQ/VAL on import. P0 = core release, P1 =
 The complete BP-R01–BP-R24 acceptance text is reconciled as REQ-001–REQ-024
 in the [canonical requirements](../../.ai/docs/project-requirements.md#requirements-and-acceptance).
 The source BP IDs remain aliases; priorities and FC relationships are preserved.
-Validation is planned in VAL-007–VAL-013, with no executed product results.
+REQ-013/BP-R13 now includes the D-024 bounded educational refinements; all
+other requirement mappings and priorities remain unchanged. Validation is planned
+in VAL-007–VAL-013, with no executed product results.
 
 ## 9. Content strategy
 
@@ -112,6 +119,18 @@ Home sequence: header, concise hero with experience and CV actions, evidence hig
 
 ## 11. UX/UI specification
 
+D-024 refinement: use white #FFFFFF on light accent #0F766E buttons (5.473:1)
+and dark ink #0B1220 on dark accent #5EEAD4 buttons (12.657:1); white on the
+dark accent fails normal text contrast (1.479:1). Candidate essential control
+border #64748B exceeds 3:1 against both specified light and dark backgrounds/
+surfaces; decorative borders are a separate case. Underline inline links. Focus
+outlines must contrast with actual adjacent colors, using offset/two-tone treatment
+as needed. [Calculated pairs and formula](research-validation-addendum.md#2-calculated-design-token-validation)
+were independently recomputed on import; these checks cover no rendered state or
+full conformance. G02 adds automated token checks; VAL-010 covers hover, focus,
+active, selected, disabled, error, overlays and forced colors. Other tokens below
+remain selected baseline values pending their actual component validation.
+
 Direction: editorial engineering journal, not dashboard or generic terminal-only portfolio. Name-based wordmark with small geometric SI monogram candidate (original design, no existing brand claim). Light warm off-white background #F8FAFC, surface #FFFFFF, ink #0F172A, secondary #475569, accent #0F766E; dark background #0B1220, surface #111C2E, ink #E5EDF5, secondary #A8B6C8, accent #5EEAD4. Use accent on text/links only if tested contrast; no reliance on color alone. System sans font stack and system monospace; optional self-hosted licensed typeface after checking Polish glyphs. Type scale 14/16/18/24/32/48px, body line-height 1.65, readable measure <=72ch. Spacing 4/8/12/16/24/32/48/64/96px, max main width 1200px, reading column 760px. Radius 8/12px, thin borders, minimal shadows. No decorative background animation. Motion 120–180ms, honor reduced motion. Focus ring 3px with offset, targets preferably >=44px. Responsive breakpoints 640/960/1200px; content-driven wrapping, no horizontal overflow except explicitly labelled scrollable code blocks.
 
 Desktop wireframe (conceptual):
@@ -146,7 +165,7 @@ Selected: Astro static output + strict TypeScript + semantic HTML and custom CSS
 
 Logical layout (planned, not created): src/pages/ routes; src/layouts/; src/components/; src/content/ public-approved entries; src/content.config.ts; src/lib/ content mapping, locale, metadata, search; src/demos/ deterministic functions and UI; src/styles/ tokens/base/components; public/ approved static assets; scripts/ content checks and curated GitHub sync; tests/unit/, tests/e2e/; docs/ architecture and editing. Do not overwrite .ai overlay or reusable workflow. Public content registry contains only non-sensitive information: id, slug, locale, translationKey, status, title, summary, tags, dates, evidenceRefs, attribution, maturity, publicRightsConfirmed, publishApproved. Fail release build on missing approval for included entries; no confidential drafts in public repo. Private source records remain outside project public Git. Content build generates routes, search index, RSS and metadata from same allowed records. GitHub updates are build/maintenance input via explicit allowlist, reviewed PR, cached snapshot; normal build does not depend on network. Search indexes approved titles/summaries/text only, local token matching and keyboard-friendly UI, static index fallback. Theme stores only preference, no identifying data. No visitor input sent to third parties in baseline.
 
-Playground ADR: safe deterministic simulations rather than shell, eval, external API or Ruby VM. Terminal allowlisted commands help, projects, skills, about, clear; output text nodes, keyboard and conventional links. Ruby examples show prepared input/output, labelled not live execution. Retry simulator demonstrates bounded exponential backoff and Retry-After on synthetic data; analytics demo uses clearly synthetic fixtures and never substitutes for PE-022. Each demo pure functions + unit tests + e2e controls + reset. Future live code execution requires new ADR, resource isolation, abuse controls and consent/hosting review. Evidence navigator deterministic retrieval, no AI branding; actual LLM extension separate interface adapter with no tools or private corpus, evaluation and budget before enabling.
+Playground ADR: safe deterministic simulations rather than shell, eval, external API or Ruby VM. Terminal allowlisted commands help, projects, skills, about, clear; output text nodes, keyboard and conventional links. Ruby examples show prepared input/output, labelled not live execution. Retry simulator demonstrates bounded exponential backoff and Retry-After on synthetic data; analytics demo uses clearly synthetic fixtures and never substitutes for PE-022. D-024 adds two bounded deterministic educational examples: prepared Rails query/scoping/eager-loading with synthetic query counts, and expand/backfill/switch/contract migration sequencing with conceptual locks and failure/recovery. Neither executes a database/migration or guarantees migration safety or professional skill. Each demo uses pure logic or prepared content with test cases, equivalent text and conventional links, keyboard/reset where interactive and clear synthetic/educational labels. SQL optimizer, broader architecture explorer, payment flow and code review lab remain optional later, outside required G06. Discuss genuine PR evidence without pretending to execute review tools. Future live code execution requires new ADR, resource isolation, abuse controls and consent/hosting review. Evidence navigator deterministic retrieval, no AI branding; actual LLM extension separate interface adapter with no tools or private corpus, evaluation and budget before enabling.
 
 Testing: Vitest for pure domain/content/locale/search/demo logic; Astro check + TypeScript strict; ESLint/format checks, Playwright Chromium/Firefox/WebKit key journeys and mobile viewport, axe-core integration, manual keyboard/screen reader/zoom/contrast/reduced motion. Link checker internal routes and anchor/translation parity. Validate no drafts/private metadata in generated output. Dependency review and secret scan; existing workflow leak check retained but not treated as full secret scanner. Local Lighthouse repeatable lab measurements with recorded device/network/tool versions, budget checks for initial assets; field metrics later. CI on PR and main with adapter checks, install locked deps, check, unit, build, link/content scan, e2e. No deployment job yet. No mandatory external GitHub or AI network calls during tests. Build artifacts immutable per commit; rollback concept previous approved artifact, actual deployment later.
 
@@ -154,18 +173,22 @@ Testing: Vitest for pure domain/content/locale/search/demo logic; Astro check + 
 
 | Goal | Scope | Gate |
 |---|---|---|
-| G01 Foundation | Astro, TS, scripts, CI, schema, fixtures, route shell | reproducible build and workflow tests |
-| G02 Design system | tokens, layouts, navigation, responsive, themes | keyboard/mobile and component states |
+| G01 Foundation | Astro, TS, scripts, CI, schema, synthetic fixtures, route shell | supported versions selected, dependencies locked, actual build/typecheck/tests and commands recorded before later product tasks; isolated reported npm DNS failure is not incompatibility; no provider setup |
+| G02 Design system | tokens, layouts, navigation, responsive, themes | automated token-pair checks plus keyboard/mobile and actual component states, adjacent colors and forced colors; VAL-010 |
 | G03 Content core | Home, Experience, Projects, case templates, CV, About, Contact | approval checks and source links |
 | G04 Writing and locales | Article templates, RSS, metadata, EN/PL parity | routing, language and feed tests |
 | G05 Search and GitHub | local search, curated snapshot tooling | no network dependency, stale fallback |
-| G06 Playground | terminal, prepared Ruby, retry and analytics simulations | no eval/network, unit and accessibility tests |
+| G06 Playground | terminal, prepared Ruby, retry/analytics simulations, two bounded Rails query/migration educational examples | no eval/network/live database or safety guarantees; pure logic or prepared content with test cases, text/link equivalents and keyboard/reset where interactive; RV-04/10 |
 | G07 Evidence navigator | deterministic FAQ/search, sources, unknowns | no invented answers or AI mislabel |
 | G08 Integration quality | cross-browser, accessibility, content, performance | stage 14 readiness report |
 
 Each goal one or more bounded reviewed PRs following canonical AI workflow; create implementation issues only after stage 13 authority. Preserve unrelated files, no direct main push or automatic merge without authorization. Actual versions pinned at bootstrap; verify local Node compatibility, especially macOS environment; supported CI Linux baseline. No implementation code, prototype runtime, production deployment, external account or service selected here.
 
 ### Stage 14 and release gates
+
+Use [RV-01–RV-10](research-validation-addendum.md#3-recruitment-derived-requirements-and-desk-walkthrough)
+as desk-derived planning inputs for VAL-007/008/011. A planned destination is not
+a completed user task, measured navigation time or observed hiring benefit.
 
 Before publishing: actual content rights/accuracy and attribution review, no unapproved assets or credentials, all core tests pass, manual accessibility review, mobile/desktop browser checks, lab budgets measured, links and translations correct. With separate collection readiness and permission, 2–3 relevant evaluator sessions (pilot included): find specialization and CV, identify individual contribution and evidence, locate contact, use demo without mouse, compare interpretation of English/Polish and brand. Record task completion, misinterpretations and friction; no invented participants, no generalization. Proposed formative target: every participant can locate role/CV/contact and distinguish synthetic from real; any failure triggers revision; small sample not statistical proof. No participant records in public repo. If no pilot possible, explicitly retain unresolved audience hypotheses; don't claim validated effectiveness. Stage 15 domain control, DNS, costs, provider, security headers/TLS, actual deployment and rollback, analytics/consent/legal check and production measurements. Stage 16 ongoing maintenance and observed outcomes.
 

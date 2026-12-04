@@ -1,5 +1,9 @@
 # Discovery candidate backlog
 
+> Current refinement — [D-024 / SRC-103](../planning/research-validation-addendum.md#4-design-refinements-and-bounded-playground-scope)
+> adds two bounded prepared educational examples to REQ-013; no new feature IDs
+> or owner ratings, implementation, live execution or larger initial labs.
+>
 > Current status — D-018–D-022 permit a reversible planning baseline through
 > stage 12; empirical P3 remains partial and stage 13 is not authorized.
 > [Current delegated update](#delegated-selection-mapping-2026-12-04) records choices,
@@ -69,3 +73,17 @@ delivered and no claim/asset gains publication permission. Earlier no-palette,
 no-stack and backlog-only statements remain historical, not the current design
 status. Candidate content selection is conditional on DG-03, not final public copy.
 No validated effectiveness or stage 13 authority follows.
+
+## Bounded playground refinement 2026-12-04
+
+FC-15 → REQ-013/BP-R13 remains P1 and G06. D-024 adds only prepared Rails query/
+eager-loading examples with synthetic query counts and conceptual migration
+sequencing (expand/backfill/switch/contract, locks/failure/recovery). These are
+educational, never actual database/migration execution, safety guarantees or
+verified skill evidence. Keep all existing terminal/Ruby/analytics/retry examples,
+pure logic or prepared content with test cases, keyboard/reset where interactive,
+conventional links, text equivalents and synthetic labels. RV-04/10 and VAL-011
+supply future checks; no observed usefulness or test execution. SQL optimizer,
+broader architecture explorer, payment flow and code review lab are optional later,
+not extra mandatory initial goals. FC-09/REQ-014 remains a deterministic evidence
+navigator; actual LLM stays gated by REQ-015. Owner interest ratings are untouched.

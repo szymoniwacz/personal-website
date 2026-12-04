@@ -39,3 +39,21 @@ stage 15; stage 13 authority and project readiness are still required.
 Evidence: SRC-097 plus SRC-098–102 and reused SRC-022/025, indexed in the
 [source map](../../docs/research/p3-research-index.md#preimplementation-blueprint-import-2026-12-04).
 Documentation checks are not a full API audit, prototype or runtime proof.
+
+## SRC-103 verification refinement
+
+D-023/D-024 retain this architecture and G01–G08 order. Official static-builder
+adapter guidance is SRC-108; it does not prove a supported local package/runtime
+combination. The [addendum](../../docs/planning/research-validation-addendum.md)
+reports an isolated Node v22.16.0/npm 10.9.2 registry lookup failing with EAI_AGAIN
+and no listed cached Astro package; neither was rerun on this repository. No
+installation/build or incompatibility is established. After separate stage 13
+authority, merge and bootstrap readiness, G01 must select supported versions,
+lock dependencies and record actual fixture-only build/typecheck/tests before
+later product tasks. No provider/production configuration is needed for that
+local check; D-022 and all publication/collection gates remain.
+
+Blueprint §12/G06 and REQ-013 now include two small prepared query/migration
+educational examples, not real database execution or migration safety proof.
+REQ-014 stays deterministic. G02 token checks and VAL-010 actual component states
+follow the addendum's bounded calculations; no rendered prototype was produced.

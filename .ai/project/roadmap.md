@@ -20,6 +20,11 @@ planned direction, not implementation authorization or fixed delivery dates.
   [DG-01–DG-09 dispositions](../../docs/research/discovery-gaps.md#delegated-planning-dispositions-2026-12-04).
   D-011/D-013 literature/benchmark limitations remain in force; no gap is closed
   or missing investigation represented as performed.
+- D-023/D-024 add [SRC-103](../../docs/planning/research-validation-addendum.md):
+  independently recalculated token pairs, narrow public PE-027/034 support and
+  RV desk scenarios; REQ-013 gains two bounded prepared database examples.
+  The isolated failed npm probe and private-material synthesis are supplied reports,
+  not repository checks; no Astro compatibility or actual task success established.
 - Stage 13 is not started or authorized. No runtime, scaffold, implementation
   issues, recruitment, new collection, purchases, deployment or merge.
 
@@ -56,8 +61,8 @@ method/dependency baseline, with execution status recorded separately.
 | 8 / P5 Requirements | REQ-001–024 / BP-R01–24, P0/P1/P2; D-020 | Future VAL-007–013, capacity and release checks |
 | 9 / P6 Content audit and strategy | Blueprint §9 candidate inventory and pipeline, D-019 | Item-level rights, accuracy, attribution and confidentiality; no final public copy |
 | 10 / P7 Information architecture | Blueprint §10 routes, hierarchy and language behavior | Translation/link and evaluator validation |
-| 11 / P8 UX/UI design | Blueprint §11 conceptual wireframe, tokens, components/states | No rendered prototype/final assets; accessibility, contrast, responsive and task checks pending |
-| 12 / P9 Technical architecture | Blueprint §12 and ADR-001; D-021 static Astro/TS | Versions/compatibility at authorized bootstrap; provider deferred |
+| 11 / P8 UX/UI design | Blueprint §11 plus D-024 contrast-safe button choices, essential-border candidate, links/focus; specified-pair math recomputed | No rendered prototype/final assets; actual states/adjacent colors/forced colors, accessibility, responsive and task checks pending |
+| 12 / P9 Technical architecture | Blueprint §12 and ADR-001; static Astro/TS unchanged; explicit G01/G02/G06 checks | G01 versions/compatibility/build/typecheck/tests after authority and bootstrap readiness; supplied npm DNS failure is not incompatibility; provider deferred |
 
 ## Next and deferred
 
@@ -65,6 +70,11 @@ method/dependency baseline, with execution status recorded separately.
 - Before product work: separate stage 13 authority and canonical bootstrap/
   readiness review. G01–G08 in the blueprint are proposed sequencing only;
   no implementation issues are created. No website commands or versions pinned.
+  G01 must select supported versions, lock dependencies and record actual fixture-only
+  build/typecheck/tests before subsequent product tasks. After merge and separate
+  authority/readiness, release-only evidence and D-022 operating questions do not
+  themselves block safe local foundation. No domain/DNS/cost/deploy investigation
+  is required before that local build.
 - Preserve targeted literature and benchmark investigation before dependent
   findings or release claims; continue factual/rights review before any public
   content distribution. Planning delegation does not remove these obligations.

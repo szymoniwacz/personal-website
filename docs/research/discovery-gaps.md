@@ -1,5 +1,9 @@
 # P3 discovery gaps and dependencies
 
+> Latest check scope — [SRC-103 dispositions](#research-validation-dispositions-2026-12-04)
+> add bounded public corroboration, token calculations and desk coverage. No DG
+> is closed; empirical, publication and runtime gates remain.
+>
 > Current status — D-018–D-022 permit a reversible planning baseline through
 > stage 12; empirical P3 remains partial and stage 13 is not authorized.
 > [Current delegated update](#delegated-planning-dispositions-2026-12-04) records choices,
@@ -94,3 +98,24 @@ Full baseline: [SRC-097](../planning/preimplementation-blueprint.md).
 [Requirements](../../.ai/docs/project-requirements.md) own validation targets;
 [roadmap](../../.ai/project/roadmap.md) owns phase status. No new source findings
 or private-data collection are introduced by these dispositions.
+
+## Research validation dispositions 2026-12-04
+
+D-023/D-024 accept [SRC-103](../planning/research-validation-addendum.md) as a
+bounded update to the delegated baseline. Previous gap text remains its dated
+snapshot. Desk coverage and contrast math are actual specification checks, not
+comparative user experiments, direct website evidence or full audits.
+
+| Gap | Additional support / design disposition | Remaining gate |
+|---|---|---|
+| DG-01/02 | RV-01–RV-10 generalize already-reviewed recruitment materials as supplied secondary task evidence; ten planned destinations, RV-04 coverage improvement | No underlying private material freshly inspected or direct website task observed. Actual participant research still needs explicit authority, consent, private storage/access, retention/deletion and capacity. No participant records/raw feedback in public Git. |
+| DG-03 | PE-027 gets PyPI indexed distribution support; PE-034 gets three organizer coach listings | Only narrow subclaims gain support; WebMuses, 10xDevs, award and Google Data Analytics remain unverified/omitted from public product until cleared. All item accuracy, attribution, wording, confidentiality and rights gates remain, including public Git; public links grant no photo/logo rights. No repeat owner request is needed for fixture-only building. |
+| DG-04 | No new baseline, ranking or profile-consistency finding | Domain/operation remains D-022 after build before launch; approved content review can resolve factual consistency; no domain control inferred. |
+| DG-05/06 | Supplementary literature remains leads; original access and benchmark limits persist | No new exact excerpt/edition audit or complete benchmark/accessibility/performance investigation. Targeted investigations remain before relying on dependent findings. |
+| DG-07 | G01 must resolve runtime/version/build checks; supplied isolated npm EAI_AGAIN probe recorded as unverified report | Network failure is not incompatibility or repository test failure. After separate stage 13 authority, merge and bootstrap readiness, use synthetic fixtures, select supported versions, lock dependencies and record actual build/typecheck/tests before later product tasks. D-022 operating deferrals do not block this local foundation. |
+| DG-08 | Ten text/four border ratios independently recalculated; RV desk destinations and VAL links specified, two bounded educational demos selected | HYP-001–HYP-008 remain empirically untested. G02 token tests and VAL-010 actual states/adjacent colors/forced colors/manual checks remain; VAL-007 comparative evidence remains absent. |
+| DG-09 | Delegated baseline supports preparing a safe fixture-only foundation under the next authorized scope | No P3 closeout, current stage 13 authority or project-ready declaration. Release-only gaps do not by themselves block local foundation; actual G01 readiness/runtime gates still apply. No implementation here. |
+
+[Requirements](../../.ai/docs/project-requirements.md) links RV and calculation
+records to VAL-007/008/010/011. G01–G08 order, 24 REQ IDs, nine content categories
+and all earlier decisions remain. No purchase, merge, deployment or collection.

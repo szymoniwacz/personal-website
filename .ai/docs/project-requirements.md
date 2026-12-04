@@ -1,6 +1,6 @@
 # Project Requirements
 
-Delegated planning baseline, 2026-12-04, D-018–D-022; no product requirement is
+Delegated planning baseline, 2026-12-04, D-018–D-024; no product requirement is
 implemented or empirically validated. This is the canonical requirements and
 validation register. [Blueprint](../../docs/planning/preimplementation-blueprint.md)
 owns design detail and alternatives. Historical Q/FC/PE/EVD/REC/HYP records retain
@@ -50,7 +50,7 @@ the original questionnaire trace in the [backlog](../../docs/research/feature-ba
 | REQ-010 / BP-R10 | FC-12 | P0 | Light/dark/system preference, keyboard operable, persist only theme preference; core content without JS. | VAL-010 |
 | REQ-011 / BP-R11 | FC-11 | P1 | Local search and filters across published content; query/reset/no-result controls and accessible results; static index fallback. | VAL-011 |
 | REQ-012 / BP-R12 | FC-06 | P1 | Curated public GitHub snapshots updated by reviewed PR, pinned allowlist, no token in browser, cache/last-updated/stale fallback. | VAL-011 |
-| REQ-013 / BP-R13 | FC-15 | P1 | Playground: terminal explorer, Ruby examples, synthetic analytics and integration retry demo. No arbitrary code execution/network tool calls; equivalent text/links, keyboard/reset, explicit synthetic labels. | VAL-011 |
+| REQ-013 / BP-R13 | FC-15 | P1 | Playground: terminal explorer, prepared Ruby examples, synthetic analytics and integration retry demo, plus bounded prepared Rails query/eager-loading and migration-sequencing examples (D-024, RV-04). No arbitrary code execution/network tool calls or real database/migration execution; no safety/skill guarantee. Pure logic or prepared content with test cases, equivalent text/links, keyboard/reset where interactive and explicit synthetic labels. Larger labs remain optional later. | VAL-011 |
 | REQ-014 / BP-R14 | FC-09 | P1 | Evidence navigator with deterministic local search/FAQ, no misleading AI label or fabricated answers; source links and unknown response. | VAL-011 |
 | REQ-015 / BP-R15 | FC-09 | P2 | Actual LLM assistant only after provider, budget, threat model, factuality, abuse and privacy gates; optional public corpus only; no tools or secrets. | VAL-013 |
 | REQ-016 / BP-R16 | FC-10/FC-08 | P2 | Newsletter and appointment scheduling deferred; separate consent/operations requirements. | VAL-013 |
@@ -69,14 +69,20 @@ VAL-001–VAL-006 in earlier research remain unchanged; their proposed work is n
 completed or replaced here. New IDs allocate future checks, not observations.
 Record commit, date, data/sample, tool versions, actual result and limitations
 when each check is executed. All rows below are **not run** on a product.
+SRC-103 adds specified-pair
+contrast recalculation and analyst desk coverage only; neither completes a VAL
+product gate. The [addendum scenarios](../../docs/planning/research-validation-addendum.md#3-recruitment-derived-requirements-and-desk-walkthrough)
+RV-01–RV-10 are generalized secondary task evidence, not direct website behavior
+or newly inspected private material. Existing comparison/disconfirmation methods
+for HYP-001–008 remain required, with no hypothesis marked tested.
 
 | ID | Future method and acceptance | Gate / scope |
 |---|---|---|
-| VAL-007 | Stage 14: 2–3 relevant evaluators, including pilot, find role/CV/contact and contribution evidence; distinguish synthetic results. Record completion, misunderstanding and friction. Any failure revises design; small sample gives no statistical proof. | DG-01/02/08; separately authorized collection only after consent, private storage, access, retention/deletion and capacity readiness. If unavailable, retain unresolved efficacy; no validated-success claim. REQ-001/009 plus all affected journeys. |
-| VAL-008 | Review each PE-linked fact, dates, individual/team/AI contribution, maturity, exact wording, confidentiality and rights; check assets, EXIF removal and reviewed CV equivalence. Future schema/output checks reject unapproved publication, confidential assets and private metadata. | DG-03, D-017; source classes are not permissions. Applies to every public item, including Git; no private drafts committed. REQ-002–007/018. |
+| VAL-007 | Stage 14: 2–3 relevant evaluators, including pilot, find role/CV/contact and contribution evidence; distinguish synthetic results. Use RV-01–RV-10 to inform neutral tasks, including database reasoning, technology-scope and synthetic-result interpretation. Record completion, misunderstanding and friction. Any failure revises design; small sample gives no statistical proof. | DG-01/02/08; separately authorized collection only after consent, private storage, access, retention/deletion and capacity readiness. If unavailable, retain unresolved efficacy; no validated-success claim. REQ-001/009 plus all affected journeys. |
+| VAL-008 | Review each PE-linked fact, dates, individual/team/AI contribution, maturity, exact wording, confidentiality and rights; check assets, EXIF removal and reviewed CV equivalence. Future schema/output checks reject unapproved publication, confidential assets and private metadata. RV-01–08/10 supply claim-attribution review scenarios; use public evidence and approved sources, never raw recruitment feedback. PE-027/034 updates do not clear publication or other credentials. | DG-03, D-017; source classes are not permissions. Applies to every public item, including Git; no private drafts committed. REQ-002–007/018. |
 | VAL-009 | Future route/anchor/translation/feed/metadata checks: EN root, PL prefix, accurate lang/alternate URLs, no draft indexing or false fallback. | REQ-005/008/017; production canonical domain config deferred to stage 15. |
-| VAL-010 | Automated axe plus manual keyboard, visible focus, screen reader, 200% zoom, 320 CSS px reflow, contrast and reduced motion; theme and mobile component states. | REQ-010/019, WCAG 2.2 AA target; tools alone are insufficient. Stage 13 checks and stage 14 evaluation remain unperformed. |
-| VAL-011 | After stage 13 authority: locked offline build after installation, content/route/link checks, pure logic tests, cross-browser Chromium/Firefox/WebKit e2e; no-JS core, search/FAQ unknowns, snapshot staleness, deterministic demo/reset/text fallback. Review editing/rollback docs. | REQ-011–014/021/023/024; Node/package/browser versions pinned then, no mandatory remote calls, no deployment job. |
+| VAL-010 | Automated axe plus manual keyboard, visible focus, screen reader, 200% zoom, 320 CSS px reflow, contrast and reduced motion; theme and mobile component states. Add G02 automated token checks against the [calculated pairs](../../docs/planning/research-validation-addendum.md#2-calculated-design-token-validation); test actual hover/focus/active/selected/disabled/error, text overlays, adjacent colors and forced colors separately. | REQ-010/019, WCAG 2.2 AA target; tools alone are insufficient. Stage 13 checks and stage 14 evaluation remain unperformed. |
+| VAL-011 | After stage 13 authority: locked offline build after installation, content/route/link checks, pure logic tests, cross-browser Chromium/Firefox/WebKit e2e; no-JS core, search/FAQ unknowns, snapshot staleness, deterministic demo/reset/text fallback. Exercise RV-01–RV-10 as future route/content fixtures and e2e scenarios, with truthful evidence/synthetic labels; RV-04 includes both new prepared database examples. G01 must first select supported versions, lock dependencies and record actual build/typecheck/test commands and results before subsequent product tasks; use synthetic fixtures only. The supplied isolated npm EAI_AGAIN probe was not a repository test or compatibility result. Review editing/rollback docs. | REQ-011–014/021/023/024; Node/package/browser versions pinned then, no mandatory remote calls, no deployment job. |
 | VAL-012 | Reproducible prelaunch lab profile records device/network/tool versions and compressed JS/CSS/home transfer budgets. Post-launch field p75 LCP/INP/CLS by device only if sufficient data. | REQ-020; budgets provisional, lab is not field evidence; low traffic or absent measurements remain unknown. |
 | VAL-013 | Dependency/secret/output review, safe rendering, allowlisted links, no tracking/private calls by default. LLM extension requires provider/budget/threat/factuality/abuse/privacy review; newsletter/scheduling requires separate consent and operations review. | REQ-015/016/022; workflow leak check is not a full secret scan. Services remain disabled/deferred. |
 
@@ -165,3 +171,16 @@ bootstrap readiness remain separately necessary.
 | License and ownership decided | partial | Existing LICENSE retained; content/asset rights gate pending |
 | CI, branch rules, and approvals decided | partial | Adapter rules retained; product checks specified, not configured |
 | Project ready for first product task | no | Stage 13 not authorized; bootstrap/readiness review still required |
+
+## Readiness clarification from SRC-103
+
+[Addendum](../../docs/planning/research-validation-addendum.md) records a supplied
+Node v22.16.0/npm 10.9.2 registry probe failing with EAI_AGAIN and no listed cached
+Astro package in a separate analysis environment. No installation/build or version
+compatibility was established or rerun here. G01 resolves this technical unknown
+with actual commands and results after separate authority, merge and canonical
+bootstrap readiness. Do not copy the isolated versions as selected project versions.
+Unresolved release-only content, domain/operations and empirical questions do not
+by themselves block a safe synthetic-fixture local foundation. This distinction
+does not mark the project ready or waive actual G01 checks, claim publication
+(including Git) or DG-02 collection gates. REQ-014 remains deterministic; no LLM.

@@ -65,6 +65,12 @@ outcomes, not an implemented website or validated research findings.
   Earlier no-choice statements above describe the research imports at their dates.
   Domain operation, actual hosting costs/provider and deployment are deferred
   until after building, returning with the owner before stage 15.
+- Research validation follow-up: D-023/D-024 import [SRC-103](../../docs/planning/research-validation-addendum.md),
+  refine two prepared educational demos and button/border/link/focus choices, and
+  connect ten desk scenarios to future validation. Fourteen ratios were recalculated;
+  organizer listings and PyPI indexed excerpts add narrow PE-034/027 support.
+  Private recruitment synthesis and isolated npm failure remain supplied reports.
+  No rendered design, Astro compatibility, user task success or HYP result is proven.
 
 Future research records should identify their sources and limitations and keep
 verified facts, hypotheses, recommendations, open questions, and approved
@@ -138,3 +144,14 @@ Playground idea; selected mappings now live in
 retains dependent evidence and approval gates. D-018 now permits a reversible
 planning baseline through P9 (stage 12); stage 13 remains unauthorized. No
 empirical P3 closeout, publication waiver or implementation follows.
+
+## Local foundation and release gates
+
+G01 remains a future task after merge, separate stage 13 authority and bootstrap
+readiness. It must use synthetic fixtures, resolve supported versions, lock
+packages and run/record actual build, typecheck and tests before subsequent
+product tasks. A supplied separate-environment npm DNS failure is not evidence
+of Astro incompatibility or repository failure. Domain control, hosting cost and
+deployment investigations remain deferred under D-022 and do not by themselves
+block this safe local foundation. No private collection, content publication,
+credential approval, merge or deployment follows from this documentation update.
