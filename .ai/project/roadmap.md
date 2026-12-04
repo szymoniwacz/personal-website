@@ -15,6 +15,11 @@ planned direction, not implementation authorization or fixed delivery dates.
 - D-015 adds the [three-document P3 research import](../../docs/research/p3-research-index.md):
   partial artifact audit, secondary audience/market research, feasibility and a
   proposed evaluator pilot. No code/tests or participant sessions executed here.
+- D-016 adds the [professional evidence register](../../docs/research/professional-evidence-register.md)
+  with 35 local claim aliases and bounded supplied patch/benchmark inspection.
+  D-017 accepts nine content preparation categories; individual claims still need
+  accuracy, confidentiality, approved wording and rights review. No fresh artifact
+  execution, private-source inspection or audience validation occurred at import.
 - Direct audience evidence, full owner artifact walkthrough and participant privacy/
   consent/capacity readiness remain incomplete. P4 is not started or authorized.
 

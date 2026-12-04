@@ -9,6 +9,15 @@
 
 Date: 2026-12-04. Status: preliminary, read-only artifact walkthrough. Owner review and publication approval pending. No P3 closeout, P4 authorization, evaluator research or implementation decision implied.
 
+## Follow-up record
+
+The [professional evidence register](professional-evidence-register.md), SRC-096,
+adds claim-level aliases, reported bounded patch/report inspections and a
+publication queue. It preserves this audit's original scope and chronology.
+[Source reconciliation](p3-research-index.md#professional-evidence-register-import-2026-12-04)
+reuses existing public identities. D-017 accepts preparation categories only;
+no claim, credential, metric or asset gains publication approval.
+
 ## Method and evidence boundaries
 
 GitHub account repository inventory, selected repository metadata, README files, source files, test trees, Actions run records and external PR search/details were inspected in ChatGPT. The canonical CV and career direction were consulted as owner-authored records. Private source contents and paths must not be copied into public Git; this document uses a minimal non-sensitive synthesis, subject to owner approval before import. Source identifiers below are local audit locators, not allocated project-wide EVD/SRC IDs. Reconcile with existing registers when importing. Public code confirms existence of selected implementation, not independent authorship of every line, live deployment, production adoption, security certification or business impact. CI status is historical and scope-specific. No code/tests were executed by this audit. No participant data or outreach. Scores are analyst proposals, not owner ratings or validated audience demand.

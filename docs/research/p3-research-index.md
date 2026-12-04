@@ -1,6 +1,6 @@
 # P3 research import — provenance and source index
 
-Version 1, 2026-12-04. P3 remains **partial**. D-015 authorizes this documentation
+Version 2, 2026-12-04. P3 remains **partial**. D-015 authorizes this documentation
 import through one PR, without merge, P3 closeout or P4. Owner responses, ratings
 and D-001–D-014 remain intact. This is the canonical index for this package;
 [P3 synthesis](product-discovery.md), [gaps](discovery-gaps.md) and
@@ -17,7 +17,7 @@ code, tests, CI, vacancy searches, provider research or private artifact inspect
 All access dates and verification claims inside them belong to the supplied
 research. Later decisions must recheck mutable guidance and artifact state.
 
-The current owner request authorizes importing this non-sensitive synthesis;
+The D-015 owner request authorizes importing this non-sensitive synthesis;
 embedded requests for approval describe the earlier research handoff, not a new
 execution authorization or evidence that publication was approved. Two exact
 private CV/strategy blob identifiers were withheld. No private source paths,
@@ -180,3 +180,44 @@ No gap closes through import. P3 closeout and any bounded deferrals need owner
 approval; P4 needs separate authorization. Proposed next step is owner review of
 claim/rights gaps and pilot readiness, then a separately authorized pilot or
 explicit scoped deferral. No outreach, purchases or implementation authorized.
+
+## Professional evidence register import 2026-12-04
+
+D-016 authorizes this follow-up documentation import against `main`
+`5d5dd5a53efaec5131535be6cbe838bc8f910e5c` ([PR #6](https://github.com/szymoniwacz/personal-website/pull/6)).
+The supplied `professional-evidence-register.md` in Downloads was read in full;
+the original is untouched. Original SHA-256: `22d143b930941a50201077e1306a99f98fd23f0c842d59eaba5732ca0a5812b0`.
+The imported body is unchanged apart from an added import note. Statements about
+private recruitment material, patch inspection and benchmark calculations belong
+to the supplied research, not a new inspection or independent verification here.
+The original approval conversation and underlying private records were not supplied.
+
+Privacy review found no raw recruitment answers, contact values, compensation,
+recruiter feedback, customer identifiers, private paths, private repository
+identities, access credentials or employer artifacts. The import retains only bounded
+professional summaries, descriptive OR aliases, public locators and limitations.
+It does not inspect or authorize release of underlying private sources. Employer
+names and non-confidential candidate descriptions are within D-017 preparation
+categories; every item still needs accuracy, confidentiality, wording and rights
+review before website publication. Exact private locators stay under owner control;
+no storage/consent/retention setup is claimed. No new collection is authorized.
+
+| Canonical identity | Local aliases / reconciliation | Scope and limitations |
+|---|---|---|
+| SRC-096 | [Professional evidence register](professional-evidence-register.md), v1, 2026-12-04 | Supplied synthesis of owner testimony and selected public evidence; not independent employment, credential, outcome or authorship verification. |
+| SRC-096 / PE-001–PE-035 | Persistent local claim aliases, not new EVD records | Claims, competencies, practices and aspirations remain distinct. Class A/B/C/D describes claim-specific evidence type, not seniority or a skill rating. PE-035 is aspiration only. |
+| SRC-096 / OR-01–OR-09 | Descriptive private-material aliases, not new canonical sources or public locators | OR-08 reuses SRC-044; OR-07 is a reported tailored CV, without proof it is byte-identical to earlier CV material. Repeated testimony is not corroboration. |
+| SRC-047/048/049/055/057 | PE-001–PE-005 | Reuse existing PR identities. SRC-096 reports five bounded changed-file patch inspections in addition to earlier metadata scope; no execution or exhaustive audit. Earlier SRC-044 reading scope is unchanged. |
+| SRC-051 and SRC-050/052–054/056 | PE-006/007 | Existing metadata/search-only contributions; no promotion to inspected implementation. |
+| SRC-058 | PE-021/022 | Repository source reused; the two benchmark JSON URLs in section 6 are nested locators, not new independent sources. Report portions inspected by supplied research; no rerun, immutable revision audit or production performance finding. |
+| SRC-059–SRC-072 | PE-023–PE-029 | Existing project sources reused with their original bounded scope, maturity and CI limitations. |
+
+Existing SRC-001–SRC-095, EVD/REC/REQ/INT/OBS IDs and PE aliases are not
+renumbered or duplicated. No new EVD/INT/OBS record is needed for an imported
+synthesis. PE-008–PE-020 and PE-030–PE-034 remain owner reports except for
+explicitly linked narrower public contributions. Recruitment-answer question
+numbers under OR-01 are local private-bank locators, not discovery Q IDs.
+D-017 records the nine preparation categories reported approved in section 2;
+section 10's candidate case-study sequence remains analyst-proposed. No HYP is
+tested or approved through this register. See the [dated gap update](discovery-gaps.md#professional-evidence-update-2026-12-04).
+P3 remains partial; no gap closes, no merge is authorized and P4 is not started.

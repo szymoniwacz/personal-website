@@ -26,6 +26,20 @@ all-section screening remains the original response-import coverage; the
 [dated gap update](discovery-gaps.md#research-package-update-2026-12-04) records
 what the supplementary research adds without retroactively changing that record.
 
+## Professional evidence follow-up
+
+D-016 adds [SRC-096](professional-evidence-register.md): 35 local claim aliases,
+five reportedly sampled PR patch sets, two synthetic benchmark report portions,
+and bounded owner-reported career material. [Import provenance and mapping](p3-research-index.md#professional-evidence-register-import-2026-12-04)
+separate that supplied review from fresh verification. D-017 records all nine
+categories accepted for content preparation, with every item still pending
+accuracy, confidentiality, rights and publication wording review. This is neither
+website copy approval nor content strategy or a case-study priority decision.
+The [dated gap update](discovery-gaps.md#professional-evidence-update-2026-12-04)
+retains contradictions, attribution and publication gates. HYP-006/008 gain
+candidate material only; every hypothesis remains untested. All original owner
+responses and ratings are unchanged; P3 remains partial and P4 unauthorized.
+
 ## Authority, provenance and boundaries
 
 The owner explicitly requested importing `product-discovery-handoff.md` as the
@@ -166,14 +180,15 @@ none becomes a requirement through its rating.
 | P1/P2 closeout context | Bounded Essential closeouts approved; DG-05/06 remain before dependent choices. |
 | P0 recruitment/privacy readiness, consent and capacity | Not met for new collection: DG-02/07. Importing approved summaries does not resolve it. |
 | All 24 sections screened | Met for this documentation pass; response rows and named gaps above, no reasoned exclusions. |
-| Owner questionnaire summaries / artifact evidence | Responses imported in full. D-015 adds a partial supplied artifact audit; full owner walkthrough, attribution, rights, credentials and outcomes remain unresolved (DG-03). |
+| Owner questionnaire summaries / artifact evidence | Responses imported in full. D-015 adds a partial supplied artifact audit; D-016 adds SRC-096 claim-level evidence and D-017 preparation categories. Full owner walkthrough, attribution, rights, credentials, publication wording and outcomes remain unresolved (DG-03). |
 | Direct task evidence for primary audiences, or explicit unresolved status | Unresolved: DG-01. No evaluator sessions or participant findings. |
 | Unsupported achievements excluded | No achievements asserted as verified; project/role candidates and claims await audit (DG-03). Synthetic terminal output is excluded from real performance evidence. |
 | Owner accepts discovery gaps / full phase closeout | Owner approved the handoff with its gaps retained. No approval of full P3 closeout or waiver of dependent gates; DG-09 remains. |
 | Enables P4 | Not met; P4 is not started or authorized. |
 
-Proposed next bounded action: owner review of the supplied partial artifact audit
-and Essential evaluator pilot proposal, resolving remaining claim/rights gaps, private storage,
+Proposed next bounded action: focused owner review of SRC-096 claim contradictions,
+attribution and publication queue alongside the supplied artifact audit and
+Essential evaluator pilot proposal, resolving remaining claim/rights gaps, private storage,
 consent/recruitment, retention/deletion, capacity and stopping rules first. Then,
 only with separate explicit authorization, audit evidence and include a pilot
 within 2–3 relevant evaluator sessions. If deferred, keep named gaps and dependent
