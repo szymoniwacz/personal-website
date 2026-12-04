@@ -1,0 +1,1827 @@
+{
+  "run": "P2-20261203",
+  "version": 1,
+  "profile": "Essential with targeted Senior/Staff/Ruby/builder coverage",
+  "sample_frozen_date": "2026-12-03",
+  "evaluator": "R1",
+  "manifest": [
+    {
+      "capture_id": "B01-about",
+      "url": "https://simonwillison.net/about/",
+      "title": "About Simon Willison",
+      "captured_at": "2026-12-03T21:26:15.540Z",
+      "sha256_private_snapshot": "7255f4d83106af6695648dd182db77fc610bb01c52d365baa1a2a8cdd3699a0b"
+    },
+    {
+      "capture_id": "B01-article",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "title": "Lenny’s Podcast: Coding is solved—now what do we do?",
+      "captured_at": "2026-12-03T21:27:02.208Z",
+      "sha256_private_snapshot": "e9effb50fe943df5f318577560a900d0ca71d188a30f47315459f865922fe5e6"
+    },
+    {
+      "capture_id": "B01-home",
+      "url": "https://simonwillison.net/",
+      "title": "Simon Willison’s Weblog",
+      "captured_at": "2026-12-03T21:25:28.594Z",
+      "sha256_private_snapshot": "36da92ddcec1af454602a21dd1f0fc7883ab93d90bb93178acd702678579dfac"
+    },
+    {
+      "capture_id": "B01-index",
+      "url": "https://simonwillison.net/entries/",
+      "title": "Entries",
+      "captured_at": "2026-12-03T21:26:21.736Z",
+      "sha256_private_snapshot": "c7313fe7b41d0f4e89141e45366c853bcf121076158acf1248f8235b89cd6653"
+    },
+    {
+      "capture_id": "B01-project",
+      "url": "https://datasette.io/",
+      "title": "Datasette: An open source multi-tool for exploring and publishing data",
+      "captured_at": "2026-12-03T21:27:00.997Z",
+      "sha256_private_snapshot": "1d91d198b741028b2db46569546c51e7f9c2908febae8171477d48cb2e0bc7c3"
+    },
+    {
+      "capture_id": "B02-about",
+      "url": "https://jvns.ca/about/",
+      "title": "About",
+      "captured_at": "2026-12-03T21:26:23.266Z",
+      "sha256_private_snapshot": "a6fc6418dd92105a7c02af8c533ebb512c325e3e76a0e3c668e8cbc866dc592c"
+    },
+    {
+      "capture_id": "B02-article",
+      "url": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
+      "title": "Replacing the old battery on rechargeable bike lights",
+      "captured_at": "2026-12-03T21:27:05.317Z",
+      "sha256_private_snapshot": "43b8610db197318f4e2cafbdf68e3f9f8a191c402465055b240b382a14c8e200"
+    },
+    {
+      "capture_id": "B02-case",
+      "url": "https://jvns.ca/blog/2021/12/15/mess-with-dns/",
+      "title": "New tool: Mess with DNS!",
+      "captured_at": "2026-12-03T21:27:03.855Z",
+      "sha256_private_snapshot": "86b13c95efface41b4a3f316e4c4379715fa617d2cc2fedec0eaa10fbb0f59b4"
+    },
+    {
+      "capture_id": "B02-home",
+      "url": "https://jvns.ca/",
+      "title": "Julia Evans",
+      "captured_at": "2026-12-03T21:25:30.454Z",
+      "sha256_private_snapshot": "ac96c9572f21df23685420a45c4a4ffc97818ad611e8959091476cfacf27234e"
+    },
+    {
+      "capture_id": "B02-projects",
+      "url": "https://jvns.ca/projects/",
+      "title": "Projects",
+      "captured_at": "2026-12-03T21:26:24.543Z",
+      "sha256_private_snapshot": "7c5d1ebe766baf7ddad66f760cc87ea644f79256656ab308e42e44763be64bf1"
+    },
+    {
+      "capture_id": "B03-about",
+      "url": "https://blog.pragmaticengineer.com/about/",
+      "title": "About - The Pragmatic Engineer",
+      "captured_at": "2026-12-03T21:26:25.761Z",
+      "sha256_private_snapshot": "0397c858169f6ddbf01f3ab05462c170c266200435cd208852cac1d0ac9b7016"
+    },
+    {
+      "capture_id": "B03-article",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI? - The Pragmatic Engineer",
+      "captured_at": "2026-12-03T21:27:08.223Z",
+      "sha256_private_snapshot": "7b5a1fa9b22f0da929bd1e71dcf16a4559fb00605c7cfea4dc05b4b358535a7b"
+    },
+    {
+      "capture_id": "B03-books",
+      "url": "https://blog.pragmaticengineer.com/books/",
+      "title": "Books - The Pragmatic Engineer",
+      "captured_at": "2026-12-03T21:26:26.945Z",
+      "sha256_private_snapshot": "5898a1ae10b882b7e9b95216ca3e7ba4e3f68004e7eab8d54298e2ad710a2f33"
+    },
+    {
+      "capture_id": "B03-contact",
+      "url": "https://blog.pragmaticengineer.com/connect/",
+      "title": "Connect with Me - The Pragmatic Engineer",
+      "captured_at": "2026-12-03T21:26:27.886Z",
+      "sha256_private_snapshot": "e08dd87088555841120711b1b52a2e167475aacaf1579ff0c076918200806b58"
+    },
+    {
+      "capture_id": "B03-home",
+      "url": "https://gergelyorosz.com/",
+      "title": "The Pragmatic Engineer",
+      "captured_at": "2026-12-03T21:25:32.697Z",
+      "sha256_private_snapshot": "d3e7a5e90c5f7fed8cf247cc7323a02a523d32435801c1bd2589c4c36c7f0132"
+    },
+    {
+      "capture_id": "B03-project",
+      "url": "https://www.engguidebook.com/",
+      "title": "The Software Engineer's Guidebook",
+      "captured_at": "2026-12-03T21:27:07.359Z",
+      "sha256_private_snapshot": "a5aa19328df8de3f37347528e6ee4eca2c8046cf3ea0edbe08bb55459b1156e3"
+    },
+    {
+      "capture_id": "B03p-home",
+      "url": "https://blog.pragmaticengineer.com/",
+      "title": "The Pragmatic Engineer - The Pragmatic Engineer",
+      "captured_at": "2026-12-03T21:25:34.273Z",
+      "sha256_private_snapshot": "898c7db3d5e61b689e6a85413fbe31073cf4c7cc2d0254e6d67d69a01566b4b2"
+    },
+    {
+      "capture_id": "B04-article",
+      "url": "https://medium.com/@bchiang7/welcome-to-the-ai-parade-765f79b00c30",
+      "title": "Just a moment...",
+      "captured_at": "2026-12-03T21:27:13.610Z",
+      "sha256_private_snapshot": "8a2add806b7c5e3fae077c47b03f40004ad3b256cd21e1056c991df80b7056be"
+    },
+    {
+      "capture_id": "B04-home",
+      "url": "https://brittanychiang.com/",
+      "title": "Brittany Chiang",
+      "captured_at": "2026-12-03T21:25:35.958Z",
+      "sha256_private_snapshot": "00d854dfcdabcfef4a2fdfcbd8b9d1d41ae6fc8a4085964d156490f8fe06b4bd"
+    },
+    {
+      "capture_id": "B04-index",
+      "url": "https://brittanychiang.com/archive",
+      "title": "Archive | Brittany Chiang",
+      "captured_at": "2026-12-03T21:27:14.843Z",
+      "sha256_private_snapshot": "fa6dfe9cdc8acfc73de4e512f7ee05025f8b241a4d1d12137cdb236cf8351327"
+    },
+    {
+      "capture_id": "B04-project",
+      "url": "https://www.newline.co/courses/build-a-spotify-connected-app",
+      "title": "Build a Spotify Connected App | newline",
+      "captured_at": "2026-12-03T21:27:12.138Z",
+      "sha256_private_snapshot": "ce8e0f170f830fc8cd087ccdf5119d41a542420464a76cb4c8e2eb4730dfea8b"
+    },
+    {
+      "capture_id": "B05-about",
+      "url": "https://www.seangoedecke.com/about/",
+      "title": "About",
+      "captured_at": "2026-12-03T21:26:29.292Z",
+      "sha256_private_snapshot": "aafc398cda416fc96aff06c02ad027c04f110dc4bce5d68df5390276e0e38b38"
+    },
+    {
+      "capture_id": "B05-article",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "title": "You have to be disagreeable to use AI well",
+      "captured_at": "2026-12-03T21:27:17.038Z",
+      "sha256_private_snapshot": "805ff5d1ba4fef3d074b8bfce80f21ef284b0b6983b30728a0ed582fa056a902"
+    },
+    {
+      "capture_id": "B05-case",
+      "url": "https://www.seangoedecke.com/deckard/",
+      "title": "Automatically detecting AI text in my browser",
+      "captured_at": "2026-12-04T07:08:41.702Z",
+      "sha256_private_snapshot": "44141505ae9bdd8cae8e9c3894033f138fdeb1e7cf082a07b33d0f09511ba2a3"
+    },
+    {
+      "capture_id": "B05-home",
+      "url": "https://www.seangoedecke.com/",
+      "title": "All posts",
+      "captured_at": "2026-12-03T21:25:38.272Z",
+      "sha256_private_snapshot": "8b510b75205f3f6606e776f4b5c2cbbaf2860bd8339cb3b1d02f7455c8ef1e7b"
+    },
+    {
+      "capture_id": "B05-project",
+      "url": "https://github.com/sgoedecke/socket-io-game",
+      "title": "GitHub - sgoedecke/socket-io-game: Building a multiplayer online game with socket.io · GitHub",
+      "captured_at": "2026-12-04T07:08:40.599Z",
+      "sha256_private_snapshot": "3bf9d98bd2fb00bfa8e33ce6f845343732882b373ccbb2db8c37c51983b77da7"
+    },
+    {
+      "capture_id": "B05-projects",
+      "url": "https://www.seangoedecke.com/projects/",
+      "title": "Projects",
+      "captured_at": "2026-12-03T21:27:16.077Z",
+      "sha256_private_snapshot": "52e4e5a205c2390cc0cbddde981a0e51f15a350159d67daca4b8ba2b454f0cc2"
+    },
+    {
+      "capture_id": "B05-role",
+      "url": "https://www.seangoedecke.com/staff-engineer-promotions/",
+      "title": "How I got promoted to staff engineer twice",
+      "captured_at": "2026-12-03T21:26:30.301Z",
+      "sha256_private_snapshot": "f2d0c48330668ab5d8f2f59522da2b7adedbdc7c29298070221d9001acaa86f7"
+    },
+    {
+      "capture_id": "B06-article",
+      "url": "https://www.nateberkopec.com/blog/thoughts-on-llms-in-2026/",
+      "title": "Thoughts on LLMs in 2026",
+      "captured_at": "2026-12-03T21:27:19.030Z",
+      "sha256_private_snapshot": "8d2651bb4c732ed3c9dfcc34625a8a945bfb2380b4c350984e22ec06d8dcdb01"
+    },
+    {
+      "capture_id": "B06-home",
+      "url": "https://www.nateberkopec.com/",
+      "title": "Nate Berkopec",
+      "captured_at": "2026-12-03T21:25:40.154Z",
+      "sha256_private_snapshot": "fbe6181bac28431a92891b000f9d70feda42d90d7bd1d358ff6c329547b760c1"
+    },
+    {
+      "capture_id": "B06-now",
+      "url": "https://www.nateberkopec.com/now/",
+      "title": "What I'm Doing Now - Nate Berkopec",
+      "captured_at": "2026-12-03T21:26:31.418Z",
+      "sha256_private_snapshot": "d2aac744479e373baa47207900c8352fac41b66336404b32797a69491d7cda27"
+    },
+    {
+      "capture_id": "B06-project",
+      "url": "https://www.speedshop.co/",
+      "title": "Speedshop - the Ruby on Rails performance company",
+      "captured_at": "2026-12-03T21:26:32.391Z",
+      "sha256_private_snapshot": "157b0ce13698624674e067d5375b964d065f216dd42b000f5249081e2efaea0b"
+    },
+    {
+      "capture_id": "B07-about",
+      "url": "https://jpcamara.com/about/",
+      "title": "About - JP Camara",
+      "captured_at": "2026-12-03T21:26:33.711Z",
+      "sha256_private_snapshot": "3ea56a9b834023d53c0d0001eba549ea5690dfdbc7eded2a61e7a5667d332511"
+    },
+    {
+      "capture_id": "B07-article",
+      "url": "https://jpcamara.com/2026/08/31/solidqueue-batches-evolution-and-architecture.html",
+      "title": "SolidQueue Batches: evolution and architecture - JP Camara",
+      "captured_at": "2026-12-03T21:27:21.192Z",
+      "sha256_private_snapshot": "87bdcc3d6465968035d6dbaceda150d368e2c3a2aa7b84272d25477599e2bc39"
+    },
+    {
+      "capture_id": "B07-home",
+      "url": "https://jpcamara.com/",
+      "title": "JP Camara",
+      "captured_at": "2026-12-03T21:25:43.905Z",
+      "sha256_private_snapshot": "03efa9dc1679686e9703424bceed25a1d4d4ddaab85b0c613dcd05814c523c3e"
+    }
+  ],
+  "technical_checks": [
+    {
+      "capture_id": "B01-home",
+      "url": "https://simonwillison.net/",
+      "captured_at": "2026-12-04T07:06:49.038Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": [
+          {
+            "tag": "A",
+            "class": "",
+            "width": 60.96875
+          },
+          {
+            "tag": "A",
+            "class": "",
+            "width": 60.96875
+          },
+          {
+            "tag": "A",
+            "class": "",
+            "width": 60.96875
+          },
+          {
+            "tag": "A",
+            "class": "",
+            "width": 65.765625
+          },
+          {
+            "tag": "A",
+            "class": "",
+            "width": 67.421875
+          },
+          {
+            "tag": "A",
+            "class": "",
+            "width": 109.40625
+          },
+          {
+            "tag": "A",
+            "class": "",
+            "width": 433.859375
+          },
+          {
+            "tag": "A",
+            "class": "",
+            "width": 82.359375
+          }
+        ]
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "My Atom feed",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "About",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Newsletter",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "TILs",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Tools",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "claude 331",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "projects 568",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "datasette-charts 8",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 454,
+        "unnamedLinks": 0,
+        "main": 0
+      },
+      "images": {
+        "total": 37,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p",
+        "foreground": "rgb(0, 0, 0)",
+        "background": "rgb(253, 253, 253)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 20.65
+    },
+    {
+      "capture_id": "B01-article",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "captured_at": "2026-12-04T07:06:50.918Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "Simon Willison’s Weblog",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Newsletter",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Try it for free",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "my second appearance",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "our conversation back in April",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "1:04:49",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "the YouTube version",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "BUTTON",
+          "label": "Play: Coding is solved: Now what do we do?",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 74,
+        "unnamedLinks": 0,
+        "main": 0
+      },
+      "images": {
+        "total": 0,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p.mobile-date",
+        "foreground": "rgb(102, 102, 102)",
+        "background": "rgb(253, 253, 253)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 5.64
+    },
+    {
+      "capture_id": "B02-home",
+      "url": "https://jvns.ca/",
+      "captured_at": "2026-12-04T07:06:53.529Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "Skip to main content",
+          "focus_visible_selector": true,
+          "outline": "rgba(0, 0, 0, 0) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Julia Evans",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "ABOUT",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "TALKS",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "PROJECTS",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "MASTODON",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "BLUESKY",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "GITHUB",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 688,
+        "unnamedLinks": 0,
+        "main": 0
+      },
+      "images": {
+        "total": 0,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p",
+        "foreground": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 21.0
+    },
+    {
+      "capture_id": "B02-article",
+      "url": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
+      "captured_at": "2026-12-04T07:06:55.972Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "Skip to main content",
+          "focus_visible_selector": true,
+          "outline": "rgba(0, 0, 0, 0) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Julia Evans",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "ABOUT",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "TALKS",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "PROJECTS",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "MASTODON",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "BLUESKY",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "GITHUB",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 30,
+        "unnamedLinks": 0,
+        "main": 1
+      },
+      "images": {
+        "total": 4,
+        "missingAlt": 4
+      },
+      "selected_text_style": {
+        "selector": "p.meta.sans",
+        "foreground": "rgb(0, 0, 0)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 21.0
+    },
+    {
+      "capture_id": "B03-home",
+      "url": "https://gergelyorosz.com/",
+      "captured_at": "2026-12-04T07:06:58.922Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "NEWSLETTER",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "PODCAST",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "BOOKS",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "BLOG",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "INVESTING",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "CONTACT",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "The Software Engineer's Guidebook",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 183,
+        "unnamedLinks": 1,
+        "main": 0
+      },
+      "images": {
+        "total": 31,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p.paragraph",
+        "foreground": "rgb(26, 27, 31)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 17.21
+    },
+    {
+      "capture_id": "B03-article",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "captured_at": "2026-12-04T07:07:00.996Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "the previous issue of The Pulse",
+          "focus_visible_selector": true,
+          "outline": "rgb(48, 141, 223) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "subscribe here",
+          "focus_visible_selector": true,
+          "outline": "rgb(48, 141, 223) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Inside Amazon’s engineering culture",
+          "focus_visible_selector": true,
+          "outline": "rgb(48, 141, 223) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "On the death of Amazon’s writing culture",
+          "focus_visible_selector": true,
+          "outline": "rgb(48, 141, 223) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Day 1 culture",
+          "focus_visible_selector": true,
+          "outline": "rgb(48, 141, 223) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "The Pulse this is from",
+          "focus_visible_selector": true,
+          "outline": "rgb(48, 141, 223) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "this week’s The Pulse",
+          "focus_visible_selector": true,
+          "outline": "rgb(48, 141, 223) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Subscribe to my weekly newsletter",
+          "focus_visible_selector": true,
+          "outline": "rgb(48, 141, 223) dotted 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 44,
+        "unnamedLinks": 0,
+        "main": 1
+      },
+      "images": {
+        "total": 3,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p",
+        "foreground": "rgb(58, 65, 69)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "18px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 10.39
+    },
+    {
+      "capture_id": "B04-home",
+      "url": "https://brittanychiang.com/",
+      "captured_at": "2026-12-04T07:07:03.575Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "SKIP TO CONTENT",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Brittany Chiang",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "ABOUT",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "EXPERIENCE",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "PROJECTS",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "GitHub",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "LinkedIn",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "CodePen",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 42,
+        "unnamedLinks": 0,
+        "main": 1
+      },
+      "images": {
+        "total": 9,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p.mt-4.max-w-xs.leading-normal",
+        "foreground": "rgb(148, 163, 184)",
+        "background": "rgb(15, 23, 42)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 6.96
+    },
+    {
+      "capture_id": "B05-home",
+      "url": "https://www.seangoedecke.com/",
+      "captured_at": "2026-12-04T07:07:05.787Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "sean goedecke",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "subscribe",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "patreon",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "about",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "popular",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "tags",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "rss",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "LLMs reward expertise",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 60,
+        "unnamedLinks": 0,
+        "main": 1
+      },
+      "images": {
+        "total": 0,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p",
+        "foreground": "rgb(0, 0, 0)",
+        "background": "rgb(240, 239, 239)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 18.3
+    },
+    {
+      "capture_id": "B05-article",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "captured_at": "2026-12-04T07:07:07.442Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "sean goedecke",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "ai",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "writing",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "palantir",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "1",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "ego",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "its all about ego permalink",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "2",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 36,
+        "unnamedLinks": 0,
+        "main": 1
+      },
+      "images": {
+        "total": 0,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p",
+        "foreground": "rgb(0, 0, 0)",
+        "background": "rgb(240, 239, 239)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 18.3
+    },
+    {
+      "capture_id": "B06-home",
+      "url": "https://www.nateberkopec.com/",
+      "captured_at": "2026-12-04T07:07:09.269Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "Speedshop",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "Puma",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "Ruby on Rails",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "I appeared on Shark Tank",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 34,
+        "unnamedLinks": 0,
+        "main": 0
+      },
+      "images": {
+        "total": 4,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p",
+        "foreground": "rgb(51, 51, 51)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "22px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 12.63
+    },
+    {
+      "capture_id": "B06-article",
+      "url": "https://www.nateberkopec.com/blog/thoughts-on-llms-in-2026/",
+      "captured_at": "2026-12-04T07:07:10.959Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "@nateberkopec",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "Pi",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "one benchmark graph of LLMs",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "jagged “intelligence”",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "fun science fiction thought experiments",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "A",
+          "label": "@nateberkopec",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 5px"
+        },
+        {
+          "tag": "INPUT",
+          "label": "Your email address",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "INPUT",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 30,
+        "unnamedLinks": 0,
+        "main": 0
+      },
+      "images": {
+        "total": 2,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p",
+        "foreground": "rgb(51, 51, 51)",
+        "background": "rgb(221, 221, 221)",
+        "fontSize": "22px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 9.3
+    },
+    {
+      "capture_id": "B07-home",
+      "url": "https://jpcamara.com/",
+      "captured_at": "2026-12-04T07:07:14.797Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": [
+          {
+            "tag": "A",
+            "class": "",
+            "width": 64.890625
+          }
+        ]
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "JP Camara",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Snippets",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "About",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Archive",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Comic",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Subscribe",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 53,
+        "unnamedLinks": 23,
+        "main": 1
+      },
+      "images": {
+        "total": 17,
+        "missingAlt": 17
+      },
+      "selected_text_style": {
+        "selector": "p.archive-entry",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(22, 22, 22)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 18.1
+    },
+    {
+      "capture_id": "B07-article",
+      "url": "https://jpcamara.com/2026/08/31/solidqueue-batches-evolution-and-architecture.html",
+      "captured_at": "2026-12-04T07:07:18.165Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": [
+          {
+            "tag": "A",
+            "class": "",
+            "width": 64.890625
+          },
+          {
+            "tag": "SPAN",
+            "class": "hljs-comment",
+            "width": 767.015625
+          },
+          {
+            "tag": "SPAN",
+            "class": "hljs-comment",
+            "width": 522.59375
+          },
+          {
+            "tag": "SPAN",
+            "class": "hljs-comment",
+            "width": 337.15625
+          },
+          {
+            "tag": "SPAN",
+            "class": "hljs-class",
+            "width": 328.75
+          },
+          {
+            "tag": "SPAN",
+            "class": "hljs-function",
+            "width": 303.46875
+          },
+          {
+            "tag": "SPAN",
+            "class": "hljs-params",
+            "width": 210.71875
+          },
+          {
+            "tag": "SPAN",
+            "class": "hljs-comment",
+            "width": 387.734375
+          }
+        ]
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "JP Camara",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Snippets",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "About",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Archive",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Comic",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Subscribe",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        },
+        {
+          "tag": "A",
+          "label": "",
+          "focus_visible_selector": true,
+          "outline": "rgb(0, 95, 204) auto 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 37,
+        "unnamedLinks": 6,
+        "main": 1
+      },
+      "images": {
+        "total": 8,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p.logo",
+        "foreground": "rgb(255, 255, 255)",
+        "background": "rgb(22, 22, 22)",
+        "fontSize": "16px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 18.1
+    },
+    {
+      "capture_id": "B03p-home",
+      "url": "https://blog.pragmaticengineer.com/",
+      "captured_at": "2026-12-04T07:07:20.191Z",
+      "environment": {
+        "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "language": "en-GB",
+        "dark": false,
+        "reducedMotion": false,
+        "zoom": 1
+      },
+      "desktop": {
+        "w": 1280,
+        "h": 900,
+        "scrollWidth": 1280
+      },
+      "narrow": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "overflow": []
+      },
+      "first_eight_tab_stops": [
+        {
+          "tag": "A",
+          "label": "Newsletter",
+          "focus_visible_selector": true,
+          "outline": "rgb(74, 74, 74) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Podcast",
+          "focus_visible_selector": true,
+          "outline": "rgb(74, 74, 74) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "The Software Engineer's Guidebook",
+          "focus_visible_selector": true,
+          "outline": "rgb(74, 74, 74) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "Books",
+          "focus_visible_selector": true,
+          "outline": "rgb(74, 74, 74) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
+          "focus_visible_selector": true,
+          "outline": "rgb(74, 74, 74) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "»",
+          "focus_visible_selector": true,
+          "outline": "rgb(74, 74, 74) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "The Pulse: What can we learn from the Railway hack?",
+          "focus_visible_selector": true,
+          "outline": "rgb(74, 74, 74) dotted 1px"
+        },
+        {
+          "tag": "A",
+          "label": "»",
+          "focus_visible_selector": true,
+          "outline": "rgb(74, 74, 74) dotted 1px"
+        }
+      ],
+      "accessibility_tree": {
+        "links": 275,
+        "unnamedLinks": 0,
+        "main": 1
+      },
+      "images": {
+        "total": 2,
+        "missingAlt": 0
+      },
+      "selected_text_style": {
+        "selector": "p",
+        "foreground": "rgb(58, 65, 69)",
+        "background": "rgb(255, 255, 255)",
+        "fontSize": "16.2px",
+        "backgroundImages": []
+      },
+      "selected_opaque_color_ratio": 10.39
+    }
+  ],
+  "keyboard_walks": [
+    {
+      "group": "B01",
+      "task": "T07-home-route",
+      "target": "/about/",
+      "found": true,
+      "tabPresses": 2,
+      "activatedHref": "https://simonwillison.net/about/",
+      "title": "About Simon Willison",
+      "scriptElapsedSeconds": 2.7,
+      "capturedAt": "2026-12-04T07:08:02.084Z",
+      "start_url": "https://simonwillison.net/",
+      "result_url": "https://simonwillison.net/about/"
+    },
+    {
+      "group": "B01",
+      "task": "T06-keyboard-home",
+      "target": "https://simonwillison.net/",
+      "found": true,
+      "tabPresses": 1,
+      "activatedHref": "https://simonwillison.net/",
+      "title": "Simon Willison’s Weblog",
+      "scriptElapsedSeconds": 2.2,
+      "capturedAt": "2026-12-04T07:08:04.613Z",
+      "start_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "result_url": "https://simonwillison.net/"
+    },
+    {
+      "group": "B02",
+      "task": "T07-home-route",
+      "target": "/about",
+      "found": true,
+      "tabPresses": 3,
+      "activatedHref": "https://jvns.ca/about",
+      "title": "About",
+      "scriptElapsedSeconds": 2.6,
+      "capturedAt": "2026-12-04T07:08:07.413Z",
+      "start_url": "https://jvns.ca/",
+      "result_url": "https://jvns.ca/about/"
+    },
+    {
+      "group": "B02",
+      "task": "T06-keyboard-home",
+      "target": "https://jvns.ca/",
+      "found": true,
+      "tabPresses": 2,
+      "activatedHref": "https://jvns.ca/",
+      "title": "Julia Evans",
+      "scriptElapsedSeconds": 2.7,
+      "capturedAt": "2026-12-04T07:08:10.253Z",
+      "start_url": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights/",
+      "result_url": "https://jvns.ca/"
+    },
+    {
+      "group": "B03",
+      "task": "T07-home-route",
+      "target": "/connect/",
+      "found": true,
+      "tabPresses": 7,
+      "activatedHref": "https://blog.pragmaticengineer.com/connect/",
+      "title": "Connect with Me - The Pragmatic Engineer",
+      "scriptElapsedSeconds": 3,
+      "capturedAt": "2026-12-04T07:08:13.384Z",
+      "start_url": "https://gergelyorosz.com/",
+      "result_url": "https://blog.pragmaticengineer.com/connect/"
+    },
+    {
+      "group": "B03",
+      "task": "T06-keyboard-home",
+      "target": "https://blog.pragmaticengineer.com/",
+      "found": true,
+      "tabPresses": 25,
+      "activatedHref": "https://blog.pragmaticengineer.com/",
+      "title": "The Pragmatic Engineer - The Pragmatic Engineer",
+      "scriptElapsedSeconds": 2.6,
+      "capturedAt": "2026-12-04T07:08:16.126Z",
+      "start_url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "result_url": "https://blog.pragmaticengineer.com/"
+    },
+    {
+      "group": "B04",
+      "task": "T07-home-route",
+      "target": "#projects",
+      "found": true,
+      "tabPresses": 5,
+      "activatedHref": "https://brittanychiang.com/#projects",
+      "title": "Brittany Chiang",
+      "scriptElapsedSeconds": 3.1,
+      "capturedAt": "2026-12-04T07:08:19.348Z",
+      "start_url": "https://brittanychiang.com/",
+      "result_url": "https://brittanychiang.com/#projects"
+    },
+    {
+      "group": "B05",
+      "task": "T07-home-route",
+      "target": "/about",
+      "found": true,
+      "tabPresses": 4,
+      "activatedHref": "https://www.seangoedecke.com/about",
+      "title": "About",
+      "scriptElapsedSeconds": 2.7,
+      "capturedAt": "2026-12-04T07:08:22.173Z",
+      "start_url": "https://www.seangoedecke.com/",
+      "result_url": "https://www.seangoedecke.com/about/"
+    },
+    {
+      "group": "B05",
+      "task": "T06-keyboard-home",
+      "target": "https://www.seangoedecke.com/",
+      "found": true,
+      "tabPresses": 1,
+      "activatedHref": "https://www.seangoedecke.com/",
+      "title": "All posts",
+      "scriptElapsedSeconds": 2.3,
+      "capturedAt": "2026-12-04T07:08:24.562Z",
+      "start_url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "result_url": "https://www.seangoedecke.com/"
+    },
+    {
+      "group": "B06",
+      "task": "T07-home-route",
+      "target": "speedshop.co",
+      "found": true,
+      "tabPresses": 5,
+      "activatedHref": "https://www.speedshop.co/",
+      "title": "Nate Berkopec",
+      "scriptElapsedSeconds": 2.6,
+      "capturedAt": "2026-12-04T07:08:27.450Z",
+      "start_url": "https://www.nateberkopec.com/",
+      "result_url": "https://www.nateberkopec.com/"
+    },
+    {
+      "group": "B06",
+      "task": "T06-keyboard-home",
+      "target": "https://www.nateberkopec.com/",
+      "found": false,
+      "tabPresses": 60,
+      "activatedHref": null,
+      "title": "Thoughts on LLMs in 2026",
+      "scriptElapsedSeconds": 1.2,
+      "capturedAt": "2026-12-04T07:08:28.789Z",
+      "start_url": "https://www.nateberkopec.com/blog/thoughts-on-llms-in-2026/",
+      "result_url": "https://www.nateberkopec.com/blog/thoughts-on-llms-in-2026/"
+    },
+    {
+      "group": "B07",
+      "task": "T07-home-route",
+      "target": "/about/",
+      "found": true,
+      "tabPresses": 3,
+      "activatedHref": "https://jpcamara.com/about/",
+      "title": "About - JP Camara",
+      "scriptElapsedSeconds": 5.2,
+      "capturedAt": "2026-12-04T07:08:34.127Z",
+      "start_url": "https://jpcamara.com/",
+      "result_url": "https://jpcamara.com/about/"
+    },
+    {
+      "group": "B07",
+      "task": "T06-keyboard-home",
+      "target": "https://jpcamara.com/",
+      "found": true,
+      "tabPresses": 1,
+      "activatedHref": "https://jpcamara.com/",
+      "title": "JP Camara",
+      "scriptElapsedSeconds": 3.8,
+      "capturedAt": "2026-12-04T07:08:38.127Z",
+      "start_url": "https://jpcamara.com/2026/08/31/solidqueue-batches-evolution-and-architecture.html",
+      "result_url": "https://jpcamara.com/"
+    }
+  ],
+  "limitations": [
+    "Single browser/evaluator; no participants, actual screen reader or full-site audit.",
+    "320 CSS-pixel emulation is a reflow spot check, not actual browser zoom or mobile-device testing.",
+    "Timed values are scripted collection durations, not human task completion times or performance benchmarks.",
+    "Selected color ratios use computed opaque foreground/background pairs and do not assess all states or WCAG conformance.",
+    "No Core Web Vitals, field data, security scanning, form submissions or paid access.",
+    "B04 article stopped at access restriction; no keyboard/article check substituted.",
+    "Content and screenshots dated December 3; technical follow-up dated December 4; live themes/content may vary."
+  ],
+  "follow_up_rechecks": {
+    "captured_at": "2026-12-04T07:09:32.205Z",
+    "method": "First Tab then 600 ms settling for B02/B04; B06 new-tab target inspection after keyboard activation. Same evaluator, not independent replication.",
+    "results": [
+      {
+        "id": "B02",
+        "focus": {
+          "text": "Skip to main content",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 161.59375,
+            "height": 33,
+            "top": 0,
+            "right": 161.59375,
+            "bottom": 33,
+            "left": 0
+          }
+        }
+      },
+      {
+        "id": "B04",
+        "focus": {
+          "text": "SKIP TO CONTENT",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 180.515625,
+            "height": 44,
+            "top": 0,
+            "right": 180.515625,
+            "bottom": 44,
+            "left": 0
+          }
+        }
+      },
+      {
+        "id": "B06",
+        "target": [
+          {
+            "href": "https://www.speedshop.co/",
+            "target": "_blank"
+          },
+          {
+            "href": "https://speedshop.co/",
+            "target": ""
+          }
+        ],
+        "tabs": [
+          {
+            "url": "https://www.speedshop.co/",
+            "title": "Speedshop - the Ruby on Rails performance company"
+          }
+        ]
+      }
+    ]
+  }
+}

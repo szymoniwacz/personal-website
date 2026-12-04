@@ -7,7 +7,10 @@ preparation and P1 Essential literature work have now been executed in the
 P0/P1 Essential closeout and accepted literature access limitations for this phase
 only on 2026-12-02 (D-011). Outstanding literature gaps remain queued before
 dependent positioning, personal branding and visual design decisions. Participant
-setup and P2–P10 remain unstarted and are not authorized by this closeout. This
+setup and P3–P10 remain unstarted. P2 was separately authorized under D-012 and
+is now [executed with documented gaps](website-benchmark.md); its bounded
+Essential closeout and phase-limited limitations were accepted under D-013.
+P3 and later work remain outside the P2 authorization. This
 plan itself is not evidence of research completion; its original proposed settings are
 applied through the execution record. No product choices or implementation are
 approved by completing literature research.
@@ -30,6 +33,7 @@ targets remain hypotheses until evaluated and explicitly approved.
 | [Website benchmark protocol](website-benchmark-protocol.md) | Reproducible sample, capture environment, task procedure, scoring, bias controls and outputs. |
 | [Evidence templates](evidence-templates.md) | Empty source, observation, hypothesis, recommendation, metric, decision and closeout formats. |
 | [P0/P1 execution](research-execution.md) | Actual scope, search/access log, dependencies and closeout, linking the evidence register and synthesis. |
+| [P2 execution](website-benchmark.md) | Frozen sample/method, comparative findings and closeout, linking task evidence and technical capture data. |
 
 These are project-specific research documents, not reusable workflow policy.
 The planning instruments contain no questionnaire answers or participant records;

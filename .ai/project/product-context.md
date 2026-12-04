@@ -64,10 +64,13 @@ decisions explicitly distinguishable.
 - Keep project documentation in English. This does not decide the website's
   language strategy.
 - Initialization and research planning were separately completed. The current
-  owner brief authorizes P0/P1 public-source research using Essential depth and
-  selective Extended investigation. It excludes purchases, outreach and personal
-  data collection; website implementation, technology selection, implementation
-  issues and reusable workflow changes remain outside this task.
+  owner brief authorizes P2 public-source website benchmarking using Essential
+  depth with targeted extensions and a review-ready PR (D-012). It excludes
+  purchases, outreach and personal data collection; P3, product approval, website
+  implementation, technology selection, implementation issues, merging and
+  reusable workflow changes remain outside this task. The subsequent D-013
+  approval authorizes PR #4 self-correcting-review auto-merge and local main
+  synchronization only; P3 remains excluded.
 
 ## Research and discovery
 
@@ -79,5 +82,8 @@ effort to decision risk. [P0/P1 execution](../../docs/research/research-executio
 records actual reading, findings, access gaps and the owner-approved bounded
 P0/P1 Essential closeout (D-011). Literature gaps remain queued for targeted
 investigation before dependent positioning, personal branding and visual design
-decisions. Participant discovery and website benchmarking remain unstarted;
-product choices remain pending evidence and explicit approval.
+decisions. [P2 benchmarking](../../docs/research/website-benchmark.md) now records
+seven author groups, comparative observations and proposed next tests, with
+bounded Essential closeout approved and documented limitations accepted for this
+phase only (D-013). Benchmark gaps remain open before dependent decisions.
+Participant discovery (P3) remains unstarted; product choices remain pending evidence and explicit approval.
