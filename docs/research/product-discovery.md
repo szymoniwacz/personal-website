@@ -1,5 +1,13 @@
 # P3 — Product discovery: owner responses and research imports
 
+> Current status — D-018–D-022 permit a reversible planning baseline through
+> stage 12; empirical P3 remains partial and stage 13 is not authorized.
+> [Current delegated update](#delegated-planning-update-2026-12-04) records choices,
+> deferrals and remaining gates. The body below preserves the earlier import
+> snapshot until that dated update; its no-P4/no-choice statements describe the
+> earlier authority. No research finding, hypothesis or publication permission
+> is upgraded by delegation.
+
 Status: partial P3, owner questionnaire proposals accepted; full P3 closeout
 not approved. Recorded 2026-12-04. The first Essential documentation pass imported
 owner responses; D-015 adds three supplied research records, including a partial
@@ -194,3 +202,16 @@ only with separate explicit authorization, audit evidence and include a pilot
 within 2–3 relevant evaluator sessions. If deferred, keep named gaps and dependent
 choices blocked; do not claim empirical validation or automatic P3 completion.
 This PR performs none of that future collection and creates no implementation issues.
+
+## Delegated planning update 2026-12-04
+
+D-018 now accepts [SRC-097](../planning/preimplementation-blueprint.md) as a
+reversible planning baseline through stages 6–12, despite explicitly retained
+evidence gaps. Earlier P4 prohibitions in this record describe prior import
+scope. P3 remains empirically partial; no full closeout, participant sessions,
+new private-source inspection or hypothesis testing occurred. HYP-001–HYP-008,
+owner answers/ratings and D-011/D-013/D-017 gates remain unchanged.
+[Requirements](../../.ai/docs/project-requirements.md) and
+[gap dispositions](discovery-gaps.md#delegated-planning-dispositions-2026-12-04)
+own current acceptance/gates. No stage 13, website publication, collection,
+purchase, deployment or merge is authorized.

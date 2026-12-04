@@ -22,3 +22,10 @@ flowchart TB
 If private access is missing, setup stops. The committed submodule revision can be updated separately.
 
 [Workflow mode diagrams](workflow-modes.md) · [Reviewer guide](reviewer-guide.md) · [Setup](setup.md) · [Full specification](repository-specification.md)
+
+## Planned website architecture
+
+The diagram above describes the existing workflow adapter. The product has a
+separate, unimplemented [static website ADR](../.ai/architecture/adr-001-static-website.md)
+and [stage 12 blueprint](planning/preimplementation-blueprint.md#12-technical-architecture).
+This import does not change adapter architecture or create a website runtime.

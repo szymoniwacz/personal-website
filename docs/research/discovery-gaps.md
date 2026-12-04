@@ -1,5 +1,13 @@
 # P3 discovery gaps and dependencies
 
+> Current status — D-018–D-022 permit a reversible planning baseline through
+> stage 12; empirical P3 remains partial and stage 13 is not authorized.
+> [Current delegated update](#delegated-planning-dispositions-2026-12-04) records choices,
+> deferrals and remaining gates. The body below preserves the earlier import
+> snapshot until that dated update; its no-P4/no-choice statements describe the
+> earlier authority. No research finding, hypothesis or publication permission
+> is upgraded by delegation.
+
 Status: open, v3, 2026-12-04. Owner approval covers the
 [response handoff](discovery-responses.md) with its gaps retained, not completion
 of empirical research or full P3 closeout. This register routes the gaps named in
@@ -61,3 +69,28 @@ owner review of material claim contradictions, attribution, approved wording and
 rights, using the existing register rather than repeating answered questions.
 Any new private collection or evaluator pilot still requires separate authority
 and privacy/resource readiness; this import performs neither.
+
+## Delegated planning dispositions 2026-12-04
+
+D-018–D-022 now permit a reversible stages 6–12 baseline, with the following
+explicit design dispositions. Earlier “P4 not authorized”, “no stack selected”
+and blocking statements describe the preceding import states. **No DG is closed**;
+delegation is not an empirical P3 closeout, missing research or publication waiver.
+Accountable owner and source-specific limitations remain unchanged.
+
+| Gap | Current design disposition | Remaining gate / return trigger |
+|---|---|---|
+| DG-01 | Working recruiter/deep technical tasks and audience priorities, D-019 | VAL-007 at stage 14, only with collection readiness/authority; no validated usefulness before observed evidence |
+| DG-02 | No new identifiable collection; synthetic fixtures | Consent, private storage/access, retention/deletion, capacity and permission before collection; no participant records in public Git |
+| DG-03 | Curated PE-linked candidate treatment, conditional visibility | VAL-008: item accuracy, role/title, individual/team/AI attribution, wording, confidentiality and rights before any public distribution, including Git |
+| DG-04 | No assumed analytics baseline or domain control | D-022 domain/DNS/production checks after build, before stage 15; actual profile metrics and lawful analytics setup before outcome claims |
+| DG-05 | Conventional patterns and bounded literature interpretations for reversible design | D-011 gaps retained; targeted substantive investigation before relying on dependent findings; no full-reading claim |
+| DG-06 | Bounded benchmark findings inform baseline only | D-013 limitations retained; missing manual task/accessibility/performance checks remain unperformed; actual design/product validation at stage 14 |
+| DG-07 | Static core, provisional REQ-019/020 quality targets, no paid runtime dependency | D-022 actual budget/provider/operations after build before launch; capacity/legal applicability/services reviewed before their use; versions at authorized bootstrap |
+| DG-08 | Alternatives and VAL-007–013 methods specified | No observed test or HYP-001–008 result; efficacy claims remain blocked until evidence; revise on failure |
+| DG-09 | Delegated authority for planning through stage 12, D-018 | Empirical P3 closeout still absent; stage 13 requires separate authority and project readiness; launch needs all publication/release gates |
+
+Full baseline: [SRC-097](../planning/preimplementation-blueprint.md).
+[Requirements](../../.ai/docs/project-requirements.md) own validation targets;
+[roadmap](../../.ai/project/roadmap.md) owns phase status. No new source findings
+or private-data collection are introduced by these dispositions.

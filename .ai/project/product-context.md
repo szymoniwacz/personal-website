@@ -11,8 +11,9 @@ outcomes, not an implemented website or validated research findings.
   professional experience, an engineering portfolio, personal identity,
   technical expertise, and selected interests beyond software development.
 - Users: Owner-prioritized candidate audiences are recruiters, hiring managers and
-  technical leaders/CTOs, followed by engineers and potential clients. Actual
-  audience needs and final targeting remain unresolved pending direct evidence.
+  technical leaders/CTOs, followed by engineers and potential clients. D-019
+  selects these as the working design audience; actual
+  needs and efficacy remain unresolved pending direct evidence.
 - Primary outcome: Support career development, professional reputation,
   networking, and potential collaboration opportunities over the long term.
 
@@ -25,8 +26,8 @@ outcomes, not an implemented website or validated research findings.
   engineering websites before committing to product or design choices.
 - Prioritize authenticity, credibility, usability, accessibility,
   maintainability, privacy, and performance.
-- Keep technical and design choices open until the relevant discovery work is
-  complete; track their status in [Project Decisions](decisions.md).
+- D-018 permits reversible delegated design choices with evidence gaps explicit;
+  track choices and remaining gates in [Project Decisions](decisions.md).
 
 ## Evidence status
 
@@ -58,9 +59,12 @@ outcomes, not an implemented website or validated research findings.
   D-017 accepts all nine preparation categories, with each item still pending
   accuracy, confidentiality, publication wording and rights review. No final
   narrative, case-study selection, professional title or website copy is approved.
-- Open questions: Audience, positioning, and delivery choices remain unresolved
-  in [Project Decisions](decisions.md). Literature findings do not establish
-  audience needs or verify personal achievements.
+- Current baseline: D-018–D-022 import the [blueprint](../../docs/planning/preimplementation-blueprint.md)
+  and select working positioning, content/IA/UX, requirements and static Astro/TS
+  architecture. This does not verify claims, audience needs or effectiveness.
+  Earlier no-choice statements above describe the research imports at their dates.
+  Domain operation, actual hosting costs/provider and deployment are deferred
+  until after building, returning with the owner before stage 15.
 
 Future research records should identify their sources and limitations and keep
 verified facts, hypotheses, recommendations, open questions, and approved
@@ -68,7 +72,8 @@ decisions explicitly distinguishable.
 
 ## Repository
 
-- Main stack: Undecided; technical architecture is a later roadmap phase.
+- Main stack: delegated Astro static output + strict TypeScript + semantic HTML/
+  custom CSS/native enhancements, D-021; no stack installed or code created.
 - Important commands: No website build, test, or deployment commands are
   established by this task.
 - Important boundaries: Project context is maintained in the project-specific
@@ -82,6 +87,10 @@ decisions explicitly distinguishable.
 - Do not expose private information or private AI workflow files.
 - Keep project documentation in English. This does not decide the website's
   language strategy.
+
+The following D-014–D-016 scope statements describe historical import tasks;
+D-018 supplies current planning authority through stage 12 only.
+
 - D-014 authorizes importing the owner-approved P3 handoff, updating documentation
   and roadmap, validation, independent review and a review-ready PR. P3 is partial;
   outreach, recruitment, private-data collection, purchases, final product scope,
@@ -123,6 +132,9 @@ owner artifact walkthrough, participant privacy readiness and full P3 closeout
 remain incomplete. D-015 adds a supplied partial artifact audit and pilot
 proposal, with remaining gates in the [P3 research index](../../docs/research/p3-research-index.md);
 full owner walkthrough, attribution, rights and outcomes remain unresolved. The [candidate backlog](../../docs/research/feature-backlog.md)
-includes the owner-accepted Interactive Engineering Playground idea; every feature
-remains a candidate. The [gap register](../../docs/research/discovery-gaps.md)
-retains dependent evidence and approval gates. P4 is not started or authorized.
+preserves the original candidate capture, including the Interactive Engineering
+Playground idea; selected mappings now live in
+[requirements](../docs/project-requirements.md). The [gap register](../../docs/research/discovery-gaps.md)
+retains dependent evidence and approval gates. D-018 now permits a reversible
+planning baseline through P9 (stage 12); stage 13 remains unauthorized. No
+empirical P3 closeout, publication waiver or implementation follows.

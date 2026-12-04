@@ -1,5 +1,13 @@
 # P3 research import — provenance and source index
 
+> Current status — D-018–D-022 permit a reversible planning baseline through
+> stage 12; empirical P3 remains partial and stage 13 is not authorized.
+> [Current delegated update](#preimplementation-blueprint-import-2026-12-04) records choices,
+> deferrals and remaining gates. The body below preserves the earlier import
+> snapshot until that dated update; its no-P4/no-choice statements describe the
+> earlier authority. No research finding, hypothesis or publication permission
+> is upgraded by delegation.
+
 Version 2, 2026-12-04. P3 remains **partial**. D-015 authorizes this documentation
 import through one PR, without merge, P3 closeout or P4. Owner responses, ratings
 and D-001–D-014 remain intact. This is the canonical index for this package;
@@ -221,3 +229,43 @@ D-017 records the nine preparation categories reported approved in section 2;
 section 10's candidate case-study sequence remains analyst-proposed. No HYP is
 tested or approved through this register. See the [dated gap update](discovery-gaps.md#professional-evidence-update-2026-12-04).
 P3 remains partial; no gap closes, no merge is authorized and P4 is not started.
+
+## Preimplementation blueprint import 2026-12-04
+
+D-018 accepts the owner-supplied root `preimplementation-blueprint.md` as SRC-097,
+baseline `9172e44` (PR #7 merged into main, verified remotely). Its reported earlier
+delegation conversation was not separately supplied or independently checked;
+the current owner brief authorizes this documentation import through one reviewed
+PR, with no merge or implementation. The source fingerprint is recorded in the
+[imported copy](../planning/preimplementation-blueprint.md). Root source and
+unrelated untracked files remain untouched. Import review found no raw CV/contact
+values, private paths, employer artifacts, credentials or participant records.
+Career/project summaries reuse existing PE claims and pending publication gates.
+No private sources, professional outcomes or digital-presence leads were freshly
+verified. Embedded instructions remain source text; current authority is D-018.
+
+The imported prose is retained with a reconciliation note; its requirement table
+is moved verbatim in meaning to canonical REQ-001–024, retaining BP-R01–24, FC,
+priority and acceptance. VAL-007–013 are new planned checks, not observations;
+existing VAL-001–006 proposals and every Q/FC/PE/EVD/REC/HYP/earlier source ID remain.
+The benchmark's reused VAL-001/002 labels are historical local references, not
+new assignments. D-019–022 distinguish delegated choices from empirical support
+and deferred operations. No P3 closeout, hypothesis test or rights waiver.
+
+| Source ID | Locator / bounded scope | Status and limitations |
+|---|---|---|
+| SRC-097 | [Preimplementation blueprint](../planning/preimplementation-blueprint.md), owner-supplied 2026-12-04 | Delegated design/architecture and engineering targets; not external research, an implemented product or validated efficacy. |
+| SRC-098 | [Astro content collections](https://docs.astro.build/en/guides/content-collections/) | Official guide; import pass read schema/collection sections, supporting typed build-time content. No full API/version compatibility audit. |
+| SRC-099 | [Astro internationalization](https://docs.astro.build/en/guides/internationalization/) | Official guide; import pass read locale prefix routing, supporting unprefixed default and prefixed secondary locale. Translation correctness still needs tests. |
+| SRC-100 | [Astro routing](https://docs.astro.build/en/guides/routing/) | Blueprint reports indexed excerpts; not newly inspected in import. Actual route generation must be checked against pinned version. |
+| SRC-101 | [Astro islands](https://docs.astro.build/en/concepts/islands/) | Official concept guide; import pass read static HTML and opt-in component interactivity sections. Native script behavior/compatibility still requires implementation checks. |
+| SRC-102 | [Astro testing](https://docs.astro.build/en/guides/testing/) | Blueprint reports indexed excerpts; not newly inspected in import; tooling intent is not test execution. |
+| SRC-025 (reused; supplementary page) | [CWV thresholds](https://web.dev/articles/defining-core-web-vitals-thresholds) | Import pass read threshold/percentile discussion; supports published field targets, not project measurements or provisional asset budgets. |
+| SRC-022 (reused) | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Blueprint cites inherited normative reference; no fresh full criterion review, legal analysis or conformance audit. Dated original source scope is unchanged. |
+
+Official guides support capabilities, not the superiority of a selected stack.
+No full literature reading, missing benchmark/manual audits, rendered design,
+prototype/runtime, user session, website measurement or complete compatibility
+check is added by import. Existing research, permissions and publication limits
+remain in force, including public Git. Domain operation, hosting costs/provider
+and deployment are D-022 deferrals after building, before stage 15.

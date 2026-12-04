@@ -1,5 +1,13 @@
 # Discovery candidate backlog
 
+> Current status — D-018–D-022 permit a reversible planning baseline through
+> stage 12; empirical P3 remains partial and stage 13 is not authorized.
+> [Current delegated update](#delegated-selection-mapping-2026-12-04) records choices,
+> deferrals and remaining gates. The body below preserves the earlier import
+> snapshot until that dated update; its no-P4/no-choice statements describe the
+> earlier authority. No research finding, hypothesis or publication permission
+> is upgraded by delegation.
+
 Status: owner-approved capture of candidates, 2026-12-04; no approved release
 scope, requirements, delivery order or implementation issues. All ratings remain
 in the canonical [response record](discovery-responses.md); this index does not
@@ -47,3 +55,17 @@ need/evidence, alternatives including defer/do nothing, costs and risks, approve
 decision, proposed requirement and validation method. Revisit when evidence
 contradicts value, maintenance exceeds capacity, rights change or a simpler
 approach suffices. Numerical retirement thresholds remain unknown (Q184).
+
+## Delegated selection mapping 2026-12-04
+
+The candidate rows above preserve the D-014–D-017 record, including their original
+no-selection status. D-018–D-021 now select a reversible design subset in
+[REQ-001–REQ-024](../../.ai/docs/project-requirements.md#requirements-and-acceptance),
+with the original FC and BP-R traces and P0/P1/P2 priorities. FC-01–08/10–14
+map to static/core or enhanced requirements; FC-09 maps to a P1 deterministic
+evidence navigator and separately gated P2 LLM; FC-15 maps to P1 safe simulations,
+with live execution still excluded. No interest rating is changed, no feature is
+delivered and no claim/asset gains publication permission. Earlier no-palette,
+no-stack and backlog-only statements remain historical, not the current design
+status. Candidate content selection is conditional on DG-03, not final public copy.
+No validated effectiveness or stage 13 authority follows.
