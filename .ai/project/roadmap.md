@@ -6,16 +6,14 @@ planned direction, not implementation authorization or fixed delivery dates.
 
 ## Current
 
-- **4. Research and literature review — bounded P0/P1 Essential closeout approved
-  by the owner on 2026-12-02 (D-011).** The
-  [execution record](../../docs/research/research-execution.md) links the
-  12-book access inventory, selected lawful readings, O01–O04 guidance notes,
-  evidence register, synthesis, contradictions and next-test proposals.
-  Essential coverage is met with bounded Extended primary-source follow-ups;
-  literature access limitations are accepted for this phase only. Outstanding
-  gaps remain queued for targeted investigation before dependent positioning,
-  personal branding and visual design decisions. Participant setup is incomplete;
-  no product decisions or later-phase execution are approved by this closeout.
+- **5. Existing website benchmark — research executed; closeout pending owner
+  review of protocol/access gaps.** The
+  [P2 report](../../docs/research/website-benchmark.md) links seven author groups,
+  eight starting surfaces, frozen pages, task observations, keyboard/semantic/
+  narrow-viewport checks, comparisons and proposed recommendations. Essential
+  sample coverage is met with targeted Senior/Staff/Ruby/builder extensions.
+  Untimed content tasks, blocked article access and incomplete manual
+  accessibility coverage remain explicit; full protocol completion is not claimed.
 
 ## Completed
 
@@ -24,17 +22,23 @@ planned direction, not implementation authorization or fixed delivery dates.
 3. Project context initialization — completed through
    [PR #1](https://github.com/szymoniwacz/personal-website/pull/1).
 
+4. Research and literature review — bounded P0/P1 Essential closeout approved
+   (D-011), merged through [PR #3](https://github.com/szymoniwacz/personal-website/pull/3).
+   Literature access gaps remain queued before dependent positioning, personal
+   branding and visual design decisions; no product choice approved.
+
 Research planning baseline: [PR #2](https://github.com/szymoniwacz/personal-website/pull/2)
 merged; the [plan](../../docs/research/research-discovery-plan.md) remains the
 method/dependency baseline, with execution status recorded separately.
 
 ## Next
 
-- **5. Existing website benchmark — not started; execution not authorized by
-  this closeout.** The proposed
-  [benchmark protocol](../../docs/research/website-benchmark-protocol.md) awaits
-  separate execution authorization and frozen settings. Named sites are candidates,
-  not scored examples or approved design references.
+- Review the [P2 closeout and limitations](../../docs/research/website-benchmark.md#limitations-and-closeout),
+  accepting bounded gaps or authorizing targeted follow-up. No P3 execution is
+  authorized by the benchmark brief.
+- **6. Product discovery — not started.** Requires P1/P2 closeout, participant
+  consent/private-handling readiness and separate authorization. Proposed tests
+  and recommendations do not approve audiences, positioning, features or designs.
 
 ## Deferred
 
@@ -63,7 +67,7 @@ Research and validation may reveal a need to revisit earlier work; record the
 evidence and any approved change before updating direction.
 
 The research plan maps work packages to these roadmap stages without changing
-their order or completing them by documenting a plan. Actual P0/P1 output does
+their order or completing them by documenting a plan. Actual P0/P1 and P2 output does
 not complete later phases. Research proposals require evaluation and owner
 approval; implementation remains a later, separately authorized stage. No
 implementation issues are created. Product principles and constraints live in

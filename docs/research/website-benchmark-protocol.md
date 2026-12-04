@@ -1,9 +1,11 @@
 # Reproducible Website Benchmark Protocol
 
-Status: proposed protocol; no websites have been benchmarked or scored. Reference
-lookup identifies starting URLs only. This study will observe patterns, not infer
-business outcomes or copy another person's identity. See the [main plan](research-discovery-plan.md)
-and [record templates](evidence-templates.md).
+Status: approved protocol baseline from PR #2. The
+[P2 execution report](website-benchmark.md) records actual observations and
+explicit deviations; closeout awaits owner review. No scores or rankings were
+produced. This file remains the method, not the findings ledger. The study
+observes patterns without inferring business outcomes or copying identity. See
+the [main plan](research-discovery-plan.md) and [record templates](evidence-templates.md).
 
 ## Questions and sample
 
