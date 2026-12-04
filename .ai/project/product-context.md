@@ -46,6 +46,12 @@ outcomes, not an implemented website or validated research findings.
   preferences, candidate directions and gaps. They do not verify professional
   claims or audience behaviour. Primary immediate goal: help finding work. Ruby
   is central but not exclusive; broader and AI-assisted engineering matter.
+- Supplementary P3 research: [D-015 package/index](../../docs/research/p3-research-index.md)
+  imports three supplied records with privacy edits and canonical source mappings.
+  Selected artifact/PR/historical CI evidence is reported, not rerun; career and
+  credential claims remain owner-reported. Audience evidence is secondary indexed
+  excerpts only; costs, architecture alternatives and evaluator pilot are proposals.
+  Analyst scores do not replace owner ratings. No hypothesis has been tested.
 - Open questions: Audience, positioning, and delivery choices remain unresolved
   in [Project Decisions](decisions.md). Literature findings do not establish
   audience needs or verify personal achievements.
@@ -76,6 +82,10 @@ decisions explicitly distinguishable.
   website implementation, technology selection, implementation issues, merging,
   P4 and reusable workflow changes remain outside this task. D-011/D-013 prior
   bounded closeouts and phase-limited gap acceptance remain intact.
+- D-015 authorizes the three-document P3 research import and one PR through
+  independent review, commit and push. It grants no P3 closeout, merge or P4
+  authorization. Prior decisions, responses and unrelated untracked files remain
+  intact; public website claims and collection readiness still need approval.
 - Initial domain: szymon.iwacz.pl, explicitly owner-selected; ownership/DNS not
   verified. No initial ruby.pl integration. English primary / Polish secondary is
   the preferred direction, with evidence, scope and maintenance capacity open.
@@ -100,7 +110,9 @@ phase only (D-013). Benchmark gaps remain open before dependent decisions.
 [P3 owner discovery](../../docs/research/product-discovery.md) now records a partial
 questionnaire import and all 24 sections screened. Direct evaluator evidence,
 owner artifact walkthrough, participant privacy readiness and full P3 closeout
-remain incomplete. The [candidate backlog](../../docs/research/feature-backlog.md)
+remain incomplete. D-015 adds a supplied partial artifact audit and pilot
+proposal, with remaining gates in the [P3 research index](../../docs/research/p3-research-index.md);
+full owner walkthrough, attribution, rights and outcomes remain unresolved. The [candidate backlog](../../docs/research/feature-backlog.md)
 includes the owner-accepted Interactive Engineering Playground idea; every feature
 remains a candidate. The [gap register](../../docs/research/discovery-gaps.md)
 retains dependent evidence and approval gates. P4 is not started or authorized.

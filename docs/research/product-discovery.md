@@ -1,9 +1,30 @@
-# P3 — Product discovery: owner response import
+# P3 — Product discovery: owner responses and research imports
 
 Status: partial P3, owner questionnaire proposals accepted; full P3 closeout
-not approved. Recorded 2026-12-04. Essential documentation pass only; no new
-interviews, audience observations, artifact audits or experiments performed.
+not approved. Recorded 2026-12-04. The first Essential documentation pass imported
+owner responses; D-015 adds three supplied research records, including a partial
+artifact audit. No new interviews, audience observations, artifact execution or
+experiments were performed during either import.
 P4 is not started or authorized.
+
+## Supplementary research import
+
+The [P3 research index](p3-research-index.md) records D-015 import provenance,
+privacy edits, original file hashes and canonical source allocation. Read the
+[portfolio audit](professional-portfolio-audit.md),
+[audience/market review](audience-market-research.md) and
+[extended feasibility/pilot proposals](p3-extended-research.md) with their access
+limits. Selected public artifacts and historical CI were reportedly inspected by
+the supplied research; no code/tests were executed or current CI reverified here.
+CV/credential and employer claims remain owner-reported; rankings are analyst
+proposals. No direct audience evidence or final product decision results.
+
+SRC-044–SRC-046 identify these records; the index maps their local source aliases
+to reused SRC identities and new SRC-047–SRC-095. They do not replace SRC-043,
+its accepted ratings, the questionnaire, or existing P1/P2 evidence. The following
+all-section screening remains the original response-import coverage; the
+[dated gap update](discovery-gaps.md#research-package-update-2026-12-04) records
+what the supplementary research adds without retroactively changing that record.
 
 ## Authority, provenance and boundaries
 
@@ -124,6 +145,14 @@ private store or resource cap have been approved; do not begin testing yet.
 | HYP-008 / Q141–Q160, playground idea | Authentic stories and optional project demonstrations improve comprehension or credibility. | Compare case study/static/video alternatives and access paths; distraction, confusion, inaccessibility or excessive cost contradicts it. |
 
 These are exploratory future comparisons, not executable confirmatory protocols.
+SRC-044/045 add candidate evidence and secondary role signals for HYP-005/006;
+they do not test evaluator comprehension or establish job qualification.
+SRC-046 section 6 proposes a counterbalanced overview/depth comparison, neutral
+tasks, negative-result reporting and stopping rules. It offers planning input for
+HYP-005–HYP-008, not approved collection readiness or completed validation.
+HYP-007 still needs actual language tasks and capacity evidence; HYP-008 needs
+content-equivalent story/demo/static comparisons and access checks. No proposed
+pilot can validate all four hypotheses merely by being executed.
 Before execution, record population/role and access contexts, sampling rationale,
 neutral prompts, thresholds, confounds, analysis/stopping rules, privacy/access
 and effort limits in the evidence format. Preserve negative and inconclusive
@@ -137,14 +166,14 @@ none becomes a requirement through its rating.
 | P1/P2 closeout context | Bounded Essential closeouts approved; DG-05/06 remain before dependent choices. |
 | P0 recruitment/privacy readiness, consent and capacity | Not met for new collection: DG-02/07. Importing approved summaries does not resolve it. |
 | All 24 sections screened | Met for this documentation pass; response rows and named gaps above, no reasoned exclusions. |
-| Owner questionnaire summaries | Imported in full; accepted proposals are preferences, not a full owner interview/artifact walkthrough. DG-03 remains. |
+| Owner questionnaire summaries / artifact evidence | Responses imported in full. D-015 adds a partial supplied artifact audit; full owner walkthrough, attribution, rights, credentials and outcomes remain unresolved (DG-03). |
 | Direct task evidence for primary audiences, or explicit unresolved status | Unresolved: DG-01. No evaluator sessions or participant findings. |
 | Unsupported achievements excluded | No achievements asserted as verified; project/role candidates and claims await audit (DG-03). Synthetic terminal output is excluded from real performance evidence. |
 | Owner accepts discovery gaps / full phase closeout | Owner approved the handoff with its gaps retained. No approval of full P3 closeout or waiver of dependent gates; DG-09 remains. |
 | Enables P4 | Not met; P4 is not started or authorized. |
 
-Proposed next bounded action: owner-approved preparation of a focused artifact
-walkthrough and Essential evaluator pilot plan, resolving private storage,
+Proposed next bounded action: owner review of the supplied partial artifact audit
+and Essential evaluator pilot proposal, resolving remaining claim/rights gaps, private storage,
 consent/recruitment, retention/deletion, capacity and stopping rules first. Then,
 only with separate explicit authorization, audit evidence and include a pilot
 within 2–3 relevant evaluator sessions. If deferred, keep named gaps and dependent
