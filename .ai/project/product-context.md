@@ -52,6 +52,12 @@ outcomes, not an implemented website or validated research findings.
   credential claims remain owner-reported. Audience evidence is secondary indexed
   excerpts only; costs, architecture alternatives and evaluator pilot are proposals.
   Analyst scores do not replace owner ratings. No hypothesis has been tested.
+- Professional evidence follow-up: [SRC-096](../../docs/research/professional-evidence-register.md)
+  adds claim-level source classes, contradictions and a publication queue under
+  D-016. Supplied patch/report inspection is bounded and not independently rerun.
+  D-017 accepts all nine preparation categories, with each item still pending
+  accuracy, confidentiality, publication wording and rights review. No final
+  narrative, case-study selection, professional title or website copy is approved.
 - Open questions: Audience, positioning, and delivery choices remain unresolved
   in [Project Decisions](decisions.md). Literature findings do not establish
   audience needs or verify personal achievements.
@@ -86,6 +92,10 @@ decisions explicitly distinguishable.
   independent review, commit and push. It grants no P3 closeout, merge or P4
   authorization. Prior decisions, responses and unrelated untracked files remain
   intact; public website claims and collection readiness still need approval.
+- D-016 authorizes the professional evidence documentation import through one
+  reviewed PR only; no merge, P3 closeout, P4 or new private collection. D-017's
+  category approval does not grant item-level publication permission. Unrelated
+  files and prior decisions remain intact.
 - Initial domain: szymon.iwacz.pl, explicitly owner-selected; ownership/DNS not
   verified. No initial ruby.pl integration. English primary / Polish secondary is
   the preferred direction, with evidence, scope and maintenance capacity open.

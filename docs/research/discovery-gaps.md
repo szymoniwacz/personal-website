@@ -1,6 +1,6 @@
 # P3 discovery gaps and dependencies
 
-Status: open, v2, 2026-12-04. Owner approval covers the
+Status: open, v3, 2026-12-04. Owner approval covers the
 [response handoff](discovery-responses.md) with its gaps retained, not completion
 of empirical research or full P3 closeout. This register routes the gaps named in
 [P3 section screening](product-discovery.md#screening-all-24-questionnaire-sections).
@@ -12,7 +12,7 @@ research lead prepares evidence under separately approved scope.
 |---|---|---|
 | DG-01 / Q002, Q009–Q024, Q039, Q045, Q051–Q052, Q059, Q065–Q072, Q081–Q088, Q108, Q113, Q121–Q124, Q129–Q134, Q146, Q150, Q161–Q176; earlier GAP-001 | Direct audience evidence absent. Candidate roles/markets, quick/deep tasks, vocabulary, access/device/network/language contexts, recent examples and credibility effects are not observed findings. | Blocks validated audience/task, positioning and dependent commitments. After DG-02 readiness and explicit authorization, pilot within 2–3 relevant evaluator sessions under Essential; investigate role/market contradictions. Proposed responses do not replace behavioural evidence. If deferred, keep audience needs unresolved. |
 | DG-02 / Q026–Q031, Q105–Q112, Q125, Q145, Q174; earlier GAP-003 | Private store, restricted access, consent/recruitment route, retention/deletion, accommodation needs and collection capacity remain unresolved. Privacy preferences alone do not satisfy readiness. | Blocks new owner-private or participant collection. Agree minimum necessary data, notice/voluntary consent, access owner, retention deadline/deletion, resources and permissions first. No contact values, transcripts, identifiable participant combinations or confidential material in public Git. |
-| DG-03 / Q018–Q021, Q025–Q048, Q049–Q050, Q060, Q130–Q145, Q147–Q152, Q167–Q172; earlier GAP-004 | Partially investigated via SRC-044: selected public PR metadata, implementation/test trees and historical CI reported inspected. Full owner interview/walkthrough, CV/LinkedIn facts/dates, responsibilities, individual/team/AI contribution, quantitative outcomes, maturity, credentials, recommendations, story/photo/code rights, confidentiality and ruby.pl claims remain unresolved. | Blocks unsupported public claims, seniority assertions, portfolio selection and asset reuse. Under later permission, audit each artifact using claim-owner, baseline/window, attribution, confidentiality, approved wording and rights fields. Omit unsupported claims. Durly, Kotobashi, PulseLens and RowTuck remain candidates; synthetic terminal events never establish outcomes. |
+| DG-03 / Q018–Q021, Q025–Q048, Q049–Q050, Q060, Q130–Q145, Q147–Q152, Q167–Q172; earlier GAP-004 | Partially investigated via SRC-044 and [SRC-096](professional-evidence-register.md): selected public metadata/artifacts, historical CI, five sampled PR patch sets, two benchmark report portions and bounded owner testimony reported inspected. D-017 approves nine preparation categories only. Full owner interview/walkthrough, CV/LinkedIn facts/dates, responsibilities, individual/team/AI contribution, quantitative outcomes, maturity, credentials, recommendations, story/photo/code rights, confidentiality and ruby.pl claims remain unresolved. | Blocks unsupported public claims, seniority assertions, portfolio selection and asset reuse. Under later permission, audit each artifact using claim-owner, baseline/window, attribution, confidentiality, approved wording and rights fields. Omit unsupported claims. Durly, Kotobashi, PulseLens and RowTuck remain candidates; synthetic terminal events never establish outcomes. |
 | DG-04 / Q005–Q008, Q089–Q096, Q135–Q140, Q180–Q181 | Visibility counts exist only by owner report; no supplied values, attribution or baseline. Name search, domain ownership/DNS, current project status and cross-channel consistency not verified. | Blocks outcome targets and operating assumptions. Later authorized audit of actual counts/periods, owned domain/profile evidence and source-of-truth inconsistencies; do not infer domain availability, rankings or technical readiness. |
 | DG-05 / handoff gaps; earlier GAP-002 | P1 seven metadata-only books, partial text from five and other registered partial-source limits remain open. | D-011 accepted bounded Essential access limitations only. Use [source-specific scope](literature-evidence.md) and [P0/P1 gap register](research-execution.md#dependencies-access-and-owner-decision-queue); targeted substantive investigation before dependent positioning/branding/visual decisions. No claim of full-book reading or paid-access authority. |
 | DG-06 / handoff gaps; D-013 | P2 untimed tasks, partial/blocked articles, incomplete manual accessibility, performance and sample/transfer limitations remain. | Preserve [P2 limitations and closeout](website-benchmark.md#limitations-and-closeout), task evidence and capture failures. D-013 is phase-limited acceptance, not completion of missing tests or audience validation. Investigate relevant limits before dependent accessibility, performance, content and design decisions. |
@@ -40,3 +40,24 @@ No DG or earlier GAP is closed by this import.
 | DG-07 | SRC-046 compares architecture/provider options and supplies illustrative 0/50/150 PLN service envelopes and assumed operating time. These exclude domain/labour and are not quotes, approved budgets, provider eligibility, stack selection or demonstrated capacity. Recheck mutable official references at decision time; legal applicability, numeric quality budgets and operating commitments remain open. |
 | DG-08 | SRC-045 role signals and SRC-046 pilot/simulation/static alternatives are planning inputs only. No experiment, prototype, runtime/safety/load test or hypothesis result; direct language and demo comparisons remain necessary. |
 | DG-09 | P3 gate reconciliation is documented in all three records; neither their recommendations nor D-015 approves closeout or specific deferrals. Owner review/approval still required; P4 is not started or authorized. |
+
+## Professional evidence update 2026-12-04
+
+D-016 imports [SRC-096](professional-evidence-register.md) with
+[provenance and alias reconciliation](p3-research-index.md#professional-evidence-register-import-2026-12-04).
+No gap closes or gains an approved deferral.
+
+| Gap | Additional evidence / remaining dependency |
+|---|---|
+| DG-03 | 35 local PE aliases distinguish attributable contributions, artifacts, owner reports, missing proof and aspirations. Five public patch sets and two synthetic benchmark report portions were reportedly inspected by the supplied research, not rerun here. D-017 accepts all nine preparation categories, not item-level publication. Resolve departure-before-release (PE-008), built-vs-modified Lambda (PE-014), employment gaps, duplicate SQL/synchronization events, individual/team/AI split, immutable report revisions, exact role/wording, credentials and rights before claims or assets are published. No complete walkthrough, independent employment verification, exhaustive audit or numerical commercial outcome evidence. |
+| DG-04 | No new domain control, name-search, profile analytics or cross-channel consistency verification. |
+| DG-08 | Candidate narratives and case-study clusters add materials for later evaluation only; HYP-001–HYP-008 remain untested. Synthetic query medians are not evaluator results, HTTP throughput, production SLA or performance gains. |
+| DG-09 | No full P3 closeout, gap acceptance or P4 authorization follows from preparation approval or import. Owner review remains required. |
+
+DG-01/02 retain absent direct audience evidence and unresolved collection readiness.
+DG-05/06 retain D-011/D-013 phase-limited acceptance only. DG-07 budgets, capacity
+and operating commitments remain unresolved. Next proposed step is a focused
+owner review of material claim contradictions, attribution, approved wording and
+rights, using the existing register rather than repeating answered questions.
+Any new private collection or evaluator pilot still requires separate authority
+and privacy/resource readiness; this import performs neither.
