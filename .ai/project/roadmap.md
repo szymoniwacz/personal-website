@@ -12,7 +12,10 @@ planned direction, not implementation authorization or fixed delivery dates.
   preserved; all 24 sections screened. Full P3 closeout remains unapproved.
 - Bounded P0/P1 and P2 Essential closeouts remain approved (D-011/D-013);
   outstanding literature and benchmark gaps remain before dependent choices.
-- Direct audience evidence, owner artifact walkthrough and participant privacy/
+- D-015 adds the [three-document P3 research import](../../docs/research/p3-research-index.md):
+  partial artifact audit, secondary audience/market research, feasibility and a
+  proposed evaluator pilot. No code/tests or participant sessions executed here.
+- Direct audience evidence, full owner artifact walkthrough and participant privacy/
   consent/capacity readiness remain incomplete. P4 is not started or authorized.
 
 ## Completed

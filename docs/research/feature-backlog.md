@@ -11,6 +11,14 @@ Every row is a candidate, not a selection. P4 positioning, P5 requirements/MVP,
 P6 content strategy, P7 IA, P8 design and P9 architecture stay in their approved
 order. The playground is explicitly accepted **into the backlog only**.
 
+The [D-015 research package](p3-research-index.md) adds analyst candidate projects,
+case-study rankings, optional evidence exploration, deterministic simulations and
+feasibility alternatives. These inform FC-01/04/06/09/13/15 comparisons only;
+they neither reorder this backlog nor overwrite owner interest ratings. Private
+projects remain excluded unless specifically approved for disclosure; current
+import approval does not grant website publication rights. Static links, case
+studies and FAQ remain comparisons for live integrations, demos and AI.
+
 | ID / source locator | Candidate capability or content | Evidence / later evaluation |
 |---|---|---|
 | FC-01 / Q033–Q048, Q147–Q149 | Experience, portfolio and case studies; code, diagrams, screenshots, documentation and reproducible technical benchmarks. Candidate projects: Durly (macOS/Swift/system integration), Kotobashi (AI/architecture/teamwork), PulseLens (Rails/ClickHouse/analytics), RowTuck (browser extension/independent product), commercial and other GitHub projects. | Audit each contribution, maturity, permissions, actual metrics and audience usefulness, DG-01/03. Unfinished work eligible with honest limits. No project selected or achievement verified. P5/P6. |

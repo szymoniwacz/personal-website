@@ -6,6 +6,10 @@ Interpretations and proposals: [synthesis](literature-synthesis.md). L/O IDs ret
 the [approved source plan](source-review-plan.md) mapping. None of these sources
 verifies Szymon's achievements or establishes his audience's behavior.
 
+Later imported research sources are indexed in the [P3 source map](p3-research-index.md).
+It reuses SRC-019/022/025/030/034 for matching sources, while retaining the
+separate indexed-excerpt access limits of the P3 package. P1 notes are unchanged.
+
 ## Source appraisal conventions
 
 Each row gives the exact text scope used. “Metadata” includes contents and sales

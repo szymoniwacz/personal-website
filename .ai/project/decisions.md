@@ -22,6 +22,7 @@ completed research or discovery.
 | D-012 | Execute P2 Website Benchmark using Essential research with selective extensions for experienced Senior/Staff Engineers, Ruby developers and independent product builders. Perform public website research, update evidence/context/roadmap, validate and independently review, then create a review-ready PR. Do not merge, start P3, approve product choices or implement the website. | Owner's P2 brief and 2026-12-04 resume; [benchmark report](../../docs/research/website-benchmark.md). |
 | D-013 | Approve the bounded P2 Essential benchmark closeout and accept its documented limitations for this phase only. Preserve outstanding literature and benchmark gaps before dependent decisions. Authorize self-correcting-review auto-merge for PR #4 only and synchronization of local main; do not start P3. | Owner's explicit closeout approval and PR #4 merge authorization, 2026-12-04; [limitations](../../docs/research/website-benchmark.md#limitations-and-closeout). |
 | D-014 | Import the owner-approved P3 handoff: accept questionnaire proposals, goal/interest ratings and corrections as owner preferences and candidate directions, retain all evidence gaps and add Interactive Engineering Playground to the candidate backlog only. Initial domain szymon.iwacz.pl selected; no initial ruby.pl integration; English primary / Polish secondary preferred pending validation. Authorize documentation/roadmap updates, validation, independent review, signed commit, push and a review-ready PR only. Do not merge, imply full P3 completion, begin outreach/collection or start P4. | Owner import brief and supplied handoff, 2026-12-04; [SRC-043 provenance and P3 status](../../docs/research/product-discovery.md), [responses](../../docs/research/discovery-responses.md). |
+| D-015 | Import all three supplied P3 research documents into docs/research after privacy review, preserve evidence/limitations and owner decisions, reconcile source IDs, update gaps/hypotheses/indexes/context, validate, independently review, commit, push and open one PR. Preserve unrelated untracked files. Do not merge, close P3 or start P4; no outreach, new private-data collection, purchases, publication approval or product/technology selection implied. | Owner's explicit three-document import brief, 2026-12-04; [import provenance/source index](../../docs/research/p3-research-index.md). |
 
 ## Open decisions
 
@@ -62,3 +63,8 @@ investigation before dependent decisions. D-014 now authorizes the bounded
 completion or P4. Owner interests and accepted proposals do not establish
 audience findings, professional claims or approved release requirements.
 Preserve the distinction between evidence, proposals and approved decisions.
+
+D-015 extends the P3 documentation record with a partial artifact audit, bounded
+secondary audience research and feasibility/pilot proposals. It does not revise
+D-014 owner preferences or D-011/D-013 phase-limited gap acceptance. No new
+positioning, budget, provider, quality-target or release decision is approved.

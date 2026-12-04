@@ -13,7 +13,9 @@ and full P3 closeout remain incomplete. P4–P10 remain unstarted. P2 was separa
 and is now [executed with documented gaps](website-benchmark.md); its bounded
 Essential closeout and phase-limited limitations were accepted under D-013.
 P3 and later work remain outside the P2 authorization; D-014 authorizes only
-the bounded P3 documentation import. This
+the bounded P3 response import. D-015 adds the separately authorized
+[three-document research import](p3-research-index.md); it does not close P3 or
+authorize P4. This
 plan itself is not evidence of research completion; its original proposed settings are
 applied through the execution record. No product choices or implementation are
 approved by completing literature research.
@@ -40,6 +42,7 @@ unverified and no domain operation is authorized.
 | [P0/P1 execution](research-execution.md) | Actual scope, search/access log, dependencies and closeout, linking the evidence register and synthesis. |
 | [P2 execution](website-benchmark.md) | Frozen sample/method, comparative findings and closeout, linking task evidence and technical capture data. |
 | [P3 owner discovery](product-discovery.md) | Partial execution status, SRC-043 provenance, all-section screening, hypotheses, response/backlog/gap links and remaining gates. |
+| [P3 research index](p3-research-index.md) | Three-document import provenance/privacy review; canonical mappings for portfolio, audience/market and feasibility/pilot research; original hashes and unresolved gates. |
 
 These are project-specific research documents, not reusable workflow policy.
 The planning instruments contain no questionnaire answers or participant records;
