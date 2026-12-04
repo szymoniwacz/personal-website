@@ -6,22 +6,27 @@ planned direction, not implementation authorization or fixed delivery dates.
 
 ## Current
 
-- **6. Product discovery / P3 — partial**, owner response import authorized under
-  D-014 on 2026-12-04. [P3 record](../../docs/research/product-discovery.md): all
-  184 accepted responses plus Q001a, ratings, corrections, candidates and gaps
-  preserved; all 24 sections screened. Full P3 closeout remains unapproved.
-- Bounded P0/P1 and P2 Essential closeouts remain approved (D-011/D-013);
-  outstanding literature and benchmark gaps remain before dependent choices.
-- D-015 adds the [three-document P3 research import](../../docs/research/p3-research-index.md):
-  partial artifact audit, secondary audience/market research, feasibility and a
-  proposed evaluator pilot. No code/tests or participant sessions executed here.
-- D-016 adds the [professional evidence register](../../docs/research/professional-evidence-register.md)
-  with 35 local claim aliases and bounded supplied patch/benchmark inspection.
-  D-017 accepts nine content preparation categories; individual claims still need
-  accuracy, confidentiality, approved wording and rights review. No fresh artifact
-  execution, private-source inspection or audience validation occurred at import.
-- Direct audience evidence, full owner artifact walkthrough and participant privacy/
-  consent/capacity readiness remain incomplete. P4 is not started or authorized.
+- **Stages 6–12: delegated planning baseline prepared**, D-018–D-022,
+  [SRC-097 blueprint](../../docs/planning/preimplementation-blueprint.md).
+  This is documentation, not implemented or empirically validated behavior.
+- **Stage 6 / P3 remains empirically partial**: all Q001–Q184 plus Q001a and
+  all 24 screened sections are preserved. No evaluator sessions, full owner
+  walkthrough or full P3 closeout. HYP-001–HYP-008 remain untested.
+- D-015's [research package](../../docs/research/p3-research-index.md) and D-016's
+  [PE-001–035 register](../../docs/research/professional-evidence-register.md)
+  remain bounded supplied evidence. D-017's nine content preparation categories
+  do not approve individual facts, assets or publication wording.
+- D-018 delegates reversible choices through stage 12 with explicit
+  [DG-01–DG-09 dispositions](../../docs/research/discovery-gaps.md#delegated-planning-dispositions-2026-12-04).
+  D-011/D-013 literature/benchmark limitations remain in force; no gap is closed
+  or missing investigation represented as performed.
+- D-023/D-024 add [SRC-103](../../docs/planning/research-validation-addendum.md):
+  independently recalculated token pairs, narrow public PE-027/034 support and
+  RV desk scenarios; REQ-013 gains two bounded prepared database examples.
+  The isolated failed npm probe and private-material synthesis are supplied reports,
+  not repository checks; no Astro compatibility or actual task success established.
+- Stage 13 is not started or authorized. No runtime, scaffold, implementation
+  issues, recruitment, new collection, purchases, deployment or merge.
 
 ## Completed
 
@@ -47,54 +52,48 @@ Research planning baseline: [PR #2](https://github.com/szymoniwacz/personal-webs
 merged; the [plan](../../docs/research/research-discovery-plan.md) remains the
 method/dependency baseline, with execution status recorded separately.
 
-## Next
+## Planning baseline by stage
 
-- Preserve [P2 limitations](../../docs/research/website-benchmark.md#limitations-and-closeout)
-  and literature gaps for separately authorized targeted investigation before
-  dependent decisions. P2 closeout alone did not authorize P3; D-014 supplies
-  the bounded import authority.
-- Resolve [P3 gaps](../../docs/research/discovery-gaps.md) under separately approved
-  scope: propose a focused owner artifact walkthrough and Essential evaluator
-  pilot plan, first agreeing private storage, consent/recruitment, retention/
-  deletion and capacity. No outreach or collection is authorized now.
-- P3 exit gates: direct task evidence or explicit unresolved audience status,
-  evidence-backed claims/permissions, owner review and acceptance of remaining
-  gaps and bounded closeout. Imported proposed answers do not satisfy empirical
-  questions. Preserve the [candidate backlog](../../docs/research/feature-backlog.md),
-  including the optional playground, without approving launch scope.
-- Strategy and positioning / P4 requires sufficient P3 evidence or explicit
-  scoped deferrals and separate authorization. Do not start it through this PR.
+| Stage / work package | Current status / authoritative output | Outstanding gates |
+|---|---|---|
+| 6 / P3 Product discovery | Empirically partial; response/research/claim records retained | DG-01–DG-09; no full closeout |
+| 7 / P4 Strategy and positioning | Delegated working identity/tasks; blueprint §7, D-019 | Audience efficacy, claim/title accuracy and wording |
+| 8 / P5 Requirements | REQ-001–024 / BP-R01–24, P0/P1/P2; D-020 | Future VAL-007–013, capacity and release checks |
+| 9 / P6 Content audit and strategy | Blueprint §9 candidate inventory and pipeline, D-019 | Item-level rights, accuracy, attribution and confidentiality; no final public copy |
+| 10 / P7 Information architecture | Blueprint §10 routes, hierarchy and language behavior | Translation/link and evaluator validation |
+| 11 / P8 UX/UI design | Blueprint §11 plus D-024 contrast-safe button choices, essential-border candidate, links/focus; specified-pair math recomputed | No rendered prototype/final assets; actual states/adjacent colors/forced colors, accessibility, responsive and task checks pending |
+| 12 / P9 Technical architecture | Blueprint §12 and ADR-001; static Astro/TS unchanged; explicit G01/G02/G06 checks | G01 versions/compatibility/build/typecheck/tests after authority and bootstrap readiness; supplied npm DNS failure is not incompatibility; provider deferred |
 
-## Deferred
+## Next and deferred
 
-All phases after the current partial P3 are **not started**:
-
-| Phase | Intended outcome |
-|---|---|
-| 7. Strategy and positioning | Establish evidence-informed direction for identity, value, and intended audience. |
-| 8. Functional and non-functional requirements | Define needed capabilities and measurable quality expectations. |
-| 9. Content audit and strategy | Verify available material, identify gaps, and plan authentic content. |
-| 10. Information architecture | Organize content and navigation around discovered needs. |
-| 11. UX/UI design | Develop and evaluate usable, accessible design informed by prior findings. |
-| 12. Technical architecture | Evaluate stack and hosting against approved requirements and design. |
-| 13. Implementation | Build the approved scope using the agreed architecture. |
-| 14. Validation | Evaluate the result against approved requirements, content accuracy, and quality expectations. |
-| 15. Launch | Publish the validated website after launch readiness is established. |
-| 16. Continuous improvement | Use ongoing evidence and feedback to maintain and improve the product. |
+- Human review of this documentation PR. No merge or stage 13 begins here.
+- Before product work: separate stage 13 authority and canonical bootstrap/
+  readiness review. G01–G08 in the blueprint are proposed sequencing only;
+  no implementation issues are created. No website commands or versions pinned.
+  G01 must select supported versions, lock dependencies and record actual fixture-only
+  build/typecheck/tests before subsequent product tasks. After merge and separate
+  authority/readiness, release-only evidence and D-022 operating questions do not
+  themselves block safe local foundation. No domain/DNS/cost/deploy investigation
+  is required before that local build.
+- Preserve targeted literature and benchmark investigation before dependent
+  findings or release claims; continue factual/rights review before any public
+  content distribution. Planning delegation does not remove these obligations.
+- Stage 14 validation remains not started: product tests, manual accessibility,
+  lab budgets, content review and proposed evaluator tasks (only after collection
+  readiness and permission). Without direct evidence, retain unresolved efficacy.
+- **Domain operation, hosting/provider, actual hosting costs/budget and deployment
+  are deferred until after building**, D-022, owner return before stage 15 launch.
+  Existing domain selection remains; no ownership/DNS or operating claims made.
+- Stage 15 launch and stage 16 continuous improvement remain not started and
+  unauthorized. Production security/TLS/headers, deployment/rollback, analytics/
+  consent/legal applicability and field measurements remain release work.
 
 ## Decision boundaries
 
-The [open decisions](decisions.md#open-decisions) remain unresolved within their
-stated boundaries until relevant evidence and approval exist. D-014 records the
-selected initial domain and preferred language direction without approving final
-positioning, features, design, stack or provider. Phase descriptions
-are intended outcomes, not findings, selected features, technologies, or designs.
-Research and validation may reveal a need to revisit earlier work; record the
-evidence and any approved change before updating direction.
-
-The research plan maps work packages to these roadmap stages without changing
-their order or completing them by documenting a plan. Actual P0/P1 and P2 output does
-not complete later phases. Research proposals require evaluation and owner
-approval; implementation remains a later, separately authorized stage. No
-implementation issues are created. Product principles and constraints live in
-[Product Context](product-context.md).
+[Project Decisions](decisions.md) records delegated choices and unresolved gates;
+[requirements](../docs/project-requirements.md) owns acceptance and readiness.
+Earlier records prohibiting P4 applied to their earlier import scope; D-018 now
+supplies bounded planning authority through stage 12, without empirical closeout
+or stage 13 permission. Research sources, IDs, owner ratings and phase order are
+unchanged. All choices remain reversible when implementation or validation later
+reveals issues. Product principles live in [Product Context](product-context.md).

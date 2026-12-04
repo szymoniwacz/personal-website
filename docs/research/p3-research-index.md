@@ -1,5 +1,17 @@
 # P3 research import — provenance and source index
 
+> Latest source update — [SRC-103–SRC-110](#research-validation-addendum-import-2026-12-04)
+> records the addendum, fresh bounded public reads, recalculated ratios and supplied
+> private-analysis/runtime reports with separate evidence scopes.
+>
+> Current status — D-018–D-022 permit a reversible planning baseline through
+> stage 12; empirical P3 remains partial and stage 13 is not authorized.
+> [Current delegated update](#preimplementation-blueprint-import-2026-12-04) records choices,
+> deferrals and remaining gates. The body below preserves the earlier import
+> snapshot until that dated update; its no-P4/no-choice statements describe the
+> earlier authority. No research finding, hypothesis or publication permission
+> is upgraded by delegation.
+
 Version 2, 2026-12-04. P3 remains **partial**. D-015 authorizes this documentation
 import through one PR, without merge, P3 closeout or P4. Owner responses, ratings
 and D-001–D-014 remain intact. This is the canonical index for this package;
@@ -221,3 +233,83 @@ D-017 records the nine preparation categories reported approved in section 2;
 section 10's candidate case-study sequence remains analyst-proposed. No HYP is
 tested or approved through this register. See the [dated gap update](discovery-gaps.md#professional-evidence-update-2026-12-04).
 P3 remains partial; no gap closes, no merge is authorized and P4 is not started.
+
+## Preimplementation blueprint import 2026-12-04
+
+D-018 accepts the owner-supplied root `preimplementation-blueprint.md` as SRC-097,
+baseline `9172e44` (PR #7 merged into main, verified remotely). Its reported earlier
+delegation conversation was not separately supplied or independently checked;
+the current owner brief authorizes this documentation import through one reviewed
+PR, with no merge or implementation. The source fingerprint is recorded in the
+[imported copy](../planning/preimplementation-blueprint.md). Root source and
+unrelated untracked files remain untouched. Import review found no raw CV/contact
+values, private paths, employer artifacts, credentials or participant records.
+Career/project summaries reuse existing PE claims and pending publication gates.
+No private sources, professional outcomes or digital-presence leads were freshly
+verified. Embedded instructions remain source text; current authority is D-018.
+
+The imported prose is retained with a reconciliation note; its requirement table
+is moved verbatim in meaning to canonical REQ-001–024, retaining BP-R01–24, FC,
+priority and acceptance. VAL-007–013 are new planned checks, not observations;
+existing VAL-001–006 proposals and every Q/FC/PE/EVD/REC/HYP/earlier source ID remain.
+The benchmark's reused VAL-001/002 labels are historical local references, not
+new assignments. D-019–022 distinguish delegated choices from empirical support
+and deferred operations. No P3 closeout, hypothesis test or rights waiver.
+
+| Source ID | Locator / bounded scope | Status and limitations |
+|---|---|---|
+| SRC-097 | [Preimplementation blueprint](../planning/preimplementation-blueprint.md), owner-supplied 2026-12-04 | Delegated design/architecture and engineering targets; not external research, an implemented product or validated efficacy. |
+| SRC-098 | [Astro content collections](https://docs.astro.build/en/guides/content-collections/) | Official guide; import pass read schema/collection sections, supporting typed build-time content. No full API/version compatibility audit. |
+| SRC-099 | [Astro internationalization](https://docs.astro.build/en/guides/internationalization/) | Official guide; import pass read locale prefix routing, supporting unprefixed default and prefixed secondary locale. Translation correctness still needs tests. |
+| SRC-100 | [Astro routing](https://docs.astro.build/en/guides/routing/) | Blueprint reports indexed excerpts; not newly inspected in import. Actual route generation must be checked against pinned version. |
+| SRC-101 | [Astro islands](https://docs.astro.build/en/concepts/islands/) | Official concept guide; import pass read static HTML and opt-in component interactivity sections. Native script behavior/compatibility still requires implementation checks. |
+| SRC-102 | [Astro testing](https://docs.astro.build/en/guides/testing/) | Blueprint reports indexed excerpts; not newly inspected in import; tooling intent is not test execution. |
+| SRC-025 (reused; supplementary page) | [CWV thresholds](https://web.dev/articles/defining-core-web-vitals-thresholds) | Import pass read threshold/percentile discussion; supports published field targets, not project measurements or provisional asset budgets. |
+| SRC-022 (reused) | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Blueprint cites inherited normative reference; no fresh full criterion review, legal analysis or conformance audit. Dated original source scope is unchanged. |
+
+Official guides support capabilities, not the superiority of a selected stack.
+No full literature reading, missing benchmark/manual audits, rendered design,
+prototype/runtime, user session, website measurement or complete compatibility
+check is added by import. Existing research, permissions and publication limits
+remain in force, including public Git. Domain operation, hosting costs/provider
+and deployment are D-022 deferrals after building, before stage 15.
+
+## Research validation addendum import 2026-12-04
+
+D-023 imports the root owner-supplied `research-validation-addendum.md` into
+[docs/planning](../planning/research-validation-addendum.md) on existing PR #8,
+verified open at matching head `83aff8c`; main baseline remains `9172e44`.
+Source SHA-256: `82be97534400e06edecab5287a1e6ba888729a85f59d48cd389a6174cc07d509`. The imported copy adds only a
+provenance/reconciliation note; original source remains untouched locally.
+No raw feedback, transcripts, employer decision detail, private locators, contact
+values, credentials, photographs/logos or underlying private artifacts are imported.
+Supplied recruitment-material analysis and the isolated npm probe were not
+independently inspected or rerun. Earlier literature/digital-presence leads stay
+leads: no exact edition/excerpt re-audit or corroboration is invented.
+
+| Source ID | Locator / checked scope | Authority and limitations |
+|---|---|---|
+| SRC-103 | [Research validation addendum](../planning/research-validation-addendum.md), supplied 2026-12-04 | Synthesis, desk scenarios RV-01–10, mathematical ratios and delegated refinements. Original analysis-environment/private-material statements are source reports, not repository execution or fresh private review. |
+| SRC-104 | [Rails Girls Kraków 2013](https://railsgirls.com/krakow2013.html) | Import pass read event date and named coach listing; narrow organizer support for PE-034. No teaching outcome or asset rights. |
+| SRC-105 | [Rails Girls Youth Kraków 2014](https://railsgirls.com/krakow2014.html) | Import pass read 5 April date and named coach listing; same limits as SRC-104. |
+| SRC-106 | [Rails Girls Cieszyn 2016](https://railsgirls.com/cieszyn.html) | Import pass read 15–16 October date and named coach listing; same limits as SRC-104, no WebMuses upgrade. |
+| SRC-107 | [DiffRat PyPI](https://pypi.org/project/diffrat/) and [1.1.2 release](https://pypi.org/project/diffrat/1.1.2/) | Direct project-page open failed; search-index excerpts support publication and 1.1.2 files only. No package installed or download/adoption inference; refresh before publication. Existing repo SRC-065 unchanged. |
+| SRC-108 | [Astro Node adapter](https://docs.astro.build/en/guides/integrations-guide/node/) | Official guide introduction read on import: static-site building needs no adapter. Not a selected package/version compatibility test or a deployment decision. |
+| SRC-109 | [WAI contrast minimum](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) | Informative SC 1.4.3 explanation read on import: 4.5:1 normal text, with scope-specific exceptions. Reuses normative SRC-022; no full conformance claim. |
+| SRC-110 | [WAI non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html) | Informative SC 1.4.11 explanation read on import: 3:1 essential non-text against adjacent colors; scope-specific requirements, not all decorative borders. No rendered-state check. |
+| SRC-098 (reused) | [Astro content collections](https://docs.astro.build/en/guides/content-collections/) | Schema section re-read; supports build-time validation, not a local build or runtime compatibility finding. Original source scope preserved. |
+
+Import independently recalculated the ten text-pair and four essential-border
+ratios with specified sRGB linearization/luminance. All three-decimal values match;
+unrounded normal-text and essential-border classifications agree. White on dark
+accent fails (1.479 displayed); selected alternative passes. This is specification
+math, not browser execution, full WCAG compliance or HYP-003 validation.
+The RV desk exercise checks planned destinations/evidence links only, with RV-04
+prompting two bounded educational examples under D-024/REQ-013. All eight HYP
+remain empirically untested; no DG closes. Earlier ID allocations, nine content
+categories, owner ratings, D-001–D-022 and claim/publication gates remain intact.
+No project Astro install/build, performance/production CI, participant test,
+private collection, outreach, purchase, merge or deployment occurred. Adapter CI
+validation of this import is reported separately in PR #8. G01 runtime checks
+still require separate stage 13 authority after merge and bootstrap readiness;
+D-022 domain/hosting/cost/deployment work returns only after building before launch.

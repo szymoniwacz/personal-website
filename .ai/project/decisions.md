@@ -25,26 +25,33 @@ completed research or discovery.
 | D-015 | Import all three supplied P3 research documents into docs/research after privacy review, preserve evidence/limitations and owner decisions, reconcile source IDs, update gaps/hypotheses/indexes/context, validate, independently review, commit, push and open one PR. Preserve unrelated untracked files. Do not merge, close P3 or start P4; no outreach, new private-data collection, purchases, publication approval or product/technology selection implied. | Owner's explicit three-document import brief, 2026-12-04; [import provenance/source index](../../docs/research/p3-research-index.md). |
 | D-016 | Import professional-evidence-register.md into docs/research after privacy review, reconcile evidence IDs, record the owner-approved preparation scope, update relevant P3 documentation/gaps, validate, independently review, commit, push and open one PR. Preserve unrelated files. Do not merge, close P3 or start P4; no fresh private collection, outreach, website publication or product selection is authorized. | Owner's explicit import brief, 2026-12-04; [SRC-096 provenance](../../docs/research/p3-research-index.md#professional-evidence-register-import-2026-12-04). |
 | D-017 | Accept all nine categories for further content preparation, none excluded: employment history and roles; former employer names; non-confidential commercial project descriptions; public GitHub projects; open-source contributions; AI use in software development; certificates and distinctions; education; community activity and mentoring. Each item still requires accuracy, confidentiality, publication wording and rights verification. This does not authorize publication, private employer artifacts or third-party disclosure, content architecture, case-study priority or a later phase. | Owner approval reported in supplied SRC-096 section 2, 2026-12-04, recorded at owner's request in D-016. Original approval conversation was not supplied or independently checked. |
+| D-018 | Import SRC-097 as a reversible delegated planning baseline for stages 6–12 (P3–P9), reconcile requirements/evidence/design/architecture, validate, independently review, sign commits, push and open one PR. Delegation permits choices despite explicitly retained evidence gaps; it does not close empirical P3, test hypotheses, waive D-011/D-013 limitations or D-017 publication gates, authorize stage 13, collection/outreach, purchases, deployment or merge. Earlier phase prohibitions in D-014–D-016 describe those completed import tasks; this is the new bounded planning authority. | Owner's current import/resume brief and supplied [SRC-097 blueprint](../../docs/planning/preimplementation-blueprint.md), 2026-12-04; earlier delegation conversation reported in source, not independently inspected. |
+| D-019 | Select the blueprint's working positioning, priorities, English-root/Polish-secondary core, information architecture and editorial engineering-journal UX direction as reversible design choices. Preserve owner ratings and distinguish editorial identity/headline from verified professional titles or final public copy. | Delegated stage 7/9/10/11 choices, [blueprint sections 7, 9–11](../../docs/planning/preimplementation-blueprint.md); DG-01/03/05/06/08 remain open. |
+| D-020 | Adopt REQ-001–REQ-024 (BP-R01–BP-R24) with P0 core, P1 enhanced first release and P2 gated extensions; VAL-007–VAL-013 are unexecuted acceptance plans. WCAG 2.2 AA and field CWV are targets; asset budgets are provisional engineering constraints. No capability is delivered and no audience efficacy is validated. | Delegated stage 8 baseline, [canonical requirements](../docs/project-requirements.md); original FC/Q references retained. |
+| D-021 | Select Astro static output, strict TypeScript, semantic HTML/custom CSS and small native enhancements; no core server/database/auth, mandatory remote API or runtime AI. Playground and evidence navigator use deterministic local data with text fallbacks; live execution and LLM require separate gates. Exact versions and commands await authorized bootstrap. | Delegated stage 12 decision, [ADR-001](../architecture/adr-001-static-website.md), blueprint §12; publication/rights and private workflow boundaries unchanged. |
+| D-022 | Defer domain operation/ownership/DNS, hosting/provider selection, actual hosting costs and budget, production configuration and deployment until after building, returning with the owner before stage 15 launch. Retain D-014's initial domain szymon.iwacz.pl and no initial ruby.pl integration. No domain control, free-tier eligibility, paid commitment or deployment readiness is assumed. | Owner's explicit current deferral and SRC-097; does not block this documentation task or mandate deployment before local building. Stage 13 still needs separate authority/readiness. |
+| D-023 | Import SRC-103 into existing PR #8 at matched head 83aff8c, reconcile affected documentation, validate, independently review, sign a forward commit and push. Preserve D-001–D-022, source/claim/requirement/hypothesis IDs, research limitations and publication gates. Distinguish supplied private-material synthesis and failed npm probe from fresh public-source checks and recalculated token ratios. No merge, deployment, stage 13 code, outreach/collection or purchase. | Owner's explicit import/resume brief and [addendum](../../docs/planning/research-validation-addendum.md), 2026-12-04; earlier private analysis is reported, not independently inspected. |
+| D-024 | Under delegated design authority, refine REQ-013/G06 with two small prepared educational examples (Rails query/eager-loading and migration sequencing); retain existing demos, priority and G01–G08 order. Select contrast-safe button foregrounds, essential-border candidate, underlined inline links and adjacent-color focus checks from the addendum. Link RV-01–RV-10 desk scenarios and token/build checks to VAL-007/008/010/011. No user-tested design or live database/migration guarantee; larger labs stay optional. | SRC-103 sections 2–5; [requirements](../docs/project-requirements.md), [blueprint](../../docs/planning/preimplementation-blueprint.md); all eight HYP remain empirically untested. D-022 operational deferrals remain; separate stage 13 authority after merge and bootstrap readiness still required. |
 
 ## Open decisions
 
-The choices below remain **unresolved** within the stated boundaries. The investigation column identifies future
-work to inform a decision, not an approved answer or authorization to begin it.
-Completing an investigation alone does not approve a choice; record the owner's
-approval and supporting evidence before treating a recommendation as decided.
+D-018–D-022 update current status without rewriting historical D-001–D-017.
+Delegated design choices are decided for planning and remain reversible; empirical
+questions and publication approvals are still unresolved. The
+[requirements status table](../docs/project-requirements.md#project-decision-status)
+owns area-by-area coverage.
 
-| Decision area | Open question | Relevant investigation |
+| Decision area | Current status | Remaining gate / return trigger |
 |---|---|---|
-| Target audience | Who should the website primarily serve? | Research, benchmark, and product discovery. |
-| Positioning | How should Szymon's professional identity and value be expressed? | Product discovery, strategy and positioning. |
-| Domain operation | Initial domain szymon.iwacz.pl selected (D-014); ownership/DNS, costs and configuration unverified. No initial ruby.pl integration. | Later authorized ownership/operation checks and requirements. |
-| Language strategy | English primary / Polish secondary preferred (D-014); what scope and capacity does evidence justify? | Audience discovery, requirements, and content strategy. |
-| Content structure | What content belongs on the website, and how should it be organized? | Content audit and strategy, information architecture. |
-| Functionality | Which capabilities serve validated needs? | Product discovery and requirements. |
-| Visual identity | Which visual direction authentically supports the positioning? | Strategy and positioning, UX/UI design. |
-| Technology stack | Which technologies fit the validated requirements and constraints? | Requirements and technical architecture. |
-| Hosting | Which hosting approach meets the requirements? | Requirements and technical architecture. |
-| Implementation scope | What should the initial release include? | Discovery, requirements, content strategy, and design, before implementation. |
+| Target audience and positioning | Delegated working direction, D-019; owner priorities preserved | DG-01/08 and VAL-007; no observed hiring efficacy; claim/title wording needs VAL-008 |
+| Domain operation | Deferred, D-022; D-014 domain selection unchanged | Owner after build, before launch: ownership/DNS, configuration and costs |
+| Language strategy | EN root / PL core parity selected, D-019/020 | Translation correctness/capacity and evaluator language evidence; VAL-009 |
+| Content and information architecture | Candidate content treatment and route structure selected, D-019 | Every factual item and asset needs accuracy, attribution, confidentiality, wording and rights; D-017/VAL-008 |
+| Functionality / first release | REQ-001–024 P0/P1 selected, P2 gated, D-020 | Separate stage 13 authority/readiness; no content or behavior delivered |
+| Visual identity | Editorial journal tokens/layout baseline, D-019 | Contrast/accessibility and component validation, asset rights and evaluator tasks; no final visual assets produced |
+| Technology stack | Static Astro/TS baseline, D-021, ADR-001 | Supported versions, compatibility and actual commands at authorized bootstrap |
+| Hosting, budget and deployment | Deferred, D-022 | Owner after build and before stage 15; no provider, quote, production configuration or deployment job |
+| Publication and collection | Not authorized by delegation | Item-level rights/accuracy before public distribution, including Git; DG-02 before any participant collection |
 
 ## Research and recommendation status
 
@@ -75,3 +82,23 @@ D-016 adds the claim-level professional evidence register without replacing prio
 records or decisions. D-017 records preparation categories, not claim-level
 publication permissions. Candidate narratives and case studies remain proposals;
 all P3 gaps, untested hypotheses and later-phase gates remain in force.
+
+## Current delegated planning update
+
+D-018–D-022 distinguish selected design direction from empirical support. Historical
+statements above that no product/technology choice was approved describe the
+P0–P3 imports at their dates. Current choices and explicit deferrals are recorded
+above; the imported research is not retroactively upgraded. HYP-001–HYP-008 remain
+untested. No P3 closeout, publication, stage 13 or merge is approved here.
+
+## Research validation addendum update
+
+D-023/D-024 add bounded source and mathematical/desk checks to the planning
+baseline; they do not amend any D-001–D-022 row. D-020's future product checks
+remain unexecuted even though specified palette pairs were recalculated.
+PE-027/034 gain narrow public support only; rights, credentials and other claims
+remain gated. A reported npm DNS failure in a separate environment is not Astro
+incompatibility or this repository's test result. Foundation readiness is still
+pending: G01 must resolve versions and run actual fixture-only build/typecheck/tests
+under separate authority after merge. Domain, cost and deployment investigations
+are not prerequisites to that local foundation; they remain D-022 release gates.

@@ -1,5 +1,17 @@
 # P3 — Professional Evidence Register
 
+> Evidence follow-up — [SRC-103 update](#research-validation-evidence-update-2026-12-04)
+> adds narrow PE-027 distribution and PE-034 organizer-listing support only.
+> Historical rows below retain their original evidence classes and reading scope.
+>
+> Current status — D-018–D-022 permit a reversible planning baseline through
+> stage 12; empirical P3 remains partial and stage 13 is not authorized.
+> [Current delegated update](#delegated-planning-cross-reference-2026-12-04) records choices,
+> deferrals and remaining gates. The body below preserves the earlier import
+> snapshot until that dated update; its no-P4/no-choice statements describe the
+> earlier authority. No research finding, hypothesis or publication permission
+> is upgraded by delegation.
+
 > Import note, 2026-12-04: imported as SRC-096 under D-016 after privacy
 > review. [Provenance and ID reconciliation](p3-research-index.md#professional-evidence-register-import-2026-12-04)
 > distinguish the supplied review from this documentation import. PE-001–PE-035
@@ -215,3 +227,37 @@ DG-03 is further investigated, not closed: 35 local claim aliases, existing publ
 DG-04: no new domain ownership, name-search, profile analytics or cross-channel consistency verification. DG-01/02: direct audience research and actual privacy/recruitment readiness remain absent. DG-05/06: prior bounded limitations remain. DG-07/08: costs, capacity and comparative validation remain unresolved. DG-09: no full phase closeout or deferral approved. No HYP status changed.
 
 Import instructions: preserve existing SRC-001–095 and decisions; assign any new canonical source/evidence references only after checking current registers. Record the owner's explicit category preparation approval separately from per-claim publication permissions. Add links from P3 index and synthesis, update dated DG-03 evidence status, preserve all other gaps and gates. Before committing to the public repository, review this summary for employer confidentiality and private-source disclosure. Use a scoped reviewed PR, not direct main push. No merge or P4 authorization implied. The final claim wording is still unapproved.
+
+## Delegated planning cross-reference 2026-12-04
+
+D-018–D-021 now select [candidate content treatment](../planning/preimplementation-blueprint.md#9-content-strategy)
+using the existing PE/SRC aliases. Earlier P4/no-selection statements describe
+this register's original import scope. No PE class, OR alias, evidence limitation,
+owner rating or professional claim changes. D-017's nine preparation categories
+are preserved; candidate priority does not approve accuracy, individual/team/AI
+attribution, confidentiality, wording, rights, a title or a public asset. This
+includes public Git. DG-03 and VAL-008 remain gates; there is no fresh artifact,
+private-source or outcome verification in this planning import.
+
+## Research validation evidence update 2026-12-04
+
+D-023 imports [SRC-103](../planning/research-validation-addendum.md); original PE
+rows above remain the prior snapshot. Current support for two subclaims is narrower
+than upgrading an entire grouped row. No raw recruitment materials, private sources,
+new career outcomes or other credentials were independently inspected on import.
+
+| Claim / new sources | Narrow additional support | Remaining limitations and publication gate |
+|---|---|---|
+| PE-027 / SRC-107, existing SRC-065 | PyPI indexed excerpts identify DiffRat distribution and version 1.1.2 release/files. Distribution evidence supplements class B artifact evidence. | Direct project-page access failed on import; indexed scope only, refresh status before publication. No downloads, adoption, sole authorship, predictive validity or installation/test proof. Other grouped tools are not upgraded. |
+| PE-034 / SRC-104–106 | Organizer pages list Szymon Iwacz as coach at Rails Girls Kraków 19–20 April 2013, Kraków Youth 5 April 2014, Cieszyn 15–16 October 2016. Import pass read the dates and named coach entries. | Narrow organizer corroboration of those listings, not class A code-contribution evidence or a measured teaching/leadership outcome. WebMuses remains owner-reported C; no photo/logo rights granted. Accuracy, approved wording and rights still require review. |
+
+PE-030/031/032 (10xDevs, SafeLog award, Google Data Analytics), WebMuses within
+PE-034 and all other unverified claims remain omitted from public product content
+until verified and cleared. D-017's nine preparation categories are unchanged;
+no repeated owner request is needed merely to prepare synthetic fixtures. PE-033
+education remains owner-reported and PE-035 certifications remain aspirations.
+RV-01–RV-10 are generalized secondary scenarios from supplied analysis, not fresh
+private-source review, direct evaluator evidence or proof that a website would
+change an employer decision. No title, individual/team/AI split or publication
+permission is inferred. VAL-008 applies before any public distribution, including
+Git, even when a page is marked draft.

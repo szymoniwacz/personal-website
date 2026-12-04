@@ -1,5 +1,17 @@
 # P3 — Product discovery: owner responses and research imports
 
+> Latest validation scope — [SRC-103 update](#research-validation-update-2026-12-04)
+> adds secondary recruitment-derived desk scenarios and bounded engineering checks;
+> all eight empirical hypotheses remain untested.
+>
+> Current status — D-018–D-022 permit a reversible planning baseline through
+> stage 12; empirical P3 remains partial and stage 13 is not authorized.
+> [Current delegated update](#delegated-planning-update-2026-12-04) records choices,
+> deferrals and remaining gates. The body below preserves the earlier import
+> snapshot until that dated update; its no-P4/no-choice statements describe the
+> earlier authority. No research finding, hypothesis or publication permission
+> is upgraded by delegation.
+
 Status: partial P3, owner questionnaire proposals accepted; full P3 closeout
 not approved. Recorded 2026-12-04. The first Essential documentation pass imported
 owner responses; D-015 adds three supplied research records, including a partial
@@ -194,3 +206,42 @@ only with separate explicit authorization, audit evidence and include a pilot
 within 2–3 relevant evaluator sessions. If deferred, keep named gaps and dependent
 choices blocked; do not claim empirical validation or automatic P3 completion.
 This PR performs none of that future collection and creates no implementation issues.
+
+## Delegated planning update 2026-12-04
+
+D-018 now accepts [SRC-097](../planning/preimplementation-blueprint.md) as a
+reversible planning baseline through stages 6–12, despite explicitly retained
+evidence gaps. Earlier P4 prohibitions in this record describe prior import
+scope. P3 remains empirically partial; no full closeout, participant sessions,
+new private-source inspection or hypothesis testing occurred. HYP-001–HYP-008,
+owner answers/ratings and D-011/D-013/D-017 gates remain unchanged.
+[Requirements](../../.ai/docs/project-requirements.md) and
+[gap dispositions](discovery-gaps.md#delegated-planning-dispositions-2026-12-04)
+own current acceptance/gates. No stage 13, website publication, collection,
+purchase, deployment or merge is authorized.
+
+## Research validation update 2026-12-04
+
+D-023 imports [SRC-103](../planning/research-validation-addendum.md). Its
+RV-01–RV-10 task scenarios synthesize previously reviewed private recruitment
+material, prompts and feedback as reported by the supplied analysis. Underlying
+sources were not supplied or freshly inspected here. No raw feedback/private
+locator, actual participant record or employer decision detail enters public Git.
+This adds secondary task rationale for database reasoning, architecture scope,
+individual contribution and honest technology boundaries; it does not show that
+a website would reverse a hiring decision or validate any evaluator behavior.
+
+All ten desk scenarios have planned destinations; RV-04 motivates two small
+prepared database examples under REQ-013. This is specification coverage, not
+successful navigation. [SRC-103 section 5](../planning/research-validation-addendum.md#5-hypotheses-and-gaps-disposition)
+maps bounded support and still-needed comparisons for HYP-001–HYP-008. Original
+propositions, comparison/disconfirmation methods, confounds, owner ratings and
+untested status remain unchanged. Palette math does not test perceived credibility
+or HYP-003; destination coverage does not test HYP-004 navigation. VAL-007/008/011
+now carry scenario links; actual comparative evaluation needs permission/readiness
+and observed evidence. No empirical P3 closeout or publication waiver.
+
+[Current DG dispositions](discovery-gaps.md#research-validation-dispositions-2026-12-04)
+retain runtime and release gates. G01 can address fixture-only local compatibility
+following separate stage 13 authority after merge and bootstrap readiness; no
+website implementation, collection/outreach, purchase, merge or deployment here.
