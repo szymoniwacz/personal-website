@@ -68,7 +68,9 @@ decisions explicitly distinguishable.
   depth with targeted extensions and a review-ready PR (D-012). It excludes
   purchases, outreach and personal data collection; P3, product approval, website
   implementation, technology selection, implementation issues, merging and
-  reusable workflow changes remain outside this task.
+  reusable workflow changes remain outside this task. The subsequent D-013
+  approval authorizes PR #4 self-correcting-review auto-merge and local main
+  synchronization only; P3 remains excluded.
 
 ## Research and discovery
 
@@ -82,5 +84,6 @@ P0/P1 Essential closeout (D-011). Literature gaps remain queued for targeted
 investigation before dependent positioning, personal branding and visual design
 decisions. [P2 benchmarking](../../docs/research/website-benchmark.md) now records
 seven author groups, comparative observations and proposed next tests, with
-closeout pending review of protocol/access gaps. Participant discovery (P3)
-remains unstarted; product choices remain pending evidence and explicit approval.
+bounded Essential closeout approved and documented limitations accepted for this
+phase only (D-013). Benchmark gaps remain open before dependent decisions.
+Participant discovery (P3) remains unstarted; product choices remain pending evidence and explicit approval.

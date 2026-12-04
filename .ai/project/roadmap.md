@@ -6,14 +6,9 @@ planned direction, not implementation authorization or fixed delivery dates.
 
 ## Current
 
-- **5. Existing website benchmark — research executed; closeout pending owner
-  review of protocol/access gaps.** The
-  [P2 report](../../docs/research/website-benchmark.md) links seven author groups,
-  eight starting surfaces, frozen pages, task observations, keyboard/semantic/
-  narrow-viewport checks, comparisons and proposed recommendations. Essential
-  sample coverage is met with targeted Senior/Staff/Ruby/builder extensions.
-  Untimed content tasks, blocked article access and incomplete manual
-  accessibility coverage remain explicit; full protocol completion is not claimed.
+- Bounded P2 Essential closeout approved on 2026-12-04 (D-013). Outstanding
+  research gaps remain preserved before dependent decisions. No subsequent
+  phase is started or authorized.
 
 ## Completed
 
@@ -27,15 +22,23 @@ planned direction, not implementation authorization or fixed delivery dates.
    Literature access gaps remain queued before dependent positioning, personal
    branding and visual design decisions; no product choice approved.
 
+5. Existing website benchmark — bounded P2 Essential closeout approved and
+   documented limitations accepted for this phase only (D-013);
+   [PR #4](https://github.com/szymoniwacz/personal-website/pull/4). The
+   [report](../../docs/research/website-benchmark.md) preserves seven author groups,
+   comparative evidence and proposed recommendations. Untimed tasks, partial/blocked
+   article coverage and missing manual accessibility checks remain gaps before
+   dependent decisions; acceptance does not establish unperformed checks.
+
 Research planning baseline: [PR #2](https://github.com/szymoniwacz/personal-website/pull/2)
 merged; the [plan](../../docs/research/research-discovery-plan.md) remains the
 method/dependency baseline, with execution status recorded separately.
 
 ## Next
 
-- Review the [P2 closeout and limitations](../../docs/research/website-benchmark.md#limitations-and-closeout),
-  accepting bounded gaps or authorizing targeted follow-up. No P3 execution is
-  authorized by the benchmark brief.
+- Preserve [P2 limitations](../../docs/research/website-benchmark.md#limitations-and-closeout)
+  and literature gaps for separately authorized targeted investigation before
+  dependent decisions. Closeout approval does not authorize P3.
 - **6. Product discovery — not started.** Requires P1/P2 closeout, participant
   consent/private-handling readiness and separate authorization. Proposed tests
   and recommendations do not approve audiences, positioning, features or designs.

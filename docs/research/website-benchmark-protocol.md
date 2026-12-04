@@ -2,7 +2,9 @@
 
 Status: approved protocol baseline from PR #2. The
 [P2 execution report](website-benchmark.md) records actual observations and
-explicit deviations; closeout awaits owner review. No scores or rankings were
+explicit deviations; the owner approved the bounded P2 Essential closeout and
+accepted its documented limitations for this phase only (D-013). Missing checks
+remain evidence gaps before dependent decisions. No scores or rankings were
 produced. This file remains the method, not the findings ledger. The study
 observes patterns without inferring business outcomes or copying identity. See
 the [main plan](research-discovery-plan.md) and [record templates](evidence-templates.md).

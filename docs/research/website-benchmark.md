@@ -1,9 +1,11 @@
 # P2 — Website Benchmark
 
-Status: research executed and submitted for review, 2026-12-04. Essential sample
-coverage met with targeted extensions; closeout remains pending owner review of
-the limitations below. No P3, product approval, implementation or merge is
-authorized by this report. Use the [evidence](website-benchmark-evidence.md) and
+Status: bounded P2 Essential closeout approved by the owner on 2026-12-04
+(D-013), with documented limitations accepted for this phase only. Essential
+sample coverage met with targeted extensions. The owner separately authorized
+self-correcting-review auto-merge for PR #4 only and local main synchronization.
+No P3, product choice or implementation is authorized. Use the
+[evidence](website-benchmark-evidence.md) and
 [capture data](website-benchmark-capture.json) to inspect its basis.
 
 ## Scope and preparation
@@ -107,9 +109,11 @@ JSON. Earlier content examination was not timed, so the protocol's proposed
 120-second evaluator cap and task-time recording cannot be claimed for T01–T06.
 No findability-speed comparison follows. Screen-reader operation and actual
 browser zoom were unavailable; the accessibility tree and 320 px emulation are
-partial checks, not equivalent substitutes. These deviations require explicit
-closeout acceptance or a separately scoped follow-up before claiming the full
-protocol has been completed.
+partial checks, not equivalent substitutes. The owner accepted these deviations
+for the bounded P2 Essential closeout
+(D-013). They remain evidence gaps; acceptance does not mean the full protocol
+was performed. Targeted follow-up requires separate authorization before any
+dependent claim or decision relies on the missing evidence.
 
 A delayed second pass revisited evidence during the resumed run and repeated
 ambiguous B04 resize, B02/B04 focus, and B06 new-tab observations. The first
@@ -175,14 +179,16 @@ participant evidence or adoption decision is produced by this benchmark.
 |---|---|
 | Essential sample/categories | Met: seven groups, eight starting surfaces, all four required categories; required starting candidates retained, Senior/Staff/Ruby/builder perspectives added. No broad-industry prevalence inference. |
 | Fixed pages/tasks | All T01–T07 have records, including partial/blocked outcomes. B02's frozen newest post covers battery repair, so T04 technical-topic coverage is partial. B04 article usefulness/return path unavailable; no replacement or bypass. Some first project pages serve publication/service purposes rather than engineering retrospectives. |
-| Timing/procedure deviation | Content tasks were untimed and tool-assisted, not protocol-timed user trials. Keyboard traces are bounded scripted checks only. Owner acceptance or targeted follow-up needed for full protocol closeout. |
+| Timing/procedure deviation | Content tasks were untimed and tool-assisted, not protocol-timed user trials. Keyboard traces are bounded scripted checks only. Accepted for bounded P2 closeout (D-013); timing evidence remains absent and must be investigated before dependent speed/findability claims. |
 | Accessibility coverage deviation | Keyboard, selected semantics, image attributes, color pairs and narrow widths inspected. Actual screen-reader, browser zoom, mobile menu interaction and full states remain untested. No conformance, privacy or security verdict. |
 | Repeat/review | Delayed same-evaluator pass and ambiguity rechecks performed. Independent document review found no blocking issues; its minor task-coverage clarification was applied. Documentation/evidence checks, adapter contract tests and workflow leak checks passed. These checks cannot replace missing audience or assistive-technology evidence. |
 | Selection/causality | English, visible public-work/publishing-heavy sample; prominence/survivorship and researcher familiarity bias. No hiring, revenue, credibility or comprehension outcomes measured. No participant recruitment, sample saturation or causal claims. |
 | Resource boundary | Zero spending; one frozen comparison cycle plus scoped rechecks. No owner-approved hour budget or long-term maintenance capacity inferred. No Extended 12-site scoring claim. |
-| Owner closeout | Pending review of actual results/deviations. This PR can be reviewed as a bounded research deliverable; full P2 protocol completion is not claimed before gaps are accepted or resolved. |
+| Owner closeout | Bounded P2 Essential closeout approved and documented limitations accepted for this phase only on 2026-12-04 (D-013). No claim that all protocol checks were performed. Preserve blocked/partial task, timing, assistive-technology, zoom and mobile-menu gaps for targeted investigation before dependent decisions. |
 | P3 and decisions | P3 not started or authorized. Literature access, audience, contribution/rights, privacy, capacity and standards-target gaps remain open. No audience, positioning, visual identity, feature, stack or implementation scope approved. |
 
-Stop at an open review-ready PR. Reopen only an authorized targeted question when
-an access barrier, conflicting evidence or consequential dependent decision needs
+The owner authorized self-correcting-review auto-merge for PR #4 only after
+eligibility and CI verification, then synchronization of local main. Reopen only
+a separately authorized targeted question when an access barrier, conflicting
+evidence or consequential dependent decision needs
 more investigation. Do not copy these sites' content, identity or design assets.

@@ -8,8 +8,9 @@ P0/P1 Essential closeout and accepted literature access limitations for this pha
 only on 2026-12-02 (D-011). Outstanding literature gaps remain queued before
 dependent positioning, personal branding and visual design decisions. Participant
 setup and P3–P10 remain unstarted. P2 was separately authorized under D-012 and
-is now [executed with documented gaps](website-benchmark.md), with closeout
-pending owner review. P3 and later work remain outside the P2 authorization. This
+is now [executed with documented gaps](website-benchmark.md); its bounded
+Essential closeout and phase-limited limitations were accepted under D-013.
+P3 and later work remain outside the P2 authorization. This
 plan itself is not evidence of research completion; its original proposed settings are
 applied through the execution record. No product choices or implementation are
 approved by completing literature research.

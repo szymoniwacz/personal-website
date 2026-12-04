@@ -20,6 +20,7 @@ completed research or discovery.
 | D-010 | Execute P0 public-source preparation and P1 literature/official-guidance research under the merged PR #2 plan, using Essential research and selective Extended investigation for consequential uncertainty. Do not initiate paid purchases, external outreach or personal data collection. | Owner's research-execution brief, 2026-12-02. Execution scope and pending closeout: [research record](../../docs/research/research-execution.md). |
 | D-011 | Approve the bounded P0/P1 Essential research closeout and accept documented literature access limitations for this phase only. Preserve all outstanding literature gaps for targeted investigation before dependent positioning, personal branding and visual design decisions. Authorize self-correcting-review auto-merge for PR #3 only, local main update and repository verification; do not start P2 or subsequent phases. | Owner's explicit closeout approval and PR #3 merge authorization, 2026-12-02; [closeout](../../docs/research/research-execution.md#closeout-against-the-approved-plan). |
 | D-012 | Execute P2 Website Benchmark using Essential research with selective extensions for experienced Senior/Staff Engineers, Ruby developers and independent product builders. Perform public website research, update evidence/context/roadmap, validate and independently review, then create a review-ready PR. Do not merge, start P3, approve product choices or implement the website. | Owner's P2 brief and 2026-12-04 resume; [benchmark report](../../docs/research/website-benchmark.md). |
+| D-013 | Approve the bounded P2 Essential benchmark closeout and accept its documented limitations for this phase only. Preserve outstanding literature and benchmark gaps before dependent decisions. Authorize self-correcting-review auto-merge for PR #4 only and synchronization of local main; do not start P3. | Owner's explicit closeout approval and PR #4 merge authorization, 2026-12-04; [limitations](../../docs/research/website-benchmark.md#limitations-and-closeout). |
 
 ## Open decisions
 
@@ -52,6 +53,8 @@ The owner approved the bounded P0/P1 Essential closeout and phase-limited
 literature access gaps (D-011). All outstanding literature gaps remain queued
 before dependent positioning, personal branding and visual design decisions.
 P2 public-site observations and proposed REC-007–REC-012/HYP-004 are now recorded
-in the [benchmark report](../../docs/research/website-benchmark.md). Its closeout
-awaits owner review of documented protocol/access gaps; P3 remains unstarted.
+in the [benchmark report](../../docs/research/website-benchmark.md). The owner
+approved its bounded Essential closeout and accepted the documented
+limitations for this phase only (D-013). Outstanding gaps remain open for targeted
+investigation before dependent decisions; P3 remains unstarted.
 Preserve the distinction between evidence, proposals and approved decisions.
