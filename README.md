@@ -24,6 +24,11 @@ desk task inspection. Participant and manual accessibility acceptance remain ope
 complete factual corpus, source attribution and EN/PL HTML/PDF parity. It refines
 cleared wording and consolidates repeated cautions while preserving evidence limits.
 
+[V03 accessibility validation](docs/accessibility-validation.md) records reproduced
+enlarged-text overflow, regression coverage and reproducible human checks. Actual
+screen-reader/PDF listening, browser-UI zoom/native contrast and physical devices
+remain pending; no WCAG or PDF/UA certification is claimed.
+
 
 G11 adds the [factual homepage and About section](docs/personal-identity.md):
 individually authorized EN/PL ID-01–06, explicit factual featured-work order,
