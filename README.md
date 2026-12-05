@@ -8,6 +8,12 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+G08 integrates the synthetic capabilities and records [stage 14 readiness and
+release gates](docs/integration-readiness.md), including requirement/RV evidence,
+Polish search type labels, initial saved-theme rendering, browser compatibility
+and prelaunch lab measurements. Real content, manual accessibility and empirical
+acceptance remain incomplete; no launch is authorized.
+
 G07 adds an EN/PL deterministic local evidence navigator with source-backed
 synthetic FAQ excerpts, explicit unknown/ambiguity states and static links.
 [Navigator editing and evidence](docs/evidence-navigator.md) records corpus
@@ -97,7 +103,7 @@ merge are required. G01 was explicitly started locally after bootstrap merge.
 G02 was explicitly started after G01 #19 merged; G03 after G02 #20 merged; G04
 after G03 #21 merged. G05 was explicitly started after G04 #22 merged; G06 was
 explicitly started after G05 #23 merged. G07 was explicitly started after G06
-#24 merged; G08 needs its own authorized execution. No deployment or production release is included.
+#24 merged; G08 was explicitly started after G07 #25 merged. No deployment or production release is included.
 
 ## Limitations and publication
 

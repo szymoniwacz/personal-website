@@ -230,3 +230,13 @@ synthetic excerpts, localized sources and explicit ambiguity/unknown/unavailable
 states with static alternatives. [Navigator evidence](../../docs/evidence-navigator.md)
 records corpus editing, tests and remaining manual/empirical/publication/release
 gates. No owner career claim, LLM service, later goal, merge or deployment follows.
+
+
+## G08 integration update
+
+D-034 starts local Goal #16 after merged bootstrap and G01–G07 with passing CI.
+[Integration and stage 14 handoff](../../docs/integration-readiness.md) separates
+technical fixture evidence from incomplete factual content, manual accessibility,
+participant/privacy readiness and release gates. It includes Polish search labels,
+initial theme rendering and Playwright reassessment. All eight HYP remain untested;
+no collection, publication approval, merge or deployment follows.

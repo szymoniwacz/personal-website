@@ -30,9 +30,13 @@ localStorage key is written, on explicit selection; denied storage leaves
 page-local switching operational, invalid values fall back to system. System
 mode responds to preference changes through CSS, with no JS media override.
 No-JS pages follow system theme and expose all navigation, with enhancement
-controls hidden. The module applies stored theme after loading; a brief initial
-system-theme paint is possible. No inline script exception was added: Astro's
-asset inline limit is zero and output checks allow only local built module tags.
+controls hidden. G08 now applies valid saved light/dark preferences through a tiny synchronous
+local head asset before body parsing, then the module synchronizes the select.
+System/invalid/denied storage follows CSS; failure of the bootstrap leaves readable
+system styling and the module can still restore the preference. Output checks
+verify the exact bootstrap source and one exact head tag per HTML page; all other
+classic and inline scripts remain forbidden. Astro's asset inline limit stays zero.
+See [initial rendering evidence](integration-readiness.md#initial-theme-rendering).
 This bounds generated output; it is not a general sanitizer or secret scanner.
 
 Mobile navigation is a nonmodal disclosure: Enter/Space toggles it, Tab enters

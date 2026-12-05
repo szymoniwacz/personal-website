@@ -27,8 +27,8 @@ Normal build/tests are offline after installation; Astro telemetry is disabled.
 Existing adapter CI remains; ordinary product CI adds locked install, strict
 checks, unit, build/content/link and Chromium/Firefox/WebKit smoke journeys with
 no permission expansion, secret use, deployment or cloud executor. G02–G08 extend
-checks for product features; manual accessibility, empirical validation and lab
-budgets remain unperformed. See foundation evidence for editing/recovery and limits.
+checks for product features; [G08 integration](../../docs/integration-readiness.md)
+records lab profiles and remaining manual accessibility/empirical gates. See foundation evidence for editing/recovery and limits.
 
 ## Ownership and release
 

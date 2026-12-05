@@ -8,6 +8,14 @@ import { articleRoute } from './writing.ts';
 export interface SearchDocument {
   path: string; locale: Locale; kind: string; title: string; summary: string; text: string; tags: string[];
 }
+export function searchKindLabel(kind: string, locale: Locale): string {
+  const labels: Record<string, [string, string]> = {
+    fixture: ['Test example', 'Przykład testowy'], experience: ['Experience', 'Doświadczenie'],
+    project: ['Project', 'Projekt'], case: ['Case study', 'Studium przypadku'],
+    about: ['Biography', 'Biografia'], cv: ['CV', 'CV'], writing: ['Writing', 'Artykuł'],
+  };
+  return labels[kind]?.[locale === 'pl' ? 1 : 0] ?? (locale === 'pl' ? 'Inna treść' : 'Other content');
+}
 export function searchRoute(locale: Locale): string { return locale === 'pl' ? '/pl/search/' : '/search/'; }
 /** Explicit public-text projection. Never serialize source objects or internal metadata. */
 export function searchIndex(fixtures: Entry[], core: CoreItem[], writing: Article[]): SearchDocument[] {

@@ -180,3 +180,10 @@ checks and production metadata remain content-dependent release gates.
 | ID | Decision | Authority and boundary |
 |---|---|---|
 | D-033 | Execute Agent Goal #15 locally after merged bootstrap #17, G03 #21, G05 #23 and G06 #24 on main `75557e9` with passing post-merge CI. Implement a deterministic EN/PL FAQ navigator over approved public synthetic excerpts with explicit source/limitation, ambiguity, unknown, unavailable and static fallback states. | Owner’s explicit local instruction, 2026-12-05; [navigator evidence](../../docs/evidence-navigator.md). Validate, review and open one signed PR for human merge. No auto-merge, deployment, G08 start, factual publication approval, LLM/provider/tool dependency or empirical closeout. REQ-015 stays separately gated. |
+
+
+## G08 local integration
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-034 | Execute Agent Goal #16 locally after bootstrap #17 and G01–G07 #19–25 merged into main `8be99d8` with passing PR/main CI. Integrate and validate, independently review, and open one signed PR. Localize search types with stable filter values; apply saved theme using one source-verified local synchronous head asset, without inline code; retain aligned Playwright 1.64.1 pins after stable-bundle reassessment. | Owner’s explicit local instruction, 2026-12-05; [integration and stage 14 handoff](../../docs/integration-readiness.md). Human merge only. No auto-merge, deployment, outreach/collection, publication clearance, empirical closeout or operational/provider decisions. All prior IDs and gates persist. |

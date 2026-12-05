@@ -1,6 +1,7 @@
 ---
 import { navigatorRoute } from '../lib/navigator';
 import '../styles/base.css';
+import themeInit from '../scripts/theme-init.js?url';
 import { playgroundRoute } from '../lib/playground';
 import { searchRoute } from '../lib/search';
 import { absolute, counterpart, feedRoute, releasePages } from '../lib/release';
@@ -23,6 +24,7 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
+    <script is:inline src={themeInit}></script>
     <meta name="robots" content="noindex, nofollow" />
     <title>{title} — {pl ? 'Przykład syntetyczny' : 'Synthetic fixture'}</title>
     {releasePage && <link rel="canonical" href={absolute(releasePage.path)} />}

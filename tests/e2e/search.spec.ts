@@ -1,6 +1,23 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+test('Polish type names localize options and result metadata while filters retain stable values', async ({ page }) => {
+  await page.goto('/pl/search/');
+  const kind = page.getByLabel('Rodzaj treści', { exact: true });
+  await expect(kind.locator('option')).toHaveText(['Wszystkie', 'Biografia', 'Studium przypadku', 'CV', 'Doświadczenie', 'Przykład testowy', 'Projekt', 'Artykuł']);
+  await kind.selectOption({ label: 'Projekt' });
+  await expect(kind).toHaveValue('project');
+  await expect(page.getByRole('status')).toHaveText('Wyniki: 1');
+  await expect(page.locator('[data-search-entry]:visible .meta')).toContainText('Projekt ·');
+  await kind.selectOption({ label: 'Studium przypadku' });
+  await expect(page.getByRole('status')).toHaveText('Wyniki: 1');
+  await expect(page.locator('[data-search-entry]:visible .meta')).toContainText('Studium przypadku ·');
+  await page.getByRole('button', { name: 'Wyczyść', exact: true }).click();
+  await expect(page.getByRole('status')).toHaveText('Wyniki: 7');
+  await page.getByRole('link', { name: 'Przykładowy fork', exact: true }).click();
+  await expect(page).toHaveURL('/pl/projects/example-fork/');
+});
+
 test('local search keyboard query, type, reset and no-result states do not send or store queries', async ({ page }) => {
   const requests: string[] = [];
   page.on('request', request => requests.push(request.url()));
