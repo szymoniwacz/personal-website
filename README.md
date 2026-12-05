@@ -20,6 +20,10 @@ This remains a local noindex preview: no deployment or stage 14 acceptance.
 EN/PL desktop/mobile observations in both themes, presentation fixes and bounded
 desk task inspection. Participant and manual accessibility acceptance remain open.
 
+[V02 content and localization audit](docs/content-localization-audit.md) reviews the
+complete factual corpus, source attribution and EN/PL HTML/PDF parity. It refines
+cleared wording and consolidates repeated cautions while preserving evidence limits.
+
 
 G11 adds the [factual homepage and About section](docs/personal-identity.md):
 individually authorized EN/PL ID-01–06, explicit factual featured-work order,

@@ -274,3 +274,13 @@ integration does not constitute stage 14 empirical or accessibility acceptance.
 
 D-001–D-041, canonical REQ/VAL/RV/HYP text and prior approvals retain their
 historical meaning. D-022 and P2 remain deferred; stage 14 is not closed.
+
+
+## V02 content, attribution and localization audit
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-043 | Execute Goal #40 locally after G14 #38 and predecessor #45 merged into main `88e965e` with actual passing post-merge CI. Audit the entire released factual corpus and EN/PL HTML/PDF parity; refine previously cleared wording and consolidate redundant cautions while retaining substantive evidence limits. | Owner's explicit local start and meaning-preserving editorial/localization authority, 2026-12-05. [V02 audit](../../docs/content-localization-audit.md) records item dispositions, source scope, format/withdrawal checks and maintenance triggers. CV version 2026-12-05.2 and exact PDFs remain unchanged. Signed independently reviewed PR and remote CI; human review/merge. No private input, new claim/asset, outreach/collection, P2 service, production config, auto-merge or deployment. |
+
+D-001–D-042 and all canonical REQ/VAL/RV/HYP/PE/SRC/claim IDs retain their
+historical meaning. Stage 14 manual/empirical gates, DG-02 and D-022 stay open.
