@@ -1,0 +1,6 @@
+:root { font-family: system-ui, sans-serif; color: #17212b; background: #fff; line-height: 1.6; }
+body { max-width: 60rem; margin: auto; padding: 1.5rem; }
+a { color: #004b87; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #875000; outline-offset: 3px; }
+header, footer { padding-block: 1rem; }
+main { min-height: 50vh; }

@@ -1,9 +1,10 @@
 # Agent Instructions
 
-This is Szymon Iwacz's personal website product repository. The website is not
-implemented yet; the selected stack and preparation status live in project context.
-Current execution is local only: bootstrap and Agent Goal issue preparation, no
-Project Execution issue, cloud executor or product implementation in this task.
+This is Szymon Iwacz's personal website product repository. The synthetic G01
+foundation uses Astro static output and strict TypeScript;
+commands and platform limits are in README.md and docs/foundation.md. Agent Goal
+execution is local only, with ordinary validation CI. No Project Execution issue,
+cloud executor or deployment is configured.
 
 This repository uses a private reusable AI workflow through the `.ai-template` submodule.
 

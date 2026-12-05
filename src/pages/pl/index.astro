@@ -1,0 +1,10 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { published } from '../../lib/registry';
+import { routeFor } from '../../lib/content';
+---
+<Shell title="Szkielet" locale="pl">
+  <h1>Syntetyczny szkielet</h1>
+  <p>Test adresów i walidacji treści. Wszystkie przykłady są fikcyjne.</p>
+  <ul>{published.filter(entry => entry.locale === 'pl').map(entry => <li><a href={routeFor(entry)}>{entry.title}</a></li>)}</ul>
+</Shell>

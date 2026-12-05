@@ -1,26 +1,26 @@
 # Scope
 
-Current authority: D-025/D-026, stage 13 preparation only. Finish readiness-safe
-bootstrap and create G01–G08 Agent Goal backlog issues under the merged PR #8
-baseline. Local agent execution only. Validate, independently review and prepare
-a signed bootstrap PR. No product implementation or goal execution starts now.
+Current authority: D-027, explicit local execution of Agent Goal #9 after merged
+bootstrap PR #17. Implement, validate and review one synthetic Astro/strict-TS
+foundation and open a signed PR. Human merge; no auto-merge or deployment.
+D-025/D-026 remain the historical bootstrap/backlog authorization.
 
 ## In scope now
 
-- Product-facing README/agent role, project vision/glossary and active stack profile.
-- Complete definition coverage and bootstrap readiness, explicitly deferring absent
-  greenfield commands/scaffold/version checks to G01 under the canonical exception.
-- Eight deduplicated Agent Goals with requirement/VAL/RV traces, observable
-  acceptance, validation, dependencies and local-only execution boundaries.
-- Document existing license, owner, branch/review/CI policy and actual check results.
+- Pinned runtime/packages/lockfile and actual local compatibility evidence.
+- Static synthetic bilingual fixture routes, validated public release registry,
+  error/404 shell and strict/unit/content/link/output/browser tooling.
+- Real contributor commands and ordinary Linux product CI, preserving adapter
+  tests/leak boundary with no permission expansion or secret/trust change.
+- Reviewed foundation evidence and updated command/readiness context.
 
 ## Deferred and excluded
 
 - Domain operation/ownership/DNS, provider, actual hosting costs/budget and
   deployment return with owner after building, before stage 15 (D-022).
   D-014 initial domain selection and no initial ruby.pl integration remain intact.
-- Product implementation, code/scaffold/prototype runtime, dependency installation,
-  version pinning or starting any G01–G08 issue in this task.
+- G02–G08 implementation, design polish, real content/CV/assets, search/demos,
+  live integrations and production release settings.
 - P3 empirical closeout, participant outreach/recruitment or collection, purchases,
   accounts/services, public website content approval, launch and merge.
 - Private source records, confidential employer material, contact values or assets
@@ -36,6 +36,6 @@ substitute for product authority/readiness or a publication gate.
 
 Release-only evidence and operational deferrals do not by themselves prevent
 safe fixture-only local foundation work under a future local start instruction.
-Stage 13 preparation is now authorized; bootstrap human review/merge, a separate
-local start, dependency readiness and actual G01 runtime/build checks remain.
-This PR does not grant execution or merge/deployment authority.
+Bootstrap merge and explicit local G01 start are satisfied. G01 validation is
+recorded in [foundation evidence](../../docs/foundation.md) and its PR; later goals
+require their own start/dependency checks. No merge/deployment is authorized.

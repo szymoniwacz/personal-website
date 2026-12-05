@@ -9,27 +9,26 @@ Astro static output, strict TypeScript, semantic HTML, custom CSS tokens and sma
 native DOM enhancements (ADR-001). English root/Polish core routes. Markdown and
 structured JSON/YAML public-approved content; synthetic fixtures until cleared.
 No database, visitor auth, server adapter, mandatory remote API, runtime LLM or
-arbitrary execution for core. Node LTS/Astro/package versions are unselected:
-G01 verifies supported versions against current official guidance and the local
-macOS environment, pins them and records limitations. A supplied isolated npm
-DNS failure is neither a project test result nor incompatibility.
+arbitrary execution for core. Node 22.23.5/npm 10.9.9, Astro 7.4.14 and exact
+checks/tooling are pinned with an npm lockfile. [Foundation evidence](../../docs/foundation.md)
+records official selection sources, local macOS 12.7.6 compatibility observations,
+unsupported local Playwright browsers and Ubuntu 24.04 CI baseline.
 
 ## Commands and validation
 
-Greenfield exception: setup/install, dev, build, unit/e2e, lint and typecheck
-commands are explicitly deferred to G01, the first scaffold-producing goal.
-No package manifest, lockfile, app directory or placeholder command is created
-by bootstrap. G01 must establish, run and document real commands, locked dependency
-installation, static build, strict checks and meaningful tests before handoff or
-subsequent goals. Normal builds/tests are offline after installation and require
-no live GitHub/LLM API. Existing adapter checks remain as recorded in root README.
+Greenfield command deferral is resolved by G01. Select `.nvmrc`, then
+`npm ci --ignore-scripts`; `npm run dev` for local development; `npm run build`
+for static output and content/link checks; `npm run preview` for loopback static
+preview. `npm run typecheck`, `npm run lint` and `npm test` run strict and pure
+content checks. `npm run validate` combines them. On a supported browser host,
+`npx playwright install --with-deps` then `npm run test:e2e` runs fixture journeys.
 
-Product verification intent: pure logic/content/locale tests; content/route/link
-and publication-output checks; cross-browser e2e; automated accessibility checks
-plus manual states/keyboard/screen reader/zoom/contrast/reduced motion; reproducible
-lab budgets. G02–G08 add feature-specific checks and report unresolved gates;
-no product checks have run yet. Node/package/browser versions, exact commands and
-product CI details must come from the implemented G01 scaffold, not this profile.
+Normal build/tests are offline after installation; Astro telemetry is disabled.
+Existing adapter CI remains; ordinary product CI adds locked install, strict
+checks, unit, build/content/link and Chromium/Firefox/WebKit smoke journeys with
+no permission expansion, secret use, deployment or cloud executor. G02–G08 extend
+checks for product features; manual accessibility, empirical validation and lab
+budgets remain unperformed. See foundation evidence for editing/recovery and limits.
 
 ## Ownership and release
 

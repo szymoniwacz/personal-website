@@ -34,3 +34,26 @@ jobs:
       - name: Workflow leak check
         shell: bash
         run: bash scripts/check-workflow-leak.sh
+
+  product-foundation:
+    runs-on: ubuntu-24.04
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: false
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Locked install
+        run: npm ci --ignore-scripts
+      - name: Strict checks, tests, static build and output links
+        run: npm run validate
+      - name: Install test browsers
+        run: npx playwright install --with-deps chromium firefox webkit
+      - name: Foundation browser journeys
+        run: npm run test:e2e
