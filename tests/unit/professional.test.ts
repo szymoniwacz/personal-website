@@ -64,10 +64,10 @@ describe('factual professional publication boundary', () => {
   it('requires equivalent evidence classes and artifact identity in both languages', () => {
     const corpus = professionalFixture();
     corpus.sources[0]!.evidenceClass = 'public-artifact';
-    corpus.sources[0]!.url = 'https://github.com/example/example/pull/1';
+    corpus.sources[0]!.url = 'https://github.com/spree/spree/pull/11000';
     expect(() => releaseCore(corpus)).toThrow('provenance');
     corpus.sources[1]!.evidenceClass = 'public-artifact';
-    corpus.sources[1]!.url = 'https://github.com/example/example/pull/2';
+    corpus.sources[1]!.url = 'https://github.com/spree/spree/pull/11155';
     expect(() => releaseCore(corpus)).toThrow('provenance');
   });
   it('accepts completed month periods, excludes release drafts and rejects route collisions', () => {
@@ -83,12 +83,12 @@ describe('factual professional publication boundary', () => {
   });
   it('allows only individually cleared narrow public-artifact links', () => {
     const corpus = professionalFixture();
-    corpus.sources.forEach(source => { source.evidenceClass = 'public-artifact'; source.url = 'https://github.com/example/example/pull/1'; });
+    corpus.sources.forEach(source => { source.evidenceClass = 'public-artifact'; source.url = 'https://github.com/spree/spree/pull/11000'; });
     expect(releaseCore(corpus).sources).toHaveLength(2);
-    for (const url of ['https://example.com/private', 'http://github.com/example/example/pull/1', 'https://github.com/example/example', 'https://github.com/example/example/pull/1?token=test', 'file:///private/test', 'https://github.com/example/../pull/1', 'https://github.com/example/./pull/1']) {
+    for (const url of ['https://example.com/private', 'http://github.com/example/example/pull/1', 'https://github.com/example/example', 'https://github.com/spree/spree/pull/11000?token=test', 'file:///private/test', 'https://github.com/example/../pull/1', 'https://github.com/example/./pull/1']) {
       corpus.sources[0]!.url = url; expect(() => releaseCore(corpus)).toThrow();
     }
-    const owner = professionalFixture(); owner.sources[0]!.url = 'https://github.com/example/example/pull/1';
+    const owner = professionalFixture(); owner.sources[0]!.url = 'https://github.com/spree/spree/pull/11000';
     expect(() => releaseCore(owner)).toThrow('class/URL');
   });
 });

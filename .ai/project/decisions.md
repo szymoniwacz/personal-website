@@ -211,3 +211,14 @@ D-001–D-035 and all existing IDs retain their historical scope. Separate factu
 input and synthetic fixture files pass through one core validation/release
 registry. No blanket publication approval, later-goal start or operational gate
 is inferred from this item-level follow-up.
+
+
+## G10 local project portfolio publication
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-037 | Execute Goal #28 locally after G08 #26 and G09 #33 merged into main `daa61ee` with passing prerequisite PR checks. Publish individually authorized PROJ-01–06, OSS-01–02 and eight reviewed public snapshots; use unknown project periods and explicit PR artifact months, truthful project maturity and exact source URLs. | Owner's explicit publication/start instruction, 2026-12-05, subject to accuracy/confidentiality/rights/translation checks. [Portfolio evidence](../../docs/project-portfolio.md) records item dispositions, immutable public sources, contribution limits and actual anonymous capture provenance. No raw input, optional numerical benchmark card, package version, Durly snapshot, awards, other commercial material, later-goal execution, automatic delegation, auto-merge or deployment. Signed PR; independent review and human merge. |
+
+D-001–D-036 and all existing requirement/source/claim IDs retain their historical
+scope. D-029/D-035 factual support is extended only for these individually
+cleared project/contribution records; it grants no blanket publication waiver.

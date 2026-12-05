@@ -1,3 +1,4 @@
+import { publicSourceUrls } from './public-source-policy.ts';
 import type { Locale } from './content';
 
 export type Kind = 'experience' | 'project' | 'case' | 'about' | 'cv';
@@ -6,9 +7,11 @@ export interface CoreItem {
   kind: Kind; status: 'draft' | 'published'; title: string; summary: string;
   maturity: 'synthetic' | 'factual'; scope: 'commercial-example' | 'independent-example' | 'educational-example' | 'commercial' | 'independent' | 'public-contribution';
   review?: PublicReview; claimIds?: string[];
-  role: string; stack: string[]; start: string; end: string | null; updated: string;
+  projectMaturity?: 'demo' | 'prototype' | 'tooling' | 'experiment' | 'contribution';
+  dateBasis?: 'unknown' | 'merge-month';
+  role: string; stack: string[]; start: string | null; end: string | null; updated: string;
   context: string; decision: string; outcome: string; limitations: string;
-  contribution: { individual: string; team: string; ai: string; ownership: 'original' | 'fork'; upstream: string | null };
+  contribution: { individual: string; team: string; ai: string; ownership: 'original' | 'fork' | 'upstream'; upstream: string | null };
   sourceIds: string[]; relatedIds: string[];
   publicRightsConfirmed: boolean; publishApproved: boolean;
 }
@@ -60,7 +63,7 @@ function month(value: unknown): asserts value is string {
 }
 function claims(value: unknown): void {
   list(value);
-  if (!value.every(value => /^(?:EXP|CASE|PE|SRC)-\d{2,3}$/.test(value))) throw new Error('Invalid claim/source IDs');
+  if (!value.every(value => /^(?:EXP|CASE|PE|SRC|PROJ|OSS)-\d{2,3}$/.test(value))) throw new Error('Invalid claim/source IDs');
 }
 function review(value: unknown, updated?: string): void {
   const record = object(value, ['ownerApproved', 'accuracyChecked', 'rightsChecked', 'confidentialityChecked', 'translationChecked', 'reviewed']);
@@ -86,7 +89,7 @@ export function validateCore(input: unknown): CoreCorpus {
       review(source.review); claims(source.claimIds);
       if (!oneOf(source.evidenceClass, ['owner-reported', 'public-artifact'])) throw new Error('Explicit evidence class required');
       // Narrow public code evidence only; private locators and arbitrary domains are excluded.
-      if (source.url !== null && (typeof source.url !== 'string' || (!/^https:\/\/github\.com\/[a-zA-Z0-9_-]+\/[a-zA-Z0-9_.-]+\/pull\/[1-9]\d*$/.test(source.url) || new URL(source.url).href !== source.url))) throw new Error('Invalid public source URL');
+      if (source.url !== null && (typeof source.url !== 'string' || !publicSourceUrls.includes(source.url))) throw new Error('Invalid public source URL');
       if ((source.evidenceClass === 'public-artifact') !== (source.url !== null)) throw new Error('Source class/URL mismatch');
     }
     if (sourceIds.has(source.id)) throw new Error('Duplicate source');
@@ -95,15 +98,21 @@ export function validateCore(input: unknown): CoreCorpus {
   const ids = new Set<string>(); const routes = new Set<string>(); const translations = new Set<string>();
   for (const raw of corpus.items) {
     const factual = (raw as CoreItem)?.maturity === 'factual';
-    const item = object(raw, ['id', 'slug', 'locale', 'translationKey', 'kind', 'status', 'title', 'summary', 'maturity', 'scope', 'role', 'stack', 'start', 'end', 'updated', 'context', 'decision', 'outcome', 'limitations', 'contribution', 'sourceIds', 'relatedIds', 'publicRightsConfirmed', 'publishApproved', ...(factual ? ['review', 'claimIds'] : [])]);
+    const item = object(raw, ['id', 'slug', 'locale', 'translationKey', 'kind', 'status', 'title', 'summary', 'maturity', 'scope', 'role', 'stack', 'start', 'end', 'updated', 'context', 'decision', 'outcome', 'limitations', 'contribution', 'sourceIds', 'relatedIds', 'publicRightsConfirmed', 'publishApproved', ...(factual ? ['review', 'claimIds', ...((raw as CoreItem).kind === 'project' ? ['projectMaturity', 'dateBasis'] : [])] : [])]);
     for (const key of ['id', 'slug', 'translationKey']) id(item[key]);
     for (const key of ['title', 'summary', 'role', 'context', 'decision', 'outcome', 'limitations']) text(item[key]);
     date(item.updated);
     if (factual) {
-      month(item.start); if (item.end !== null) month(item.end);
-      if (item.start > String(item.updated).slice(0, 7) || (item.end !== null && (item.start > String(item.end) || String(item.end) > String(item.updated).slice(0, 7)))) throw new Error('Invalid chronology');
+      if (item.kind === 'project') {
+        if (!oneOf(item.projectMaturity, ['demo', 'prototype', 'tooling', 'experiment', 'contribution']) || !oneOf(item.dateBasis, ['unknown', 'merge-month'])) throw new Error('Explicit project maturity/date basis required');
+        if (item.dateBasis === 'unknown' && (item.start !== null || item.end !== null)) throw new Error('Unknown project period must be null');
+        if (item.dateBasis === 'merge-month' && (item.start === null || item.start !== item.end || item.scope !== 'public-contribution' || item.projectMaturity !== 'contribution')) throw new Error('Merge month is a contribution artifact date');
+      }
+      if (!(item.kind === 'project' && item.dateBasis === 'unknown')) month(item.start);
+      if (item.end !== null) month(item.end);
+      if (item.start !== null && (String(item.start) > String(item.updated).slice(0, 7) || (item.end !== null && (String(item.start) > String(item.end) || String(item.end) > String(item.updated).slice(0, 7))))) throw new Error('Invalid chronology');
       review(item.review, String(item.updated)); claims(item.claimIds);
-      if (!oneOf(item.kind, ['experience', 'case'])) throw new Error('Factual scope is chronology/cases only');
+      if (!oneOf(item.kind, ['experience', 'case', 'project'])) throw new Error('Factual scope is chronology/cases/projects only');
     } else {
       date(item.start); date(item.end);
       if (item.start > item.end || item.end > String(item.updated)) throw new Error('Invalid chronology');
@@ -118,8 +127,8 @@ export function validateCore(input: unknown): CoreCorpus {
     item.relatedIds.forEach(id);
     const contribution = object(item.contribution, ['individual', 'team', 'ai', 'ownership', 'upstream']);
     for (const key of ['individual', 'team', 'ai']) text(contribution[key]);
-    if (!oneOf(contribution.ownership, ['original', 'fork'])) throw new Error('Invalid ownership');
-    if (contribution.ownership === 'fork') { id(contribution.upstream); if (!item.sourceIds.includes(contribution.upstream)) throw new Error('Upstream source required'); }
+    if (!oneOf(contribution.ownership, ['original', 'fork', ...(factual && item.kind === 'project' ? ['upstream'] : [])])) throw new Error('Invalid ownership');
+    if (contribution.ownership === 'fork' || contribution.ownership === 'upstream') { id(contribution.upstream); if (!item.sourceIds.includes(contribution.upstream)) throw new Error('Upstream source required'); }
     else if (contribution.upstream !== null) throw new Error('Original work cannot imply an upstream');
     const entry = raw as CoreItem;
     const route = coreRoute(entry); const translation = `${entry.translationKey}:${entry.locale}`;
@@ -131,7 +140,7 @@ export function validateCore(input: unknown): CoreCorpus {
     for (const sourceId of item.sourceIds) if (!result.sources.some(source => source.id === sourceId && source.locale === item.locale && source.maturity === item.maturity)) throw new Error('Unresolved localized source');
     if (item.maturity === 'factual' && !item.claimIds!.every(claim => result.sources.some(source => item.sourceIds.includes(source.id) && source.claimIds?.includes(claim)))) throw new Error('Unresolved claim provenance');
     const counterpart = result.items.find(other => other.locale !== item.locale && other.translationKey === item.translationKey);
-    if (item.maturity === 'factual' && counterpart && (counterpart.maturity !== item.maturity || counterpart.kind !== item.kind || counterpart.scope !== item.scope || counterpart.start !== item.start || counterpart.end !== item.end || JSON.stringify(counterpart.claimIds) !== JSON.stringify(item.claimIds))) throw new Error('Translation factual mismatch');
+    if (item.maturity === 'factual' && counterpart && (counterpart.maturity !== item.maturity || counterpart.kind !== item.kind || counterpart.scope !== item.scope || counterpart.projectMaturity !== item.projectMaturity || counterpart.dateBasis !== item.dateBasis || counterpart.contribution.ownership !== item.contribution.ownership || counterpart.start !== item.start || counterpart.end !== item.end || JSON.stringify(counterpart.claimIds) !== JSON.stringify(item.claimIds))) throw new Error('Translation factual mismatch');
     if (item.maturity === 'factual' && counterpart) {
       const provenance = (entry: CoreItem) => entry.claimIds!.map(claim => [claim, ...result.sources.filter(source => entry.sourceIds.includes(source.id) && source.claimIds?.includes(claim)).map(source => `${source.evidenceClass}:${source.url ?? ''}`).sort()]).sort();
       if (JSON.stringify(provenance(item)) !== JSON.stringify(provenance(counterpart))) throw new Error('Translation provenance mismatch');
@@ -146,4 +155,15 @@ export function releaseCore(input: unknown): CoreCorpus {
   const items = corpus.items.filter(item => item.status === 'published' && item.publishApproved);
   return { items, sources: corpus.sources.filter(source => items.some(item => item.sourceIds.includes(source.id))) };
 }
-export function chronology(items: CoreItem[]): CoreItem[] { return [...items].sort((a, b) => b.start.localeCompare(a.start) || a.id.localeCompare(b.id)); }
+export function chronology(items: CoreItem[]): CoreItem[] { return [...items].sort((a, b) => (b.start ?? '').localeCompare(a.start ?? '') || a.id.localeCompare(b.id)); }
+
+export function maturityLabel(item: CoreItem, locale = item.locale): string {
+  const values = { synthetic: ['Synthetic', 'Syntetyczny'], factual: ['Factual', 'Faktyczny'], demo: ['Demo', 'Demonstrator'], prototype: ['Prototype', 'Prototyp'], tooling: ['Tooling', 'Narzędzia'], experiment: ['Experiment', 'Eksperyment'], contribution: ['Merged contribution', 'Scalony wkład'] };
+  return values[item.projectMaturity ?? item.maturity][locale === 'pl' ? 1 : 0]!;
+}
+export function periodLabel(item: CoreItem): string {
+  const pl = item.locale === 'pl';
+  if (item.dateBasis === 'unknown') return pl ? 'Okres projektu nieustalony' : 'Project period unknown';
+  if (item.dateBasis === 'merge-month') return `${pl ? 'Miesiąc scalenia PR' : 'PR merge month'}: ${item.start}`;
+  return `${item.start} – ${item.end ?? (pl ? 'obecnie' : 'present')}`;
+}

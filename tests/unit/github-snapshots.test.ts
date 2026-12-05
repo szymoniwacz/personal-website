@@ -9,8 +9,10 @@ const response = { full_name: pin.name, id: pin.id, private: false, visibility: 
 const capture = (repository: unknown, capturedAt = now.toISOString().replace('.000Z', 'Z')) => ({ capturedAt, repository });
 const snapshot = snapshotCandidate(capture(response), pin, now);
 describe('reviewed public snapshots', () => {
-  it('ships no cleared repository and never projects raw API fields', () => {
-    expect(githubAllowlist).toEqual([]); expect(githubSnapshots).toEqual([]);
+  it('ships only the eight reviewed pins and never projects raw API fields', () => {
+    expect(githubAllowlist).toHaveLength(8); expect(githubSnapshots).toHaveLength(8);
+    expect(githubAllowlist.some(pin => pin.name === 'szymoniwacz/durly')).toBe(false);
+    expect(githubSnapshots.map(item => [item.repository, item.repositoryId])).toEqual(githubAllowlist.map(pin => [pin.name, pin.id]));
     expect(JSON.stringify(snapshot)).not.toMatch(/DO-NOT-PUBLISH|private|visibility|ignoredApiMetadata/);
     expect(snapshotState(undefined, now)).toBe('unavailable');
     expect(snapshotState(snapshot, now)).toBe('cached');

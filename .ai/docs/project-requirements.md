@@ -303,3 +303,15 @@ bounded public-contribution case. [Current content/review evidence](../../docs/p
 records per-item clearance, source refresh, exclusions and validation. Existing
 REQ/VAL acceptance wording remains unchanged. This content slice does not close
 CV/contact/identity, manual accessibility, empirical or release gates.
+
+
+## G10 individually authorized portfolio
+
+D-037 / Goal #28 adds the [cleared factual portfolio](../../docs/project-portfolio.md)
+inside REQ-003/004/011/012/018/019/021/022/024 and VAL-008/009/011/013 without
+changing acceptance wording. Eight bilingual project/contribution entries and
+eight pinned public snapshots retain explicit maturity, artifact-date meaning,
+source and contribution limits. Numerical benchmark, package-version, award,
+Durly charging/snapshot and unrelated commercial claims remain withheld. Existing
+synthetic fixtures remain labeled until G14. Manual/empirical, CV/contact/identity,
+editorial and operational release gates remain open; human review/merge only.

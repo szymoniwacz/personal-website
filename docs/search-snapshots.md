@@ -25,7 +25,7 @@ announces the result count and focuses the query. No-results text suggests reset
 These are deterministic relevance rules, not measured search quality.
 
 Project indexes filter exact stack, context and maturity in their original order.
-Only synthetic maturity is currently enabled. All controls use native labels,
+G10 adds factual demo/prototype/tooling/experiment/contribution filters alongside synthetic maturity; [portfolio evidence](project-portfolio.md) records the current cleared corpus. All controls use native labels,
 buttons and selects; result counts use polite status announcements. Without JS,
 or when the enhancement module is blocked, controls remain hidden and all static
 links remain available. No remote index download is needed. Routes retain shared
@@ -35,8 +35,7 @@ canonical/alternate generation, noindex and the reserved fixture origin.
 
 `src/content/github-allowlist.json` pins exact case-sensitive `owner/repo` names
 and numeric repository IDs. `src/content/github-snapshots.json` holds reviewed
-public snapshots. Both are intentionally empty: no repository has item-level
-publication clearance. Project pages say unavailable. Fixture pins/responses
+public snapshots. The original G05 lists were empty. G10 now supplies eight individually cleared pins and captures; [portfolio evidence](project-portfolio.md) owns their current disposition. Durly remains excluded. Fixture pins/responses
 exist only in unit tests and are not represented as the owner's GitHub work.
 
 No live refresh adapter, production token, scheduled task or cloud job is enabled.

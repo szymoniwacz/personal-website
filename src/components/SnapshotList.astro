@@ -8,7 +8,7 @@ const pl = locale === 'pl';
 ---
 <section>
   <h2>{pl ? 'Publiczne repozytoria GitHub' : 'Public GitHub repositories'}</h2>
-  <p>{pl ? 'Zapisane dane wymagają przeglądu. Strona nie łączy się z API GitHub.' : 'Saved snapshots require review. This page does not contact the GitHub API.'}</p>
+  <p>{pl ? 'Sprawdzone migawki publicznych metadanych. Opisy pochodzą od właścicieli repozytoriów; gwiazdki nie dowodzą adopcji ani jakości. Strona nie łączy się z API GitHub.' : 'Reviewed public metadata snapshots. Repository descriptions are supplied by their owners; stars do not establish adoption or quality. This page does not contact the GitHub API.'}</p>
   {githubAllowlist.length === 0 && <p>{pl ? 'Dane niedostępne: nie zatwierdzono żadnego repozytorium do publikacji.' : 'Snapshots unavailable: no repository has been approved for publication.'}</p>}
   {githubAllowlist.map(pin => {
     const snapshot = githubSnapshots.find(item => item.repository === pin.name);

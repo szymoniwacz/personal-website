@@ -1,0 +1,21 @@
+---
+import type { CoreItem } from '../lib/core';
+import type { Locale } from '../lib/content';
+import { coreRoute, maturityLabel, periodLabel, scopeLabel } from '../lib/core';
+interface Props { entries: CoreItem[]; locale: Locale }
+const { entries, locale } = Astro.props;
+const pl = locale === 'pl';
+const maturities = [...new Set(entries.map(item => item.projectMaturity ?? item.maturity))];
+---
+<section>
+  <h2>{pl ? 'Projekty i wkład publiczny' : 'Projects and public contributions'}</h2>
+  <form data-project-filters hidden>
+    <label for="project-stack">{pl ? 'Technologie' : 'Technology'}</label><select id="project-stack" name="stack"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(entries.flatMap(item => item.stack))].sort().map(stack => <option>{stack}</option>)}</select>
+    <label for="project-scope">{pl ? 'Kontekst' : 'Context'}</label><select id="project-scope" name="scope"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(entries.map(item => item.scope))].sort().map(scope => <option value={scope}>{scopeLabel(scope, locale)}</option>)}</select>
+    <label for="project-maturity">{pl ? 'Dojrzałość' : 'Maturity'}</label><select id="project-maturity" name="maturity"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{maturities.map(value => <option value={value}>{maturityLabel(entries.find(item => (item.projectMaturity ?? item.maturity) === value)!, locale)}</option>)}</select>
+    <button type="reset">{pl ? 'Wyczyść filtry' : 'Reset filters'}</button>
+    <p role="status" aria-live="polite" aria-atomic="true" data-project-count data-label={pl ? 'Projekty' : 'Projects'}></p>
+    <p data-project-empty hidden>{pl ? 'Brak pasujących projektów.' : 'No matching projects.'}</p>
+  </form>
+  <ol data-project-list>{entries.map(item => <li data-stack={JSON.stringify(item.stack)} data-scope={item.scope} data-maturity={item.projectMaturity ?? item.maturity}><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role} · {maturityLabel(item)} · {scopeLabel(item.scope, item.locale)}</p><p class="meta">{periodLabel(item)}</p></article></li>)}</ol>
+</section>

@@ -22,7 +22,7 @@ export function searchIndex(fixtures: Entry[], core: CoreItem[], writing: Articl
   const released = (item: Entry | CoreItem | Article) => item.status === 'published' && item.publishApproved && item.publicRightsConfirmed;
   return [
     ...fixtures.filter(released).map(item => ({ path: routeFor(item), locale: item.locale, kind: 'fixture', title: item.title, summary: item.summary, text: '', tags: [...item.tags] })),
-    ...core.filter(released).map(item => ({ path: coreRoute(item), locale: item.locale, kind: item.kind, title: item.title, summary: item.summary, text: [item.role, item.context, item.decision, item.outcome, item.limitations, item.contribution.individual, item.contribution.team, item.contribution.ai].join(' '), tags: [...item.stack, item.scope] })),
+    ...core.filter(released).map(item => ({ path: coreRoute(item), locale: item.locale, kind: item.kind, title: item.title, summary: item.summary, text: [item.role, item.context, item.decision, item.outcome, item.limitations, item.contribution.individual, item.contribution.team, item.contribution.ai].join(' '), tags: [...item.stack, item.scope, ...(item.projectMaturity ? [item.projectMaturity] : [])] })),
     ...writing.filter(released).map(item => ({ path: articleRoute(item), locale: item.locale, kind: 'writing', title: item.title, summary: item.summary, text: item.paragraphs.join(' '), tags: [...item.topics] })),
   ].sort((a, b) => compare(a.path, b.path));
 }
