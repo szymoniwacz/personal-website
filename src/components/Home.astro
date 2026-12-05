@@ -1,10 +1,13 @@
 ---
+import { labels, sectionRoute, coreRoute } from '../lib/core';
+import { core } from '../lib/core-registry';
 import Notice from './Notice.astro';
 import { published } from '../lib/registry';
 import { routeFor } from '../lib/content';
 interface Props { locale: 'en' | 'pl' }
 const { locale } = Astro.props;
 const pl = locale === 'pl';
+const selected = core.items.find(item => item.locale === locale && item.kind === 'project');
 ---
 <section class="hero" aria-labelledby="page-title">
   <div>
@@ -12,7 +15,7 @@ const pl = locale === 'pl';
     <h1 id="page-title">{pl ? 'Syntetyczny szkielet' : 'Foundation fixture'}</h1>
     <p class="lead">{pl ? 'Czytelna przestrzeń na decyzje, kontekst i dowody.' : 'Room for decisions, context, and evidence.'}</p>
     <p>{pl ? 'Wszystkie przykłady są fikcyjne. Treści zawodowe, CV i kontakt wymagają osobnego zatwierdzenia.' : 'All examples are fictional. Career content, CV, and contact details await separate approval.'}</p>
-    <div class="actions"><a class="button" href="#examples">{pl ? 'Zobacz przykłady' : 'Explore examples'}</a><span class="unavailable">{pl ? 'CV · niedostępne' : 'CV · unavailable'}</span></div>
+    <div class="actions"><a class="button" href="#examples">{pl ? 'Zobacz przykłady' : 'Explore examples'}</a><a href={sectionRoute(locale, 'cv')}>{pl ? 'CV · status i przykład HTML' : 'CV · status and HTML example'}</a><a href={sectionRoute(locale, 'contact')}>{labels[locale].contact}</a></div>
   </div>
   <aside class="panel" aria-labelledby="context-title">
     <p class="eyebrow">{pl ? 'Kontekst przed wnioskami' : 'Context before conclusions'}</p>
@@ -44,3 +47,5 @@ const pl = locale === 'pl';
     <div class="card"><h3>{pl ? 'Kontrolka wyłączona' : 'Disabled control'}</h3><p id="download-reason">{pl ? 'PDF nie został zatwierdzony do publikacji.' : 'A PDF has not been approved for publication.'}</p><button disabled aria-describedby="download-reason">{pl ? 'Pobierz PDF · niedostępne' : 'Download PDF · unavailable'}</button></div>
   </div>
 </section>
+
+<section aria-labelledby="core-title"><h2 id="core-title">{pl ? 'Przegląd treści' : 'Content overview'}</h2><p>{pl ? 'Specjalizacja i historia właściciela nie są jeszcze zatwierdzone. Poniżej wyłącznie fikcyjne role i dowody.' : 'The owner’s specialization and history are not yet approved. The roles and evidence below are fictional only.'}</p><ul>{(['experience', 'projects', 'about'] as const).map(section => <li><a href={sectionRoute(locale, section)}>{labels[locale][section]}</a></li>)}</ul>{selected && <p><a href={coreRoute(selected)}>{pl ? 'Wybrany fikcyjny projekt' : 'Selected fictional project'}</a></p>}</section>

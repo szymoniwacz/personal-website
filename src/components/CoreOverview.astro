@@ -1,0 +1,21 @@
+---
+import Notice from './Notice.astro';
+import { core } from '../lib/core-registry';
+import { sourceAnchor, scopeLabel, chronology, coreRoute, labels } from '../lib/core';
+import type { Section } from '../lib/core';
+import type { Locale } from '../lib/content';
+interface Props { section: Section; locale: Locale }
+const { section, locale } = Astro.props;
+const pl = locale === 'pl';
+const kind = section === 'projects' ? 'project' : section;
+const examples = chronology(core.items.filter(item => item.locale === locale && item.kind === kind));
+---
+<h1>{labels[locale][section]}</h1>
+<p class="lead">{pl ? 'Syntetyczny szkielet treści. Brak zatwierdzonych danych zawodowych.' : 'Synthetic content core. No approved career material is available.'}</p>
+{section === 'evidence' ? <section><h2>{pl ? 'Źródła przykładów' : 'Example sources'}</h2><p>{pl ? 'Te zapisy służą wyłącznie do testowania odnośników. Nie są źródłami faktów o właścicielu.' : 'These records test links only. They are not factual sources about the owner.'}</p>{core.sources.filter(source => source.locale === locale).map(source => <article id={sourceAnchor(source)} class="panel"><h3>{source.title}</h3><p>{source.statement}</p><p class="meta">{source.id}</p></article>)}</section> : <>
+  <Notice state="unavailable" title={section === 'cv' ? (pl ? 'CV właściciela · niedostępne' : 'Owner CV · unavailable') : (pl ? 'Zatwierdzone materiały · niedostępne' : 'Approved material · unavailable')}>
+    {section === 'cv' ? (pl ? 'Brak zatwierdzonego PDF i równoważnego HTML. REQ-007 pozostaje blokadą wydania. Nie ma aktualnej wersji CV do pobrania.' : 'No approved PDF or equivalent HTML CV. REQ-007 remains a release blocker. There is no current CV version to download.') : section === 'contact' ? (pl ? 'Email, LinkedIn i GitHub wymagają osobnego zatwierdzenia. Brak aktywnych odnośników kontaktowych, formularza i rezerwacji.' : 'Email, LinkedIn and GitHub each await individual approval. No direct contact links, form or scheduling are available.') : section === 'about' ? (pl ? 'Biografia, zainteresowania i zdjęcia wymagają osobnego zatwierdzenia. Nie opublikowano zdjęcia ani danych EXIF.' : 'Biography, interests and photographs await individual approval. No photograph or EXIF data is published.') : (pl ? 'Brak zatwierdzonych wpisów nie oznacza braku doświadczenia.' : 'The absence of approved items makes no claim about experience.')}
+  </Notice>
+  {section === 'cv' && <p class="meta">{pl ? 'Status sprawdzony' : 'Availability reviewed'}: <time datetime="2026-12-05">2026-12-05</time> · {pl ? 'wersja CV: brak' : 'CV version: unavailable'}</p>}
+  {examples.length > 0 && <section><h2>{pl ? 'Wyłącznie fikcyjne przykłady' : 'Fictional examples only'}</h2><ol class={section === 'experience' ? 'timeline' : undefined}>{examples.map(item => <li><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role} · {pl ? 'Syntetyczny' : 'Synthetic'} · {scopeLabel(item.scope, item.locale)}</p><p class="meta"><time datetime={item.start}>{item.start}</time> – <time datetime={item.end}>{item.end}</time></p></article></li>)}</ol></section>}
+</>}

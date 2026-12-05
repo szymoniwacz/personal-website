@@ -5,8 +5,11 @@ import { fileURLToPath } from 'node:url';
 import fixtures from '../src/content/fixtures.json' with { type: 'json' };
 import { releaseContent, routeFor } from '../src/lib/content.ts';
 
+import core from '../src/content/core.json' with { type: 'json' };
+import { releaseCore, coreRoute, sectionRoute, sections } from '../src/lib/core.ts';
+
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
-const expected = new Set(['index.html', 'pl/index.html', '404.html', ...releaseContent(fixtures).map(entry => `${routeFor(entry).slice(1)}index.html`)]);
+const expected = new Set(['index.html', 'pl/index.html', '404.html', ...(['en', 'pl'] as const).flatMap(locale => sections.map(section => `${sectionRoute(locale, section).slice(1)}index.html`)), ...releaseCore(core).items.map(item => `${coreRoute(item).slice(1)}index.html`), ...releaseContent(fixtures).map(entry => `${routeFor(entry).slice(1)}index.html`)]);
 const files = await readdir(root, { recursive: true, withFileTypes: true });
 const html = new Map<string, string>();
 let cssBytes = 0;
@@ -18,7 +21,7 @@ for (const file of files) {
   const text = await readFile(resolve(root, path), 'utf8');
   // Only Astro-owned external modules are allowed; inline scripts remain forbidden.
   const inspected = text.replace(/<script type="module" src="\/_astro\/[a-zA-Z0-9_.-]+\.js"><\/script>/g, '');
-  if (/PUBLIC-SAFE-DRAFT-SENTINEL|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(inspected)) throw new Error(`Forbidden content in ${path}`);
+  if (/PUBLIC-SAFE-DRAFT-SENTINEL|CORE-DRAFT-SENTINEL|excluded-core-draft|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(inspected)) throw new Error(`Forbidden content in ${path}`);
   if (path.endsWith('.css')) cssBytes += gzipSync(text).byteLength;
   if (path.endsWith('.js')) jsBytes += gzipSync(text).byteLength;
   if (path.endsWith('.html')) {

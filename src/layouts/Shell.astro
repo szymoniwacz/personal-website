@@ -1,5 +1,6 @@
 ---
 import '../styles/base.css';
+import { labels, sectionRoute } from '../lib/core';
 interface Props { title: string; locale?: 'en' | 'pl'; translationHref?: string }
 const { title, locale = 'en', translationHref } = Astro.props;
 const pl = locale === 'pl';
@@ -7,7 +8,7 @@ const home = pl ? '/pl/' : '/';
 const atHome = Astro.url.pathname === home;
 const currentHref = Astro.url.pathname === '/404/' ? '/404.html' : Astro.url.pathname;
 const alternate = translationHref ?? (pl ? '/' : '/pl/');
-const future = pl ? ['Doświadczenie', 'Artykuły', 'Playground', 'O mnie', 'Kontakt', 'CV', 'Wyszukiwanie'] : ['Experience', 'Writing', 'Playground', 'About', 'Contact', 'CV', 'Search'];
+const future = pl ? ['Artykuły', 'Playground', 'Wyszukiwanie'] : ['Writing', 'Playground', 'Search'];
 ---
 <!doctype html>
 <html lang={locale}>
@@ -43,6 +44,7 @@ const future = pl ? ['Doświadczenie', 'Artykuły', 'Playground', 'O mnie', 'Kon
         <nav id="main-navigation" aria-label={pl ? 'Główna' : 'Main'}>
           <ul class="nav-list">
             <li><a href={`${home}#examples`}>{pl ? 'Przykłady projektów' : 'Project examples'}</a></li>
+            {(['experience', 'projects', 'about', 'contact', 'cv'] as const).map(section => <li><a href={sectionRoute(locale, section)} aria-current={Astro.url.pathname === sectionRoute(locale, section) ? 'page' : undefined}>{labels[locale][section]}</a></li>)}
             {future.map(label => <li><span class="unavailable">{label} · {pl ? 'niedostępne' : 'unavailable'}</span></li>)}
           </ul>
         </nav>

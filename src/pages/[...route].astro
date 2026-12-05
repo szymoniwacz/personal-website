@@ -1,28 +1,26 @@
 ---
-import Shell from '../layouts/Shell.astro';
-import Notice from '../components/Notice.astro';
+import FixtureDetail from '../components/FixtureDetail.astro';
 import { published } from '../lib/registry';
 import { routeFor } from '../lib/content';
 import type { Entry } from '../lib/content';
+import Shell from '../layouts/Shell.astro';
+import CoreOverview from '../components/CoreOverview.astro';
+import CoreDetail from '../components/CoreDetail.astro';
+import { core } from '../lib/core-registry';
+import { sections, sectionRoute, coreRoute, labels } from '../lib/core';
+import type { CoreItem, Section } from '../lib/core';
+import type { Locale } from '../lib/content';
 export function getStaticPaths() {
-  return published.map(entry => ({ params: { route: routeFor(entry).slice(1, -1) }, props: { entry } }));
+  return [
+    ...published.map(legacy => ({ params: { route: routeFor(legacy).slice(1, -1) }, props: { legacy } })),
+    ...(['en', 'pl'] as const).flatMap(locale => sections.map(section => ({ params: { route: sectionRoute(locale, section).slice(1, -1) }, props: { section, locale, item: null } }))),
+    ...core.items.map(item => ({ params: { route: coreRoute(item).slice(1, -1) }, props: { section: null, locale: item.locale, item } })),
+  ];
 }
-interface Props { entry: Entry }
-const { entry } = Astro.props;
-const translation = published.find(other => other.translationKey === entry.translationKey && other.locale !== entry.locale)!;
-const pl = entry.locale === 'pl';
+interface Props { legacy?: Entry; section: Section | null; locale: Locale; item: CoreItem | null }
+const { section, locale, item, legacy } = Astro.props;
+const alternate = legacy ? undefined : item ? coreRoute(core.items.find(other => other.translationKey === item.translationKey && other.locale !== locale)!) : sectionRoute(locale === 'en' ? 'pl' : 'en', section!);
 ---
-<Shell title={entry.title} locale={entry.locale} translationHref={routeFor(translation)}>
-  <article class="reading">
-    <nav class="breadcrumb" aria-label={pl ? 'Ścieżka' : 'Breadcrumb'}><a href={pl ? '/pl/#examples' : '/#examples'}>{pl ? 'Przykłady projektów' : 'Project examples'}</a> / <span aria-current="page">{pl ? 'Przykład' : 'Example'}</span></nav>
-    <p class="eyebrow">{pl ? 'Przykład syntetyczny / układ szczegółów' : 'Synthetic example / detail layout'}</p>
-    <h1>{entry.title}</h1>
-    <p class="lead">{entry.summary}</p>
-    <p class="meta">{pl ? 'Aktualizacja' : 'Updated'} <time datetime={entry.updated}>{entry.updated}</time></p>
-    <section aria-labelledby="overview"><h2 id="overview">{pl ? 'Przegląd' : 'Overview'}</h2><p>{pl ? 'Przykład prezentuje statyczną stronę z lokalnymi odnośnikami. Nie opisuje rzeczywistej realizacji.' : 'This example presents a static page with local links. It describes no real delivery.'}</p></section>
-    <section aria-labelledby="decisions"><h2 id="decisions">{pl ? 'Decyzje i kontekst' : 'Decisions and context'}</h2><ol class="timeline"><li>{pl ? 'Najpierw przedstaw kontekst.' : 'Establish the context first.'}</li><li>{pl ? 'Wyjaśnij decyzję i jej ograniczenia.' : 'Explain the decision and its limits.'}</li><li>{pl ? 'Połącz wnioski ze sprawdzalnymi dowodami.' : 'Connect conclusions to verifiable evidence.'}</li></ol></section>
-    <section aria-labelledby="evidence"><h2 id="evidence">{pl ? 'Dowody i walidacja' : 'Evidence and validation'}</h2><Notice title={pl ? 'Wyłącznie przykład' : 'Fixture only'}>{pl ? 'Brak rzeczywistych wyników lub metryk. Ten tekst służy wyłącznie do testowania układu.' : 'No real outcomes or metrics. This text is solely for testing the layout.'}</Notice><p>{entry.attribution}</p></section>
-    <section aria-labelledby="limitations"><h2 id="limitations">{pl ? 'Ograniczenia' : 'Limitations'}</h2><p>{pl ? 'Nie oceniono skuteczności tego układu w badaniu z użytkownikami.' : 'The effectiveness of this layout has not been evaluated with participants.'}</p><pre role="region" tabindex="0" aria-label={pl ? 'Przykład kodu, przewijany poziomo' : 'Code example, horizontally scrollable'}><code>example = "synthetic"</code></pre></section>
-    <section aria-labelledby="related"><h2 id="related">{pl ? 'Powiązane strony' : 'Related pages'}</h2><a href={routeFor(translation)} lang={translation.locale} hreflang={translation.locale}>{pl ? 'English' : 'Polski'}</a></section>
-  </article>
-</Shell>
+{legacy ? <FixtureDetail entry={legacy} /> : <Shell title={item?.title ?? labels[locale][section!]} locale={locale} translationHref={alternate!}>
+  {item ? <CoreDetail item={item} /> : <CoreOverview section={section!} locale={locale} />}
+</Shell>}

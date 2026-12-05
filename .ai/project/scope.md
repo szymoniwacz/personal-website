@@ -1,25 +1,24 @@
 # Scope
 
-Current authority: D-028, explicit local execution of Agent Goal #10 after merged
-bootstrap #17 and G01 #19. Implement the selected synthetic design system,
-validate, review and open one signed PR. Human merge; no auto-merge/deployment.
-D-025–D-027 remain historical bootstrap/foundation authority.
+Current authority: D-029, explicit local execution of Agent Goal #11 after merged
+bootstrap #17 and G02 #20. Implement the synthetic content core, validate, review
+and open one signed PR. Human merge; no auto-merge or deployment.
+D-025–D-028 remain historical bootstrap/foundation/design authority.
 
 ## In scope now
 
-- Selected typography/spacing/colors, responsive editorial layouts and semantic
-  header/footer/navigation; representative original synthetic EN/PL content.
-- Progressive theme preference and mobile menu; core information without JS.
-- Actual token tests, axe/state/browser/reflow checks and scoped asset budgets.
-- Design-system evidence and relevant project status; existing CI and private
-  workflow boundaries preserved.
+- Static bilingual overview, experience, project/case, About, Contact and HTML CV
+  example templates with explicit unavailable real-content states.
+- Strict synthetic source/contribution/chronology/release checks, desk-derived
+  navigation tests, editing and item-level publication documentation.
+- Relevant project evidence updates; no private workflow changes.
 
 ## Deferred and excluded
 
 - Domain operation/ownership/DNS, provider, actual hosting costs/budget and
   deployment return with owner after building, before stage 15 (D-022).
   D-014 initial domain selection and no initial ruby.pl integration remain intact.
-- G03–G08 implementation, final personal content/CV/assets, search/demos,
+- G04–G08 implementation, final personal content/CV/assets, search/demos,
   live integrations and production release settings.
 - P3 empirical closeout, participant outreach/recruitment or collection, purchases,
   accounts/services, public website content approval, launch and merge.
@@ -43,3 +42,7 @@ require their own start/dependency checks. No merge/deployment is authorized.
 G02 evidence and remaining manual accessibility/release gates are recorded in
 [design-system evidence](../../docs/design-system.md). No full product acceptance
 or subsequent goal authority follows from this local execution.
+
+G03 bounded evidence and unresolved factual/CV/contact acceptance are recorded in
+[content-core evidence](../../docs/content-core.md). Fixture support does not clear
+publication, empirical, manual accessibility or release gates.
