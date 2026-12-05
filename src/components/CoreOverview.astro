@@ -1,4 +1,5 @@
 ---
+import SnapshotList from './SnapshotList.astro';
 import Notice from './Notice.astro';
 import { core } from '../lib/core-registry';
 import { sourceAnchor, scopeLabel, chronology, coreRoute, labels } from '../lib/core';
@@ -17,5 +18,16 @@ const examples = chronology(core.items.filter(item => item.locale === locale && 
     {section === 'cv' ? (pl ? 'Brak zatwierdzonego PDF i równoważnego HTML. REQ-007 pozostaje blokadą wydania. Nie ma aktualnej wersji CV do pobrania.' : 'No approved PDF or equivalent HTML CV. REQ-007 remains a release blocker. There is no current CV version to download.') : section === 'contact' ? (pl ? 'Email, LinkedIn i GitHub wymagają osobnego zatwierdzenia. Brak aktywnych odnośników kontaktowych, formularza i rezerwacji.' : 'Email, LinkedIn and GitHub each await individual approval. No direct contact links, form or scheduling are available.') : section === 'about' ? (pl ? 'Biografia, zainteresowania i zdjęcia wymagają osobnego zatwierdzenia. Nie opublikowano zdjęcia ani danych EXIF.' : 'Biography, interests and photographs await individual approval. No photograph or EXIF data is published.') : (pl ? 'Brak zatwierdzonych wpisów nie oznacza braku doświadczenia.' : 'The absence of approved items makes no claim about experience.')}
   </Notice>
   {section === 'cv' && <p class="meta">{pl ? 'Status sprawdzony' : 'Availability reviewed'}: <time datetime="2026-12-05">2026-12-05</time> · {pl ? 'wersja CV: brak' : 'CV version: unavailable'}</p>}
-  {examples.length > 0 && <section><h2>{pl ? 'Wyłącznie fikcyjne przykłady' : 'Fictional examples only'}</h2><ol class={section === 'experience' ? 'timeline' : undefined}>{examples.map(item => <li><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role} · {pl ? 'Syntetyczny' : 'Synthetic'} · {scopeLabel(item.scope, item.locale)}</p><p class="meta"><time datetime={item.start}>{item.start}</time> – <time datetime={item.end}>{item.end}</time></p></article></li>)}</ol></section>}
+  {examples.length > 0 && <section><h2>{pl ? 'Wyłącznie fikcyjne przykłady' : 'Fictional examples only'}</h2>{section === 'projects' && <form data-project-filters hidden>
+    <label for="project-stack">{pl ? 'Technologie' : 'Technology'}</label><select id="project-stack" name="stack"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(examples.flatMap(item => item.stack))].sort().map(stack => <option>{stack}</option>)}</select>
+    <label for="project-scope">{pl ? 'Kontekst' : 'Context'}</label><select id="project-scope" name="scope"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(examples.map(item => item.scope))].sort().map(scope => <option value={scope}>{scopeLabel(scope, locale)}</option>)}</select>
+    <label for="project-maturity">{pl ? 'Dojrzałość' : 'Maturity'}</label><select id="project-maturity" name="maturity"><option value="">{pl ? 'Wszystkie' : 'All'}</option><option value="synthetic">{pl ? 'Syntetyczny' : 'Synthetic'}</option></select>
+    <button type="reset">{pl ? 'Wyczyść filtry' : 'Reset filters'}</button>
+    <p role="status" aria-live="polite" aria-atomic="true" data-project-count data-label={pl ? 'Projekty' : 'Projects'}></p>
+    <p data-project-empty hidden>{pl ? 'Brak pasujących projektów.' : 'No matching projects.'}</p>
+  </form>}
+  <ol data-project-list={section === 'projects' ? '' : undefined} class={section === 'experience' ? 'timeline' : undefined}>{examples.map(item => <li data-stack={JSON.stringify(item.stack)} data-scope={item.scope} data-maturity={item.maturity}><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role} · {pl ? 'Syntetyczny' : 'Synthetic'} · {scopeLabel(item.scope, item.locale)}</p><p class="meta"><time datetime={item.start}>{item.start}</time> – <time datetime={item.end}>{item.end}</time></p></article></li>)}</ol></section>}
 </>}
+
+{section === 'projects' && <SnapshotList locale={locale} />}
+<script>import '../scripts/project-filters';</script>

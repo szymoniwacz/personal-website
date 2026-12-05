@@ -231,3 +231,16 @@ desk-derived capability journey, not participant evidence. Real approved article
 translations/CV variants, editorial capacity, manual accessibility and production
 metadata remain incomplete; REQ-007 and item-level publication controls persist.
 No requirement acceptance text, HYP, source or prior decision is replaced.
+
+
+## G05 capability evidence
+
+D-031 / Goal #13 adds release-only EN/PL local search, portfolio filters and
+offline reviewed GitHub snapshot preparation with pinned identities, provenance,
+cache/stale/unavailable states and bounded synthetic failure tests.
+[Search/snapshot evidence](../../docs/search-snapshots.md) records the bounded
+REQ-003/011/012/018/019/021/022/024 and VAL-008/010/011/013 capability coverage.
+The live allowlist/cache remain empty until item-level publication clearance; no
+live adapter, schedule, cloud job, token, empirical relevance/participant evidence,
+manual screen-reader acceptance, release waiver or full requirement completion
+follows. Preserve REQ acceptance text, all RV/HYP/source IDs and D-022 gates.

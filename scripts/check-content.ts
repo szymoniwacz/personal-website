@@ -1,3 +1,4 @@
+import { githubAllowlist, githubSnapshots } from '../src/lib/github-registry.ts';
 import fixtures from '../src/content/fixtures.json' with { type: 'json' };
 import { releaseContent } from '../src/lib/content.ts';
 
@@ -10,3 +11,5 @@ console.log(`Content core valid: ${releaseCore(core).items.length} synthetic rel
 import writing from '../src/content/writing.json' with { type: 'json' };
 import { releaseWriting } from '../src/lib/writing.ts';
 console.log(`Writing valid: ${releaseWriting(writing).length} approved synthetic article examples`);
+
+console.log(`GitHub snapshot cache valid: ${githubSnapshots.length}/${githubAllowlist.length} reviewed repositories`);

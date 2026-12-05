@@ -1,24 +1,27 @@
 # Scope
 
-Current authority: D-030, explicit local execution of Agent Goal #12 after merged
-bootstrap #17 and G03 #21. Implement synthetic writing/locales and fixture metadata,
-validate, review and open one signed PR. Human merge; no auto-merge or deployment.
-D-025–D-029 remain historical bootstrap/foundation/design/content authority.
+Current authority: D-031, explicit local execution of Agent Goal #13 after merged
+bootstrap #17 and G04 #22 with passing prerequisite CI. Implement local search,
+portfolio filters and offline reviewed snapshot maintenance, validate, review and
+open one signed PR. Human merge; no auto-merge or deployment. D-025–D-030 retain
+their historical authority and publication/research/release boundaries.
 
 ## In scope now
 
-- Synthetic writing indexes/articles, explicit optional article translations and
-  bilingual core routing/metadata using approved synthetic release registries.
-- Language RSS, sitemap and canonical/alternate checks with a non-production
-  fixture origin and noindex; date/slug/language failure tests and RV-09.
-- Editing/translation/review documentation and project evidence updates.
+- Release-only EN/PL local search with deterministic matching, native controls,
+  no-result/count/reset states and a static no-JS index.
+- Portfolio filtering and curated snapshot schema/cache/provenance/failure checks;
+  empty public repository allowlist until item-level clearance. Offline candidate
+  preparation only, no live adapter, token, schedule or cloud job.
+- Privacy, query/filter, cache/error/stale and browser tests; editing/recovery
+  documentation and project evidence updates.
 
 ## Deferred and excluded
 
 - Domain operation/ownership/DNS, provider, actual hosting costs/budget and
   deployment return with owner after building, before stage 15 (D-022).
   D-014 initial domain selection and no initial ruby.pl integration remain intact.
-- G05–G08 implementation, final personal content/CV/assets, search/demos,
+- G06–G08 implementation, final personal content/CV/assets, demos,
   live integrations and production release settings.
 - P3 empirical closeout, participant outreach/recruitment or collection, purchases,
   accounts/services, public website content approval, launch and merge.

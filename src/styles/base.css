@@ -8,7 +8,7 @@ a:hover { text-decoration-thickness: .16em; }
 a:active { text-decoration-style: double; }
 /* A background-colored gap separates the ring from the actual control fill. */
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px var(--bg); }
-button, select, .button { font: inherit; min-height: 44px; border: 1px solid var(--essential-border); border-radius: var(--radius-sm); padding: var(--space-2) var(--space-4); background: var(--surface); color: var(--ink); }
+input, button, select, .button { font: inherit; min-height: 44px; border: 1px solid var(--essential-border); border-radius: var(--radius-sm); padding: var(--space-2) var(--space-4); background: var(--surface); color: var(--ink); }
 button, select { cursor: pointer; }
 button:disabled { cursor: not-allowed; border-style: dashed; color: var(--muted); }
 button:hover:not(:disabled), select:hover { border-color: var(--ink); }
@@ -70,3 +70,8 @@ code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
   [aria-current] { text-decoration: underline double; }
   .unavailable { color: GrayText; }
 }
+
+form { max-width: 42rem; margin-block: var(--space-6); }
+form label { display: block; font-weight: 650; }
+form input, form select { width: 100%; min-width: 0; margin-bottom: var(--space-4); }
+[data-results] li { margin-bottom: var(--space-8); }

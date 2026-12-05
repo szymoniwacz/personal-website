@@ -1,0 +1,70 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test } from '@playwright/test';
+
+test('local search keyboard query, type, reset and no-result states do not send or store queries', async ({ page }) => {
+  const requests: string[] = [];
+  page.on('request', request => requests.push(request.url()));
+  await page.goto('/search/');
+  const initial = await page.locator('[data-search-entry]:visible').count();
+  expect(initial).toBeGreaterThan(0);
+  const query = page.getByLabel('Search content', { exact: true });
+  await query.fill('writing'); await query.press('Enter');
+  await expect(page.getByRole('status')).toHaveText('Results: 2');
+  await expect(page.getByRole('link', { name: 'Synthetic writing example', exact: true })).toBeVisible();
+  await page.getByLabel('Content type', { exact: true }).selectOption('project');
+  await expect(page.getByText('No results. Try other words or reset filters.', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Reset', exact: true }).focus();
+  await page.keyboard.press('Enter');
+  await expect(query).toBeFocused(); await expect(query).toHaveValue('');
+  await expect(page.getByRole('status')).toHaveText(`Results: ${initial}`);
+  await query.fill('<img src=x onerror=alert(1)>'); await query.press('Enter');
+  await expect(page.getByRole('status')).toHaveText('Results: 0');
+  await expect(page.locator('main img')).toHaveCount(0);
+  expect(page.url()).toBe('http://127.0.0.1:4321/search/');
+  expect(requests.every(url => new URL(url).hostname === '127.0.0.1' && !url.includes('?'))).toBe(true);
+  expect(await page.evaluate(() => JSON.stringify([Object.entries(localStorage), Object.entries(sessionStorage), document.cookie]))).not.toContain('onerror');
+});
+
+test('locale search, portfolio filters and unavailable snapshot remain accessible at 320px in both themes', async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 320, height: 900 });
+  for (const locale of ['en', 'pl']) {
+    const prefix = locale === 'pl' ? '/pl' : '';
+    await page.goto(`${prefix}/search/`);
+    const query = page.getByLabel(locale === 'pl' ? 'Szukaj w treści' : 'Search content', { exact: true });
+    await query.fill(locale === 'pl' ? 'artykulu' : 'writing'); await query.press('Enter');
+    expect(await page.locator('[data-search-entry]:visible').count()).toBeGreaterThan(0);
+    for (const theme of ['light', 'dark']) {
+      await page.getByLabel(locale === 'pl' ? 'Motyw' : 'Theme', { exact: true }).selectOption(theme);
+      expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+    }
+    await page.goto(`${prefix}/projects/`);
+    await page.getByLabel(locale === 'pl' ? 'Technologie' : 'Technology', { exact: true }).selectOption('Ruby');
+    await expect(page.locator('[data-project-count]')).toHaveText(`${locale === 'pl' ? 'Projekty' : 'Projects'}: 1`);
+    await page.getByRole('button', { name: locale === 'pl' ? 'Wyczyść filtry' : 'Reset filters', exact: true }).click();
+    await expect(page.locator('[data-project-filters] select').first()).toHaveValue('');
+    await expect(page.getByText(locale === 'pl' ? 'Dane niedostępne: nie zatwierdzono żadnego repozytorium do publikacji.' : 'Snapshots unavailable: no repository has been approved for publication.', { exact: true })).toBeVisible();
+    expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  }
+});
+
+test('no-JS static index, conventional result routes, portfolio and language counterparts', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, baseURL: 'http://127.0.0.1:4321' });
+  const page = await context.newPage();
+  await page.goto('/search/');
+  await expect(page.getByRole('search')).toBeHidden();
+  await expect(page.locator('[data-search-entry]')).toHaveCount(8);
+  await page.getByRole('link', { name: 'Example fork', exact: true }).click();
+  await expect(page).toHaveURL('/projects/example-fork/');
+  await page.goto('/projects/');
+  await expect(page.locator('[data-project-filters]')).toBeHidden();
+  await expect(page.getByRole('link', { name: 'Example fork', exact: true })).toBeVisible();
+  await page.goto('/search/');
+  await page.getByRole('navigation', { name: 'Language', exact: true }).getByRole('link', { name: 'Polski', exact: true }).click();
+  await expect(page).toHaveURL('/pl/search/');
+  await expect(page.locator('[data-search-entry]')).toHaveCount(7);
+  await expect(page.locator('main')).not.toContainText('SENTINEL');
+  await context.close();
+});

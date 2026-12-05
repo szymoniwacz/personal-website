@@ -134,3 +134,14 @@ static overview/evidence paths and honest CV/contact/bio unavailability. See
 [content-core evidence](../../docs/content-core.md) for implemented capability,
 publication controls and remaining real-content/manual/empirical gates. No
 subsequent goal, merge or deployment is authorized; older statuses are snapshots.
+
+
+## G05 execution update
+
+D-031 starts local Goal #13 after bootstrap #17 and G04 #22 merged with passing
+PR/main CI. Release-only bilingual local search, portfolio filters and offline
+reviewed snapshot tooling are implemented for review; the public allowlist/cache
+remain empty pending individual publication clearance. [Search/snapshot evidence](../../docs/search-snapshots.md)
+records deterministic behavior, failure/provenance checks and remaining manual,
+empirical, publication and release gates. No live refresh, later goal, merge or
+deployment is authorized; prior status paragraphs remain historical snapshots.

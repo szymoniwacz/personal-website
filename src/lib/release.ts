@@ -1,3 +1,4 @@
+import { searchRoute } from './search.ts';
 import { xml } from './xml.ts';
 export { xml } from './xml.ts';
 import type { Locale } from './content.ts';
@@ -17,6 +18,7 @@ export const releasePages: ReleasePage[] = [
     { path: locale === 'en' ? '/' : '/pl/', locale, translationKey: 'home' },
     ...sections.map(section => ({ path: sectionRoute(locale, section), locale, translationKey: `section:${section}` })),
     { path: writingRoute(locale), locale, translationKey: 'writing' },
+    { path: searchRoute(locale), locale, translationKey: 'search' },
   ]),
   ...published.map(item => ({ path: routeFor(item), locale: item.locale, translationKey: `fixture:${item.translationKey}`, updated: item.updated })),
   ...core.items.map(item => ({ path: coreRoute(item), locale: item.locale, translationKey: `core:${item.kind}:${item.translationKey}`, updated: item.updated })),
