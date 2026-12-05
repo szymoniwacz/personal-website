@@ -1,17 +1,20 @@
 # Scope
 
-Current authority: D-035, local execution of Goal #27 after #16 / PR #26 merged
+Current authority: D-036, item-level publication follow-up to Goal #27 after #16 / PR #26 merged
 into main `a922c98` with passing checks. Extend factual professional-content
-support, reconcile G09–G14, validate, independently review and open a signed PR.
-Human merge only. D-001–D-034 retain their historical boundaries.
+support, reconcile G09–G14, validate, independently review and update existing
+PR #33 with a signed follow-up commit.
+Human merge only. D-001–D-035 retain their historical boundaries.
 
 ## In scope now
 
 - Individually cleared bilingual chronology/cases with month dates, ongoing work,
   explicit provenance, contribution and limitations; negative publication tests.
 - Canonical `/experience/[slug]/` case routes, static navigation and language pairing.
-- Omit uncleared candidate copy; retain truthful unavailable states. The supplied
-  local input and unapproved drafts must not enter public Git.
+- Publish only authorized EXP-01–12 and CASE-05 after bounded accuracy, rights
+  and confidentiality review; preserve owner-reported/public-artifact labels and
+  unknown contribution splits. Other cases/CV/contact remain unavailable. The
+  supplied local input, raw CV and unapproved drafts must not enter public Git.
 - Project-owned roadmap/decision reconciliation and remaining factual/release gates.
 
 ## Deferred and excluded

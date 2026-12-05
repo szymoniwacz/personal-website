@@ -139,5 +139,7 @@ pending; human review and the documented content/release gates remain required.
 
 [Professional-content support](professional-content.md) extends the core for
 individually cleared factual chronology/cases and preserves the synthetic
-regressions. No factual owner copy has been cleared or added. The historical
-G03 implementation notes above describe that earlier boundary.
+regressions. D-036 adds individually cleared EXP-01–12 and CASE-05 in both
+locales through the same registry. The historical G03 notes above describe the
+earlier fixture-only boundary; current facts and remaining gates are recorded
+in the professional-content report.

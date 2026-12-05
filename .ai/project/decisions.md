@@ -199,3 +199,15 @@ D-001–D-034 and all REQ/VAL/HYP/source/claim IDs retain their historical scope
 D-029's synthetic-only restriction is extended only for individually cleared
 factual chronology/cases; the checked-in corpus still contains synthetic fixtures
 only. Preparation delegation never authorizes publication.
+
+
+## G09 item-level publication follow-up
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-036 | Resume Goal #27 in existing PR #33 and publish the individually authorized EN/PL EXP-01–12 and CASE-05 slices after accuracy, confidentiality and rights checks. Reverify the three public PRs, validate, independently review and push a signed forward commit. | Owner's explicit local publication/start instruction, 2026-12-05, superseding D-035's initial omission disposition for these items only. [Review disposition and source evidence](../../docs/professional-content.md#publication-disposition) records owner-reported chronology, bounded public patch evidence and unknown contribution splits. No raw input/CV/private locators, CASE-01–04, unsupported claims, merge or deployment. |
+
+D-001–D-035 and all existing IDs retain their historical scope. Separate factual
+input and synthetic fixture files pass through one core validation/release
+registry. No blanket publication approval, later-goal start or operational gate
+is inferred from this item-level follow-up.

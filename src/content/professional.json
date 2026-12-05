@@ -1,0 +1,1514 @@
+{
+  "items": [
+    {
+      "id": "exp-01-en",
+      "slug": "independent-engineering",
+      "locale": "en",
+      "translationKey": "exp-01",
+      "kind": "experience",
+      "status": "published",
+      "title": "Independent engineering projects",
+      "summary": "Developing backend, analytics and developer tooling projects and experimenting with AI-assisted workflows.",
+      "maturity": "factual",
+      "scope": "independent",
+      "role": "Independent engineering projects",
+      "stack": [
+        "Backend",
+        "Analytics",
+        "Developer tooling"
+      ],
+      "start": "2026-04",
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Developing backend, analytics and developer tooling projects and experimenting with AI-assisted workflows.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Developing backend, analytics and developer tooling projects and experimenting with AI-assisted workflows.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI-assisted workflow experimentation is owner-reported; the exact contribution split is not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-01",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-01-pl",
+      "slug": "independent-engineering",
+      "locale": "pl",
+      "translationKey": "exp-01",
+      "kind": "experience",
+      "status": "published",
+      "title": "Niezależne projekty inżynierskie",
+      "summary": "Rozwijanie projektów backendowych, analitycznych i narzędzi developerskich oraz eksperymentowanie z procesami pracy wspieranymi przez AI.",
+      "maturity": "factual",
+      "scope": "independent",
+      "role": "Niezależne projekty inżynierskie",
+      "stack": [
+        "Backend",
+        "Analytics",
+        "Developer tooling"
+      ],
+      "start": "2026-04",
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Rozwijanie projektów backendowych, analitycznych i narzędzi developerskich oraz eksperymentowanie z procesami pracy wspieranymi przez AI.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Rozwijanie projektów backendowych, analitycznych i narzędzi developerskich oraz eksperymentowanie z procesami pracy wspieranymi przez AI.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Eksperymentowanie z procesami wspieranymi przez AI jest relacją właściciela; dokładny podział wkładu nie został ustalony.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-01",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-02-en",
+      "slug": "kaseya-it-glue",
+      "locale": "en",
+      "translationKey": "exp-02",
+      "kind": "experience",
+      "status": "published",
+      "title": "Kaseya (IT Glue) — Senior Ruby Engineer",
+      "summary": "Rails SaaS features, security-sensitive workflows, API integrations, SQL performance and production diagnosis.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Senior Ruby Engineer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "SQL"
+      ],
+      "start": "2024-09",
+      "end": "2026-03",
+      "updated": "2026-12-05",
+      "context": "Rails SaaS features, security-sensitive workflows, API integrations, SQL performance and production diagnosis.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Rails SaaS features, security-sensitive workflows, API integrations, SQL performance and production diagnosis.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-02",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-02-pl",
+      "slug": "kaseya-it-glue",
+      "locale": "pl",
+      "translationKey": "exp-02",
+      "kind": "experience",
+      "status": "published",
+      "title": "Kaseya (IT Glue) — Senior Ruby Engineer",
+      "summary": "Funkcjonalności SaaS w Rails, procesy wymagające dbałości o bezpieczeństwo, integracje API, wydajność SQL i diagnostyka produkcyjna.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Senior Ruby Engineer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "SQL"
+      ],
+      "start": "2024-09",
+      "end": "2026-03",
+      "updated": "2026-12-05",
+      "context": "Funkcjonalności SaaS w Rails, procesy wymagające dbałości o bezpieczeństwo, integracje API, wydajność SQL i diagnostyka produkcyjna.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Funkcjonalności SaaS w Rails, procesy wymagające dbałości o bezpieczeństwo, integracje API, wydajność SQL i diagnostyka produkcyjna.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-02",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-03-en",
+      "slug": "professional-development",
+      "locale": "en",
+      "translationKey": "exp-03",
+      "kind": "experience",
+      "status": "published",
+      "title": "Professional development",
+      "summary": "Focus on backend architecture and system design.",
+      "maturity": "factual",
+      "scope": "independent",
+      "role": "Professional development",
+      "stack": [
+        "Backend architecture",
+        "System design"
+      ],
+      "start": "2024-03",
+      "end": "2024-08",
+      "updated": "2026-12-05",
+      "context": "Focus on backend architecture and system design.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Focus on backend architecture and system design.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-03",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-03-pl",
+      "slug": "professional-development",
+      "locale": "pl",
+      "translationKey": "exp-03",
+      "kind": "experience",
+      "status": "published",
+      "title": "Rozwój zawodowy",
+      "summary": "Rozwój wiedzy o architekturze backendu i projektowaniu systemów.",
+      "maturity": "factual",
+      "scope": "independent",
+      "role": "Rozwój zawodowy",
+      "stack": [
+        "Backend architecture",
+        "System design"
+      ],
+      "start": "2024-03",
+      "end": "2024-08",
+      "updated": "2026-12-05",
+      "context": "Rozwój wiedzy o architekturze backendu i projektowaniu systemów.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Rozwój wiedzy o architekturze backendu i projektowaniu systemów.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-03",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-04-en",
+      "slug": "spark-tech-lead",
+      "locale": "en",
+      "translationKey": "exp-04",
+      "kind": "experience",
+      "status": "published",
+      "title": "Spark Solutions — Tech Lead Developer",
+      "summary": "Technical planning, backend design and implementation in Rails eCommerce, code review and mentoring.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Tech Lead Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "eCommerce"
+      ],
+      "start": "2022-06",
+      "end": "2024-02",
+      "updated": "2026-12-05",
+      "context": "Technical planning, backend design and implementation in Rails eCommerce, code review and mentoring.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Technical planning, backend design and implementation in Rails eCommerce, code review and mentoring.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-04",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-04-pl",
+      "slug": "spark-tech-lead",
+      "locale": "pl",
+      "translationKey": "exp-04",
+      "kind": "experience",
+      "status": "published",
+      "title": "Spark Solutions — Tech Lead Developer",
+      "summary": "Planowanie techniczne, projektowanie i implementacja backendu e-commerce w Rails, przeglądy kodu i mentoring.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Tech Lead Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "eCommerce"
+      ],
+      "start": "2022-06",
+      "end": "2024-02",
+      "updated": "2026-12-05",
+      "context": "Planowanie techniczne, projektowanie i implementacja backendu e-commerce w Rails, przeglądy kodu i mentoring.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Planowanie techniczne, projektowanie i implementacja backendu e-commerce w Rails, przeglądy kodu i mentoring.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-04",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-05-en",
+      "slug": "spark-senior-rails",
+      "locale": "en",
+      "translationKey": "exp-05",
+      "kind": "experience",
+      "status": "published",
+      "title": "Spark Solutions — Senior Ruby on Rails Developer",
+      "summary": "REST APIs, payment integrations, React interfaces and selected Spree contributions.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Senior Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "React",
+        "REST"
+      ],
+      "start": "2020-09",
+      "end": "2022-05",
+      "updated": "2026-12-05",
+      "context": "REST APIs, payment integrations, React interfaces and selected Spree contributions.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "REST APIs, payment integrations, React interfaces and selected Spree contributions.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [
+        "case-05-en"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-05",
+        "SRC-044",
+        "PE-016"
+      ]
+    },
+    {
+      "id": "exp-05-pl",
+      "slug": "spark-senior-rails",
+      "locale": "pl",
+      "translationKey": "exp-05",
+      "kind": "experience",
+      "status": "published",
+      "title": "Spark Solutions — Senior Ruby on Rails Developer",
+      "summary": "API REST, integracje płatności, interfejsy React i wybrane zmiany w Spree.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Senior Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "React",
+        "REST"
+      ],
+      "start": "2020-09",
+      "end": "2022-05",
+      "updated": "2026-12-05",
+      "context": "API REST, integracje płatności, interfejsy React i wybrane zmiany w Spree.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "API REST, integracje płatności, interfejsy React i wybrane zmiany w Spree.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [
+        "case-05-pl"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-05",
+        "SRC-044",
+        "PE-016"
+      ]
+    },
+    {
+      "id": "exp-06-en",
+      "slug": "chargify",
+      "locale": "en",
+      "translationKey": "exp-06",
+      "kind": "experience",
+      "status": "published",
+      "title": "Chargify — Ruby on Rails Developer",
+      "summary": "Subscription billing, recurring payments, payment gateway integrations and backward compatibility.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "Payments"
+      ],
+      "start": "2018-10",
+      "end": "2020-05",
+      "updated": "2026-12-05",
+      "context": "Subscription billing, recurring payments, payment gateway integrations and backward compatibility.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Subscription billing, recurring payments, payment gateway integrations and backward compatibility.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-06",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-06-pl",
+      "slug": "chargify",
+      "locale": "pl",
+      "translationKey": "exp-06",
+      "kind": "experience",
+      "status": "published",
+      "title": "Chargify — Ruby on Rails Developer",
+      "summary": "Rozliczenia subskrypcyjne, płatności cykliczne, integracje bramek płatniczych i kompatybilność wsteczna.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "Payments"
+      ],
+      "start": "2018-10",
+      "end": "2020-05",
+      "updated": "2026-12-05",
+      "context": "Rozliczenia subskrypcyjne, płatności cykliczne, integracje bramek płatniczych i kompatybilność wsteczna.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Rozliczenia subskrypcyjne, płatności cykliczne, integracje bramek płatniczych i kompatybilność wsteczna.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-06",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-07-en",
+      "slug": "inpost",
+      "locale": "en",
+      "translationKey": "exp-07",
+      "kind": "experience",
+      "status": "published",
+      "title": "InPost — Ruby on Rails Developer",
+      "summary": "Applications supporting parcel lockers and logistics, parcel lookup, integrations and Kafka messaging.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "Kafka"
+      ],
+      "start": "2016-04",
+      "end": "2018-10",
+      "updated": "2026-12-05",
+      "context": "Applications supporting parcel lockers and logistics, parcel lookup, integrations and Kafka messaging.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Applications supporting parcel lockers and logistics, parcel lookup, integrations and Kafka messaging.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-07",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-07-pl",
+      "slug": "inpost",
+      "locale": "pl",
+      "translationKey": "exp-07",
+      "kind": "experience",
+      "status": "published",
+      "title": "InPost — Ruby on Rails Developer",
+      "summary": "Aplikacje wspierające paczkomaty i logistykę, wyszukiwanie przesyłek, integracje i komunikacja z użyciem Kafka.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "Kafka"
+      ],
+      "start": "2016-04",
+      "end": "2018-10",
+      "updated": "2026-12-05",
+      "context": "Aplikacje wspierające paczkomaty i logistykę, wyszukiwanie przesyłek, integracje i komunikacja z użyciem Kafka.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Aplikacje wspierające paczkomaty i logistykę, wyszukiwanie przesyłek, integracje i komunikacja z użyciem Kafka.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-07",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-08-en",
+      "slug": "afs-software",
+      "locale": "en",
+      "translationKey": "exp-08",
+      "kind": "experience",
+      "status": "published",
+      "title": "AFS Software — Ruby on Rails Developer",
+      "summary": "Expanded the eCommerce backend previously developed at FAL Services.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "eCommerce"
+      ],
+      "start": "2014-11",
+      "end": "2016-04",
+      "updated": "2026-12-05",
+      "context": "Expanded the eCommerce backend previously developed at FAL Services.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Expanded the eCommerce backend previously developed at FAL Services.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-08",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-08-pl",
+      "slug": "afs-software",
+      "locale": "pl",
+      "translationKey": "exp-08",
+      "kind": "experience",
+      "status": "published",
+      "title": "AFS Software — Ruby on Rails Developer",
+      "summary": "Rozwój backendu platformy e-commerce wcześniej tworzonej w FAL Services.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "eCommerce"
+      ],
+      "start": "2014-11",
+      "end": "2016-04",
+      "updated": "2026-12-05",
+      "context": "Rozwój backendu platformy e-commerce wcześniej tworzonej w FAL Services.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Rozwój backendu platformy e-commerce wcześniej tworzonej w FAL Services.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-08",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-09-en",
+      "slug": "agreeya-mobility",
+      "locale": "en",
+      "translationKey": "exp-09",
+      "kind": "experience",
+      "status": "published",
+      "title": "AgreeYa Mobility — Ruby on Rails Developer",
+      "summary": "Enterprise Rails application development and maintenance in an international team.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails"
+      ],
+      "start": "2014-05",
+      "end": "2014-09",
+      "updated": "2026-12-05",
+      "context": "Enterprise Rails application development and maintenance in an international team.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Enterprise Rails application development and maintenance in an international team.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-09",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-09-pl",
+      "slug": "agreeya-mobility",
+      "locale": "pl",
+      "translationKey": "exp-09",
+      "kind": "experience",
+      "status": "published",
+      "title": "AgreeYa Mobility — Ruby on Rails Developer",
+      "summary": "Rozwój i utrzymanie aplikacji biznesowej Rails w międzynarodowym zespole.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails"
+      ],
+      "start": "2014-05",
+      "end": "2014-09",
+      "updated": "2026-12-05",
+      "context": "Rozwój i utrzymanie aplikacji biznesowej Rails w międzynarodowym zespole.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Rozwój i utrzymanie aplikacji biznesowej Rails w międzynarodowym zespole.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-09",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-10-en",
+      "slug": "fal-services",
+      "locale": "en",
+      "translationKey": "exp-10",
+      "kind": "experience",
+      "status": "published",
+      "title": "FAL Services — Ruby on Rails Developer",
+      "summary": "Contributed to the initial backend of an eCommerce platform.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "eCommerce"
+      ],
+      "start": "2013-08",
+      "end": "2014-04",
+      "updated": "2026-12-05",
+      "context": "Contributed to the initial backend of an eCommerce platform.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Contributed to the initial backend of an eCommerce platform.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-10",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-10-pl",
+      "slug": "fal-services",
+      "locale": "pl",
+      "translationKey": "exp-10",
+      "kind": "experience",
+      "status": "published",
+      "title": "FAL Services — Ruby on Rails Developer",
+      "summary": "Udział w tworzeniu początkowej wersji backendu platformy e-commerce.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "eCommerce"
+      ],
+      "start": "2013-08",
+      "end": "2014-04",
+      "updated": "2026-12-05",
+      "context": "Udział w tworzeniu początkowej wersji backendu platformy e-commerce.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Udział w tworzeniu początkowej wersji backendu platformy e-commerce.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-10",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-11-en",
+      "slug": "x8",
+      "locale": "en",
+      "translationKey": "exp-11",
+      "kind": "experience",
+      "status": "published",
+      "title": "X8 Ltd. — Web Developer",
+      "summary": "Developed web applications and the company website using Nanoc.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Web Developer",
+      "stack": [
+        "Web",
+        "Nanoc"
+      ],
+      "start": "2012-10",
+      "end": "2013-04",
+      "updated": "2026-12-05",
+      "context": "Developed web applications and the company website using Nanoc.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Developed web applications and the company website using Nanoc.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-11",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-11-pl",
+      "slug": "x8",
+      "locale": "pl",
+      "translationKey": "exp-11",
+      "kind": "experience",
+      "status": "published",
+      "title": "X8 Ltd. — Web Developer",
+      "summary": "Tworzenie aplikacji internetowych i strony firmowej z użyciem Nanoc.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Web Developer",
+      "stack": [
+        "Web",
+        "Nanoc"
+      ],
+      "start": "2012-10",
+      "end": "2013-04",
+      "updated": "2026-12-05",
+      "context": "Tworzenie aplikacji internetowych i strony firmowej z użyciem Nanoc.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Tworzenie aplikacji internetowych i strony firmowej z użyciem Nanoc.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-11",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-12-en",
+      "slug": "black-label",
+      "locale": "en",
+      "translationKey": "exp-12",
+      "kind": "experience",
+      "status": "published",
+      "title": "Black Label — Ruby on Rails Developer",
+      "summary": "Developed and maintained client websites and Rails applications.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails"
+      ],
+      "start": "2009-06",
+      "end": "2012-06",
+      "updated": "2026-12-05",
+      "context": "Developed and maintained client websites and Rails applications.",
+      "decision": "This chronology entry does not disclose implementation details.",
+      "outcome": "No measured outcomes are supplied for this entry.",
+      "limitations": "Owner-reported, without independent employment verification. Dates retain month precision; do not infer continuous employment. Independent-project and professional-development descriptions do not imply employment or a held title.",
+      "contribution": {
+        "individual": "Developed and maintained client websites and Rails applications.",
+        "team": "The exact individual/team division of work is not established.",
+        "ai": "AI use during this period and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-12",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "exp-12-pl",
+      "slug": "black-label",
+      "locale": "pl",
+      "translationKey": "exp-12",
+      "kind": "experience",
+      "status": "published",
+      "title": "Black Label — Ruby on Rails Developer",
+      "summary": "Tworzenie i utrzymanie stron klientów oraz aplikacji Rails.",
+      "maturity": "factual",
+      "scope": "commercial",
+      "role": "Ruby on Rails Developer",
+      "stack": [
+        "Ruby",
+        "Rails"
+      ],
+      "start": "2009-06",
+      "end": "2012-06",
+      "updated": "2026-12-05",
+      "context": "Tworzenie i utrzymanie stron klientów oraz aplikacji Rails.",
+      "decision": "Ten wpis chronologii nie ujawnia szczegółów implementacyjnych.",
+      "outcome": "Nie podano mierzalnych wyników dla tego wpisu.",
+      "limitations": "Relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Daty z dokładnością do miesiąca; nie należy wnioskować o ciągłości zatrudnienia. Opis projektów niezależnych i rozwoju zawodowego nie oznacza zatrudnienia ani tytułu zawodowego.",
+      "contribution": {
+        "individual": "Tworzenie i utrzymanie stron klientów oraz aplikacji Rails.",
+        "team": "Dokładny podział wkładu między osobę a zespół nie został ustalony.",
+        "ai": "Wykorzystanie AI w tym okresie i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-044-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "EXP-12",
+        "SRC-044"
+      ]
+    },
+    {
+      "id": "case-05-en",
+      "slug": "spree-data-and-access",
+      "locale": "en",
+      "translationKey": "case-05",
+      "kind": "case",
+      "status": "published",
+      "title": "Spree data evolution and access boundaries",
+      "summary": "Selected merged Spree contributions show three different aspects of backend evolution: expanding integer references to bigint, associating store credits with stores, and restricting the storefront card collection to the current user.",
+      "maturity": "factual",
+      "scope": "public-contribution",
+      "role": "Pull request submitter (szymoniwacz)",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "SQL",
+        "Spree"
+      ],
+      "start": "2021-04",
+      "end": "2021-07",
+      "updated": "2026-12-05",
+      "context": "The store-credit changes include backfill and checkout/order/reimbursement handling. The card-scope change includes a regression test for administrator access.",
+      "decision": "The case is bounded to the linked public changes and their regression tests.",
+      "outcome": "The three PRs were merged in April and July 2021. Business outcomes and production deployment effects are not established.",
+      "limitations": "These are concrete changes with reviewable code, not a claim of owning Spree's overall architecture, eliminating all access risks or executing zero-downtime production migrations. The period covers PR submission and merge months, not continuous work. Spree tests were not rerun.",
+      "contribution": {
+        "individual": "Submission of the three linked PRs is attributed to szymoniwacz; this does not establish sole code authorship.",
+        "team": "The exact individual/team division of work is not established. No commercial relationship is inferred.",
+        "ai": "AI use and the exact contribution split are not established.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-047-en",
+        "src-048-en",
+        "src-049-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "CASE-05",
+        "PE-001",
+        "PE-002",
+        "PE-003"
+      ]
+    },
+    {
+      "id": "case-05-pl",
+      "slug": "spree-data-and-access",
+      "locale": "pl",
+      "translationKey": "case-05",
+      "kind": "case",
+      "status": "published",
+      "title": "Spree: ewolucja danych i granice dostępu",
+      "summary": "Wybrane scalone zmiany w Spree pokazują trzy aspekty rozwoju backendu: zmianę referencji z integer na bigint, powiązanie środków store credit ze sklepami i ograniczenie listy kart w Storefront do bieżącego użytkownika.",
+      "maturity": "factual",
+      "scope": "public-contribution",
+      "role": "Autor zgłoszeń pull request (szymoniwacz)",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "SQL",
+        "Spree"
+      ],
+      "start": "2021-04",
+      "end": "2021-07",
+      "updated": "2026-12-05",
+      "context": "Zmiany store credit obejmują uzupełnienie danych oraz obsługę zamówień, checkout i zwrotów. Zmiana zakresu kart zawiera test regresyjny dotyczący dostępu administratora.",
+      "decision": "Zakres przypadku obejmuje wyłącznie powiązane publiczne zmiany i ich testy regresyjne.",
+      "outcome": "Trzy PR-y zostały scalone w kwietniu i lipcu 2021 r. Nie ustalono wyników biznesowych ani efektów wdrożenia produkcyjnego.",
+      "limitations": "To konkretne zmiany z kodem dostępnym do przeglądu, nie twierdzenie o odpowiedzialności za całą architekturę Spree, wyeliminowaniu wszystkich zagrożeń dostępu ani przeprowadzeniu migracji produkcyjnych bez przestojów. Okres obejmuje miesiące zgłoszenia i scalenia PR-ów, nie ciągły okres pracy. Nie uruchomiono ponownie testów Spree.",
+      "contribution": {
+        "individual": "Zgłoszenia trzech powiązanych PR-ów są przypisane do konta szymoniwacz; nie oznacza to wyłącznego autorstwa kodu.",
+        "team": "Dokładny podział pracy zespołu i osoby nie został ustalony. Nie wnioskuje się o relacji komercyjnej.",
+        "ai": "Wykorzystanie AI i dokładny podział wkładu nie zostały ustalone.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "src-047-pl",
+        "src-048-pl",
+        "src-049-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "CASE-05",
+        "PE-001",
+        "PE-002",
+        "PE-003"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-044-en",
+      "locale": "en",
+      "title": "SRC-044 · owner-reported chronology",
+      "statement": "Publication-cleared owner-reported chronology slice EXP-01–12. PE-016 remains owner-reported. This is not independent employment verification; private documents are not published.",
+      "maturity": "factual",
+      "evidenceClass": "owner-reported",
+      "claimIds": [
+        "SRC-044",
+        "PE-016",
+        "EXP-01",
+        "EXP-02",
+        "EXP-03",
+        "EXP-04",
+        "EXP-05",
+        "EXP-06",
+        "EXP-07",
+        "EXP-08",
+        "EXP-09",
+        "EXP-10",
+        "EXP-11",
+        "EXP-12"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": null
+    },
+    {
+      "id": "src-047-en",
+      "locale": "en",
+      "title": "SRC-047 · Spree #11182: Change integer id columns into bigint",
+      "statement": "PR #11182, submitted by szymoniwacz, merged 2021-07-27; metadata and patches checked 2026-12-05. Two migrations change integer reference columns to bigint in core and API, including OAuth references. PR submission does not establish sole authorship or production guarantees. No code is copied.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "CASE-05",
+        "PE-001",
+        "SRC-047"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/spree/spree/pull/11182"
+    },
+    {
+      "id": "src-048-en",
+      "locale": "en",
+      "title": "SRC-048 · Spree #11155: Add Store to StoreCredit association",
+      "statement": "PR #11155, submitted by szymoniwacz, merged 2021-07-16; metadata and patches checked 2026-12-05. Store association, store_id backfill and store/currency propagation through order, checkout and reimbursement, with adapted tests. PR submission does not establish sole authorship or production guarantees. No code is copied.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "CASE-05",
+        "PE-002",
+        "SRC-048"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/spree/spree/pull/11155"
+    },
+    {
+      "id": "src-049-en",
+      "locale": "en",
+      "title": "SRC-049 · Spree #11000: Do not return other users credit cards for admin user",
+      "statement": "PR #11000, submitted by szymoniwacz, merged 2021-04-29; metadata and patches checked 2026-12-05. Current-user storefront card scope and an administrator regression test. PR submission does not establish sole authorship or production guarantees. No code is copied.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "CASE-05",
+        "PE-003",
+        "SRC-049"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/spree/spree/pull/11000"
+    },
+    {
+      "id": "src-044-pl",
+      "locale": "pl",
+      "title": "SRC-044 · chronologia podana przez właściciela",
+      "statement": "Zatwierdzony do publikacji wycinek chronologii EXP-01–12 podany przez właściciela. PE-016 pozostaje relacją właściciela. Nie jest to niezależna weryfikacja zatrudnienia; prywatne dokumenty nie są publikowane.",
+      "maturity": "factual",
+      "evidenceClass": "owner-reported",
+      "claimIds": [
+        "SRC-044",
+        "PE-016",
+        "EXP-01",
+        "EXP-02",
+        "EXP-03",
+        "EXP-04",
+        "EXP-05",
+        "EXP-06",
+        "EXP-07",
+        "EXP-08",
+        "EXP-09",
+        "EXP-10",
+        "EXP-11",
+        "EXP-12"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": null
+    },
+    {
+      "id": "src-047-pl",
+      "locale": "pl",
+      "title": "SRC-047 · Spree #11182: Change integer id columns into bigint",
+      "statement": "PR #11182, zgłoszony przez szymoniwacz, scalony 2021-07-27; metadane i patche sprawdzone 2026-12-05. Dwie migracje zmieniają referencje integer na bigint w core i API, w tym referencje OAuth. Zgłoszenie PR nie oznacza wyłącznego autorstwa ani gwarancji produkcyjnej. Kod nie jest kopiowany.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "CASE-05",
+        "PE-001",
+        "SRC-047"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/spree/spree/pull/11182"
+    },
+    {
+      "id": "src-048-pl",
+      "locale": "pl",
+      "title": "SRC-048 · Spree #11155: Add Store to StoreCredit association",
+      "statement": "PR #11155, zgłoszony przez szymoniwacz, scalony 2021-07-16; metadane i patche sprawdzone 2026-12-05. Powiązanie ze sklepem, uzupełnienie store_id i przekazanie sklepu/waluty w zamówieniach, checkout i zwrotach, z dostosowanymi testami. Zgłoszenie PR nie oznacza wyłącznego autorstwa ani gwarancji produkcyjnej. Kod nie jest kopiowany.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "CASE-05",
+        "PE-002",
+        "SRC-048"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/spree/spree/pull/11155"
+    },
+    {
+      "id": "src-049-pl",
+      "locale": "pl",
+      "title": "SRC-049 · Spree #11000: Do not return other users credit cards for admin user",
+      "statement": "PR #11000, zgłoszony przez szymoniwacz, scalony 2021-04-29; metadane i patche sprawdzone 2026-12-05. Zakres kart Storefront ograniczony do bieżącego użytkownika i test regresyjny dla administratora. Zgłoszenie PR nie oznacza wyłącznego autorstwa ani gwarancji produkcyjnej. Kod nie jest kopiowany.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "CASE-05",
+        "PE-003",
+        "SRC-049"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/spree/spree/pull/11000"
+    }
+  ]
+}

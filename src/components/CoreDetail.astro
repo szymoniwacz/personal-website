@@ -18,7 +18,7 @@ const related = core.items.filter(other => item.relatedIds.includes(other.id));
     <dt>{pl ? 'Rola' : 'Role'}</dt><dd>{item.role}</dd>
     <dt>{factual ? (pl ? 'Okres · dokładność do miesiąca' : 'Period · month precision') : (pl ? 'Okres fikcyjny' : 'Fictional period')}</dt><dd><time datetime={item.start}>{item.start}</time> – {item.end ? <time datetime={item.end}>{item.end}</time> : (pl ? 'obecnie' : 'present')}</dd>
     <dt>{pl ? 'Dojrzałość / zakres' : 'Maturity / scope'}</dt><dd>{factual ? (pl ? 'Faktyczny' : 'Factual') : (pl ? 'Syntetyczny' : 'Synthetic')} / {scopeLabel(item.scope, item.locale)}</dd>
-    <dt>{factual ? (pl ? 'Technologie' : 'Stack') : (pl ? 'Technologie przykładu' : 'Example stack')}</dt><dd>{item.stack.join(', ')}</dd>
+    <dt>{factual ? (pl ? 'Technologie / obszary' : 'Technologies / areas') : (pl ? 'Technologie przykładu' : 'Example stack')}</dt><dd>{item.stack.join(', ')}</dd>
     <dt>{factual ? (pl ? 'Aktualizacja / zatwierdzenie' : 'Updated / cleared') : (pl ? 'Wersja / przegląd przykładu' : 'Fixture version / review date')}</dt><dd><time datetime={item.updated}>{item.updated}</time> / {factual ? item.review!.reviewed : 'fixture-v1'}</dd>
   </dl>
   {[[pl ? 'Kontekst' : 'Context', item.context], [pl ? 'Decyzja i kompromisy' : 'Decision and trade-offs', item.decision], [pl ? 'Wynik' : 'Outcome', item.outcome], [pl ? 'Ograniczenia' : 'Limitations', item.limitations]].map(([heading, content]) => <section><h2>{heading}</h2><p>{content}</p></section>)}

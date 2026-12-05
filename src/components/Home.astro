@@ -9,6 +9,7 @@ import { routeFor } from '../lib/content';
 interface Props { locale: 'en' | 'pl' }
 const { locale } = Astro.props;
 const pl = locale === 'pl';
+const professionalCase = core.items.find(item => item.locale === locale && item.kind === 'case' && item.maturity === 'factual');
 const selected = core.items.find(item => item.locale === locale && item.kind === 'project');
 ---
 <section class="hero" aria-labelledby="page-title">
@@ -16,14 +17,14 @@ const selected = core.items.find(item => item.locale === locale && item.kind ===
     <p class="eyebrow">{pl ? 'Dziennik inżynierski / przykład układu' : 'Engineering journal / layout fixture'}</p>
     <h1 id="page-title">{pl ? 'Syntetyczny szkielet' : 'Foundation fixture'}</h1>
     <p class="lead">{pl ? 'Czytelna przestrzeń na decyzje, kontekst i dowody.' : 'Room for decisions, context, and evidence.'}</p>
-    <p>{pl ? 'Wszystkie przykłady są fikcyjne. Treści zawodowe, CV i kontakt wymagają osobnego zatwierdzenia.' : 'All examples are fictional. Career content, CV, and contact details await separate approval.'}</p>
+    <p>{pl ? 'Zatwierdzona chronologia zawodowa i publiczne zmiany w Spree są dostępne w sekcji Doświadczenie. Przykłady syntetyczne są oznaczone; CV i kontakt wymagają osobnego zatwierdzenia.' : 'Cleared career chronology and public Spree contributions are available under Experience. Synthetic examples are labeled; CV and contact details await separate approval.'}</p>
     <div class="actions"><a class="button" href="#examples">{pl ? 'Zobacz przykłady' : 'Explore examples'}</a><a href={sectionRoute(locale, 'cv')}>{pl ? 'CV · status i przykład HTML' : 'CV · status and HTML example'}</a><a href={sectionRoute(locale, 'contact')}>{labels[locale].contact}</a></div>
   </div>
   <aside class="panel" aria-labelledby="context-title">
     <p class="eyebrow">{pl ? 'Kontekst przed wnioskami' : 'Context before conclusions'}</p>
     <h2 id="context-title">{pl ? 'Dowody z ograniczeniami' : 'Evidence with limitations'}</h2>
     <p>{pl ? 'Ten układ pokazuje hierarchię informacji i stany komponentów. Nie stanowi dowodu doświadczenia ani wyniku badania.' : 'This layout demonstrates information hierarchy and component states. It is not evidence of experience or a research result.'}</p>
-    <span class="tag">{pl ? 'Syntetyczne / bez danych osobowych' : 'Synthetic / no personal data'}</span>
+    <span class="tag">{pl ? 'Przykład układu' : 'Layout example'}</span>
   </aside>
 </section>
 <section id="examples" aria-labelledby="examples-title">
@@ -36,13 +37,14 @@ const selected = core.items.find(item => item.locale === locale && item.kind ===
       <p>{entry.summary}</p>
       <p class="meta">{pl ? 'Aktualizacja' : 'Updated'} <time datetime={entry.updated}>{entry.updated}</time></p>
     </article>)}
-    <Notice state="empty" title={pl ? 'Brak zatwierdzonych studiów przypadku' : 'No approved case studies'}>{pl ? 'Puste miejsce oznacza brak zatwierdzonych materiałów, nie brak doświadczenia.' : 'An empty collection means approved material is not available; it makes no claim about experience.'}</Notice>
+    {professionalCase ? <article class="card"><h3><a href={coreRoute(professionalCase)}>{professionalCase.title}</a></h3><p>{professionalCase.summary}</p></article> : <Notice state="empty" title={pl ? 'Brak zatwierdzonych studiów przypadku' : 'No approved case studies'}>{pl ? 'Puste miejsce oznacza brak zatwierdzonych materiałów, nie brak doświadczenia.' : 'An empty collection means approved material is not available; it makes no claim about experience.'}</Notice>}
   </div>
 </section>
 <section aria-labelledby="states-title">
   <p class="eyebrow">02 / {pl ? 'Stany komponentów' : 'Component states'}</p>
   <h2 id="states-title">{pl ? 'Jawne ograniczenia' : 'Explicit limitations'}</h2>
   <div class="grid">
+    <Notice state="empty" title={pl ? 'Pusto · przykład stanu' : 'Empty · state example'}>{pl ? 'Fikcyjna kolekcja bez wyników ilustruje stan pusty. Zatwierdzony przypadek Spree jest dostępny powyżej.' : 'A fictional collection with no results illustrates the empty state. The cleared Spree case is available above.'}</Notice>
     <Notice state="stale" title={pl ? 'Nieaktualne · przykład' : 'Stale · fixture'}>{pl ? 'Przykładowy zapis wymaga przeglądu przed użyciem. To nie są bieżące dane.' : 'An example snapshot needs review before use. This is not current data.'}</Notice>
     <div class="card"><h3><a href={playgroundRoute(locale)}>Playground</a></h3><p>{pl ? 'Sześć syntetycznych przykładów edukacyjnych z opisami i opcjonalnymi kontrolkami.' : 'Six synthetic educational examples with text explanations and optional controls.'}</p></div>
     <Notice state="unavailable" title={pl ? 'Materiały · niedostępne' : 'Assets · unavailable'}>{pl ? 'Brak zatwierdzonych zdjęć i pliku CV do pobrania.' : 'Approved photos and a downloadable CV are not available.'}</Notice>
@@ -51,6 +53,6 @@ const selected = core.items.find(item => item.locale === locale && item.kind ===
   </div>
 </section>
 
-<section aria-labelledby="core-title"><h2 id="core-title">{pl ? 'Przegląd treści' : 'Content overview'}</h2><p>{pl ? 'Specjalizacja i historia właściciela nie są jeszcze zatwierdzone. Poniżej wyłącznie fikcyjne role i dowody.' : 'The owner’s specialization and history are not yet approved. The roles and evidence below are fictional only.'}</p><ul>{(['experience', 'projects', 'about'] as const).map(section => <li><a href={sectionRoute(locale, section)}>{labels[locale][section]}</a></li>)}</ul>{selected && <p><a href={coreRoute(selected)}>{pl ? 'Wybrany fikcyjny projekt' : 'Selected fictional project'}</a></p>}</section>
+<section aria-labelledby="core-title"><h2 id="core-title">{pl ? 'Przegląd treści' : 'Content overview'}</h2><p>{pl ? 'Chronologia jest relacją właściciela, bez niezależnej weryfikacji zatrudnienia. Przypadek Spree odsyła do publicznych PR-ów i opisuje ograniczenia dowodów.' : 'The chronology is owner-reported, without independent employment verification. The Spree case links public PRs and states the evidence limits.'}</p><ul>{(['experience', 'projects', 'about'] as const).map(section => <li><a href={sectionRoute(locale, section)}>{labels[locale][section]}</a></li>)}</ul>{selected && <p><a href={coreRoute(selected)}>{pl ? 'Wybrany fikcyjny projekt' : 'Selected fictional project'}</a></p>}</section>
 
 <section><h2><a href={navigatorRoute(locale)}>{pl ? 'Nawigator dowodów' : 'Evidence navigator'}</a></h2><p>{pl ? 'Przygotowane tematy FAQ, syntetyczne fragmenty i ich źródła z jawnymi ograniczeniami.' : 'Prepared FAQ topics, synthetic excerpts and their sources with explicit limitations.'}</p></section>

@@ -10,8 +10,10 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 G09 adds [factual professional-content support](docs/professional-content.md),
 month-level chronology, explicit public clearance/provenance checks and canonical
-case routes. No supplied candidate had established item-level publication
-clearance; the corpus remains synthetic and unavailable states remain truthful.
+case routes. D-036 adds the individually authorized EN/PL EXP-01–12 chronology
+and CASE-05 Spree contribution case after bounded review and source refresh.
+Chronology remains owner-reported; other cases, CV and contact retain truthful
+unavailable states. Labeled synthetic fixtures remain until G14 integration.
 The [roadmap](.ai/project/roadmap.md#g09g14-factual-content-follow-up-sequence)
 records the additional G09–G14 sequence; later goals require separate starts.
 

@@ -8,7 +8,7 @@ const pl = locale === 'pl';
 const entries = documents.filter(item => item.locale === locale);
 ---
 <h1>{pl ? 'Wyszukiwanie' : 'Search'}</h1>
-<p class="lead">{pl ? 'Tylko syntetyczne przykłady. Zapytania pozostają w tej karcie przeglądarki.' : 'Synthetic examples only. Queries stay in this browser tab.'}</p>
+<p class="lead">{pl ? 'Zatwierdzone materiały zawodowe i oznaczone przykłady syntetyczne. Zapytania pozostają w tej karcie przeglądarki.' : 'Cleared professional material and labeled synthetic examples. Queries stay in this browser tab.'}</p>
 <div data-local-search data-locale={locale}>
   <form hidden role="search" data-search-controls>
     <label for="query">{pl ? 'Szukaj w treści' : 'Search content'}</label>

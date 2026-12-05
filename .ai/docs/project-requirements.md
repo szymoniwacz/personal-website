@@ -293,3 +293,13 @@ manual, empirical and release gates. REQ-001/002/008/018/019/021/022/024 and
 VAL-008/009/010/011/013 retain their existing acceptance wording; support tests
 are not factual-content acceptance. The G09–G14 roadmap is additional planned
 work, with separate starts for later goals and D-022 operational deferral intact.
+
+
+### G09 individually authorized content follow-up
+
+D-036 supersedes the initial omission disposition for EXP-01–12 and CASE-05 only.
+Both locales now carry the owner-reported month chronology and the reverified
+bounded public-contribution case. [Current content/review evidence](../../docs/professional-content.md)
+records per-item clearance, source refresh, exclusions and validation. Existing
+REQ/VAL acceptance wording remains unchanged. This content slice does not close
+CV/contact/identity, manual accessibility, empirical or release gates.

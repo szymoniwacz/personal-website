@@ -189,7 +189,7 @@ not rewrite historical acceptance, close empirical gaps or authorize later goals
 
 | Goal | Issue | Planned scope | Prerequisite / current boundary |
 |---|---|---|---|
-| G09 | [#27](https://github.com/szymoniwacz/personal-website/issues/27) | Professional chronology and cases | Local execution authorized; factual schema support, no individually cleared candidate copy |
+| G09 | [#27](https://github.com/szymoniwacz/personal-website/issues/27) | Professional chronology and cases | D-036: EXP-01–12 and CASE-05 individually cleared and added; PR #33 awaits human review/merge |
 | G10 | [#28](https://github.com/szymoniwacz/personal-website/issues/28) | Independent projects, public contributions and reviewed snapshots | G09 merged/verified; separate local start and item clearance |
 | G11 | [#29](https://github.com/szymoniwacz/personal-website/issues/29) | Personal identity and About | G10 merged/verified; separate local start and item/asset clearance |
 | G12 | [#30](https://github.com/szymoniwacz/personal-website/issues/30) | Public HTML/PDF CV and direct contact | G11 merged/verified; separate local start; REQ-007 remains blocked without cleared source/assets |
@@ -202,3 +202,15 @@ review inputs are not approval records. [G09 evidence](../../docs/professional-c
 records omissions and future editing checks. Stage 14 empirical collection,
 manual accessibility, D-022 operational decisions and stage 15 release remain
 separately gated. No Project Execution, automatic delegation, auto-merge or deployment.
+
+
+### G09 publication follow-up
+
+D-036 supersedes the initial D-035 omission disposition for EXP-01–12 and CASE-05
+only. The bilingual factual slice is now implemented in PR #33 after public PR
+reverification and bounded accuracy/confidentiality/rights review. Chronology
+remains owner-reported; no commercial case detail, impact metric or exact
+individual/team/AI split is inferred. [Current evidence](../../docs/professional-content.md)
+records all exclusions and remaining gates. G10–G14 are still planned and need
+separate local starts after verified predecessor merge. Earlier G09 support-only
+notes are historical snapshots.
