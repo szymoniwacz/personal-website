@@ -166,3 +166,10 @@ checks and production metadata remain content-dependent release gates.
 | ID | Decision | Evidence / boundary |
 |---|---|---|
 | D-031 | Execute Agent Goal #13 locally after merged bootstrap #17 and G04 #22 with passing PR/main CI. Add release-only EN/PL local search, portfolio filters and offline reviewed GitHub snapshot preparation. Keep the public repo allowlist/cache empty until item-level clearance; no live network adapter, token, schedule or cloud job. Validate, review and open one signed PR. | Owner's explicit local instruction, 2026-12-05; [search/snapshots evidence](../../docs/search-snapshots.md). Human merge only; no auto-merge, deployment, G06–G08 start, factual publication approval or empirical closeout. |
+
+
+## G06 local execution
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-032 | Execute Agent Goal #14 locally after bootstrap #17 and G05 #23 merged with passing PR/main CI. Add six bounded EN/PL educational playground examples, complete static explanations and on-request local controls, deterministic tests and separate optional asset measurements. | Owner’s explicit local instruction, 2026-12-05; [playground evidence](../../docs/playground.md). Validate, review and open one signed PR; human merge only. No auto-merge, deployment, live execution/network, G07–G08 start, factual publication approval or empirical closeout. |

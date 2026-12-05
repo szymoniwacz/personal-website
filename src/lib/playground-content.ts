@@ -1,0 +1,49 @@
+import type { Locale } from './content.ts';
+export const lessonIds = ['terminal', 'ruby', 'analytics', 'retry', 'queries', 'migration'] as const;
+export type LessonId = typeof lessonIds[number];
+export const copy = {
+  en: {
+    title: 'Engineering playground',
+    lead: 'Six small, deterministic educational examples. Read every explanation below, or load optional local controls.',
+    limitation: 'Synthetic / educational only. Prepared output and invented counts are not measured owner outcomes, proof of skill, database safety or production reliability. No Ruby VM, shell, live database, migration or network tool runs here.',
+    load: 'Load local controls', loading: 'Loading local controls…', ready: 'Local controls ready.', error: 'Controls unavailable. All explanations and prepared results remain below. Try loading again.', reset: 'Reset',
+    links: 'Conventional routes', projects: 'Projects', about: 'About',
+    terminal: { title: 'Allowlisted terminal explorer', text: 'Enter only help, projects, skills, about or clear. These select prepared text; they execute no commands. Unknown input gets a fixed response. Projects and About are also ordinary links below.', label: 'Command', action: 'Show prepared response' },
+    ruby: { title: 'Prepared Ruby input/output', text: 'The prepared map example doubles three integers: [1, 2, 3] becomes [2, 4, 6]. An empty array stays empty. This is a fixed illustration, not live Ruby execution.', label: 'Ruby example', action: 'Show prepared output' },
+    analytics: { title: 'Synthetic analytics', text: 'Invented fixture: read 6 + retry 2 + read 2 = 10 events. Read totals 8 (80%); retry totals 2 (20%); a missing category totals 0 (0%). Percentages use the whole fixture as denominator. No visitors are tracked or measured.', label: 'Synthetic category', action: 'Show synthetic count' },
+    retry: { title: 'Bounded retry / Retry-After', text: 'Synthetic policy: only 429 and 503 retry, with waits max(1, 2 seconds of exponential backoff, Retry-After). Success stops; other errors stop. At most three attempts and 60 total virtual waiting seconds. An oversized server wait stops the simulation instead of retrying early. Missing/malformed hints use backoff; past dates mean zero additional server wait. The fixed clock starts 1 January 2026 UTC. No real wait or network request occurs. Real systems need idempotency, jitter, timeouts and context-specific policies.', label: 'Prepared response sequence', action: 'Simulate virtual attempts' },
+    queries: { title: 'Rails scopes and eager loading', text: 'Prepared database lesson 1 of 2. Fictional data: three orders, two paid orders, a distinct customer per order. All + lazy customer loading: 4 synthetic queries; paid scope + lazy: 3; paid scope + preload: 2. Scope chooses rows; eager loading avoids repeated association reads. These counts assume this exact fixture and no query cache; joins, Rails versions, pagination, memory and real query plans can differ. This runs no database and proves no optimization or owner skill.', label: 'Prepared query', action: 'Show synthetic query count' },
+    migration: { title: 'Expand → backfill → switch → contract', text: 'Prepared database lesson 2 of 2. Expand adds a nullable replacement while preserving the old field; DDL may need a schema lock. Backfill copies bounded batches with conceptual row locks and checkpoints while reads still use the old field. Switch requires validation, synchronized writes and compatible readers; stop on mismatch. Contract removes the old field only after all old readers are retired and rollback is planned; destructive DDL may lock and is not generally reversible. The controls only move through this conceptual order. They do not model real traffic, locks, concurrent writes or database-specific guarantees.', label: 'Migration state', action: 'Advance conceptual stage' },
+    migrationStates: [
+      'Expand: add nullable replacement; retain old reads/writes. Conceptual schema lock; verify compatibility before backfill.',
+      'Backfill: bounded batches and checkpoint; conceptual row locks. Old reads remain available. Try the prepared failure.',
+      'Switch: verify backfill and synchronized writes; move compatible readers. A mismatch requires stopping, not proceeding.',
+      'Contract: retire old readers and plan recovery before destructive removal. Conceptual schema lock; no rollback guarantee.',
+      'Done: conceptual sequence complete only. No migration executed or safety demonstrated.',
+    ],
+    failed: 'Backfill failed: checkpoint retained; old reads remain. Advance is blocked. Recover conceptually, then resume from this stage. No real data was changed.', fail: 'Inject backfill failure', recover: 'Recover at checkpoint',
+    hint: 'Retry-After (seconds or HTTP date)', empty: 'Empty array', numbers: 'Three integers', all: 'All', missing: 'Missing category', unscoped: 'All / lazy', scoped: 'Paid / lazy', preloaded: 'Paid / preload',
+  },
+  pl: {
+    title: 'Playground inżynierski',
+    lead: 'Sześć małych, deterministycznych przykładów edukacyjnych. Przeczytaj opisy lub wczytaj opcjonalne lokalne kontrolki.',
+    limitation: 'Syntetyczne / wyłącznie edukacyjne. Przygotowane wyniki i wymyślone liczby nie są pomiarami wyników właściciela, dowodem umiejętności, bezpieczeństwa bazy ani niezawodności produkcyjnej. Nie uruchamiamy Ruby VM, powłoki, bazy, migracji ani narzędzi sieciowych.',
+    load: 'Wczytaj lokalne kontrolki', loading: 'Wczytywanie lokalnych kontrolek…', ready: 'Lokalne kontrolki gotowe.', error: 'Kontrolki niedostępne. Opisy i przygotowane wyniki pozostają poniżej. Spróbuj wczytać ponownie.', reset: 'Resetuj',
+    links: 'Zwykłe odnośniki', projects: 'Projekty', about: 'O stronie',
+    terminal: { title: 'Terminal z listą dozwolonych poleceń', text: 'Wpisz tylko help, projects, skills, about lub clear. Wybierają przygotowany tekst i nie wykonują poleceń. Inny tekst daje stałą odpowiedź. Projekty i O stronie to również zwykłe odnośniki poniżej.', label: 'Polecenie', action: 'Pokaż przygotowaną odpowiedź' },
+    ruby: { title: 'Przygotowane wejście/wyjście Ruby', text: 'Przykład map podwaja trzy liczby: [1, 2, 3] daje [2, 4, 6]. Pusta tablica pozostaje pusta. To stała ilustracja, a nie wykonywanie Ruby.', label: 'Przykład Ruby', action: 'Pokaż przygotowany wynik' },
+    analytics: { title: 'Syntetyczna analityka', text: 'Wymyślone dane: read 6 + retry 2 + read 2 = 10 zdarzeń. Read daje 8 (80%); retry 2 (20%); brak kategorii 0 (0%). Mianownikiem jest cały zestaw. Nie śledzimy ani nie mierzymy odwiedzających.', label: 'Syntetyczna kategoria', action: 'Pokaż syntetyczną liczbę' },
+    retry: { title: 'Ograniczone ponawianie / Retry-After', text: 'Syntetyczna polityka: ponawiamy tylko 429 i 503, czekając max(1, 2 sekundy wykładniczego opóźnienia, Retry-After). Sukces i inne błędy kończą próbę. Maksymalnie trzy próby i 60 wirtualnych sekund oczekiwania łącznie. Zbyt długie oczekiwanie serwera kończy symulację zamiast ponawiać za wcześnie. Brak lub błędna wskazówka oznacza backoff; przeszła data nie dodaje oczekiwania. Stały zegar zaczyna od 1 stycznia 2026 UTC. Nie ma rzeczywistego czekania ani sieci. Rzeczywiste systemy wymagają idempotencji, jittera, limitów czasu i polityki dobranej do kontekstu.', label: 'Przygotowana sekwencja odpowiedzi', action: 'Symuluj wirtualne próby' },
+    queries: { title: 'Zakresy Rails i eager loading', text: 'Przygotowana lekcja baz danych 1 z 2. Fikcyjne dane: trzy zamówienia, dwa opłacone, osobny klient dla każdego. Wszystkie + lazy: 4 syntetyczne zapytania; zakres paid + lazy: 3; zakres paid + preload: 2. Zakres wybiera wiersze; eager loading unika powtarzanych odczytów powiązań. Liczby zakładają dokładnie ten zestaw bez cache zapytań; złączenia, wersja Rails, stronicowanie, pamięć i plany mogą się różnić. Bez uruchamiania bazy, dowodu optymalizacji ani umiejętności właściciela.', label: 'Przygotowane zapytanie', action: 'Pokaż syntetyczną liczbę zapytań' },
+    migration: { title: 'Expand → backfill → switch → contract', text: 'Przygotowana lekcja baz danych 2 z 2. Expand dodaje pole nullable i zachowuje stare; DDL może wymagać blokady schematu. Backfill kopiuje ograniczone partie z umownymi blokadami wierszy i checkpointami; odczyty nadal używają starego pola. Switch wymaga walidacji, zsynchronizowanych zapisów i zgodnych czytników; rozbieżność oznacza stop. Contract usuwa stare pole dopiero po wycofaniu starych czytników i zaplanowaniu odzyskania; destrukcyjny DDL może blokować i nie zawsze da się go odwrócić. Kontrolki przechodzą tylko tę umowną kolejność. Nie modelują ruchu, blokad, współbieżności ani gwarancji konkretnej bazy.', label: 'Stan migracji', action: 'Przejdź do kolejnego etapu' },
+    migrationStates: [
+      'Expand: dodaj pole nullable; zachowaj stare odczyty/zapisy. Umowna blokada schematu; sprawdź zgodność przed backfill.',
+      'Backfill: ograniczone partie i checkpoint; umowne blokady wierszy. Stare odczyty działają. Wypróbuj przygotowany błąd.',
+      'Switch: sprawdź backfill i zgodność zapisów; przełącz zgodne czytniki. Rozbieżność wymaga zatrzymania.',
+      'Contract: wycofaj stare czytniki i zaplanuj odzyskanie przed usunięciem. Umowna blokada schematu; brak gwarancji rollback.',
+      'Koniec: tylko umowna sekwencja. Nie wykonano migracji ani nie wykazano bezpieczeństwa.',
+    ],
+    failed: 'Błąd backfill: checkpoint zachowany; stare odczyty działają. Przejście dalej zablokowane. Odzyskaj umownie stan i wznów ten etap. Żadne dane nie zostały zmienione.', fail: 'Symuluj błąd backfill', recover: 'Odzyskaj przy checkpoint',
+    hint: 'Retry-After (sekundy lub data HTTP)', empty: 'Pusta tablica', numbers: 'Trzy liczby', all: 'Wszystkie', missing: 'Brak kategorii', unscoped: 'Wszystkie / lazy', scoped: 'Paid / lazy', preloaded: 'Paid / preload',
+  },
+} satisfies Record<Locale, unknown>;

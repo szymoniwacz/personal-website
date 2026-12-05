@@ -1,4 +1,6 @@
 ---
+import Playground from '../components/Playground.astro';
+import { playgroundRoute } from '../lib/playground';
 import Search from '../components/Search.astro';
 import { searchRoute } from '../lib/search';
 import FixtureDetail from '../components/FixtureDetail.astro';
@@ -18,6 +20,7 @@ import { writingRoute, articleRoute } from '../lib/writing';
 import type { Article } from '../lib/writing';
 export function getStaticPaths() {
   return [
+    ...(['en', 'pl'] as const).map(locale => ({ params: { route: playgroundRoute(locale).slice(1, -1) }, props: { locale, playground: true } })),
     ...(['en', 'pl'] as const).map(locale => ({ params: { route: searchRoute(locale).slice(1, -1) }, props: { locale, searchPage: true } })),
     ...(['en', 'pl'] as const).map(locale => ({ params: { route: writingRoute(locale).slice(1, -1) }, props: { locale, writing: true } })),
     ...articles.map(article => ({ params: { route: articleRoute(article).slice(1, -1) }, props: { locale: article.locale, writing: true, article } })),
@@ -26,10 +29,10 @@ export function getStaticPaths() {
     ...core.items.map(item => ({ params: { route: coreRoute(item).slice(1, -1) }, props: { section: null, locale: item.locale, item } })),
   ];
 }
-interface Props { searchPage?: boolean; writing?: boolean; article?: Article; legacy?: Entry; section: Section | null; locale: Locale; item: CoreItem | null }
-const { section, locale, item, legacy, writing, article, searchPage } = Astro.props;
-const alternate = legacy || writing || searchPage ? undefined : item ? coreRoute(core.items.find(other => other.translationKey === item.translationKey && other.locale !== locale)!) : sectionRoute(locale === 'en' ? 'pl' : 'en', section!);
+interface Props { playground?: boolean; searchPage?: boolean; writing?: boolean; article?: Article; legacy?: Entry; section: Section | null; locale: Locale; item: CoreItem | null }
+const { section, locale, item, legacy, writing, article, searchPage, playground } = Astro.props;
+const alternate = legacy || writing || searchPage || playground ? undefined : item ? coreRoute(core.items.find(other => other.translationKey === item.translationKey && other.locale !== locale)!) : sectionRoute(locale === 'en' ? 'pl' : 'en', section!);
 ---
-{searchPage ? <Shell title={locale === 'pl' ? 'Wyszukiwanie' : 'Search'} locale={locale}><Search locale={locale} /></Shell> : writing ? <Shell title={article?.title ?? (locale === 'pl' ? 'Artykuły' : 'Writing')} locale={locale}><Writing locale={locale} article={article} /></Shell> : legacy ? <FixtureDetail entry={legacy} /> : <Shell title={item?.title ?? labels[locale][section!]} locale={locale} translationHref={alternate!}>
+{playground ? <Shell title={locale === 'pl' ? 'Playground inżynierski' : 'Engineering playground'} locale={locale}><Playground locale={locale} /></Shell> : searchPage ? <Shell title={locale === 'pl' ? 'Wyszukiwanie' : 'Search'} locale={locale}><Search locale={locale} /></Shell> : writing ? <Shell title={article?.title ?? (locale === 'pl' ? 'Artykuły' : 'Writing')} locale={locale}><Writing locale={locale} article={article} /></Shell> : legacy ? <FixtureDetail entry={legacy} /> : <Shell title={item?.title ?? labels[locale][section!]} locale={locale} translationHref={alternate!}>
   {item ? <CoreDetail item={item} /> : <CoreOverview section={section!} locale={locale} />}
 </Shell>}

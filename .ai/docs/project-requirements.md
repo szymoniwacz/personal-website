@@ -244,3 +244,16 @@ The live allowlist/cache remain empty until item-level publication clearance; no
 live adapter, schedule, cloud job, token, empirical relevance/participant evidence,
 manual screen-reader acceptance, release waiver or full requirement completion
 follows. Preserve REQ acceptance text, all RV/HYP/source IDs and D-022 gates.
+
+
+## G06 capability evidence
+
+D-032 / Goal #14 adds six bounded EN/PL educational playground examples with
+prepared output/pure logic, full static text and conventional links, on-request
+keyboard controls and deterministic failure/reset tests. [Playground evidence](../../docs/playground.md)
+records REQ-013/018/019/020/021/022/024 and VAL-008/010/011/012/013 capability
+coverage and limits. RV-04/05/10 label assertions remain desk-derived capability
+checks, not observed participant comprehension or proof of owner skill, real
+outcomes, database safety or production reliability. All item-level publication,
+manual screen-reader/device/zoom, empirical and D-022 operational gates remain.
+No requirement acceptance text, HYP, source or prior decision is replaced.

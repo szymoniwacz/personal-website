@@ -73,3 +73,22 @@ console.log(`Static output valid: ${html.size} routes, local links/anchors/asset
 const homeBytes = gzipSync(html.get('index.html')!).byteLength + cssBytes + jsBytes;
 if (cssBytes > 40 * 1024 || jsBytes > 50 * 1024 || homeBytes > 500 * 1024) throw new Error('Provisional initial asset budget exceeded');
 console.log(`Gzip bytes (all emitted assets): CSS=${cssBytes}, JS=${jsBytes}; home HTML + all assets=${homeBytes}. Excludes HTTP headers/cache; not CWV or field evidence.`);
+
+// Supplement the unchanged conservative all-emitted budget with direct page assets
+// and the optional dynamic module. Browser request tests verify the loading boundary.
+const optionalFiles = files.filter(file => file.isFile() && /^playground\.[a-zA-Z0-9_-]+\.js$/.test(file.name));
+if (optionalFiles.length !== 1) throw new Error('Expected one optional playground module');
+const optionalPath = relative(root, join(optionalFiles[0]!.parentPath, optionalFiles[0]!.name));
+const optionalBytes = gzipSync(await readFile(resolve(root, optionalPath))).byteLength;
+for (const path of ['index.html', 'playground/index.html']) {
+  const text = html.get(path)!;
+  if (text.includes(`/${optionalPath}`)) throw new Error('Optional demo eagerly referenced by HTML');
+  const assets = [...new Set([...text.matchAll(/(?:src|href)="(\/_astro\/[^"?#]+\.(?:js|css))"/g)].map(match => match[1]!.slice(1)))];
+  let directJs = 0; let directCss = 0;
+  for (const asset of assets) {
+    const bytes = gzipSync(await readFile(resolve(root, asset))).byteLength;
+    if (asset.endsWith('.js')) directJs += bytes; else directCss += bytes;
+  }
+  console.log(`Direct HTML assets ${path}: gzip JS=${directJs}, CSS=${directCss}, HTML+direct assets=${gzipSync(text).byteLength + directJs + directCss}`);
+}
+console.log(`Optional playground activation module: gzip JS=${optionalBytes}; separately loaded on request. Direct-asset report excludes transitive imports; all-emitted budget above remains the conservative bound.`);

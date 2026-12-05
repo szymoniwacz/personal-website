@@ -151,3 +151,17 @@ remain desk-derived; no HYP, empirical gate or claim publication gate closes.
 VAL-008/011/013 have foundation evidence only, not full product/release acceptance.
 D-022 domain/DNS, provider, costs, deployment, production headers/TLS and rollback
 remain deferred. Human review/merge is required; no auto-merge or deployment.
+
+
+## G06 browser-tooling compatibility pin
+
+G06 pins `@playwright/test` and the explicit `playwright-core` axe peer to 1.64.1
+to avoid the Firefox 159/build 1572 native ARIA-reflection crash documented in
+[Playwright #43967](https://github.com/microsoft/playwright/issues/43967).
+The 1.64.1 bundle uses Firefox 157/build 1555. The matching peer pin prevents
+mixed-version Page types and duplicate cores. All Chromium/Firefox/WebKit and axe
+checks remain enabled; no runtime dependency or CI permission changed.
+[Playground evidence](playground.md) records the failed attempts, exact pin and
+actual validation. Revisit when a stable bundle includes the Firefox fix; validate
+all engines before updating. This is development tooling, not production support
+or a waiver of manual accessibility and release gates.
