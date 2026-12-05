@@ -23,9 +23,10 @@ analytics collection is assumed.
 ## First useful version and boundaries
 
 P0 is the core release scope; P1 is the enhanced first release after core and
-requires its own checks. P2 is separately gated. D-025 authorizes stage 13
-bootstrap and issue preparation only; a separate local instruction is required to start a goal.
-No runtime, scaffold, service, purchase, outreach or publication starts here.
+requires its own checks. P2 is separately gated. D-025 authorized stage 13
+bootstrap/backlog preparation; D-027 now authorizes only G01 local synthetic
+foundation execution after bootstrap merge. No service, purchase, outreach,
+real-content publication or deployment starts here.
 Optional LLM, newsletter, appointment scheduling and live execution remain gated;
 contact form, accounts, production database and server are outside the core.
 
