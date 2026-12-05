@@ -96,7 +96,11 @@ for (const width of [320, 640, 960, 1280]) {
     await page.setViewportSize({ width, height: 900 });
     for (const route of ['/', '/pl/', '/fixtures/example/', '/pl/fixtures/przyklad/', '/404.html']) {
       await page.goto(route);
-      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+      const overflow = await page.evaluate(() => ({
+        width: innerWidth, scrollWidth: document.documentElement.scrollWidth,
+        elements: [...document.querySelectorAll('main *')].filter(node => node.getBoundingClientRect().right > innerWidth).map(node => ({ tag: node.tagName, text: node.textContent?.slice(0, 80), width: node.getBoundingClientRect().width })),
+      }));
+      expect(overflow.scrollWidth, `${route} at ${width}px: ${JSON.stringify(overflow)}`).toBeLessThanOrEqual(overflow.width);
       if (route.includes('/fixtures/')) {
         const code = page.getByRole('region', { name: route.startsWith('/pl/') ? 'Przykład kodu, przewijany poziomo' : 'Code example, horizontally scrollable' });
         await expect(code).toBeVisible();
@@ -144,4 +148,14 @@ test('hover and active controls retain the tested foreground and fill', async ({
     expect(await action.evaluate(node => ({ color: getComputedStyle(node).color, background: getComputedStyle(node).backgroundColor }))).toEqual(before);
     await page.mouse.up();
   }
+});
+
+
+test('long Polish headings wrap with a wide fallback font', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto('/pl/');
+  // Reproduce font-metric pressure independent of the host system UI font.
+  await page.addStyleTag({ content: 'h1, h2, h3 { font-family: monospace; }' });
+  await expect(page.getByRole('heading', { name: 'Dowody z ograniczeniami' })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
 });

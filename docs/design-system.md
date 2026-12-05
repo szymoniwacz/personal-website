@@ -112,8 +112,20 @@ missing its intended accessible name. Adding `role="region"` and checking the
 localized name/focusability resolved it; all eight affected detail axe/reflow
 journeys passed after the fix. No other review findings remain.
 
-Latest conservative gzip measurement: CSS **1,947 bytes**, JS **508 bytes**, home
-HTML plus all emitted assets **4,187 bytes**. Negative output probes rejected
+Latest conservative gzip measurement: CSS **1,962 bytes**, JS **508 bytes**, home
+HTML plus all emitted assets **4,203 bytes**. Negative output probes rejected
 inline scripts, remote modules, missing local modules and an oversized JS asset;
 temporary mutations were restored. Exact Linux cross-browser outcomes are
 recorded on the PR after CI; local Chrome alone does not establish those results.
+
+
+Initial Linux CI ran 69 journeys: 66 passed; the 320px layout case failed in all
+three engines despite passing on macOS. Font-dependent long-word wrapping in the
+Polish panel heading was a gap. Headings/panels now allow word wrapping, single
+column grid tracks use `minmax(0, 1fr)`, and hero children can shrink. No global
+overflow clipping is used. A wide-monospace heading regression reproduces the
+pressure without depending on installed font metrics; reflow assertions now name
+the route and overflowing elements for diagnosis. The final suite has 24 journeys
+per engine (72 in CI). All seven affected local mobile/reflow/font checks passed
+after the correction, with strict checks and lint passing. Final Linux outcomes
+belong to the PR handoff.
