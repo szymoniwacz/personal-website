@@ -25,8 +25,11 @@ planned direction, not implementation authorization or fixed delivery dates.
   RV desk scenarios; REQ-013 gains two bounded prepared database examples.
   The isolated failed npm probe and private-material synthesis are supplied reports,
   not repository checks; no Astro compatibility or actual task success established.
-- Stage 13 is not started or authorized. No runtime, scaffold, implementation
-  issues, recruitment, new collection, purchases, deployment or merge.
+- **Stage 13 preparation authorized**, D-025/D-026: local readiness-safe
+  bootstrap and G01–G08 Agent Goal issue creation. [Bootstrap/goal index](../../docs/planning/stage13-bootstrap.md)
+  owns check evidence and issue references. No implementation or issue execution
+  starts in this task; no Project Execution issue, cloud executor or merge.
+- No runtime/scaffold, recruitment, new collection, purchases or deployment.
 
 ## Completed
 
@@ -66,13 +69,15 @@ method/dependency baseline, with execution status recorded separately.
 
 ## Next and deferred
 
-- Human review of this documentation PR. No merge or stage 13 begins here.
-- Before product work: separate stage 13 authority and canonical bootstrap/
-  readiness review. G01–G08 in the blueprint are proposed sequencing only;
-  no implementation issues are created. No website commands or versions pinned.
+- Human review/merge of the bootstrap PR, then a separate explicit local instruction
+  to start one Agent Goal. Current authorization stops before implementation/merge.
+- G01–G08 preserve the selected order as prepared backlog issues with verified
+  predecessor requirements; creating issues is not execution or delegation.
+  Bootstrap uses the canonical greenfield exception: no website commands or
+  supported versions exist yet; G01 establishes them, without placeholder packaging.
   G01 must select supported versions, lock dependencies and record actual fixture-only
-  build/typecheck/tests before subsequent product tasks. After merge and separate
-  authority/readiness, release-only evidence and D-022 operating questions do not
+  build/typecheck/tests before subsequent product tasks. After bootstrap review/merge
+  and a separate local start instruction, release-only evidence and D-022 questions do not
   themselves block safe local foundation. No domain/DNS/cost/deploy investigation
   is required before that local build.
 - Preserve targeted literature and benchmark investigation before dependent
@@ -94,6 +99,8 @@ method/dependency baseline, with execution status recorded separately.
 [requirements](../docs/project-requirements.md) owns acceptance and readiness.
 Earlier records prohibiting P4 applied to their earlier import scope; D-018 now
 supplies bounded planning authority through stage 12, without empirical closeout
-or stage 13 permission. Research sources, IDs, owner ratings and phase order are
-unchanged. All choices remain reversible when implementation or validation later
+or empirical validation. D-025 now authorizes stage 13 preparation only,
+with a separate local start instruction required before implementation. Research
+sources, IDs, owner ratings and phase order are unchanged. All choices remain
+reversible when implementation or validation later
 reveals issues. Product principles live in [Product Context](product-context.md).
