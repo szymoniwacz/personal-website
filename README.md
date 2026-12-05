@@ -16,6 +16,10 @@ educational Playground examples remain explicitly synthetic. See the
 and remaining stage 14 gates. Earlier goal summaries below are historical.
 This remains a local noindex preview: no deployment or stage 14 acceptance.
 
+[V01 rendered UX and visual audit](docs/factual-preview-audit.md) records actual
+EN/PL desktop/mobile observations in both themes, presentation fixes and bounded
+desk task inspection. Participant and manual accessibility acceptance remain open.
+
 
 G11 adds the [factual homepage and About section](docs/personal-identity.md):
 individually authorized EN/PL ID-01–06, explicit factual featured-work order,

@@ -67,3 +67,14 @@ validate actual output and prepare a signed independently reviewed GitHub PR.
 separate implemented capability from stage 14 acceptance. No automatic
 delegation, merge, production config, deployment, outreach or collection. P2,
 DG-02 and D-022 remain deferred; historical scope above is unchanged.
+
+
+## V01 execution update
+
+D-042 / Goal #39 authorizes the local rendered factual-preview audit after G14's
+verified merge and post-merge CI. In scope: EN/PL desktop/mobile and both-theme
+inspection, meaning-preserving presentation fixes, regression validation,
+independent review and one signed PR through remote CI. [Audit evidence](../../docs/factual-preview-audit.md)
+retains open manual/empirical gates. Earlier current-authority paragraphs are
+historical; factual wording/rights approvals and all exclusions remain binding.
+No auto-merge, deployment, participant collection or later-goal execution.

@@ -9,7 +9,7 @@ const pl = item.locale === 'pl';
 const factual = item.maturity === 'factual';
 const related = core.items.filter(other => item.relatedIds.includes(other.id));
 ---
-<article class="reading">
+<article class="reading core-detail">
   <nav class="breadcrumb" aria-label={pl ? 'Ścieżka' : 'Breadcrumb'}><a href={sectionRoute(item.locale, item.kind === 'case' ? 'experience' : item.kind === 'project' ? 'projects' : item.kind)}>{pl ? 'Przegląd' : 'Overview'}</a></nav>
   <p class="eyebrow">{factual ? (pl ? 'Praca inżynierska' : 'Engineering work') : (pl ? 'Przykład syntetyczny · nie jest historią Szymona' : 'Synthetic example · not Szymon’s history')}</p>
   <h1>{item.title}</h1><p class="lead">{item.summary}</p>
@@ -23,13 +23,13 @@ const related = core.items.filter(other => item.relatedIds.includes(other.id));
   </dl>
   {[[pl ? 'Kontekst' : 'Context', item.context], [pl ? 'Decyzja i kompromisy' : 'Decision and trade-offs', item.decision], [pl ? 'Wynik' : 'Outcome', item.outcome]].map(([heading, content]) => <section><h2>{heading}</h2><p>{content}</p></section>)}
   <section id="evidence-context"><h2>{pl ? 'Dowody i ograniczenia' : 'Evidence and limitations'}</h2><p>{item.limitations}</p>
-  <section id="contribution"><h2>{pl ? 'Wkład i odpowiedzialność' : 'Contribution and accountability'}</h2>
+  <section id="contribution"><h3>{pl ? 'Wkład i odpowiedzialność' : 'Contribution and accountability'}</h3>
     <dl><dt>{pl ? 'Indywidualny' : 'Individual'}</dt><dd>{item.contribution.individual}</dd><dt>{pl ? 'Zespołu' : 'Team'}</dt><dd>{item.contribution.team}</dd><dt>AI</dt><dd>{item.contribution.ai}</dd>
     <dt>{pl ? 'Pochodzenie' : 'Origin'}</dt><dd>{item.contribution.ownership === 'upstream' ? (pl ? 'Wkład do upstream' : 'Upstream contribution') : item.contribution.ownership === 'fork' ? (pl ? 'Fork · nie oznacza autorstwa upstream' : 'Fork · does not imply upstream authorship') : (factual ? (pl ? 'Wkład opisany poniżej' : 'Contribution bounded below') : (pl ? 'Oryginalny przykład' : 'Original example'))}</dd></dl>
     {item.contribution.upstream && <p><a href={sourceRoute(core.sources.find(source => source.id === item.contribution.upstream)!)}>{factual ? (pl ? 'Repozytorium docelowe wkładu' : 'Contribution target repository') : (pl ? 'Upstream · źródło syntetyczne' : 'Upstream · synthetic source')}</a></p>}
   </section>
   {factual && <p class="meta">{item.claimIds!.join(' · ')}</p>}
-  <section id="sources"><h2>{pl ? 'Powiązane źródła' : 'Source relationships'}</h2><ul>{core.sources.filter(source => item.sourceIds.includes(source.id)).map(source => <li><a href={sourceRoute(source)}>{source.title} ({source.id})</a>{source.maturity === 'factual' && <span> · {source.evidenceClass === 'owner-reported' ? (pl ? 'Relacja właściciela · bez niezależnej weryfikacji' : 'Owner-reported · not independently verified') : (pl ? 'Publiczny artefakt · ograniczony zakres dowodu' : 'Public artifact · bounded evidence')}</span>}</li>)}</ul></section>
+  <section id="sources"><h3>{pl ? 'Powiązane źródła' : 'Source relationships'}</h3><ul>{core.sources.filter(source => item.sourceIds.includes(source.id)).map(source => <li><a href={sourceRoute(source)}>{source.title} ({source.id})</a>{source.maturity === 'factual' && <span> · {source.evidenceClass === 'owner-reported' ? (pl ? 'Relacja właściciela · bez niezależnej weryfikacji' : 'Owner-reported · not independently verified') : (pl ? 'Publiczny artefakt · ograniczony zakres dowodu' : 'Public artifact · bounded evidence')}</span>}</li>)}</ul></section>
   </section>
   <section><h2>{pl ? 'Powiązane materiały' : 'Related work'}</h2>{related.length ? <ul>{related.map(other => <li><a href={coreRoute(other)}>{other.title}</a></li>)}</ul> : <p>{pl ? 'Brak powiązanych materiałów.' : 'No related work.'}</p>}</section>
 </article>
