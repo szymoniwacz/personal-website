@@ -63,9 +63,9 @@ function month(value: unknown): asserts value is string {
 }
 function claims(value: unknown): void {
   list(value);
-  if (!value.every(value => /^(?:EXP|CASE|PE|SRC|PROJ|OSS)-\d{2,3}$/.test(value))) throw new Error('Invalid claim/source IDs');
+  if (!value.every(value => /^(?:EXP|CASE|PE|SRC|PROJ|OSS|ID)-\d{2,3}$/.test(value))) throw new Error('Invalid claim/source IDs');
 }
-function review(value: unknown, updated?: string): void {
+export function validatePublicReview(value: unknown, updated?: string): void {
   const record = object(value, ['ownerApproved', 'accuracyChecked', 'rightsChecked', 'confidentialityChecked', 'translationChecked', 'reviewed']);
   if (['ownerApproved', 'accuracyChecked', 'rightsChecked', 'confidentialityChecked', 'translationChecked'].some(key => record[key] !== true)) throw new Error('Individual public clearance required, including drafts');
   date(record.reviewed);
@@ -86,9 +86,9 @@ export function validateCore(input: unknown): CoreCorpus {
     id(source.id); text(source.title); text(source.statement);
     if (!oneOf(source.locale, ['en', 'pl']) || !oneOf(source.maturity, ['synthetic', 'factual'])) throw new Error('Invalid localized source');
     if (factual) {
-      review(source.review); claims(source.claimIds);
+      validatePublicReview(source.review); claims(source.claimIds);
       if (!oneOf(source.evidenceClass, ['owner-reported', 'public-artifact'])) throw new Error('Explicit evidence class required');
-      // Narrow public code evidence only; private locators and arbitrary domains are excluded.
+      // Narrow reviewed public evidence only; private locators and arbitrary domains are excluded.
       if (source.url !== null && (typeof source.url !== 'string' || !publicSourceUrls.includes(source.url))) throw new Error('Invalid public source URL');
       if ((source.evidenceClass === 'public-artifact') !== (source.url !== null)) throw new Error('Source class/URL mismatch');
     }
@@ -111,7 +111,7 @@ export function validateCore(input: unknown): CoreCorpus {
       if (!(item.kind === 'project' && item.dateBasis === 'unknown')) month(item.start);
       if (item.end !== null) month(item.end);
       if (item.start !== null && (String(item.start) > String(item.updated).slice(0, 7) || (item.end !== null && (String(item.start) > String(item.end) || String(item.end) > String(item.updated).slice(0, 7))))) throw new Error('Invalid chronology');
-      review(item.review, String(item.updated)); claims(item.claimIds);
+      validatePublicReview(item.review, String(item.updated)); claims(item.claimIds);
       if (!oneOf(item.kind, ['experience', 'case', 'project'])) throw new Error('Factual scope is chronology/cases/projects only');
     } else {
       date(item.start); date(item.end);

@@ -1,5 +1,7 @@
 ---
+import { identity } from '../../lib/core-registry';
+import { identityPageTitle } from '../../lib/identity';
 import Shell from '../../layouts/Shell.astro';
 import Home from '../../components/Home.astro';
 ---
-<Shell title="Szkielet" locale="pl" translationHref="/"><Home locale="pl" /></Shell>
+<Shell title={identityPageTitle(identity, 'pl')} locale="pl" translationHref="/"><Home locale="pl" /></Shell>

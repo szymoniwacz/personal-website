@@ -14,7 +14,7 @@ test('Polish type names localize options and result metadata while filters retai
   await expect(page.locator('[data-search-entry]:visible .meta')).toContainText(['Studium przypadku ·', 'Studium przypadku ·']);
   await expect(page.getByRole('link', { name: 'Spree: ewolucja danych i granice dostępu', exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Wyczyść', exact: true }).click();
-  await expect(page.getByRole('status')).toHaveText('Wyniki: 28');
+  await expect(page.getByRole('status')).toHaveText('Wyniki: 29');
   await page.getByRole('link', { name: 'Przykładowy fork', exact: true }).click();
   await expect(page).toHaveURL('/pl/projects/example-fork/');
 });
@@ -74,7 +74,7 @@ test('no-JS static index, conventional result routes, portfolio and language cou
   const page = await context.newPage();
   await page.goto('/search/');
   await expect(page.getByRole('search')).toBeHidden();
-  await expect(page.locator('[data-search-entry]')).toHaveCount(29);
+  await expect(page.locator('[data-search-entry]')).toHaveCount(30);
   await page.getByRole('link', { name: 'Example fork', exact: true }).click();
   await expect(page).toHaveURL('/projects/example-fork/');
   await page.goto('/projects/');
@@ -83,7 +83,7 @@ test('no-JS static index, conventional result routes, portfolio and language cou
   await page.goto('/search/');
   await page.getByRole('navigation', { name: 'Language', exact: true }).getByRole('link', { name: 'Polski', exact: true }).click();
   await expect(page).toHaveURL('/pl/search/');
-  await expect(page.locator('[data-search-entry]')).toHaveCount(28);
+  await expect(page.locator('[data-search-entry]')).toHaveCount(29);
   await expect(page.locator('main')).not.toContainText('SENTINEL');
   await context.close();
 });

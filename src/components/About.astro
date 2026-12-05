@@ -1,0 +1,22 @@
+---
+import { core, identity } from '../lib/core-registry';
+import { identityItem, identityWorkRoute } from '../lib/identity';
+import { coreRoute, sourceRoute } from '../lib/core';
+import IdentityPrinciples from './IdentityPrinciples.astro';
+import type { Locale } from '../lib/content';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const pl = locale === 'pl';
+const bio = identityItem(identity, 'id-02', locale);
+const principles = identityItem(identity, 'id-03', locale);
+const education = identityItem(identity, 'id-04', locale);
+const community = identityItem(identity, 'id-05', locale);
+const sourceIds = new Set([bio, principles, education, community].flatMap(item => item?.sourceIds ?? []));
+---
+<h1>{bio?.title ?? (pl ? 'O mnie' : 'About me')}</h1>
+{bio ? <><div class="reading">{bio.blocks.map(block => <p>{block.text}</p>)}</div><p>{bio.relatedKeys.map((key, index) => <>{index > 0 && ' · '}<a href={identityWorkRoute(key, locale, core.items)}>{core.items.find(item => item.translationKey === key && item.locale === locale)!.title}</a></>)}</p></> : <p>{pl ? 'Biografia niedostępna.' : 'Biography unavailable.'}</p>}
+{principles && <IdentityPrinciples item={principles} />}
+{education && <section class="reading"><h2>{education.title}</h2>{education.blocks.map(block => <p>{block.text}</p>)}<p class="meta">{pl ? 'Relacja właściciela; oryginalnego dyplomu nie sprawdzono.' : 'Owner-reported; original diploma not inspected.'}</p></section>}
+{community && <section class="reading"><h2>{community.title}</h2>{community.blocks.map(block => <p>{block.text}</p>)}</section>}
+<section class="reading" id="identity-sources"><h2>{pl ? 'Źródła i zakres' : 'Sources and scope'}</h2><p>{pl ? 'Biografia, preferencje i wykształcenie są relacją właściciela. Strony organizatorów potwierdzają wpisy na listach mentorów, nie efekty nauczania ani osobistą filozofię mentoringu. Historia od 2009 roku nie oznacza nieprzerwanego zatrudnienia.' : 'Biography, preferences and education are owner-reported. Organizer pages corroborate coach listings, not teaching outcomes or personal mentoring philosophy. History since 2009 does not mean uninterrupted employment.'}</p><ul>{identity.sources.filter(source => sourceIds.has(source.id)).map(source => <li><a href={sourceRoute(source)}>{source.title}</a></li>)}</ul></section>
+<section><h2>{pl ? 'Fikcyjny przykład biografii' : 'Fictional biography example'}</h2><p>{pl ? 'Osobno oznaczony przykład syntetyczny, nie biografia właściciela.' : 'A separately labeled synthetic example, not the owner’s biography.'}</p><ul>{core.items.filter(item => item.locale === locale && item.kind === 'about' && item.maturity === 'synthetic').map(item => <li><a href={coreRoute(item)}>{item.title}</a></li>)}</ul></section>

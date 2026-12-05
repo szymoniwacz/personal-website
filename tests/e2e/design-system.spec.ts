@@ -20,14 +20,14 @@ for (const theme of ['light', 'dark'] as const) {
     await page.keyboard.press('Enter');
     await expect(menu).toHaveAttribute('aria-expanded', 'true');
     await page.keyboard.press('Tab');
-    await expect(page.getByRole('link', { name: 'Project examples', exact: true })).toBeFocused();
-    await expect(page.getByRole('link', { name: 'Project examples', exact: true })).toHaveCSS('outline-width', '3px');
+    await expect(page.getByRole('link', { name: 'Selected work', exact: true })).toBeFocused();
+    await expect(page.getByRole('link', { name: 'Selected work', exact: true })).toHaveCSS('outline-width', '3px');
     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
     await page.keyboard.press('Escape');
     await expect(menu).toBeFocused();
     await expect(menu).toHaveAttribute('aria-expanded', 'false');
     await menu.click();
-    await page.getByRole('link', { name: 'Project examples', exact: true }).click();
+    await page.getByRole('link', { name: 'Selected work', exact: true }).click();
     await expect(menu).toHaveAttribute('aria-expanded', 'false');
     await expect(page.getByRole('button', { name: 'Download PDF · unavailable' })).toBeDisabled();
     for (const state of ['empty', 'stale', 'unavailable', 'error']) await expect(page.locator(`[data-state="${state}"]`)).toBeVisible();
@@ -36,7 +36,7 @@ for (const theme of ['light', 'dark'] as const) {
     await page.setViewportSize({ width: 1280, height: 800 });
     await expect(menu).toBeHidden();
     await expect(page.getByRole('navigation', { name: 'Main', exact: true })).toBeVisible();
-    await page.getByRole('link', { name: 'Project examples', exact: true }).focus();
+    await page.getByRole('link', { name: 'Selected work', exact: true }).focus();
     await page.setViewportSize({ width: 320, height: 800 });
     await expect(menu).toBeFocused();
   });

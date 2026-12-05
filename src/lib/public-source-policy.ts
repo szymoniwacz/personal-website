@@ -23,5 +23,8 @@ export const publicSourceUrls: readonly string[] = [
   "https://github.com/spree/spree/pull/11182",
   "https://github.com/GoogleChromeLabs/webmcp-extension/pull/82",
   "https://github.com/maxio-com/active_merchant/pull/77",
-  "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/docs/query-benchmark.md"
+  "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/docs/query-benchmark.md",
+  "https://railsgirls.com/krakow2013.html",
+  "https://railsgirls.com/krakow2014.html",
+  "https://railsgirls.com/cieszyn.html"
 ];

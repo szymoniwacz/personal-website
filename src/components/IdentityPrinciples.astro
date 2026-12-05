@@ -1,0 +1,8 @@
+---
+import { core } from '../lib/core-registry';
+import { identityWorkRoute } from '../lib/identity';
+import type { IdentityItem } from '../lib/identity';
+interface Props { item: IdentityItem }
+const { item } = Astro.props;
+---
+<section aria-labelledby="principles-title"><h2 id="principles-title">{item.title}</h2><div class="grid">{item.blocks.map(block => <article class="card"><h3><a href={identityWorkRoute(block.relatedKey!, item.locale, core.items)}>{block.title}</a></h3><p>{block.text}</p></article>)}</div></section>

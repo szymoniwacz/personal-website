@@ -37,7 +37,7 @@ describe('cleared factual project portfolio', () => {
   });
   it('integrates actual projects into locale search and maturity/scope/stack filtering without leaking clearance metadata', () => {
     for (const locale of ['en', 'pl'] as const) {
-      expect(search(documents, 'PulseLens', locale).map(item => item.path)).toEqual([`${locale === 'pl' ? '/pl' : ''}/projects/pulselens/`]);
+      expect(search(documents, 'PulseLens', locale, 'project').map(item => item.path)).toEqual([`${locale === 'pl' ? '/pl' : ''}/projects/pulselens/`]);
       const entries = core.items.filter(item => item.locale === locale && item.kind === 'project').map(item => ({ ...item, maturity: item.projectMaturity ?? item.maturity }));
       expect(filterProjects(entries, '', 'independent', 'experiment').map(item => item.translationKey).sort()).toEqual(['proj-04', 'proj-06']);
       expect(filterProjects(entries, 'Swift', 'independent', 'prototype')).toEqual([]);

@@ -1,58 +1,29 @@
 ---
-import { navigatorRoute } from '../lib/navigator';
-import { labels, sectionRoute, coreRoute } from '../lib/core';
-import { core } from '../lib/core-registry';
+import { core, identity } from '../lib/core-registry';
+import { identityItem, resolveIdentityWork } from '../lib/identity';
+import { coreRoute, sectionRoute, sourceRoute } from '../lib/core';
 import { playgroundRoute } from '../lib/playground';
-import Notice from './Notice.astro';
-import { published } from '../lib/registry';
-import { routeFor } from '../lib/content';
-interface Props { locale: 'en' | 'pl' }
+import { writingRoute } from '../lib/writing';
+import FoundationExamples from './FoundationExamples.astro';
+import IdentityPrinciples from './IdentityPrinciples.astro';
+import type { Locale } from '../lib/content';
+interface Props { locale: Locale }
 const { locale } = Astro.props;
 const pl = locale === 'pl';
-const professionalCase = core.items.find(item => item.locale === locale && item.kind === 'case' && item.maturity === 'factual');
-const selected = core.items.find(item => item.locale === locale && item.kind === 'project');
+const hero = identityItem(identity, 'id-01', locale);
+const navigation = identityItem(identity, 'id-06', locale);
+const principles = identityItem(identity, 'id-03', locale);
+const featured = navigation?.relatedKeys.map(key => resolveIdentityWork(key, locale, core.items)) ?? [];
 ---
 <section class="hero" aria-labelledby="page-title">
-  <div>
-    <p class="eyebrow">{pl ? 'Dziennik inżynierski / przykład układu' : 'Engineering journal / layout fixture'}</p>
-    <h1 id="page-title">{pl ? 'Syntetyczny szkielet' : 'Foundation fixture'}</h1>
-    <p class="lead">{pl ? 'Czytelna przestrzeń na decyzje, kontekst i dowody.' : 'Room for decisions, context, and evidence.'}</p>
-    <p>{pl ? 'Zatwierdzona chronologia zawodowa i publiczne zmiany w Spree są dostępne w sekcji Doświadczenie. Przykłady syntetyczne są oznaczone; CV i kontakt wymagają osobnego zatwierdzenia.' : 'Cleared career chronology and public Spree contributions are available under Experience. Synthetic examples are labeled; CV and contact details await separate approval.'}</p>
-    <div class="actions"><a class="button" href="#examples">{pl ? 'Zobacz przykłady' : 'Explore examples'}</a><a href={sectionRoute(locale, 'cv')}>{pl ? 'CV · status i przykład HTML' : 'CV · status and HTML example'}</a><a href={sectionRoute(locale, 'contact')}>{labels[locale].contact}</a></div>
+  <div><p class="eyebrow">{hero?.title ?? (pl ? 'Profil niedostępny' : 'Profile unavailable')}</p><h1 id="page-title">{hero?.blocks[0]?.title ?? 'Szymon Iwacz'}</h1>{hero && <p class="lead">{hero.blocks[0]!.text}</p>}
+    <div class="actions"><a class="button" href="#selected-work">{pl ? 'Zobacz moje projekty' : 'Explore my work'}</a><a href={sectionRoute(locale, 'experience')}>{pl ? 'Doświadczenie' : 'Experience'}</a><a href={sectionRoute(locale, 'cv')}>{pl ? 'CV · dostępność' : 'CV · availability'}</a><a href={sectionRoute(locale, 'contact')}>{pl ? 'Kontakt' : 'Contact'}</a></div>
   </div>
-  <aside class="panel" aria-labelledby="context-title">
-    <p class="eyebrow">{pl ? 'Kontekst przed wnioskami' : 'Context before conclusions'}</p>
-    <h2 id="context-title">{pl ? 'Dowody z ograniczeniami' : 'Evidence with limitations'}</h2>
-    <p>{pl ? 'Ten układ pokazuje hierarchię informacji i stany komponentów. Nie stanowi dowodu doświadczenia ani wyniku badania.' : 'This layout demonstrates information hierarchy and component states. It is not evidence of experience or a research result.'}</p>
-    <span class="tag">{pl ? 'Przykład układu' : 'Layout example'}</span>
-  </aside>
+  <aside class="panel"><h2>{navigation?.blocks[0]?.title ?? (pl ? 'O mnie' : 'About me')}</h2>{navigation && <p>{navigation.blocks[0]!.text}</p>}<a href={sectionRoute(locale, 'about')}>{pl ? 'Więcej o mnie' : 'More about me'}</a>{hero && <p class="meta"><a href={sourceRoute(identity.sources.find(source => source.id === hero.sourceIds[0])!)}>{pl ? 'Źródło profilu · relacja właściciela' : 'Profile source · owner-reported'}</a></p>}</aside>
 </section>
-<section id="examples" aria-labelledby="examples-title">
-  <p class="eyebrow">01 / {pl ? 'Przykłady' : 'Examples'}</p>
-  <h2 id="examples-title">{pl ? 'Wybrany przykład projektu' : 'Selected project example'}</h2>
-  <div class="grid">
-    {published.filter(entry => entry.locale === locale).map(entry => <article class="card">
-      <span class="tag">{pl ? 'Przykład syntetyczny' : 'Synthetic example'}</span>
-      <h3><a href={routeFor(entry)}>{entry.title}</a></h3>
-      <p>{entry.summary}</p>
-      <p class="meta">{pl ? 'Aktualizacja' : 'Updated'} <time datetime={entry.updated}>{entry.updated}</time></p>
-    </article>)}
-    {professionalCase ? <article class="card"><h3><a href={coreRoute(professionalCase)}>{professionalCase.title}</a></h3><p>{professionalCase.summary}</p></article> : <Notice state="empty" title={pl ? 'Brak zatwierdzonych studiów przypadku' : 'No approved case studies'}>{pl ? 'Puste miejsce oznacza brak zatwierdzonych materiałów, nie brak doświadczenia.' : 'An empty collection means approved material is not available; it makes no claim about experience.'}</Notice>}
-  </div>
-</section>
-<section aria-labelledby="states-title">
-  <p class="eyebrow">02 / {pl ? 'Stany komponentów' : 'Component states'}</p>
-  <h2 id="states-title">{pl ? 'Jawne ograniczenia' : 'Explicit limitations'}</h2>
-  <div class="grid">
-    <Notice state="empty" title={pl ? 'Pusto · przykład stanu' : 'Empty · state example'}>{pl ? 'Fikcyjna kolekcja bez wyników ilustruje stan pusty. Zatwierdzony przypadek Spree jest dostępny powyżej.' : 'A fictional collection with no results illustrates the empty state. The cleared Spree case is available above.'}</Notice>
-    <Notice state="stale" title={pl ? 'Nieaktualne · przykład' : 'Stale · fixture'}>{pl ? 'Przykładowy zapis wymaga przeglądu przed użyciem. To nie są bieżące dane.' : 'An example snapshot needs review before use. This is not current data.'}</Notice>
-    <div class="card"><h3><a href={playgroundRoute(locale)}>Playground</a></h3><p>{pl ? 'Sześć syntetycznych przykładów edukacyjnych z opisami i opcjonalnymi kontrolkami.' : 'Six synthetic educational examples with text explanations and optional controls.'}</p></div>
-    <Notice state="unavailable" title={pl ? 'Materiały · niedostępne' : 'Assets · unavailable'}>{pl ? 'Brak zatwierdzonych zdjęć i pliku CV do pobrania.' : 'Approved photos and a downloadable CV are not available.'}</Notice>
-    <Notice state="error" title={pl ? 'Błąd · przykład stanu' : 'Error · state example'}>{pl ? 'Przykładowy materiał nie może być wyświetlony. Inne przykłady pozostają dostępne powyżej.' : 'An example item cannot be displayed. Other examples remain available above.'}</Notice>
-    <div class="card"><h3>{pl ? 'Kontrolka wyłączona' : 'Disabled control'}</h3><p id="download-reason">{pl ? 'PDF nie został zatwierdzony do publikacji.' : 'A PDF has not been approved for publication.'}</p><button disabled aria-describedby="download-reason">{pl ? 'Pobierz PDF · niedostępne' : 'Download PDF · unavailable'}</button></div>
-  </div>
-</section>
-
-<section aria-labelledby="core-title"><h2 id="core-title">{pl ? 'Przegląd treści' : 'Content overview'}</h2><p>{pl ? 'Chronologia jest relacją właściciela, bez niezależnej weryfikacji zatrudnienia. Przypadek Spree odsyła do publicznych PR-ów i opisuje ograniczenia dowodów.' : 'The chronology is owner-reported, without independent employment verification. The Spree case links public PRs and states the evidence limits.'}</p><ul>{(['experience', 'projects', 'about'] as const).map(section => <li><a href={sectionRoute(locale, section)}>{labels[locale][section]}</a></li>)}</ul>{selected && <p><a href={coreRoute(selected)}>{pl ? 'Wybrany fikcyjny projekt' : 'Selected fictional project'}</a></p>}</section>
-
-<section><h2><a href={navigatorRoute(locale)}>{pl ? 'Nawigator dowodów' : 'Evidence navigator'}</a></h2><p>{pl ? 'Przygotowane tematy FAQ, syntetyczne fragmenty i ich źródła z jawnymi ograniczeniami.' : 'Prepared FAQ topics, synthetic excerpts and their sources with explicit limitations.'}</p></section>
+<section id="selected-work" aria-labelledby="selected-work-title"><h2 id="selected-work-title">{navigation?.title ?? (pl ? 'Wybrane projekty' : 'Selected work')}</h2><div class="grid">{featured.filter(item => item.kind === 'project').map(item => <article class="card" data-featured-work={item.translationKey}><p class="eyebrow">{item.role}</p><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p></article>)}</div><p><a href={sectionRoute(locale, 'projects')}>{pl ? 'Wszystkie projekty' : 'All projects'}</a> · <a href={sectionRoute(locale, 'experience')}>{pl ? 'Pełna historia doświadczenia' : 'Full experience history'}</a></p></section>
+<section><h2>{pl ? 'Decyzje inżynierskie' : 'Engineering decisions'}</h2>{featured.filter(item => item.kind === 'case').map(item => <article class="panel"><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p></article>)}</section>
+{principles && <IdentityPrinciples item={principles} />}
+<section><h2>{pl ? 'Artykuły i eksperymenty' : 'Writing and experiments'}</h2><div class="grid"><article class="card"><h3><a href={writingRoute(locale)}>{pl ? 'Artykuły' : 'Writing'}</a></h3><p>{pl ? 'Artykuły właściciela są obecnie niedostępne. Dostępne są oznaczone przykłady syntetyczne.' : 'Owner articles are currently unavailable. Labeled synthetic examples are available.'}</p></article><article class="card"><h3><a href={playgroundRoute(locale)}>{pl ? 'Playground inżynierski' : 'Engineering playground'}</a></h3><p>{pl ? 'Syntetyczne przykłady edukacyjne z opisami i opcjonalnymi kontrolkami.' : 'Synthetic educational examples with text explanations and optional controls.'}</p></article></div></section>
+<section><h2>{pl ? 'Kontakt' : 'Get in touch'}</h2><p>{pl ? 'Dane kontaktowe i plik CV wymagają osobnego zatwierdzenia.' : 'Contact details and a CV file await separate approval.'}</p><a href={sectionRoute(locale, 'contact')}>{pl ? 'Dostępność kontaktu' : 'Contact availability'}</a></section>
+<FoundationExamples locale={locale} />
