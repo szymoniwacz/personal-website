@@ -1,0 +1,46 @@
+---
+import type { Locale } from '../lib/content';
+import { sectionRoute } from '../lib/core';
+import { lessonIds, copy } from '../lib/playground-content';
+import { rubyCases, queryCases, terminalCommands, terminal } from '../lib/playground';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const pl = locale === 'pl'; const t = copy[locale];
+---
+<article class="reading" data-playground data-locale={locale}>
+  <p class="eyebrow">{pl ? 'Syntetyczne przykłady edukacyjne' : 'Synthetic educational examples'}</p>
+  <h1>{t.title}</h1><p class="lead">{t.lead}</p>
+  <aside class="notice"><strong>{pl ? 'Ograniczenia każdego przykładu' : 'Limitations of every example'}</strong><p data-demo-limitations>{t.limitation}</p></aside>
+  <nav aria-label={pl ? 'Przykłady na tej stronie' : 'Examples on this page'}><ul>{lessonIds.map(id => <li><a href={`#${id}`}>{t[id].title}</a></li>)}</ul></nav>
+  <button type="button" data-load-demos hidden>{t.load}</button>
+  <p role="status" data-load-status></p>
+  {lessonIds.map(id => <section id={id} aria-labelledby={`${id}-title`} data-lesson={id}>
+    <h2 id={`${id}-title`}>{t[id].title}</h2><p>{t[id].text}</p>
+    {id === 'terminal' && <dl>{terminalCommands.map(command => <><dt><code>{command}</code></dt><dd>{terminal(command, locale) || (pl ? 'Czyści tylko odpowiedź terminala.' : 'Clears only the terminal response.')}</dd></>)}</dl>}
+    {id === 'ruby' && rubyCases.map(item => <pre tabindex="0" role="region" aria-label={`${t.ruby.title}: ${item.output}`}><code>{`${item.input}\n=> ${item.output}`}</code></pre>)}
+    {id === 'queries' && queryCases.map(item => <div><h3>{t[item.key as 'unscoped' | 'scoped' | 'preloaded']}</h3><pre tabindex="0" role="region" aria-label={t[item.key as 'unscoped' | 'scoped' | 'preloaded']}><code>{item.input}</code></pre><p>{pl ? 'Syntetyczna liczba zapytań' : 'Synthetic query count'}: {item.output}</p></div>)}
+    {id === 'retry' && <ul><li>{pl ? '429 → 503 → 200, bez wskazówki: czekaj 1 s, 2 s, sukces.' : '429 → 503 → 200, no hint: wait 1 s, 2 s, success.'}</li><li>{pl ? '503 → 503 → 503, Retry-After 4: czekaj 4 s, 4 s, stop po 3 próbach.' : '503 → 503 → 503, Retry-After 4: wait 4 s, 4 s, stop after 3 attempts.'}</li><li>{pl ? '400: stop od razu. Retry-After 61: stop przed ponowieniem.' : '400: stop immediately. Retry-After 61: stop before retrying.'}</li></ul>}
+    {id === 'migration' && <><ol>{t.migrationStates.map(state => <li>{state}</li>)}</ol><p>{t.failed}</p><p>{pl ? 'Odzyskanie zachowuje etap backfill; reset wraca do expand.' : 'Recovery retains the backfill stage; reset returns to expand.'}</p></>}
+    <form data-demo-form={id} hidden>
+      {id === 'terminal' ? <><label for="demo-command">{t.terminal.label}</label><input id="demo-command" name="choice" maxlength="80" value="help" autocomplete="off" spellcheck="false" /></> : id === 'migration' ? null : <><label for={`demo-${id}`}>{t[id].label}</label><select id={`demo-${id}`} name="choice">
+        {id === 'ruby' && <><option value="0">{t.numbers}</option><option value="1">{t.empty}</option></>}
+        {id === 'analytics' && <><option value="">{t.all}</option><option value="read">read</option><option value="retry">retry</option><option value="missing">{t.missing}</option></>}
+        {id === 'retry' && <><option value="transient">429 → 503 → 200</option><option value="exhausted">503 → 503 → 503</option><option value="permanent">400</option><option value="success">200</option></>}
+        {id === 'queries' && queryCases.map((item, index) => <option value={index}>{t[item.key as 'unscoped' | 'scoped' | 'preloaded']}</option>)}
+      </select></>}
+      {id === 'retry' && <><label for="retry-hint">{t.hint}</label><input id="retry-hint" name="hint" maxlength="64" value="" autocomplete="off" /></>}
+      <div class="actions"><button type="submit" data-next>{t[id].action}</button>
+      {id === 'migration' && <><button type="button" data-fail>{t.fail}</button><button type="button" data-recover>{t.recover}</button></>}
+      <button type="reset">{t.reset}</button></div>
+      <p class="meta">{pl ? 'Wyłącznie wynik syntetyczny / edukacyjny' : 'Synthetic / educational output only'}</p>
+      <output role="status" aria-atomic="true" data-demo-output></output>
+    </form>
+    <p><a href="#demo-routes">{t.links}</a></p>
+  </section>)}
+  <nav id="demo-routes" aria-label={t.links}><h2>{t.links}</h2><ul><li><a href={sectionRoute(locale, 'projects')}>{t.projects}</a></li><li><a href={sectionRoute(locale, 'about')}>{t.about}</a></li><li><a href={pl ? '/pl/writing/' : '/writing/'}>{pl ? 'Artykuły' : 'Writing'}</a></li></ul></nav>
+</article>
+<script>import '../scripts/playground-loader';</script>
+<style>
+  [data-demo-output] { display: block; white-space: pre-wrap; overflow-wrap: anywhere; margin-block: var(--space-4); padding: var(--space-4); border: 1px solid var(--essential-border); border-radius: var(--radius-sm); }
+  dd { margin-inline-start: var(--space-4); margin-bottom: var(--space-3); }
+</style>

@@ -1,6 +1,7 @@
 ---
 import { labels, sectionRoute, coreRoute } from '../lib/core';
 import { core } from '../lib/core-registry';
+import { playgroundRoute } from '../lib/playground';
 import Notice from './Notice.astro';
 import { published } from '../lib/registry';
 import { routeFor } from '../lib/content';
@@ -42,7 +43,8 @@ const selected = core.items.find(item => item.locale === locale && item.kind ===
   <h2 id="states-title">{pl ? 'Jawne ograniczenia' : 'Explicit limitations'}</h2>
   <div class="grid">
     <Notice state="stale" title={pl ? 'Nieaktualne · przykład' : 'Stale · fixture'}>{pl ? 'Przykładowy zapis wymaga przeglądu przed użyciem. To nie są bieżące dane.' : 'An example snapshot needs review before use. This is not current data.'}</Notice>
-    <Notice state="unavailable" title={pl ? 'Playground · niedostępne' : 'Playground · unavailable'}>{pl ? 'Interaktywne przykłady nie są jeszcze gotowe. Brak przycisku uruchamiania.' : 'Interactive examples are not ready yet. There is no launch action.'}</Notice>
+    <div class="card"><h3><a href={playgroundRoute(locale)}>Playground</a></h3><p>{pl ? 'Sześć syntetycznych przykładów edukacyjnych z opisami i opcjonalnymi kontrolkami.' : 'Six synthetic educational examples with text explanations and optional controls.'}</p></div>
+    <Notice state="unavailable" title={pl ? 'Materiały · niedostępne' : 'Assets · unavailable'}>{pl ? 'Brak zatwierdzonych zdjęć i pliku CV do pobrania.' : 'Approved photos and a downloadable CV are not available.'}</Notice>
     <Notice state="error" title={pl ? 'Błąd · przykład stanu' : 'Error · state example'}>{pl ? 'Przykładowy materiał nie może być wyświetlony. Inne przykłady pozostają dostępne powyżej.' : 'An example item cannot be displayed. Other examples remain available above.'}</Notice>
     <div class="card"><h3>{pl ? 'Kontrolka wyłączona' : 'Disabled control'}</h3><p id="download-reason">{pl ? 'PDF nie został zatwierdzony do publikacji.' : 'A PDF has not been approved for publication.'}</p><button disabled aria-describedby="download-reason">{pl ? 'Pobierz PDF · niedostępne' : 'Download PDF · unavailable'}</button></div>
   </div>

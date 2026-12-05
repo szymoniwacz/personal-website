@@ -145,3 +145,13 @@ remain empty pending individual publication clearance. [Search/snapshot evidence
 records deterministic behavior, failure/provenance checks and remaining manual,
 empirical, publication and release gates. No live refresh, later goal, merge or
 deployment is authorized; prior status paragraphs remain historical snapshots.
+
+
+## G06 execution update
+
+D-032 starts local Goal #14 after bootstrap #17 and G05 #23 merged with passing
+PR/main CI. Six synthetic EN/PL playground examples pair static explanations
+and conventional routes with optional on-request controls. [Playground evidence](../../docs/playground.md)
+records deterministic behavior, failure/recovery, maintenance and remaining
+manual accessibility, empirical, publication and release gates. No later goal,
+live execution, factual publication approval, merge or deployment follows.

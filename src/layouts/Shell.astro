@@ -1,5 +1,6 @@
 ---
 import '../styles/base.css';
+import { playgroundRoute } from '../lib/playground';
 import { searchRoute } from '../lib/search';
 import { absolute, counterpart, feedRoute, releasePages } from '../lib/release';
 import { writingRoute } from '../lib/writing';
@@ -14,7 +15,7 @@ const releasePage = releasePages.find(page => page.path === currentHref);
 const translation = releasePage && counterpart(releasePage);
 const alternate = translation?.path;
 if (translationHref && translationHref !== alternate) throw new Error('Translation prop disagrees with release manifest');
-const future = ['Playground'];
+
 ---
 <!doctype html>
 <html lang={locale}>
@@ -56,7 +57,7 @@ const future = ['Playground'];
             {(['experience', 'projects', 'about', 'contact', 'cv'] as const).map(section => <li><a href={sectionRoute(locale, section)} aria-current={Astro.url.pathname === sectionRoute(locale, section) ? 'page' : undefined}>{labels[locale][section]}</a></li>)}
             <li><a href={writingRoute(locale)} aria-current={Astro.url.pathname === writingRoute(locale) ? 'page' : undefined}>{pl ? 'Artykuły' : 'Writing'}</a></li>
             <li><a href={searchRoute(locale)} aria-current={Astro.url.pathname === searchRoute(locale) ? 'page' : undefined}>{pl ? 'Wyszukiwanie' : 'Search'}</a></li>
-            {future.map(label => <li><span class="unavailable">{label} · {pl ? 'niedostępne' : 'unavailable'}</span></li>)}
+            <li><a href={playgroundRoute(locale)} aria-current={Astro.url.pathname === playgroundRoute(locale) ? 'page' : undefined}>Playground</a></li>
           </ul>
         </nav>
       </div>

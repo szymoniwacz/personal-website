@@ -1,28 +1,28 @@
 # Scope
 
-Current authority: D-031, explicit local execution of Agent Goal #13 after merged
-bootstrap #17 and G04 #22 with passing prerequisite CI. Implement local search,
-portfolio filters and offline reviewed snapshot maintenance, validate, review and
-open one signed PR. Human merge; no auto-merge or deployment. D-025–D-030 retain
-their historical authority and publication/research/release boundaries.
+Current authority: D-032, explicit local execution of Agent Goal #14 after merged
+bootstrap #17 and G05 #23 with passing PR/main CI on main `4839ea7`. Implement the
+bounded synthetic playground, validate, review and open one signed PR. Human merge;
+no auto-merge or deployment. D-025–D-031 retain their historical authority and
+publication/research/release boundaries.
 
 ## In scope now
 
-- Release-only EN/PL local search with deterministic matching, native controls,
-  no-result/count/reset states and a static no-JS index.
-- Portfolio filtering and curated snapshot schema/cache/provenance/failure checks;
-  empty public repository allowlist until item-level clearance. Offline candidate
-  preparation only, no live adapter, token, schedule or cloud job.
-- Privacy, query/filter, cache/error/stale and browser tests; editing/recovery
-  documentation and project evidence updates.
+- Six deterministic EN/PL educational examples: allowlisted terminal, prepared
+  Ruby output, synthetic analytics, bounded Retry-After, prepared Rails queries
+  and conceptual migration sequencing with failure/checkpoint recovery.
+- Full static text and conventional links, keyboard/reset controls loaded only
+  on request, tests and actual browser/accessibility/asset evidence.
+- Preserve all publication checks, research limits and prior routes. Editing,
+  maintenance/recovery and bounded capability documentation.
 
 ## Deferred and excluded
 
 - Domain operation/ownership/DNS, provider, actual hosting costs/budget and
   deployment return with owner after building, before stage 15 (D-022).
   D-014 initial domain selection and no initial ruby.pl integration remain intact.
-- G06–G08 implementation, final personal content/CV/assets, demos,
-  live integrations and production release settings.
+- G07–G08 implementation, final personal content/CV/assets, larger labs,
+  live execution/integrations and production release settings.
 - P3 empirical closeout, participant outreach/recruitment or collection, purchases,
   accounts/services, public website content approval, launch and merge.
 - Private source records, confidential employer material, contact values or assets
