@@ -1,10 +1,5 @@
 ---
 import Shell from '../layouts/Shell.astro';
-import { published } from '../lib/registry';
-import { routeFor } from '../lib/content';
+import Home from '../components/Home.astro';
 ---
-<Shell title="Foundation">
-  <h1>Foundation fixture</h1>
-  <p>Static route and content validation only. All examples are fictional.</p>
-  <ul>{published.filter(entry => entry.locale === 'en').map(entry => <li><a href={routeFor(entry)}>{entry.title}</a></li>)}</ul>
-</Shell>
+<Shell title="Foundation" translationHref="/pl/"><Home locale="en" /></Shell>

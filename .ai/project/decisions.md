@@ -126,3 +126,14 @@ records all eight issue references and the ordered dependency chain.
 D-027 supersedes prior “not started/no scaffold” status only for G01. Historical
 D-001–D-026 and source/requirement IDs remain intact. Foundation tests do not
 resolve full VAL/RV/HYP acceptance or real claim/asset rights.
+
+
+## G02 local design system execution
+
+| ID | Decision | Basis / boundary |
+|---|---|---|
+| D-028 | Execute Agent Goal #10 locally after merged bootstrap #17 and G01 #19; implement the selected editorial tokens/layouts with synthetic EN/PL fixtures, native theme/menu enhancements, token/axe/browser checks and bounded gzip budgets. Validate, review and open one signed PR. | Owner's explicit local instruction, 2026-12-05. [Design-system evidence](../../docs/design-system.md) records dependency evidence, control behavior, test scope and manual/platform limits. Human merge; no auto-merge, deployment, G03–G08 start, rights waiver or empirical closeout. |
+
+D-028 extends current implementation authority only for G02. D-001–D-027 and all
+source/requirement IDs remain intact. Missing manual screen-reader/zoom and release
+checks are retained; token/axe results do not prove WCAG conformance.

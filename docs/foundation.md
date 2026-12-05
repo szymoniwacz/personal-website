@@ -1,5 +1,10 @@
 # G01 foundation and contributor commands
 
+G01 is merged in PR #19. G02 extends the scaffold under its separate local
+authority; [design-system evidence](design-system.md) records current UI,
+module output allowances and browser observations. Historical G01 evidence below
+describes its original scope.
+
 This is a synthetic static scaffold for [Goal #9](https://github.com/szymoniwacz/personal-website/issues/9),
 not a portfolio release. Bootstrap PR #17 is merged in main; this goal was explicitly
 started in a local owner session. G02–G08, real career content, publication and

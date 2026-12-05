@@ -11,7 +11,9 @@ These are working design choices, not verified claims of hiring effectiveness.
 Stages 6–12 and bootstrap PR #17 are merged. G01 now supplies a synthetic
 Astro/strict-TypeScript foundation for local validation and review. It contains
 fictional EN/PL fixtures and a 404 shell, without approved career content or a
-production release. See [foundation commands and evidence](docs/foundation.md)
+production release. G02 adds selected editorial layouts, tokens, theme/menu
+controls and token/axe/browser checks; [design-system evidence](docs/design-system.md)
+records manual accessibility limits and asset budgets. See [foundation commands and evidence](docs/foundation.md)
 and the [goal index](docs/planning/stage13-bootstrap.md).
 
 Selected architecture: portable static HTML/CSS, native enhancements when needed,
@@ -53,7 +55,7 @@ bash scripts/check-workflow-leak.sh
 
 [Existing CI](.github/workflows/ci.yml) runs adapter checks on PRs and pushes.
 The adapter job remains intact; a separate Ubuntu 24.04 product job runs locked
-installation, strict checks, tests, build/output checks and browser smoke journeys.
+installation, strict checks, tests, build/output checks, browser journeys and axe.
 These checks do not establish full accessibility; the leak check is not a secret scan.
 
 ## Project context
@@ -74,8 +76,9 @@ These checks do not establish full accessibility; the leak check is not a secret
 All agent execution is local. No Project Execution issue, cloud executor setup,
 authorization comment or automated delegation is requested. Existing PR CI remains
 validation only. Work on reviewed branches with signed commits; human review and
-merge are required. G01 was explicitly started locally after bootstrap merge. G02–G08 need their
-own authorized execution. No deployment or production release is included.
+merge are required. G01 was explicitly started locally after bootstrap merge.
+G02 was explicitly started after G01 #19 merged; G03–G08 need their own
+authorized execution. No deployment or production release is included.
 
 ## Limitations and publication
 

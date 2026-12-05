@@ -1,0 +1,41 @@
+/* Selected blueprint palette. Decorative borders never identify controls. */
+:root {
+  --light-bg: #F8FAFC;
+  --light-surface: #FFFFFF;
+  --light-ink: #0F172A;
+  --light-muted: #475569;
+  --light-accent: #0F766E;
+  --light-on-accent: #FFFFFF;
+  --dark-bg: #0B1220;
+  --dark-surface: #111C2E;
+  --dark-ink: #E5EDF5;
+  --dark-muted: #A8B6C8;
+  --dark-accent: #5EEAD4;
+  --dark-on-accent: #0B1220;
+  --essential-border: #64748B;
+  --light-decoration: #CBD5E1;
+  --dark-decoration: #334155;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px; --space-24: 96px;
+  --text-xs: .875rem; --text-sm: 1rem; --text-md: 1.125rem;
+  --text-lg: 1.5rem; --text-xl: 2rem; --text-hero: 3rem;
+  --radius-sm: 8px; --radius-lg: 12px;
+  --bg: var(--light-bg); --surface: var(--light-surface); --ink: var(--light-ink);
+  --muted: var(--light-muted); --accent: var(--light-accent);
+  --on-accent: var(--light-on-accent); --decoration: var(--light-decoration);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: var(--dark-bg); --surface: var(--dark-surface); --ink: var(--dark-ink);
+    --muted: var(--dark-muted); --accent: var(--dark-accent);
+    --on-accent: var(--dark-on-accent); --decoration: var(--dark-decoration);
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: var(--dark-bg); --surface: var(--dark-surface); --ink: var(--dark-ink);
+  --muted: var(--dark-muted); --accent: var(--dark-accent);
+  --on-accent: var(--dark-on-accent); --decoration: var(--dark-decoration);
+  color-scheme: dark;
+}
