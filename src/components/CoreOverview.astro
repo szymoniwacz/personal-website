@@ -1,8 +1,9 @@
 ---
+import ProjectList from './ProjectList.astro';
 import SnapshotList from './SnapshotList.astro';
 import Notice from './Notice.astro';
 import { core } from '../lib/core-registry';
-import { approvedSourceUrl, sourceAnchor, scopeLabel, chronology, coreRoute, labels } from '../lib/core';
+import { periodLabel, approvedSourceUrl, sourceAnchor, scopeLabel, chronology, coreRoute, labels } from '../lib/core';
 import type { Section } from '../lib/core';
 import type { Locale } from '../lib/content';
 interface Props { section: Section; locale: Locale }
@@ -21,16 +22,9 @@ const examples = chronology(core.items.filter(item => item.locale === locale && 
   </Notice>}
   {section === 'experience' && <Notice state="unavailable" title={pl ? 'Pozostałe studia przypadku · niedostępne' : 'Other case studies · unavailable'}>{pl ? 'Nie zatwierdzono pozostałych studiów przypadku. Ich brak nie oznacza braku doświadczenia.' : 'Other case studies are not cleared for publication. Their absence makes no claim about experience.'}</Notice>}
   {section === 'cv' && <p class="meta">{pl ? 'Status sprawdzony' : 'Availability reviewed'}: <time datetime="2026-12-05">2026-12-05</time> · {pl ? 'wersja CV: brak' : 'CV version: unavailable'}</p>}
-  {factual.length > 0 && <section><h2>{pl ? 'Zatwierdzone materiały zawodowe' : 'Cleared professional material'}</h2><ol class="timeline">{factual.map(item => <li><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role}</p><p><time datetime={item.start}>{item.start}</time> – {item.end ? <time datetime={item.end}>{item.end}</time> : (pl ? 'obecnie' : 'present')}</p></article></li>)}</ol></section>}
-  {examples.length > 0 && <section><h2>{pl ? 'Wyłącznie fikcyjne przykłady' : 'Fictional examples only'}</h2>{section === 'projects' && <form data-project-filters hidden>
-    <label for="project-stack">{pl ? 'Technologie' : 'Technology'}</label><select id="project-stack" name="stack"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(examples.flatMap(item => item.stack))].sort().map(stack => <option>{stack}</option>)}</select>
-    <label for="project-scope">{pl ? 'Kontekst' : 'Context'}</label><select id="project-scope" name="scope"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(examples.map(item => item.scope))].sort().map(scope => <option value={scope}>{scopeLabel(scope, locale)}</option>)}</select>
-    <label for="project-maturity">{pl ? 'Dojrzałość' : 'Maturity'}</label><select id="project-maturity" name="maturity"><option value="">{pl ? 'Wszystkie' : 'All'}</option><option value="synthetic">{pl ? 'Syntetyczny' : 'Synthetic'}</option></select>
-    <button type="reset">{pl ? 'Wyczyść filtry' : 'Reset filters'}</button>
-    <p role="status" aria-live="polite" aria-atomic="true" data-project-count data-label={pl ? 'Projekty' : 'Projects'}></p>
-    <p data-project-empty hidden>{pl ? 'Brak pasujących projektów.' : 'No matching projects.'}</p>
-  </form>}
-  <ol data-project-list={section === 'projects' ? '' : undefined} class={section === 'experience' ? 'timeline' : undefined}>{examples.map(item => <li data-stack={JSON.stringify(item.stack)} data-scope={item.scope} data-maturity={item.maturity}><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role} · {pl ? 'Syntetyczny' : 'Synthetic'} · {scopeLabel(item.scope, item.locale)}</p><p class="meta"><time datetime={item.start}>{item.start}</time> – <time datetime={item.end}>{item.end}</time></p></article></li>)}</ol></section>}
+  {section !== 'projects' && factual.length > 0 && <section><h2>{pl ? 'Zatwierdzone materiały zawodowe' : 'Cleared professional material'}</h2><ol class="timeline">{factual.map(item => <li><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role}</p><p>{periodLabel(item)}</p></article></li>)}</ol></section>}
+  {section === 'projects' && <ProjectList entries={[...factual.filter(item => item.scope === 'independent'), ...factual.filter(item => item.scope === 'public-contribution'), ...examples]} locale={locale} />}
+  {section !== 'projects' && examples.length > 0 && <section><h2>{pl ? 'Wyłącznie fikcyjne przykłady' : 'Fictional examples only'}</h2><ol class={section === 'experience' ? 'timeline' : undefined}>{examples.map(item => <li><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role} · {pl ? 'Syntetyczny' : 'Synthetic'} · {scopeLabel(item.scope, item.locale)}</p><p class="meta">{periodLabel(item)}</p></article></li>)}</ol></section>}
 </>}
 
 {section === 'projects' && <SnapshotList locale={locale} />}

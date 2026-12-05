@@ -1,6 +1,6 @@
 ---
 import type { CoreItem } from '../lib/core';
-import { scopeLabel, coreRoute, sectionRoute, sourceRoute } from '../lib/core';
+import { periodLabel, maturityLabel, scopeLabel, coreRoute, sectionRoute, sourceRoute } from '../lib/core';
 import { core } from '../lib/core-registry';
 import Notice from './Notice.astro';
 interface Props { item: CoreItem }
@@ -16,16 +16,16 @@ const related = core.items.filter(other => item.relatedIds.includes(other.id));
   {!factual && <Notice title={pl ? 'Wyłącznie fikcja' : 'Fiction only'}>{pl ? 'Wszystkie daty, role i wkład poniżej są fikcyjne. Nie stanowią CV ani dowodu doświadczenia właściciela.' : 'All dates, roles and contributions below are fictional. They are neither the owner’s CV nor evidence of experience.'}</Notice>}
   <dl>
     <dt>{pl ? 'Rola' : 'Role'}</dt><dd>{item.role}</dd>
-    <dt>{factual ? (pl ? 'Okres · dokładność do miesiąca' : 'Period · month precision') : (pl ? 'Okres fikcyjny' : 'Fictional period')}</dt><dd><time datetime={item.start}>{item.start}</time> – {item.end ? <time datetime={item.end}>{item.end}</time> : (pl ? 'obecnie' : 'present')}</dd>
-    <dt>{pl ? 'Dojrzałość / zakres' : 'Maturity / scope'}</dt><dd>{factual ? (pl ? 'Faktyczny' : 'Factual') : (pl ? 'Syntetyczny' : 'Synthetic')} / {scopeLabel(item.scope, item.locale)}</dd>
+    <dt>{item.kind === 'project' && factual ? (pl ? 'Znaczenie daty' : 'Date meaning') : factual ? (pl ? 'Okres · dokładność do miesiąca' : 'Period · month precision') : (pl ? 'Okres fikcyjny' : 'Fictional period')}</dt><dd>{item.kind === 'project' && factual ? periodLabel(item) : <><time datetime={item.start ?? undefined}>{item.start}</time> – {item.end ? <time datetime={item.end}>{item.end}</time> : (pl ? 'obecnie' : 'present')}</>}</dd>
+    <dt>{pl ? 'Dojrzałość / zakres' : 'Maturity / scope'}</dt><dd>{maturityLabel(item)} / {scopeLabel(item.scope, item.locale)}</dd>
     <dt>{factual ? (pl ? 'Technologie / obszary' : 'Technologies / areas') : (pl ? 'Technologie przykładu' : 'Example stack')}</dt><dd>{item.stack.join(', ')}</dd>
     <dt>{factual ? (pl ? 'Aktualizacja / zatwierdzenie' : 'Updated / cleared') : (pl ? 'Wersja / przegląd przykładu' : 'Fixture version / review date')}</dt><dd><time datetime={item.updated}>{item.updated}</time> / {factual ? item.review!.reviewed : 'fixture-v1'}</dd>
   </dl>
   {[[pl ? 'Kontekst' : 'Context', item.context], [pl ? 'Decyzja i kompromisy' : 'Decision and trade-offs', item.decision], [pl ? 'Wynik' : 'Outcome', item.outcome], [pl ? 'Ograniczenia' : 'Limitations', item.limitations]].map(([heading, content]) => <section><h2>{heading}</h2><p>{content}</p></section>)}
   <section id="contribution"><h2>{pl ? 'Wkład i odpowiedzialność' : 'Contribution and accountability'}</h2>
     <dl><dt>{pl ? 'Indywidualny' : 'Individual'}</dt><dd>{item.contribution.individual}</dd><dt>{pl ? 'Zespołu' : 'Team'}</dt><dd>{item.contribution.team}</dd><dt>AI</dt><dd>{item.contribution.ai}</dd>
-    <dt>{pl ? 'Pochodzenie' : 'Origin'}</dt><dd>{item.contribution.ownership === 'fork' ? (pl ? 'Fork · nie oznacza autorstwa upstream' : 'Fork · does not imply upstream authorship') : (factual ? (pl ? 'Wkład opisany poniżej' : 'Contribution bounded below') : (pl ? 'Oryginalny przykład' : 'Original example'))}</dd></dl>
-    {item.contribution.upstream && <p><a href={sourceRoute(core.sources.find(source => source.id === item.contribution.upstream)!)}>{factual ? 'Upstream' : (pl ? 'Upstream · źródło syntetyczne' : 'Upstream · synthetic source')}</a></p>}
+    <dt>{pl ? 'Pochodzenie' : 'Origin'}</dt><dd>{item.contribution.ownership === 'upstream' ? (pl ? 'Wkład do upstream' : 'Upstream contribution') : item.contribution.ownership === 'fork' ? (pl ? 'Fork · nie oznacza autorstwa upstream' : 'Fork · does not imply upstream authorship') : (factual ? (pl ? 'Wkład opisany poniżej' : 'Contribution bounded below') : (pl ? 'Oryginalny przykład' : 'Original example'))}</dd></dl>
+    {item.contribution.upstream && <p><a href={sourceRoute(core.sources.find(source => source.id === item.contribution.upstream)!)}>{factual ? (pl ? 'Repozytorium docelowe wkładu' : 'Contribution target repository') : (pl ? 'Upstream · źródło syntetyczne' : 'Upstream · synthetic source')}</a></p>}
   </section>
   {factual && <p class="meta">{item.claimIds!.join(' · ')}</p>}
   <section id="sources"><h2>{pl ? 'Powiązane źródła' : 'Source relationships'}</h2><ul>{core.sources.filter(source => item.sourceIds.includes(source.id)).map(source => <li><a href={sourceRoute(source)}>{source.title} ({source.id})</a>{source.maturity === 'factual' && <span> · {source.evidenceClass === 'owner-reported' ? (pl ? 'Relacja właściciela · bez niezależnej weryfikacji' : 'Owner-reported · not independently verified') : (pl ? 'Publiczny artefakt · ograniczony zakres dowodu' : 'Public artifact · bounded evidence')}</span>}</li>)}</ul></section>

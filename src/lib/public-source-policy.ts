@@ -1,0 +1,27 @@
+// Individually reviewed public artifact URLs. No host-wide or path-pattern exemption.
+export const publicSourceUrls: readonly string[] = [
+  "https://github.com/szymoniwacz/pulselens",
+  "https://github.com/szymoniwacz/safelog-ai",
+  "https://github.com/szymoniwacz/ai-project-template-adapter",
+  "https://github.com/szymoniwacz/feedback-inbox",
+  "https://github.com/szymoniwacz/KubeTraffic",
+  "https://github.com/szymoniwacz/diffrat",
+  "https://github.com/szymoniwacz/repo-drift-detector",
+  "https://github.com/szymoniwacz/code-veil-analyzer",
+  "https://github.com/szymoniwacz/durly",
+  "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/README.md",
+  "https://github.com/szymoniwacz/safelog-ai/blob/3765a11d3fa4cf74acba68dedd650d1e5b8018bf/README.md",
+  "https://github.com/szymoniwacz/ai-project-template-adapter/blob/176d9bfbd05bf68496e6ebe879e17168fb61e22a/README.md",
+  "https://github.com/szymoniwacz/feedback-inbox/blob/012dbd250893b1d76c74b1fad12cb5d05491b447/README.md",
+  "https://github.com/szymoniwacz/KubeTraffic/blob/8e8ec20adeba5eba82cb31a3c2af9b1ee2a29988/README.md",
+  "https://github.com/szymoniwacz/diffrat/blob/35d67c206c719c2b25fa75e587445792fbb46969/README.md",
+  "https://github.com/szymoniwacz/repo-drift-detector/blob/63330493d5355883e9d933083139dae292d3b29e/README.md",
+  "https://github.com/szymoniwacz/code-veil-analyzer/blob/dbd42d9816d3dc82848d4d7f322bceec30722943/README.md",
+  "https://github.com/szymoniwacz/durly/blob/9ec606563e36af6e0cef303f7bee5c627dac8d3b/README.md",
+  "https://github.com/spree/spree/pull/11000",
+  "https://github.com/spree/spree/pull/11155",
+  "https://github.com/spree/spree/pull/11182",
+  "https://github.com/GoogleChromeLabs/webmcp-extension/pull/82",
+  "https://github.com/maxio-com/active_merchant/pull/77",
+  "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/docs/query-benchmark.md"
+];

@@ -8,6 +8,13 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+G10 adds the [factual project portfolio](docs/project-portfolio.md): individually
+cleared EN/PL PROJ-01–06 and OSS-01–02, bounded public evidence and eight reviewed
+identity-pinned GitHub snapshots. Unknown project periods and PR merge dates have
+explicit meanings; factual maturity participates in filters and local search.
+Durly's snapshot is withheld because About conflicts with read-only scope.
+Synthetic examples remain labeled until G14; human review/merge and release gates remain.
+
 G09 adds [factual professional-content support](docs/professional-content.md),
 month-level chronology, explicit public clearance/provenance checks and canonical
 case routes. D-036 adds the individually authorized EN/PL EXP-01–12 chronology

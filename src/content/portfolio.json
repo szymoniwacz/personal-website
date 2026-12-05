@@ -1,0 +1,1350 @@
+{
+  "items": [
+    {
+      "id": "proj-01-en",
+      "slug": "pulselens",
+      "locale": "en",
+      "translationKey": "proj-01",
+      "kind": "project",
+      "status": "published",
+      "title": "PulseLens",
+      "summary": "An independent analytics application that separates application metadata in PostgreSQL from event storage in ClickHouse.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-01",
+        "PE-021",
+        "PE-022"
+      ],
+      "projectMaturity": "demo",
+      "dateBasis": "unknown",
+      "role": "Repository owner",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "PostgreSQL",
+        "ClickHouse"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Rails provides the API and dashboard. Event queries use fixed predicates and typed parameters with exact aggregations. The design deliberately uses synchronous ingestion for this bounded demo rather than introducing a queue prematurely. The documented synthetic million-event experiment gives a concrete workload to inspect; it does not establish production scale or HTTP throughput.",
+      "decision": "Separate metadata and event storage; use fixed predicates, typed parameters and synchronous ingestion for this bounded demo.",
+      "outcome": "The public repository documents a synthetic million-event experiment; numerical benchmark results are omitted.",
+      "limitations": "No production-scale, HTTP-throughput, queue or cross-database atomicity claim. Benchmarks and external project tests were not rerun.",
+      "contribution": {
+        "individual": "Public repositories owned by szymoniwacz; repository ownership does not establish sole code authorship.",
+        "team": "Individual/team implementation split is not established by the reviewed evidence.",
+        "ai": "The amount of AI-assisted implementation is not established by the reviewed evidence.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-pulselens-en",
+        "portfolio-pulselens-benchmark-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-01-pl",
+      "slug": "pulselens",
+      "locale": "pl",
+      "translationKey": "proj-01",
+      "kind": "project",
+      "status": "published",
+      "title": "PulseLens",
+      "summary": "Niezależna aplikacja analityczna rozdzielająca metadane aplikacji w PostgreSQL od danych zdarzeń w ClickHouse.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-01",
+        "PE-021",
+        "PE-022"
+      ],
+      "projectMaturity": "demo",
+      "dateBasis": "unknown",
+      "role": "Właściciel repozytorium",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "PostgreSQL",
+        "ClickHouse"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Rails zapewnia API i panel. Zapytania o zdarzenia korzystają ze stałych predykatów, parametrów typowanych i dokładnych agregacji. W tym ograniczonym demonstratorze zastosowano synchroniczny zapis zamiast przedwczesnego wprowadzania kolejki. Udokumentowany eksperyment na milionie syntetycznych zdarzeń zapewnia konkretny zbiór do analizy, ale nie dowodzi skali produkcyjnej ani przepustowości HTTP.",
+      "decision": "Oddzielić metadane od zdarzeń; użyć stałych predykatów, parametrów typowanych i synchronicznego zapisu w ograniczonym demonstratorze.",
+      "outcome": "Publiczne repozytorium dokumentuje eksperyment na milionie syntetycznych zdarzeń; pominięto liczbowe wyniki benchmarku.",
+      "limitations": "Bez deklaracji skali produkcyjnej, przepustowości HTTP, kolejki czy atomowości między bazami. Nie uruchomiono ponownie benchmarków ani testów projektu.",
+      "contribution": {
+        "individual": "Publiczne repozytoria należą do szymoniwacz; własność repozytorium nie dowodzi wyłącznego autorstwa kodu.",
+        "team": "Przejrzane źródła nie ustalają podziału implementacji między osobę i zespół.",
+        "ai": "Przejrzane źródła nie ustalają zakresu implementacji wspomaganej przez AI.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-pulselens-pl",
+        "portfolio-pulselens-benchmark-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-02-en",
+      "slug": "safelog-ai",
+      "locale": "en",
+      "translationKey": "proj-02",
+      "kind": "project",
+      "status": "published",
+      "title": "SafeLog AI",
+      "summary": "A Rails prototype for log-analysis assistance, designed to redact sensitive input before provider use and to present structured diagnostic hypotheses with uncertainty.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-02",
+        "PE-023"
+      ],
+      "projectMaturity": "prototype",
+      "dateBasis": "unknown",
+      "role": "Repository owner",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "AI"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "The implementation includes input constraints and response validation. It is a privacy-oriented design, not proof that every secret is detected, that model output is correct, or that the application is production-ready.",
+      "decision": "Redact input before provider use and validate structured responses.",
+      "outcome": "Public prototype and response-validation code are available for inspection.",
+      "limitations": "Secret detection and model correctness are not guaranteed. Product CI remains unverified here; no award or certification is claimed. No live provider or sensitive-log demo was used.",
+      "contribution": {
+        "individual": "Public repositories owned by szymoniwacz; repository ownership does not establish sole code authorship.",
+        "team": "Individual/team implementation split is not established by the reviewed evidence.",
+        "ai": "The amount of AI-assisted implementation is not established by the reviewed evidence.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-safelog-ai-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-02-pl",
+      "slug": "safelog-ai",
+      "locale": "pl",
+      "translationKey": "proj-02",
+      "kind": "project",
+      "status": "published",
+      "title": "SafeLog AI",
+      "summary": "Prototyp Rails wspierający analizę logów, zaprojektowany tak, aby usuwać wrażliwe dane z wejścia przed użyciem dostawcy i przedstawiać ustrukturyzowane hipotezy diagnostyczne z zaznaczeniem niepewności.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-02",
+        "PE-023"
+      ],
+      "projectMaturity": "prototype",
+      "dateBasis": "unknown",
+      "role": "Właściciel repozytorium",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "AI"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Implementacja zawiera ograniczenia wejścia i walidację odpowiedzi. Jest to projekt ukierunkowany na prywatność, a nie dowód wykrycia każdego sekretu, poprawności odpowiedzi modelu czy gotowości produkcyjnej.",
+      "decision": "Usuwać wrażliwe dane przed użyciem dostawcy i walidować ustrukturyzowane odpowiedzi.",
+      "outcome": "Publiczny prototyp i kod walidacji odpowiedzi są dostępne do przeglądu.",
+      "limitations": "Nie ma gwarancji wykrycia sekretów ani poprawności modelu. Nie zweryfikowano tu CI produktu; bez deklaracji nagrody czy certyfikatu. Nie użyto dostawcy na żywo ani demonstracji wrażliwych logów.",
+      "contribution": {
+        "individual": "Publiczne repozytoria należą do szymoniwacz; własność repozytorium nie dowodzi wyłącznego autorstwa kodu.",
+        "team": "Przejrzane źródła nie ustalają podziału implementacji między osobę i zespół.",
+        "ai": "Przejrzane źródła nie ustalają zakresu implementacji wspomaganej przez AI.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-safelog-ai-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-03-en",
+      "slug": "ai-workflow-feedback",
+      "locale": "en",
+      "translationKey": "proj-03",
+      "kind": "project",
+      "status": "published",
+      "title": "AI workflow adapter + Feedback Inbox",
+      "summary": "A public adapter demonstrates how repository instructions can be reused across AI-assisted development tools while keeping the private workflow separate.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "projectMaturity": "demo",
+      "dateBasis": "unknown",
+      "role": "Repository owner",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "AI tooling"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Feedback Inbox provides a small Rails example with reviewable issue-driven delivery, filtering and a persistence test across process restart. The focus is explicit scope, acceptance criteria, tests and review rather than unrestricted agent execution or a claimed productivity percentage.",
+      "decision": "Keep the public adapter separate from the private workflow and bound delivery by explicit acceptance criteria and review.",
+      "outcome": "Public delivery records, filtering and a test that reloads persisted feedback in a new Rails process are inspectable.",
+      "limitations": "No private workflow internals or measured productivity benefit is published. The restart test was inspected, not rerun.",
+      "contribution": {
+        "individual": "Public repositories owned by szymoniwacz; repository ownership does not establish sole code authorship.",
+        "team": "Individual/team implementation split is not established by the reviewed evidence.",
+        "ai": "The amount of AI-assisted implementation is not established by the reviewed evidence.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-ai-project-template-adapter-en",
+        "portfolio-feedback-inbox-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-03-pl",
+      "slug": "ai-workflow-feedback",
+      "locale": "pl",
+      "translationKey": "proj-03",
+      "kind": "project",
+      "status": "published",
+      "title": "Adapter workflow AI + Feedback Inbox",
+      "summary": "Publiczny adapter pokazuje, jak ponownie wykorzystywać instrukcje repozytorium w narzędziach programistycznych wspieranych przez AI, oddzielając prywatny workflow.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "projectMaturity": "demo",
+      "dateBasis": "unknown",
+      "role": "Właściciel repozytorium",
+      "stack": [
+        "Ruby",
+        "Rails",
+        "AI tooling"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Feedback Inbox jest małym przykładem Rails z realizacją opartą na zadaniach, filtrowaniem i testem trwałości danych po restarcie procesu. Nacisk położono na jawny zakres, kryteria akceptacji, testy i przeglądy zamiast nieograniczonej autonomii agentów lub deklarowanego procentowego wzrostu produktywności.",
+      "decision": "Oddzielić publiczny adapter od prywatnego workflow i ograniczać realizację jawnymi kryteriami akceptacji oraz przeglądem.",
+      "outcome": "Dostępne są publiczne zapisy realizacji, filtrowanie i test odczytujący zapisany feedback w nowym procesie Rails.",
+      "limitations": "Nie opublikowano wnętrza prywatnego workflow ani pomiaru wzrostu produktywności. Test restartu przejrzano, ale nie uruchomiono go ponownie.",
+      "contribution": {
+        "individual": "Publiczne repozytoria należą do szymoniwacz; własność repozytorium nie dowodzi wyłącznego autorstwa kodu.",
+        "team": "Przejrzane źródła nie ustalają podziału implementacji między osobę i zespół.",
+        "ai": "Przejrzane źródła nie ustalają zakresu implementacji wspomaganej przez AI.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-ai-project-template-adapter-pl",
+        "portfolio-feedback-inbox-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-04-en",
+      "slug": "kubetraffic",
+      "locale": "en",
+      "translationKey": "proj-04",
+      "kind": "project",
+      "status": "published",
+      "title": "KubeTraffic",
+      "summary": "Ruby configuration-diagnostics tooling for following a Kubernetes traffic configuration from Ingress through Service and EndpointSlice to Pod and container port.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-04",
+        "PE-026"
+      ],
+      "projectMaturity": "experiment",
+      "dateBasis": "unknown",
+      "role": "Repository owner",
+      "stack": [
+        "Ruby",
+        "Kubernetes"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "The output helps inspect configuration relationships and possible inconsistencies. It is not packet tracing, live reachability verification or proof of cluster behavior.",
+      "decision": "Follow configuration relationships through Ingress, Service, EndpointSlice, Pod and declared container ports.",
+      "outcome": "A read-only configuration-diagnostics CLI is available as source.",
+      "limitations": "Configuration is not packet tracing or proof of reachability. Package publication and live CI were not established; no cluster was contacted.",
+      "contribution": {
+        "individual": "Public repositories owned by szymoniwacz; repository ownership does not establish sole code authorship.",
+        "team": "Individual/team implementation split is not established by the reviewed evidence.",
+        "ai": "The amount of AI-assisted implementation is not established by the reviewed evidence.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-kubetraffic-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-04-pl",
+      "slug": "kubetraffic",
+      "locale": "pl",
+      "translationKey": "proj-04",
+      "kind": "project",
+      "status": "published",
+      "title": "KubeTraffic",
+      "summary": "Narzędzie Ruby do diagnostyki konfiguracji Kubernetes, pozwalające prześledzić zależności od Ingress przez Service i EndpointSlice do Pod i portu kontenera.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-04",
+        "PE-026"
+      ],
+      "projectMaturity": "experiment",
+      "dateBasis": "unknown",
+      "role": "Właściciel repozytorium",
+      "stack": [
+        "Ruby",
+        "Kubernetes"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Wynik pomaga analizować powiązania konfiguracji i możliwe niespójności. Nie jest to przechwytywanie pakietów, sprawdzanie rzeczywistej osiągalności ani dowód działania klastra.",
+      "decision": "Śledzić zależności konfiguracji przez Ingress, Service, EndpointSlice, Pod i deklarowane porty kontenerów.",
+      "outcome": "Kod narzędzia CLI do diagnostyki konfiguracji w trybie odczytu jest dostępny.",
+      "limitations": "Konfiguracja nie stanowi śledzenia pakietów ani dowodu osiągalności. Nie potwierdzono publikacji pakietu ani bieżącego CI; nie łączono się z klastrem.",
+      "contribution": {
+        "individual": "Publiczne repozytoria należą do szymoniwacz; własność repozytorium nie dowodzi wyłącznego autorstwa kodu.",
+        "team": "Przejrzane źródła nie ustalają podziału implementacji między osobę i zespół.",
+        "ai": "Przejrzane źródła nie ustalają zakresu implementacji wspomaganej przez AI.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-kubetraffic-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-05-en",
+      "slug": "diffrat-review-tooling",
+      "locale": "en",
+      "translationKey": "proj-05",
+      "kind": "project",
+      "status": "published",
+      "title": "DiffRat + review tooling",
+      "summary": "DiffRat is a local Python CLI that uses deterministic Git diff signals to help prioritize files for review.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-05",
+        "PE-027"
+      ],
+      "projectMaturity": "tooling",
+      "dateBasis": "unknown",
+      "role": "Repository owner",
+      "stack": [
+        "Python",
+        "Git"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Repo Drift Detector and Code Veil Analyzer explore configurable heuristics for architecture and maintainability concerns. These signals support human review; they are not validated risk predictions or automated verdicts.",
+      "decision": "Use deterministic diff signals and configurable heuristics to prioritize human review.",
+      "outcome": "The three public tools expose review signals and their documented limitations.",
+      "limitations": "Signals are not validated risk predictions or automated verdicts. No package version, adoption or download number is claimed; external tests were not rerun.",
+      "contribution": {
+        "individual": "Public repositories owned by szymoniwacz; repository ownership does not establish sole code authorship.",
+        "team": "Individual/team implementation split is not established by the reviewed evidence.",
+        "ai": "The amount of AI-assisted implementation is not established by the reviewed evidence.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-diffrat-en",
+        "portfolio-repo-drift-detector-en",
+        "portfolio-code-veil-analyzer-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-05-pl",
+      "slug": "diffrat-review-tooling",
+      "locale": "pl",
+      "translationKey": "proj-05",
+      "kind": "project",
+      "status": "published",
+      "title": "DiffRat i narzędzia przeglądu",
+      "summary": "DiffRat to lokalne narzędzie CLI w Pythonie, wykorzystujące deterministyczne sygnały z Git diff do ustalania kolejności przeglądu plików.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-05",
+        "PE-027"
+      ],
+      "projectMaturity": "tooling",
+      "dateBasis": "unknown",
+      "role": "Właściciel repozytorium",
+      "stack": [
+        "Python",
+        "Git"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Repo Drift Detector i Code Veil Analyzer badają konfigurowalne heurystyki dotyczące architektury i utrzymywalności. Sygnały wspierają przegląd człowieka, ale nie są zweryfikowanymi prognozami ryzyka ani automatycznymi werdyktami.",
+      "decision": "Wykorzystać deterministyczne sygnały z diff i konfigurowalne heurystyki do ustalania kolejności przeglądu człowieka.",
+      "outcome": "Trzy publiczne narzędzia udostępniają sygnały do przeglądu i dokumentują ograniczenia.",
+      "limitations": "Sygnały nie są zweryfikowanymi prognozami ryzyka ani automatycznymi werdyktami. Bez deklaracji wersji pakietu, adopcji czy liczby pobrań; testów zewnętrznych nie uruchomiono ponownie.",
+      "contribution": {
+        "individual": "Publiczne repozytoria należą do szymoniwacz; własność repozytorium nie dowodzi wyłącznego autorstwa kodu.",
+        "team": "Przejrzane źródła nie ustalają podziału implementacji między osobę i zespół.",
+        "ai": "Przejrzane źródła nie ustalają zakresu implementacji wspomaganej przez AI.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-diffrat-pl",
+        "portfolio-repo-drift-detector-pl",
+        "portfolio-code-veil-analyzer-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-06-en",
+      "slug": "durly",
+      "locale": "en",
+      "translationKey": "proj-06",
+      "kind": "project",
+      "status": "published",
+      "title": "Durly",
+      "summary": "A native Swift menu-bar experiment for monitoring battery status and diagnostics on an older Intel MacBook.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-06",
+        "PE-028"
+      ],
+      "projectMaturity": "experiment",
+      "dateBasis": "unknown",
+      "role": "Repository owner",
+      "stack": [
+        "Swift",
+        "macOS"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "The project explores system integration and read-only information presentation on a constrained hardware target. It does not claim charge-control support or hardware validation from Linux CI.",
+      "decision": "Present battery status and diagnostics through native read-only system integration.",
+      "outcome": "The current README describes read-only native monitoring on the older Intel Monterey target.",
+      "limitations": "Charging control is deferred; no battery-life extension or Linux hardware validation is claimed. The repository About text implies charging functionality, so its snapshot is withheld. Hardware behavior was not retested here.",
+      "contribution": {
+        "individual": "Public repositories owned by szymoniwacz; repository ownership does not establish sole code authorship.",
+        "team": "Individual/team implementation split is not established by the reviewed evidence.",
+        "ai": "The amount of AI-assisted implementation is not established by the reviewed evidence.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-durly-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "proj-06-pl",
+      "slug": "durly",
+      "locale": "pl",
+      "translationKey": "proj-06",
+      "kind": "project",
+      "status": "published",
+      "title": "Durly",
+      "summary": "Natywny eksperyment Swift w pasku menu do monitorowania stanu baterii i diagnostyki na starszym MacBooku z procesorem Intel.",
+      "maturity": "factual",
+      "scope": "independent",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "PROJ-06",
+        "PE-028"
+      ],
+      "projectMaturity": "experiment",
+      "dateBasis": "unknown",
+      "role": "Właściciel repozytorium",
+      "stack": [
+        "Swift",
+        "macOS"
+      ],
+      "start": null,
+      "end": null,
+      "updated": "2026-12-05",
+      "context": "Projekt bada integrację z systemem i prezentację informacji w trybie odczytu na określonej platformie sprzętowej. Nie deklaruje sterowania ładowaniem ani weryfikacji sprzętu przez CI na Linuksie.",
+      "decision": "Prezentować stan baterii i diagnostykę przez natywną integrację z systemem w trybie odczytu.",
+      "outcome": "Bieżący README opisuje natywne monitorowanie w trybie odczytu na starszej platformie Intel Monterey.",
+      "limitations": "Sterowanie ładowaniem jest odłożone; bez deklaracji wydłużenia życia baterii czy weryfikacji sprzętu przez Linuksa. Opis About sugeruje funkcje ładowania, więc migawkę pominięto. Nie powtórzono tu testu sprzętu.",
+      "contribution": {
+        "individual": "Publiczne repozytoria należą do szymoniwacz; własność repozytorium nie dowodzi wyłącznego autorstwa kodu.",
+        "team": "Przejrzane źródła nie ustalają podziału implementacji między osobę i zespół.",
+        "ai": "Przejrzane źródła nie ustalają zakresu implementacji wspomaganej przez AI.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "portfolio-durly-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "oss-01-en",
+      "slug": "webmcp-tool-history",
+      "locale": "en",
+      "translationKey": "oss-01",
+      "kind": "project",
+      "status": "published",
+      "title": "WebMCP: tool history",
+      "summary": "A merged contribution to GoogleChromeLabs WebMCP focused on agent interruption behavior: retain completed tool activity, avoid duplicate history entries and handle stopping at a tool-call checkpoint.",
+      "maturity": "factual",
+      "scope": "public-contribution",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "OSS-01",
+        "PE-005"
+      ],
+      "projectMaturity": "contribution",
+      "dateBasis": "merge-month",
+      "role": "PR submitter",
+      "stack": [
+        "TypeScript",
+        "React",
+        "AI tooling"
+      ],
+      "start": "2026-10",
+      "end": "2026-10",
+      "updated": "2026-12-05",
+      "context": "The patch also changes prompt history/stop-on-tool-call behavior and adds tests. The contribution is not a guarantee against every possible agent side effect.",
+      "decision": "Preserve completed tool activity when execution stops, avoid duplicate history and bound checkpoint summaries.",
+      "outcome": "PR #82 was submitted by szymoniwacz and merged into GoogleChromeLabs/webmcp-extension on 2026-10-22; the patch includes tests.",
+      "limitations": "Submission does not establish sole code authorship or employment by Google. External tests were not rerun; the patch is not a guarantee against all agent side effects.",
+      "contribution": {
+        "individual": "Public PR submitted by szymoniwacz; submission does not establish sole code authorship.",
+        "team": "Individual/team implementation split is not established by the reviewed evidence.",
+        "ai": "The amount of AI-assisted implementation is not established by the reviewed evidence.",
+        "ownership": "upstream",
+        "upstream": "portfolio-webmcp-en"
+      },
+      "sourceIds": [
+        "portfolio-webmcp-en"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "oss-01-pl",
+      "slug": "webmcp-tool-history",
+      "locale": "pl",
+      "translationKey": "oss-01",
+      "kind": "project",
+      "status": "published",
+      "title": "WebMCP: historia narzędzi",
+      "summary": "Scalona zmiana w GoogleChromeLabs WebMCP dotycząca zachowania agenta przy przerwaniu pracy: zachowanie zakończonych wywołań narzędzi, unikanie duplikatów historii i obsługa zatrzymania w punkcie kontrolnym wywołania.",
+      "maturity": "factual",
+      "scope": "public-contribution",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "OSS-01",
+        "PE-005"
+      ],
+      "projectMaturity": "contribution",
+      "dateBasis": "merge-month",
+      "role": "Zgłaszający PR",
+      "stack": [
+        "TypeScript",
+        "React",
+        "AI tooling"
+      ],
+      "start": "2026-10",
+      "end": "2026-10",
+      "updated": "2026-12-05",
+      "context": "Zmiana obejmuje również historię promptów, mechanizm stop-on-tool-call i testy. Nie stanowi gwarancji wyeliminowania wszystkich możliwych skutków działania agentów.",
+      "decision": "Zachować zakończone wywołania przy zatrzymaniu, unikać duplikatów historii i ograniczać podsumowania punktów kontrolnych.",
+      "outcome": "PR #82 zgłoszony przez szymoniwacz scalono do GoogleChromeLabs/webmcp-extension 2026-10-22; zmiana obejmuje testy.",
+      "limitations": "Zgłoszenie nie dowodzi wyłącznego autorstwa kodu ani zatrudnienia w Google. Testów zewnętrznych nie uruchomiono ponownie; zmiana nie gwarantuje wyeliminowania wszystkich skutków działania agentów.",
+      "contribution": {
+        "individual": "Publiczny PR zgłoszony przez szymoniwacz; zgłoszenie nie dowodzi wyłącznego autorstwa kodu.",
+        "team": "Przejrzane źródła nie ustalają podziału implementacji między osobę i zespół.",
+        "ai": "Przejrzane źródła nie ustalają zakresu implementacji wspomaganej przez AI.",
+        "ownership": "upstream",
+        "upstream": "portfolio-webmcp-pl"
+      },
+      "sourceIds": [
+        "portfolio-webmcp-pl"
+      ],
+      "relatedIds": [],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "oss-02-en",
+      "slug": "spree-maxio-contributions",
+      "locale": "en",
+      "translationKey": "oss-02",
+      "kind": "project",
+      "status": "published",
+      "title": "Spree + Maxio Active Merchant",
+      "summary": "Selected merged contributions include Spree database and access-boundary changes and Braintree 3-D Secure information lookup by payment-method nonce in the Maxio Active Merchant fork.",
+      "maturity": "factual",
+      "scope": "public-contribution",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "OSS-02",
+        "PE-004"
+      ],
+      "projectMaturity": "contribution",
+      "dateBasis": "merge-month",
+      "role": "PR submitter",
+      "stack": [
+        "Ruby",
+        "Payments"
+      ],
+      "start": "2019-09",
+      "end": "2019-09",
+      "updated": "2026-12-05",
+      "context": "The latter is a fork contribution, not an upstream Active Merchant merge or proof of complete payment integration.",
+      "decision": "Keep the already cleared Spree case separate and identify the Braintree change as a contribution to the Maxio fork.",
+      "outcome": "PR #77 was submitted by szymoniwacz and merged into maxio-com/active_merchant on 2019-09-05. It adds nonce-based 3-D Secure information lookup.",
+      "limitations": "This is a fork contribution, not an upstream Active Merchant merge or complete payment integration. External tests were not rerun.",
+      "contribution": {
+        "individual": "Public PR submitted by szymoniwacz; submission does not establish sole code authorship.",
+        "team": "Individual/team implementation split is not established by the reviewed evidence.",
+        "ai": "The amount of AI-assisted implementation is not established by the reviewed evidence.",
+        "ownership": "fork",
+        "upstream": "portfolio-maxio-en"
+      },
+      "sourceIds": [
+        "portfolio-maxio-en"
+      ],
+      "relatedIds": [
+        "case-05-en"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "oss-02-pl",
+      "slug": "spree-maxio-contributions",
+      "locale": "pl",
+      "translationKey": "oss-02",
+      "kind": "project",
+      "status": "published",
+      "title": "Spree + Maxio Active Merchant",
+      "summary": "Wybrane scalone zmiany obejmują rozwój danych i granic dostępu w Spree oraz pobieranie informacji Braintree 3-D Secure na podstawie nonce metody płatności w forku Active Merchant firmy Maxio.",
+      "maturity": "factual",
+      "scope": "public-contribution",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "claimIds": [
+        "OSS-02",
+        "PE-004"
+      ],
+      "projectMaturity": "contribution",
+      "dateBasis": "merge-month",
+      "role": "Zgłaszający PR",
+      "stack": [
+        "Ruby",
+        "Payments"
+      ],
+      "start": "2019-09",
+      "end": "2019-09",
+      "updated": "2026-12-05",
+      "context": "Jest to wkład w fork, nie scalenie w głównym repozytorium Active Merchant ani dowód kompletnej integracji płatności.",
+      "decision": "Zachować osobno zatwierdzone studium Spree i wskazać zmianę Braintree jako wkład w fork Maxio.",
+      "outcome": "PR #77 zgłoszony przez szymoniwacz scalono do maxio-com/active_merchant 2019-09-05. Dodaje pobieranie informacji 3-D Secure na podstawie nonce.",
+      "limitations": "To wkład w fork, nie scalenie w głównym repozytorium Active Merchant ani kompletna integracja płatności. Testów zewnętrznych nie uruchomiono ponownie.",
+      "contribution": {
+        "individual": "Publiczny PR zgłoszony przez szymoniwacz; zgłoszenie nie dowodzi wyłącznego autorstwa kodu.",
+        "team": "Przejrzane źródła nie ustalają podziału implementacji między osobę i zespół.",
+        "ai": "Przejrzane źródła nie ustalają zakresu implementacji wspomaganej przez AI.",
+        "ownership": "fork",
+        "upstream": "portfolio-maxio-pl"
+      },
+      "sourceIds": [
+        "portfolio-maxio-pl"
+      ],
+      "relatedIds": [
+        "case-05-pl"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "portfolio-pulselens-en",
+      "locale": "en",
+      "title": "pulselens · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-01",
+        "PE-021"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/README.md"
+    },
+    {
+      "id": "portfolio-pulselens-pl",
+      "locale": "pl",
+      "title": "pulselens · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-01",
+        "PE-021"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/README.md"
+    },
+    {
+      "id": "portfolio-safelog-ai-en",
+      "locale": "en",
+      "title": "safelog-ai · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-02",
+        "PE-023"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/safelog-ai/blob/3765a11d3fa4cf74acba68dedd650d1e5b8018bf/README.md"
+    },
+    {
+      "id": "portfolio-safelog-ai-pl",
+      "locale": "pl",
+      "title": "safelog-ai · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-02",
+        "PE-023"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/safelog-ai/blob/3765a11d3fa4cf74acba68dedd650d1e5b8018bf/README.md"
+    },
+    {
+      "id": "portfolio-ai-project-template-adapter-en",
+      "locale": "en",
+      "title": "ai-project-template-adapter · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/ai-project-template-adapter/blob/176d9bfbd05bf68496e6ebe879e17168fb61e22a/README.md"
+    },
+    {
+      "id": "portfolio-feedback-inbox-en",
+      "locale": "en",
+      "title": "feedback-inbox · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/feedback-inbox/blob/012dbd250893b1d76c74b1fad12cb5d05491b447/README.md"
+    },
+    {
+      "id": "portfolio-ai-project-template-adapter-pl",
+      "locale": "pl",
+      "title": "ai-project-template-adapter · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/ai-project-template-adapter/blob/176d9bfbd05bf68496e6ebe879e17168fb61e22a/README.md"
+    },
+    {
+      "id": "portfolio-feedback-inbox-pl",
+      "locale": "pl",
+      "title": "feedback-inbox · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/feedback-inbox/blob/012dbd250893b1d76c74b1fad12cb5d05491b447/README.md"
+    },
+    {
+      "id": "portfolio-kubetraffic-en",
+      "locale": "en",
+      "title": "KubeTraffic · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-04",
+        "PE-026"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/KubeTraffic/blob/8e8ec20adeba5eba82cb31a3c2af9b1ee2a29988/README.md"
+    },
+    {
+      "id": "portfolio-kubetraffic-pl",
+      "locale": "pl",
+      "title": "KubeTraffic · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-04",
+        "PE-026"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/KubeTraffic/blob/8e8ec20adeba5eba82cb31a3c2af9b1ee2a29988/README.md"
+    },
+    {
+      "id": "portfolio-diffrat-en",
+      "locale": "en",
+      "title": "diffrat · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-05",
+        "PE-027"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/diffrat/blob/35d67c206c719c2b25fa75e587445792fbb46969/README.md"
+    },
+    {
+      "id": "portfolio-repo-drift-detector-en",
+      "locale": "en",
+      "title": "repo-drift-detector · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-05",
+        "PE-027"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/repo-drift-detector/blob/63330493d5355883e9d933083139dae292d3b29e/README.md"
+    },
+    {
+      "id": "portfolio-code-veil-analyzer-en",
+      "locale": "en",
+      "title": "code-veil-analyzer · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-05",
+        "PE-027"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/code-veil-analyzer/blob/dbd42d9816d3dc82848d4d7f322bceec30722943/README.md"
+    },
+    {
+      "id": "portfolio-diffrat-pl",
+      "locale": "pl",
+      "title": "diffrat · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-05",
+        "PE-027"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/diffrat/blob/35d67c206c719c2b25fa75e587445792fbb46969/README.md"
+    },
+    {
+      "id": "portfolio-repo-drift-detector-pl",
+      "locale": "pl",
+      "title": "repo-drift-detector · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-05",
+        "PE-027"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/repo-drift-detector/blob/63330493d5355883e9d933083139dae292d3b29e/README.md"
+    },
+    {
+      "id": "portfolio-code-veil-analyzer-pl",
+      "locale": "pl",
+      "title": "code-veil-analyzer · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-05",
+        "PE-027"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/code-veil-analyzer/blob/dbd42d9816d3dc82848d4d7f322bceec30722943/README.md"
+    },
+    {
+      "id": "portfolio-durly-en",
+      "locale": "en",
+      "title": "durly · public evidence",
+      "statement": "Public repository README at a reviewed immutable revision; documents scope and limitations, not sole authorship or production validation.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-06",
+        "PE-028"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/durly/blob/9ec606563e36af6e0cef303f7bee5c627dac8d3b/README.md"
+    },
+    {
+      "id": "portfolio-durly-pl",
+      "locale": "pl",
+      "title": "durly · publiczne źródło",
+      "statement": "README publicznego repozytorium w sprawdzonej, niezmiennej rewizji; dokumentuje zakres i ograniczenia, nie wyłączne autorstwo ani weryfikację produkcyjną.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-06",
+        "PE-028"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/durly/blob/9ec606563e36af6e0cef303f7bee5c627dac8d3b/README.md"
+    },
+    {
+      "id": "portfolio-webmcp-en",
+      "locale": "en",
+      "title": "webmcp · public evidence",
+      "statement": "PR #82 was submitted by szymoniwacz and merged into GoogleChromeLabs/webmcp-extension on 2026-10-22; the patch includes tests. Submission does not establish sole code authorship or employment by Google. External tests were not rerun; the patch is not a guarantee against all agent side effects.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "OSS-01",
+        "PE-005"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/GoogleChromeLabs/webmcp-extension/pull/82"
+    },
+    {
+      "id": "portfolio-webmcp-pl",
+      "locale": "pl",
+      "title": "webmcp · publiczne źródło",
+      "statement": "PR #82 zgłoszony przez szymoniwacz scalono do GoogleChromeLabs/webmcp-extension 2026-10-22; zmiana obejmuje testy. Zgłoszenie nie dowodzi wyłącznego autorstwa kodu ani zatrudnienia w Google. Testów zewnętrznych nie uruchomiono ponownie; zmiana nie gwarantuje wyeliminowania wszystkich skutków działania agentów.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "OSS-01",
+        "PE-005"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/GoogleChromeLabs/webmcp-extension/pull/82"
+    },
+    {
+      "id": "portfolio-maxio-en",
+      "locale": "en",
+      "title": "maxio · public evidence",
+      "statement": "PR #77 was submitted by szymoniwacz and merged into maxio-com/active_merchant on 2019-09-05. It adds nonce-based 3-D Secure information lookup. This is a fork contribution, not an upstream Active Merchant merge or complete payment integration. External tests were not rerun.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "OSS-02",
+        "PE-004"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/maxio-com/active_merchant/pull/77"
+    },
+    {
+      "id": "portfolio-maxio-pl",
+      "locale": "pl",
+      "title": "maxio · publiczne źródło",
+      "statement": "PR #77 zgłoszony przez szymoniwacz scalono do maxio-com/active_merchant 2019-09-05. Dodaje pobieranie informacji 3-D Secure na podstawie nonce. To wkład w fork, nie scalenie w głównym repozytorium Active Merchant ani kompletna integracja płatności. Testów zewnętrznych nie uruchomiono ponownie.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "OSS-02",
+        "PE-004"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/maxio-com/active_merchant/pull/77"
+    },
+    {
+      "id": "portfolio-pulselens-benchmark-en",
+      "locale": "en",
+      "title": "PulseLens · documented synthetic experiment",
+      "statement": "The pinned report documents a synthetic million-event dataset across two applications and bounded analytics-query measurements. No benchmark was rerun here; no numerical latency or HTTP-throughput claim is published.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-01",
+        "PE-022"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/docs/query-benchmark.md"
+    },
+    {
+      "id": "portfolio-pulselens-benchmark-pl",
+      "locale": "pl",
+      "title": "PulseLens · udokumentowany eksperyment syntetyczny",
+      "statement": "Przypięty raport dokumentuje milion syntetycznych zdarzeń w dwóch aplikacjach i pomiary ograniczonych zapytań analitycznych. Nie powtórzono tu benchmarku; nie opublikowano liczbowych deklaracji opóźnień ani przepustowości HTTP.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "PROJ-01",
+        "PE-022"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/docs/query-benchmark.md"
+    }
+  ]
+}

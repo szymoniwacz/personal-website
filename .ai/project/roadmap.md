@@ -189,8 +189,8 @@ not rewrite historical acceptance, close empirical gaps or authorize later goals
 
 | Goal | Issue | Planned scope | Prerequisite / current boundary |
 |---|---|---|---|
-| G09 | [#27](https://github.com/szymoniwacz/personal-website/issues/27) | Professional chronology and cases | D-036: EXP-01–12 and CASE-05 individually cleared and added; PR #33 awaits human review/merge |
-| G10 | [#28](https://github.com/szymoniwacz/personal-website/issues/28) | Independent projects, public contributions and reviewed snapshots | G09 merged/verified; separate local start and item clearance |
+| G09 | [#27](https://github.com/szymoniwacz/personal-website/issues/27) | Professional chronology and cases | D-036: EXP-01–12 and CASE-05 individually cleared and added; PR #33 merged into main `daa61ee` with passing PR checks |
+| G10 | [#28](https://github.com/szymoniwacz/personal-website/issues/28) | Independent projects, public contributions and reviewed snapshots | D-037: locally executed with individual PROJ-01–06 / OSS-01–02 clearance and eight reviewed snapshots; human review/merge pending |
 | G11 | [#29](https://github.com/szymoniwacz/personal-website/issues/29) | Personal identity and About | G10 merged/verified; separate local start and item/asset clearance |
 | G12 | [#30](https://github.com/szymoniwacz/personal-website/issues/30) | Public HTML/PDF CV and direct contact | G11 merged/verified; separate local start; REQ-007 remains blocked without cleared source/assets |
 | G13 | [#31](https://github.com/szymoniwacz/personal-website/issues/31) | Original editorial content and translations | G12 merged/verified; separate local start and item clearance |
@@ -211,6 +211,16 @@ only. The bilingual factual slice is now implemented in PR #33 after public PR
 reverification and bounded accuracy/confidentiality/rights review. Chronology
 remains owner-reported; no commercial case detail, impact metric or exact
 individual/team/AI split is inferred. [Current evidence](../../docs/professional-content.md)
-records all exclusions and remaining gates. G10–G14 are still planned and need
+records all exclusions and remaining gates. G11–G14 remain planned and need
 separate local starts after verified predecessor merge. Earlier G09 support-only
 notes are historical snapshots.
+
+
+### G10 portfolio publication
+
+D-037 extends the factual boundary to the individually authorized PROJ-01–06 and
+OSS-01–02 slices and eight eligible snapshots. [Portfolio evidence](../../docs/project-portfolio.md)
+records immutable source pins, attribution, unknown project periods, PR artifact
+months, snapshot provenance, omissions and validation. Durly remains read-only;
+its contradictory About snapshot is excluded. Human review/merge is pending;
+G11–G14 and all empirical/manual/operational release gates remain separate.

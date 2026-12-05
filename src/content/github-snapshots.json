@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "repository": "szymoniwacz/pulselens",
+    "repositoryId": 1470194240,
+    "source": "https://github.com/szymoniwacz/pulselens",
+    "checkedAt": "2026-12-05T13:07:58Z",
+    "pushedAt": "2026-11-25T20:42:09Z",
+    "description": "A Ruby app for collecting and analyzing event data with ClickHouse.",
+    "language": "Ruby",
+    "stars": 0
+  },
+  {
+    "repository": "szymoniwacz/safelog-ai",
+    "repositoryId": 1242720162,
+    "source": "https://github.com/szymoniwacz/safelog-ai",
+    "checkedAt": "2026-12-05T13:07:58Z",
+    "pushedAt": "2026-08-15T23:23:49Z",
+    "description": "Safe multi-source log investigation with AI-assisted debugging and deterministic data redaction.",
+    "language": "Ruby",
+    "stars": 0
+  },
+  {
+    "repository": "szymoniwacz/ai-project-template-adapter",
+    "repositoryId": 1338567298,
+    "source": "https://github.com/szymoniwacz/ai-project-template-adapter",
+    "checkedAt": "2026-12-05T13:07:59Z",
+    "pushedAt": "2026-11-24T20:16:24Z",
+    "description": "Thin adapter for using a private ai-project-template workflow in public or private repositories.",
+    "language": "Shell",
+    "stars": 0
+  },
+  {
+    "repository": "szymoniwacz/feedback-inbox",
+    "repositoryId": 1390834825,
+    "source": "https://github.com/szymoniwacz/feedback-inbox",
+    "checkedAt": "2026-12-05T13:07:59Z",
+    "pushedAt": "2026-11-29T12:33:43Z",
+    "description": "A small feedback app demonstrating my AI engineering workflow: documented requirements, automatic task breakdown, implementation, testing, review and controlled merging.",
+    "language": "HTML",
+    "stars": 0
+  },
+  {
+    "repository": "szymoniwacz/KubeTraffic",
+    "repositoryId": 1376018096,
+    "source": "https://github.com/szymoniwacz/KubeTraffic",
+    "checkedAt": "2026-12-05T13:07:59Z",
+    "pushedAt": "2026-09-20T08:34:45Z",
+    "description": "Read-only Ruby gem and CLI for tracing Kubernetes HTTP routing from Ingress to Pod and diagnosing broken configuration chains.",
+    "language": "Ruby",
+    "stars": 0
+  },
+  {
+    "repository": "szymoniwacz/diffrat",
+    "repositoryId": 1314125050,
+    "source": "https://github.com/szymoniwacz/diffrat",
+    "checkedAt": "2026-12-05T13:07:59Z",
+    "pushedAt": "2026-08-10T10:02:32Z",
+    "description": "",
+    "language": "Python",
+    "stars": 0
+  },
+  {
+    "repository": "szymoniwacz/repo-drift-detector",
+    "repositoryId": 1236671301,
+    "source": "https://github.com/szymoniwacz/repo-drift-detector",
+    "checkedAt": "2026-12-05T13:08:00Z",
+    "pushedAt": "2026-06-30T15:08:23Z",
+    "description": "Deterministic repository drift and risk analysis for modern and AI-assisted code changes.",
+    "language": "Ruby",
+    "stars": 0
+  },
+  {
+    "repository": "szymoniwacz/code-veil-analyzer",
+    "repositoryId": 1248378114,
+    "source": "https://github.com/szymoniwacz/code-veil-analyzer",
+    "checkedAt": "2026-12-05T13:07:57Z",
+    "pushedAt": "2026-05-27T13:43:28Z",
+    "description": "Detect hidden architectural risk and maintainability illusions in AI-generated codebases.",
+    "language": "Python",
+    "stars": 0
+  }
+]
