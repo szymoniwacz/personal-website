@@ -59,9 +59,9 @@ for (const locale of ['en', 'pl'] as const) {
         await expect(page.locator('main')).not.toContainText('CORE-DRAFT-SENTINEL');
         expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
         expect((await new AxeBuilder({ page }).analyze()).violations, route).toEqual([]);
-        const alternate = await page.locator('link[rel="alternate"]').getAttribute('href');
+        const alternate = await page.locator(`link[rel="alternate"][hreflang="${locale === 'en' ? 'pl' : 'en'}"]`).getAttribute('href');
         expect(alternate).toBeTruthy();
-        await page.goto(alternate!);
+        await page.goto(new URL(alternate!).pathname);
         await expect(page.locator('html')).toHaveAttribute('lang', locale === 'en' ? 'pl' : 'en');
       }
     });

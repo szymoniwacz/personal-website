@@ -1,0 +1,84 @@
+[
+  {
+    "id": "example-writing-en",
+    "slug": "example-note",
+    "locale": "en",
+    "translationKey": "example-note",
+    "status": "published",
+    "title": "Synthetic writing example",
+    "summary": "A fictional note for testing editorial layout, dates and translations.",
+    "topics": [
+      "Editorial example"
+    ],
+    "published": "2026-01-02",
+    "updated": "2026-02-03",
+    "paragraphs": [
+      "This original synthetic text tests an article template. It is not an article by Szymon and reports no real engineering work.",
+      "The fictional example has a translated counterpart for testing navigation only. No audience or language value has been established."
+    ],
+    "maturity": "synthetic",
+    "publicRightsConfirmed": true,
+    "publishApproved": true
+  },
+  {
+    "id": "example-writing-pl",
+    "slug": "przykladowa-notatka",
+    "locale": "pl",
+    "translationKey": "example-note",
+    "status": "published",
+    "title": "Syntetyczny przykład artykułu",
+    "summary": "Fikcyjna notatka do testowania układu, dat i tłumaczeń.",
+    "topics": [
+      "Przykład redakcyjny"
+    ],
+    "published": "2026-01-02",
+    "updated": "2026-02-03",
+    "paragraphs": [
+      "Ten oryginalny tekst syntetyczny testuje szablon artykułu. Nie jest artykułem Szymona i nie opisuje rzeczywistej pracy inżynierskiej.",
+      "Fikcyjny przykład ma odpowiednik do testowania nawigacji. Nie potwierdzono wartości językowej ani przydatności dla odbiorców."
+    ],
+    "maturity": "synthetic",
+    "publicRightsConfirmed": true,
+    "publishApproved": true
+  },
+  {
+    "id": "english-only-example",
+    "slug": "english-only-example",
+    "locale": "en",
+    "translationKey": "english-only-example",
+    "status": "published",
+    "title": "English-only synthetic example",
+    "summary": "A fictional article with no released Polish translation.",
+    "topics": [
+      "Editorial example"
+    ],
+    "published": "2026-01-02",
+    "updated": "2026-02-03",
+    "paragraphs": [
+      "This is a synthetic language-state example, not owner writing. No Polish translation is available."
+    ],
+    "maturity": "synthetic",
+    "publicRightsConfirmed": true,
+    "publishApproved": true
+  },
+  {
+    "id": "writing-draft",
+    "slug": "excluded-writing-draft",
+    "locale": "pl",
+    "translationKey": "english-only-example",
+    "status": "draft",
+    "title": "WRITING-DRAFT-SENTINEL",
+    "summary": "A fictional article with no released Polish translation.",
+    "topics": [
+      "Editorial example"
+    ],
+    "published": "2026-01-02",
+    "updated": "2026-02-03",
+    "paragraphs": [
+      "This is a synthetic language-state example, not owner writing. No Polish translation is available."
+    ],
+    "maturity": "synthetic",
+    "publicRightsConfirmed": true,
+    "publishApproved": false
+  }
+]

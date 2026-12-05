@@ -149,3 +149,14 @@ The content registry remains deliberately synthetic-only until a separately
 reviewed extension can carry item-level factual/source/rights approval records.
 No approved PDF, bio, photo or direct contact value exists in product data.
 REQ-007 remains a release blocker. D-001–D-028 and all existing IDs are preserved.
+
+
+## G04 local writing and locale execution
+
+| ID | Decision | Basis / boundary |
+|---|---|---|
+| D-030 | Execute Agent Goal #12 locally after merged bootstrap #17 and G03 #21; implement synthetic writing/templates, explicit translation states and shared release-route metadata/RSS/sitemap with reserved preview.invalid fixture origin and noindex. Validate, review and open one signed PR. | Owner's explicit local instruction, 2026-12-05. [Writing/locales evidence](../../docs/writing-locales.md) records editing and remaining gates. Human merge; no auto-merge, deployment, G05–G08 start, factual publication approval, production configuration or empirical closeout. |
+
+D-001–D-029 and existing requirement/source IDs remain intact. Missing real
+articles, approved translations/CV variants, editorial capacity, manual access
+checks and production metadata remain content-dependent release gates.

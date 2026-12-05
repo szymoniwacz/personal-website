@@ -218,3 +218,16 @@ Only synthetic templates are enabled; all factual item approvals remain open.
 The real PDF/HTML CV pair is unavailable and REQ-007 blocks release. Direct contact,
 bio/photos, empirical efficacy and manual accessibility acceptance remain open.
 No full requirement, RV participant outcome, HYP or DG gate is marked complete.
+
+
+## G04 capability evidence
+
+D-030 / Goal #12 adds synthetic writing templates, dates/topics/summaries, truthful
+missing-translation states, bilingual core parity and release-only canonical/
+alternate/RSS/sitemap generation using a non-production fixture origin and noindex.
+[Writing/locales evidence](../../docs/writing-locales.md) records REQ-005/008/017/
+018/019/021/024 and VAL-008/009/010/011 test scope and remaining gates. RV-09 is a
+desk-derived capability journey, not participant evidence. Real approved articles,
+translations/CV variants, editorial capacity, manual accessibility and production
+metadata remain incomplete; REQ-007 and item-level publication controls persist.
+No requirement acceptance text, HYP, source or prior decision is replaced.

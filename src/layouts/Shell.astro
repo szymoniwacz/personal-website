@@ -1,5 +1,7 @@
 ---
 import '../styles/base.css';
+import { absolute, counterpart, feedRoute, releasePages } from '../lib/release';
+import { writingRoute } from '../lib/writing';
 import { labels, sectionRoute } from '../lib/core';
 interface Props { title: string; locale?: 'en' | 'pl'; translationHref?: string }
 const { title, locale = 'en', translationHref } = Astro.props;
@@ -7,8 +9,11 @@ const pl = locale === 'pl';
 const home = pl ? '/pl/' : '/';
 const atHome = Astro.url.pathname === home;
 const currentHref = Astro.url.pathname === '/404/' ? '/404.html' : Astro.url.pathname;
-const alternate = translationHref ?? (pl ? '/' : '/pl/');
-const future = pl ? ['Artykuły', 'Playground', 'Wyszukiwanie'] : ['Writing', 'Playground', 'Search'];
+const releasePage = releasePages.find(page => page.path === currentHref);
+const translation = releasePage && counterpart(releasePage);
+const alternate = translation?.path;
+if (translationHref && translationHref !== alternate) throw new Error('Translation prop disagrees with release manifest');
+const future = pl ? ['Playground', 'Wyszukiwanie'] : ['Playground', 'Search'];
 ---
 <!doctype html>
 <html lang={locale}>
@@ -17,7 +22,9 @@ const future = pl ? ['Artykuły', 'Playground', 'Wyszukiwanie'] : ['Writing', 'P
     <meta name="viewport" content="width=device-width" />
     <meta name="robots" content="noindex, nofollow" />
     <title>{title} — {pl ? 'Przykład syntetyczny' : 'Synthetic fixture'}</title>
-    {translationHref && <link rel="alternate" hreflang={pl ? 'en' : 'pl'} href={alternate} />}
+    {releasePage && <link rel="canonical" href={absolute(releasePage.path)} />}
+    {translation && [releasePage!, translation].map(page => <link rel="alternate" hreflang={page.locale} href={absolute(page.path)} />)}
+    <link rel="alternate" type="application/rss+xml" title={pl ? 'RSS po polsku · przykłady' : 'English RSS · examples'} href={feedRoute(locale)} />
   </head>
   <body>
     <a class="skip-link" href="#main">{pl ? 'Przejdź do treści' : 'Skip to content'}</a>
@@ -27,8 +34,9 @@ const future = pl ? ['Artykuły', 'Playground', 'Wyszukiwanie'] : ['Writing', 'P
           <a class="wordmark" href={home} aria-current={atHome ? 'page' : undefined}><span aria-hidden="true">SI /</span>Szymon Iwacz</a>
           <div class="utilities">
             <nav class="locale-links" aria-label={pl ? 'Język' : 'Language'}>
-              <a href={pl ? alternate : currentHref} lang="en" hreflang="en" aria-current={!pl ? 'page' : undefined}>English</a>
-              <a href={pl ? currentHref : alternate} lang="pl" hreflang="pl" aria-current={pl ? 'page' : undefined}>{!pl && !translationHref ? 'Polski · strona główna' : 'Polski'}</a>
+              {(!pl || alternate) && <a href={pl ? alternate : currentHref} lang="en" hreflang="en" aria-current={!pl ? 'page' : undefined}>English</a>}
+              {(pl || alternate) && <a href={pl ? currentHref : alternate} lang="pl" hreflang="pl" aria-current={pl ? 'page' : undefined}>Polski</a>}
+              {!alternate && <span class="unavailable">{pl ? 'Tłumaczenie angielskie niedostępne' : 'Polish translation unavailable'}</span>}
             </nav>
             <div class="theme-control" hidden>
               <label for="theme">{pl ? 'Motyw' : 'Theme'}</label>
@@ -45,6 +53,7 @@ const future = pl ? ['Artykuły', 'Playground', 'Wyszukiwanie'] : ['Writing', 'P
           <ul class="nav-list">
             <li><a href={`${home}#examples`}>{pl ? 'Przykłady projektów' : 'Project examples'}</a></li>
             {(['experience', 'projects', 'about', 'contact', 'cv'] as const).map(section => <li><a href={sectionRoute(locale, section)} aria-current={Astro.url.pathname === sectionRoute(locale, section) ? 'page' : undefined}>{labels[locale][section]}</a></li>)}
+            <li><a href={writingRoute(locale)} aria-current={Astro.url.pathname === writingRoute(locale) ? 'page' : undefined}>{pl ? 'Artykuły' : 'Writing'}</a></li>
             {future.map(label => <li><span class="unavailable">{label} · {pl ? 'niedostępne' : 'unavailable'}</span></li>)}
           </ul>
         </nav>

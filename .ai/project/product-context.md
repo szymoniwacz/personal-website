@@ -189,3 +189,13 @@ static overview/evidence paths and honest CV/contact/bio unavailability. See
 [content-core evidence](../../docs/content-core.md) for implemented capability,
 publication controls and remaining real-content/manual/empirical gates. No
 subsequent goal, merge or deployment is authorized; older statuses are snapshots.
+
+
+## G04 execution update
+
+D-030 explicitly starts local Goal #12 after bootstrap #17 and G03 #21 merged.
+Synthetic writing, explicit optional article translations and shared release-route
+canonical/alternate/RSS/sitemap generation are implemented with a reserved fixture
+origin and noindex. [Writing/locales evidence](../../docs/writing-locales.md) records
+capability versus real-content, manual accessibility and production gates. No later
+goal, factual publication approval, merge or deployment follows.
