@@ -78,3 +78,18 @@ independent review and one signed PR through remote CI. [Audit evidence](../../d
 retains open manual/empirical gates. Earlier current-authority paragraphs are
 historical; factual wording/rights approvals and all exclusions remain binding.
 No auto-merge, deployment, participant collection or later-goal execution.
+
+
+## V02 execution update
+
+D-043 / Goal #40 authorizes the local content, attribution and EN/PL audit after
+G14 #38 and predecessor #45 merged with passing actual post-merge CI. In scope:
+review the complete released factual corpus against existing clearance records,
+apply meaning-preserving editorial/localization refinements, consolidate redundant
+cautions while retaining substantive evidence limits, and check actual HTML/PDF,
+links, versions and withdrawal behavior. [Audit evidence](../../docs/content-localization-audit.md)
+records item dispositions and maintenance triggers. Existing claims/rights and
+contact boundaries remain binding; CV version 2026-12-05.2 is unchanged. Signed
+independently reviewed PR and remote CI are authorized; human review/merge,
+manual/empirical gates and all existing exclusions remain. No automatic goal
+delegation, later-goal execution, auto-merge, deployment, outreach or collection.

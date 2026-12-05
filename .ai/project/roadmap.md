@@ -287,3 +287,19 @@ hypothesis results. Technical handoff proceeds through signed PR and verified
 CI for human review/merge. Stage 14 manual accessibility, DG-02/participant
 readiness, empirical validation and D-022 release gates stay open; no later
 goal, outreach, collection, automatic delegation, auto-merge or deployment.
+
+
+### V02 factual content and localization audit
+
+D-043 starts [Goal #40](https://github.com/szymoniwacz/personal-website/issues/40)
+after G14 #38 and predecessor #45 merged into main `88e965e` and their actual
+post-merge CI passed. [V02 audit](../../docs/content-localization-audit.md) records
+all released career/project/identity/CV/contact/article dispositions, source and
+rights boundaries, EN/PL parity, actual HTML/PDF and withdrawal checks. Previously
+cleared copy is refined without changing claims; repeated cautions are
+consolidated with substantive evidence limitations retained. CV version
+2026-12-05.2 and its two-page-per-language artifacts remain unchanged. Technical
+handoff proceeds through signed independently reviewed PR and verified CI for
+human review/merge. Stage 14 manual accessibility, bilingual maintenance capacity,
+DG-02/participant readiness, empirical and D-022 release gates stay open. No later
+goal, outreach, collection, automatic delegation, auto-merge or deployment.
