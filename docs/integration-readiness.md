@@ -1,5 +1,10 @@
 # G08 integration and stage 14 handoff
 
+## G14 current factual handoff
+
+The G08 fixture evidence below is historical. The [G14 factual integration report](factual-integration.md) supersedes its missing-content and corpus counts with actual cleared records and executed checks; manual accessibility, empirical, DG-02, P2 and D-022 gates remain open.
+
+
 Goal [#16](https://github.com/szymoniwacz/personal-website/issues/16), local owner
 instruction, 2026-12-05, D-034. This report audits the synthetic G01–G07 build and
 records bounded integration corrections. It is not approval to publish personal

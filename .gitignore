@@ -27,3 +27,7 @@ dist/
 .astro/
 playwright-report/
 test-results/
+
+# Isolated browser component regression build
+.test-dist/
+.test-cache/

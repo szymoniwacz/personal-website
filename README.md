@@ -8,6 +8,15 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+G14 integrates the cleared factual portfolio and removes fictional career and
+component routes from the public build. Experience, projects, writing, About,
+CV/contact and a deterministic factual navigator are available in EN/PL;
+educational Playground examples remain explicitly synthetic. See the
+[factual integration report](docs/factual-integration.md) for current evidence
+and remaining stage 14 gates. Earlier goal summaries below are historical.
+This remains a local noindex preview: no deployment or stage 14 acceptance.
+
+
 G11 adds the [factual homepage and About section](docs/personal-identity.md):
 individually authorized EN/PL ID-01–06, explicit factual featured-work order,
 owner-reported biography/principles/education and three reverified Rails Girls

@@ -1,5 +1,10 @@
 # G12 public CV and contact
 
+## G14 version 2026-12-05.2
+
+The owner explicitly authorized meaning-preserving editorial refinements and the commercial PostgreSQL correction under accuracy, confidentiality and rights checks. CV-02 now describes PostgreSQL among selected technologies and states that commercial PostgreSQL experience is owner-reported; it assigns no employer, duration, proficiency level or impact. Source/claim mappings and exact contact destinations are unchanged. The regenerated layout keeps all CV text, dates, source paths, attribution and limits in logical order with equivalent HTML/PDF. [G14 report](factual-integration.md) records final page counts, page inspection and parity/download evidence. G12 version .1 results below are historical.
+
+
 Goal [#30](https://github.com/szymoniwacz/personal-website/issues/30), D-039,
 owner authorization and bounded review on 2026-12-05. G08 PR #26 remains merged
 as `a922c98`; G11 PR #35 merged into main `140d59d`. Both required outcomes

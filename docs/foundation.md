@@ -1,5 +1,10 @@
 # G01 foundation and contributor commands
 
+## G14 current routes and regression build
+
+Legacy `/fixtures/` and synthetic career routes are retired from public `dist/`. Browse `/`, `/pl/`, `/experience/`, `/projects/`, `/writing/`, `/cv/`, `/contact/`, `/navigator/` and the educational `/playground/`. `npm run test:e2e` first builds an isolated fixture site into `.test-dist/`, served only by the test harness at loopback port 4322 alongside the factual site at 4321. `npm run build` never loads this separate configuration; output checks reject unexpected files and retired references. Both generated fixture directories are ignored by Git, lint and type checking. Prior foundation examples below describe the historical G01 scaffold.
+
+
 G01 is merged in PR #19. G02 extends the scaffold under its separate local
 authority; [design-system evidence](design-system.md) records current UI,
 module output allowances and browser observations. Historical G01 evidence below

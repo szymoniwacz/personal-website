@@ -9,7 +9,7 @@ describe('cleared CV projection and direct contact publication boundary', () => 
   it('projects exact canonical month dates, titles and summaries with truthful attribution in both languages', () => {
     for (const locale of ['en', 'pl'] as const) {
       const cv = projectCv(input, core, locale)!;
-      expect(cv.version).toBe('2026-12-05.1');
+      expect(cv.version).toBe('2026-12-05.2');
       const experience = cv.sections[2]!.entries.slice(1);
       expect(experience).toHaveLength(12);
       for (let n = 1; n <= 12; n++) {

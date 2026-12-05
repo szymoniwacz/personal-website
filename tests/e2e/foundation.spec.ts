@@ -1,6 +1,10 @@
 import { expect, test } from '@playwright/test';
+import rawCore from '../../src/content/core.json' with { type: 'json' };
+import rawEntries from '../../src/content/fixtures.json' with { type: 'json' };
+import { releaseCore, coreRoute } from '../../src/lib/core';
+import { releaseContent, routeFor } from '../../src/lib/content';
 
-test('synthetic route, translation and error shell', async ({ page }) => {
+test('factual route, translation, retired fixtures and error shell', async ({ page }) => {
   const external: string[] = [];
   await page.route('**/*', route => {
     if (new URL(route.request().url()).hostname !== '127.0.0.1') {
@@ -11,15 +15,16 @@ test('synthetic route, translation and error shell', async ({ page }) => {
   });
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Engineering beyond code.');
-  await page.getByRole('link', { name: 'Synthetic engineering example', exact: true }).click();
-  await expect(page).toHaveURL(/\/fixtures\/example\/$/);
-  await page.locator('main').getByRole('link', { name: 'Polski' }).click();
+  await page.getByRole('link', { name: 'PulseLens', exact: true }).click();
+  await expect(page).toHaveURL(/\/projects\/pulselens\/$/);
+  await page.getByRole('navigation', { name: 'Language' }).getByRole('link', { name: 'Polski' }).click();
   await expect(page.locator('html')).toHaveAttribute('lang', 'pl');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Syntetyczny przykład inżynierski');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('PulseLens');
+  for (const route of [...releaseCore(rawCore).items.map(coreRoute), ...releaseContent(rawEntries).map(routeFor)]) expect((await page.goto(route))?.status()).toBe(404);
   const response = await page.goto('/missing-fixture/');
   expect(response?.status()).toBe(404);
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Page not found');
-  await page.getByRole('link', { name: 'Return to the fixture home' }).click();
+  await page.getByRole('link', { name: 'Return home' }).click();
   await expect(page).toHaveURL('/');
   expect(external).toEqual([]);
 });

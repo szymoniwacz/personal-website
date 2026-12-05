@@ -5,10 +5,6 @@ import Playground from '../components/Playground.astro';
 import { playgroundRoute } from '../lib/playground';
 import Search from '../components/Search.astro';
 import { searchRoute } from '../lib/search';
-import FixtureDetail from '../components/FixtureDetail.astro';
-import { published } from '../lib/registry';
-import { routeFor } from '../lib/content';
-import type { Entry } from '../lib/content';
 import Shell from '../layouts/Shell.astro';
 import CoreOverview from '../components/CoreOverview.astro';
 import CoreDetail from '../components/CoreDetail.astro';
@@ -27,15 +23,14 @@ export function getStaticPaths() {
     ...(['en', 'pl'] as const).map(locale => ({ params: { route: searchRoute(locale).slice(1, -1) }, props: { locale, searchPage: true } })),
     ...(['en', 'pl'] as const).map(locale => ({ params: { route: writingRoute(locale).slice(1, -1) }, props: { locale, writing: true } })),
     ...articles.map(article => ({ params: { route: articleRoute(article).slice(1, -1) }, props: { locale: article.locale, writing: true, article } })),
-    ...published.map(legacy => ({ params: { route: routeFor(legacy).slice(1, -1) }, props: { legacy } })),
     ...(['en', 'pl'] as const).flatMap(locale => sections.map(section => ({ params: { route: sectionRoute(locale, section).slice(1, -1) }, props: { section, locale, item: null } }))),
     ...core.items.map(item => ({ params: { route: coreRoute(item).slice(1, -1) }, props: { section: null, locale: item.locale, item } })),
   ];
 }
-interface Props { navigatorPage?: boolean; playground?: boolean; searchPage?: boolean; writing?: boolean; article?: Article; legacy?: Entry; section: Section | null; locale: Locale; item: CoreItem | null }
-const { section, locale, item, legacy, writing, article, searchPage, playground, navigatorPage } = Astro.props;
-const alternate = legacy || writing || searchPage || playground || navigatorPage ? undefined : item ? coreRoute(core.items.find(other => other.translationKey === item.translationKey && other.locale !== locale)!) : sectionRoute(locale === 'en' ? 'pl' : 'en', section!);
+interface Props { navigatorPage?: boolean; playground?: boolean; searchPage?: boolean; writing?: boolean; article?: Article; section: Section | null; locale: Locale; item: CoreItem | null }
+const { section, locale, item, writing, article, searchPage, playground, navigatorPage } = Astro.props;
+const alternate = writing || searchPage || playground || navigatorPage ? undefined : item ? coreRoute(core.items.find(other => other.translationKey === item.translationKey && other.locale !== locale)!) : sectionRoute(locale === 'en' ? 'pl' : 'en', section!);
 ---
-{navigatorPage ? <Shell title={locale === 'pl' ? 'Nawigator dowodów' : 'Evidence navigator'} locale={locale}><EvidenceNavigator locale={locale} /></Shell> : playground ? <Shell title={locale === 'pl' ? 'Playground inżynierski' : 'Engineering playground'} locale={locale}><Playground locale={locale} /></Shell> : searchPage ? <Shell title={locale === 'pl' ? 'Wyszukiwanie' : 'Search'} locale={locale}><Search locale={locale} /></Shell> : writing ? <Shell title={article?.title ?? (locale === 'pl' ? 'Artykuły' : 'Writing')} locale={locale}><Writing locale={locale} article={article} /></Shell> : legacy ? <FixtureDetail entry={legacy} /> : <Shell title={item?.title ?? labels[locale][section!]} locale={locale} translationHref={alternate!}>
+{navigatorPage ? <Shell title={locale === 'pl' ? 'Nawigator dowodów' : 'Evidence navigator'} locale={locale}><EvidenceNavigator locale={locale} /></Shell> : playground ? <Shell title={locale === 'pl' ? 'Playground inżynierski' : 'Engineering playground'} locale={locale}><Playground locale={locale} /></Shell> : searchPage ? <Shell title={locale === 'pl' ? 'Wyszukiwanie' : 'Search'} locale={locale}><Search locale={locale} /></Shell> : writing ? <Shell title={article?.title ?? (locale === 'pl' ? 'Artykuły' : 'Writing')} locale={locale}><Writing locale={locale} article={article} /></Shell> : <Shell title={item?.title ?? labels[locale][section!]} locale={locale} translationHref={alternate!}>
   {item ? <CoreDetail item={item} /> : <CoreOverview section={section!} locale={locale} />}
 </Shell>}

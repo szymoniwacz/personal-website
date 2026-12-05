@@ -8,10 +8,15 @@ import { resolve, relative, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { releasePages, absolute, counterpart, feedRoute, rss, sitemap } from '../src/lib/release.ts';
 import { core } from '../src/lib/core-registry.ts';
+import syntheticCore from '../src/content/core.json' with { type: 'json' };
+import syntheticEntries from '../src/content/fixtures.json' with { type: 'json' };
+import { releaseCore, coreRoute, sourceRoute } from '../src/lib/core.ts';
+import { releaseContent, routeFor } from '../src/lib/content.ts';
 import { approvedSourceUrl, sectionRoute } from '../src/lib/core.ts';
 import { githubSnapshots } from '../src/lib/github-registry.ts';
 
 await verifyCvArtifacts('dist');
+const retiredReferences = [...releaseCore(syntheticCore).items.map(coreRoute), ...releaseContent(syntheticEntries).map(routeFor), ...releaseCore(syntheticCore).sources.map(sourceRoute)];
 const pdfPaths = new Set((['en', 'pl'] as const).map(locale => pdfPath(locale).slice(1)));
 const xmlOutputs: Record<string, string> = { 'rss.xml': rss('en'), 'pl/rss.xml': rss('pl'), 'sitemap.xml': sitemap() };
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
@@ -34,6 +39,7 @@ for (const file of files) {
   if (pdfPaths.has(path)) continue; // Exact reviewed bytes/projection verified above.
   if (!expected.has(path) && !(path in xmlOutputs) && !/^_astro\/[a-zA-Z0-9_.-]+\.(?:css|js)$/.test(path)) throw new Error(`Unexpected static output: ${path}`);
   const text = await readFile(resolve(root, path), 'utf8');
+  if (retiredReferences.some(reference => text.includes(reference)) || /Example role|Example decision|Example fork|Example CV|Example bio|Synthetic engineering example|Przykładowy fork|Przykładowa rola|Syntetyczny przykład inżynierski/.test(text)) throw new Error(`Retired fictional evidence in ${path}`);
   if (path in xmlOutputs) {
     if (text !== xmlOutputs[path] || /WRITING-DRAFT-SENTINEL|excluded-writing-draft/.test(text)) throw new Error(`Incorrect XML output: ${path}`);
     continue;

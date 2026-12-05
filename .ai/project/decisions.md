@@ -253,3 +253,14 @@ empirical, P2, DG-02 and D-022 gates remain separate.
 | D-040 | Execute Goal #31 locally after G08 #26 and G12 #36 merged into main `c28946d` with passing prerequisite and post-merge checks. Publish individually authorized ART-01–03 as three EN/PL pairs with exact source relationships, original AI-assisted provenance, owner-adopted byline and actual editorial dates. Website publication dates remain unset until authorized launch; factual writing output excludes synthetic regression fixtures. | Owner's explicit publication/local-start instruction, 2026-12-05, subject to accuracy/confidentiality/rights checks. [Editorial evidence](../../docs/editorial-content.md) records bounded source/translation review, dates, editing/withdrawal and validation. No raw input, private workflow details, external test rerun, later-goal execution, automatic delegation, auto-merge, indexing or deployment. Signed independently reviewed PR; human merge. |
 
 D-001–D-039 and all historical REQ/VAL/PE/SRC/HYP IDs retain their scope.
+
+
+## G14 local factual integration
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-041 | Execute Goal #32 locally against main `0d66dcc` after G08 #26 and G13 #37 merged with passing applicable checks, including actual post-merge predecessor CI. Integrate the cleared corpus, isolate career/component fixtures from public output, rebuild deterministic factual FAQ, and refine readability while preserving approved meaning. Correct CV-02's PostgreSQL classification as commercial owner-reported experience and regenerate the equivalent CV pair. | Owner's explicit local start, editorial-refinement and PostgreSQL correction authority, 2026-12-05, subject to accuracy, confidentiality and rights checks. [Factual integration report](../../docs/factual-integration.md) records the disposition, executed evidence and remaining stage 14 gates. No new employer-specific technology, metric, publication source, private input, collection, P2 service, production config or deployment. Signed independently reviewed PR and remote CI; human review/merge only. |
+
+D-001–D-040 and prior REQ/VAL/HYP/PE/SRC/claim IDs retain their historical
+meaning. D-022 operational decisions remain deferred; factual technical
+integration does not constitute stage 14 empirical or accessibility acceptance.

@@ -262,3 +262,18 @@ publication dates remain unset; preview/noindex and operational gates persist.
 Fictional writing stays in regression tests outside factual output. G14 site-wide
 integration, manual/empirical, DG-02, P2 and D-022 gates remain separate; no merge,
 auto-merge or deployment follows. Historical requirements and decisions stand.
+
+
+## G14 factual integration
+
+D-041 / Goal #32 integrates the individually cleared career, project, identity,
+CV/contact and editorial corpus. Public release/search/FAQ/feeds/metadata omit
+fictional career and component examples; an isolated test build retains layout
+regressions, and the educational Playground remains explicitly synthetic.
+The factual FAQ quotes released records without remote inference. CV version
+2026-12-05.2 includes the expressly authorized owner-reported commercial
+PostgreSQL correction. [Factual integration evidence](../../docs/factual-integration.md)
+records actual corpus/output validation and remaining owner/manual/empirical
+stage 14 gates. Existing REQ/VAL/HYP acceptance remains unchanged; no stage 14
+closeout, field CWV result, participant collection, merge or deployment follows.
+D-022 and P2 remain deferred.

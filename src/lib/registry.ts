@@ -1,4 +1,3 @@
-import fixtures from '../content/fixtures.json' with { type: 'json' };
-import { releaseContent } from './content.ts';
-
-export const published = releaseContent(fixtures);
+import type { Entry } from './content.ts';
+// Legacy component fixtures belong to the isolated regression build only.
+export const published: Entry[] = [];

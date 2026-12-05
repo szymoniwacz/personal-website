@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
+import { core as corpus } from '../../src/lib/core-registry';
 import raw from '../../src/content/core.json';
 import { releaseCore, coreRoute, sourceRoute } from '../../src/lib/core';
 import { evidenceTopics, navigate, navigatorCopy, navigatorRoute } from '../../src/lib/navigator';
 import { releasePages } from '../../src/lib/release';
 
-const corpus = releaseCore(raw);
 const topics = evidenceTopics(corpus);
 describe('deterministic source-backed FAQ navigator', () => {
   it('distinguishes known, ambiguous, unknown, browse and unavailable without guessing', () => {
@@ -12,7 +12,7 @@ describe('deterministic source-backed FAQ navigator', () => {
       const local = topics.filter(topic => topic.locale === locale);
       expect(local).toHaveLength(4);
       for (const topic of local) expect(navigate(topics, topic.question, locale)).toEqual({ state: 'matched', ids: [topic.id] });
-      expect(navigate(topics, locale === 'en' ? 'example' : 'przykład', locale).state).toBe('ambiguous');
+      expect(navigate(topics, 'PulseLens', locale).state).toBe('ambiguous');
       expect(navigate(topics, 'SQL', locale)).toEqual({ state: 'matched', ids: ['database'] });
       expect(navigate(topics, 'AI', locale)).toEqual({ state: 'matched', ids: ['ai'] });
       expect(navigate(topics, ' \n ', locale)).toEqual({ state: 'browse', ids: local.map(topic => topic.id) });
@@ -32,7 +32,7 @@ describe('deterministic source-backed FAQ navigator', () => {
     for (const topic of topics) {
       const item = corpus.items.find(item => coreRoute(item) === topic.path)!;
       expect(item).toBeDefined();
-      const text = [item.decision, item.outcome, item.contribution.individual, item.contribution.team, item.contribution.ai];
+      const text = [item.summary, item.decision, item.outcome, item.contribution.individual, item.contribution.team, item.contribution.ai];
       for (const excerpt of topic.excerpts) expect(text).toContain(excerpt);
       expect(topic.limitations).toBe(item.limitations);
       expect(topic.sources.map(source => source.id)).toEqual(item.sourceIds);
@@ -47,32 +47,26 @@ describe('deterministic source-backed FAQ navigator', () => {
     expect(() => evidenceTopics({ ...corpus, sources: [] })).toThrow('Unresolved navigator source');
     expect(() => evidenceTopics({ ...corpus, sources: corpus.sources.filter(source => source.locale === 'en') })).toThrow();
   });
-  it('excludes draft, unapproved, rights-denied, factual and unknown metadata before matching', () => {
-    const item = corpus.items.find(item => item.translationKey === 'synthetic-project' && item.locale === 'en')!;
+  it('excludes draft, unapproved, rights-denied, synthetic and unknown metadata before matching', () => {
+    const item = corpus.items.find(item => item.translationKey === 'oss-02' && item.locale === 'en')!;
     for (const patch of [{ status: 'draft' as const }, { publishApproved: false }, { publicRightsConfirmed: false }]) {
       const result = evidenceTopics({ ...corpus, items: [{ ...item, ...patch }] });
       expect(result).toEqual([]);
     }
-    expect(evidenceTopics(releaseCore(raw))).toEqual(topics);
+    expect(evidenceTopics(releaseCore(raw))).toEqual([]);
     const polluted = { ...item, privateSource: 'PRIVATE-LOCATOR', rawFeedback: 'RAW-FEEDBACK', secret: 'SECRET-METADATA' };
     const projection = evidenceTopics({ ...corpus, items: [polluted] });
     expect(JSON.stringify(projection)).not.toMatch(/PRIVATE-LOCATOR|RAW-FEEDBACK|SECRET-METADATA|publishApproved|publicRightsConfirmed|translationKey|SENTINEL/);
     expect(evidenceTopics({ items: [], sources: corpus.sources })).toEqual([]);
-    // Runtime defense in addition to the upstream fixture-only schema.
-    expect(evidenceTopics({ ...corpus, items: [{ ...item, maturity: 'factual' } as unknown as typeof item] })).toEqual([]);
+    // Runtime defense in addition to the upstream validated corpus.
+    expect(evidenceTopics({ ...corpus, items: [{ ...item, maturity: 'synthetic' } as unknown as typeof item] })).toEqual([]);
   });
-  it('RV-03/04/06/07/10 desk fixtures retain database, contribution and accountability boundaries', () => {
+  it('retains factual uncertainty, direct excerpts and stable local retrieval', () => {
     const english = topics.filter(topic => topic.locale === 'en');
-    expect(english.find(topic => topic.id === 'database')!.excerpts.join(' ')).toContain('application-compatible sequencing');
-    const contribution = english.find(topic => topic.id === 'contribution')!;
-    expect(contribution.excerpts.join(' ')).toContain('do not attribute the whole to one person');
-    expect(contribution.origin).toContain('does not imply upstream authorship');
-    expect(contribution.sources.map(source => source.id)).toContain('synthetic-upstream-en');
-    expect(english.find(topic => topic.id === 'ai')!.excerpts.join(' ')).toContain('human remains responsible');
-    expect(english.find(topic => topic.id === 'outcomes')!.excerpts.join(' ')).toContain('No measured outcome');
-    for (const topic of topics) expect(topic.limitations).toMatch(/Synthetic|syntetyczny/);
-    for (const locale of ['en', 'pl'] as const) expect(navigatorCopy[locale].boundary).toMatch(/fictional|fikcyjnych/);
-    // Repeated retrieval is stable; it never mutates the approved corpus.
+    expect(english.find(topic => topic.id === 'database')!.excerpts.join(' ')).toContain('synchronous ingestion');
+    expect(english.find(topic => topic.id === 'contribution')!.origin).toContain('does not imply upstream authorship');
+    expect(english.find(topic => topic.id === 'ai')!.excerpts.join(' ')).toContain('not established');
+    expect(english.find(topic => topic.id === 'outcomes')!.excerpts.join(' ')).toContain('synthetic million-event');
     const before = JSON.stringify(corpus); expect(evidenceTopics(corpus)).toEqual(topics); expect(JSON.stringify(corpus)).toBe(before);
   });
 });
