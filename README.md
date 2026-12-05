@@ -127,6 +127,14 @@ after G03 #21 merged. G05 was explicitly started after G04 #22 merged; G06 was
 explicitly started after G05 #23 merged. G07 was explicitly started after G06
 #24 merged; G08 was explicitly started after G07 #25 merged. No deployment or production release is included.
 
+## Public CV and contact
+
+Cleared EN/PL CV and contact pages now use one public source projection for
+HTML and downloadable PDFs. [Publication, regeneration, font/tool licenses and
+validation](docs/public-cv-contact.md) describe `npm run cv:generate`, offline
+stale-artifact checks and remaining accessibility/release gates. The private
+input and recruitment CV are excluded.
+
 ## Limitations and publication
 
 P3 remains empirically partial; all eight hypotheses remain untested. No participant

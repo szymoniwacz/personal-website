@@ -326,3 +326,16 @@ source/reference checks; education and personal principles remain owner-reported
 while three organizer pages corroborate named coach listings only. No images or
 new personal/contact/award claims. CV/contact, articles, final fixture removal,
 manual/empirical and D-022 operational release gates remain separately open.
+
+
+## G12 bounded CV/contact evidence
+
+D-039 / Goal #30 adds individually cleared CV-01–05 and CONTACT-01–03.
+[CV/contact evidence](../../docs/public-cv-contact.md) traces one canonical
+EN/PL projection to equivalent HTML and audited, text-selectable PDFs, actual
+version/review dates, direct contact paths and strict publication/stale-artifact
+checks. This supplies the missing-source/asset part of REQ-007 for version
+2026-12-05.1; invalid or stale artifacts retain the release blocker.
+REQ-001/008/009/018/019/020/022/024 and VAL-007/008/009/010/011/013 gain bounded
+technical evidence. Historical acceptance is unchanged; manual accessibility,
+empirical research, G13/G14, DG-02 and D-022 release gates stay open.

@@ -1,3 +1,7 @@
+import { contactAllowed, reviewedContactMarkup } from '../src/lib/contact-output-policy.ts';
+import { pdfPath } from '../src/lib/cv.ts';
+import { cvContact } from '../src/lib/cv-registry.ts';
+import { verifyCvArtifacts } from './verify-cv.ts';
 import { gzipSync } from 'node:zlib';
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve, relative, join } from 'node:path';
@@ -7,6 +11,8 @@ import { core } from '../src/lib/core-registry.ts';
 import { approvedSourceUrl, sectionRoute } from '../src/lib/core.ts';
 import { githubSnapshots } from '../src/lib/github-registry.ts';
 
+await verifyCvArtifacts('dist');
+const pdfPaths = new Set((['en', 'pl'] as const).map(locale => pdfPath(locale).slice(1)));
 const xmlOutputs: Record<string, string> = { 'rss.xml': rss('en'), 'pl/rss.xml': rss('pl'), 'sitemap.xml': sitemap() };
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const expected = new Set(['404.html', ...releasePages.map(page => `${page.path.slice(1)}index.html`)]);
@@ -25,6 +31,7 @@ let jsBytes = 0;
 for (const file of files) {
   if (!file.isFile()) continue;
   const path = relative(root, join(file.parentPath, file.name));
+  if (pdfPaths.has(path)) continue; // Exact reviewed bytes/projection verified above.
   if (!expected.has(path) && !(path in xmlOutputs) && !/^_astro\/[a-zA-Z0-9_.-]+\.(?:css|js)$/.test(path)) throw new Error(`Unexpected static output: ${path}`);
   const text = await readFile(resolve(root, path), 'utf8');
   if (path in xmlOutputs) {
@@ -40,6 +47,7 @@ for (const file of files) {
     if (url && page?.path === sectionRoute(source.locale, 'evidence')) safeText = safeText.replaceAll(`<a href="${url}" rel="noreferrer">`, '<a>');
   }
   if (page) {
+    safeText = reviewedContactMarkup(safeText, page.path, cvContact);
     const other = counterpart(page);
     const metadata = [`<link rel="canonical" href="${absolute(page.path)}">`, ...(other ? [page, other].map(alt => `<link rel="alternate" hreflang="${alt.locale}" href="${absolute(alt.path)}">`) : [])];
     for (const tag of metadata) {
@@ -70,6 +78,9 @@ for (const [path, text] of html) {
     const link = match[1]!;
     if (githubSnapshots.some(snapshot => snapshot.source === link) && text.includes(`<a href="${link}" rel="noreferrer">`)) continue;
     if (core.sources.some(source => approvedSourceUrl(source) === link && `${sectionRoute(source.locale, 'evidence').slice(1)}index.html` === path) && text.includes(`<a href="${link}" rel="noreferrer">`)) continue;
+    const pagePath = releasePages.find(page => `${page.path.slice(1)}index.html` === path)?.path;
+    if (pagePath && contactAllowed(link, pagePath, cvContact) && text.includes(`<a href="${link}" rel="noreferrer">`)) continue;
+    if (link.endsWith('.pdf') && (!pagePath || !(['en', 'pl'] as const).some(locale => pagePath === sectionRoute(locale, 'cv') && link === pdfPath(locale)))) throw new Error('PDF link on wrong page or locale');
     if (link.startsWith('https://preview.invalid/')) {
       const page = releasePages.find(page => `${page.path.slice(1)}index.html` === path);
       if (!page || ![absolute(page.path), ...(counterpart(page) ? [absolute(counterpart(page)!.path)] : [])].includes(link)) throw new Error(`Unexpected absolute URL in ${path}`);

@@ -191,8 +191,8 @@ not rewrite historical acceptance, close empirical gaps or authorize later goals
 |---|---|---|---|
 | G09 | [#27](https://github.com/szymoniwacz/personal-website/issues/27) | Professional chronology and cases | D-036: EXP-01–12 and CASE-05 individually cleared and added; PR #33 merged into main `daa61ee` with passing PR checks |
 | G10 | [#28](https://github.com/szymoniwacz/personal-website/issues/28) | Independent projects, public contributions and reviewed snapshots | D-037: locally executed with individual PROJ-01–06 / OSS-01–02 clearance and eight reviewed snapshots; PR #34 merged as `03893c9` with passing checks |
-| G11 | [#29](https://github.com/szymoniwacz/personal-website/issues/29) | Personal identity and About | D-038: ID-01–06 locally executed with individual clearance; human review/merge pending |
-| G12 | [#30](https://github.com/szymoniwacz/personal-website/issues/30) | Public HTML/PDF CV and direct contact | G11 merged/verified; separate local start; REQ-007 remains blocked without cleared source/assets |
+| G11 | [#29](https://github.com/szymoniwacz/personal-website/issues/29) | Personal identity and About | D-038: PR #35 merged as `140d59d` with passing post-merge CI |
+| G12 | [#30](https://github.com/szymoniwacz/personal-website/issues/30) | Public HTML/PDF CV and direct contact | D-039: cleared bilingual HTML/PDF CV and direct contacts implemented; independent review and human merge required |
 | G13 | [#31](https://github.com/szymoniwacz/personal-website/issues/31) | Original editorial content and translations | G12 merged/verified; separate local start and item clearance |
 | G14 | [#32](https://github.com/szymoniwacz/personal-website/issues/32) | Factual product integration and stage 14 handoff | G13 merged/verified; separate local start; exclude fictional career/editorial/evidence release routes while retaining regression fixtures and labeled educational examples |
 
@@ -233,5 +233,16 @@ bilingual identity registry. [Identity evidence](../../docs/personal-identity.md
 records positioning versus held title, owner-reported biography/principles/
 education, exact organizer listings, text-only assets and bounded review. Home
 features PROJ-01/03, OSS-01 and CASE-05 with explicit registry-resolved order.
-Synthetic regressions remain separately labeled until G14. Human review/merge
-is pending; G12–G14 and all manual/empirical/operational release gates remain.
+Synthetic regressions remain separately labeled until G14. PR #35 is merged as
+`140d59d`; G12–G14 and all manual/empirical/operational release gates remain.
+
+
+### G12 public CV and contact
+
+D-039 starts local Goal #30 after verified G08 and G11 merges. The individually
+cleared CV-01–05 / CONTACT-01–03 slice supplies equivalent EN/PL HTML and locally
+generated PDFs, exact direct destinations and offline artifact/publication gates.
+[CV/contact evidence](../../docs/public-cv-contact.md) records version, source
+classes, limitations, licensing and validation. Missing-source/asset REQ-007
+evidence is supplied for this version; full manual/empirical/operational
+acceptance remains separate. Human review/merge required; G13/G14 not started.

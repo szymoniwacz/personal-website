@@ -29,14 +29,14 @@ test('RV-01/02/03/05/06/07/08/10 desk-derived paths work without JS', async ({ b
   await expect(page.locator('#source-synthetic-upstream-en')).toBeVisible();
   await expect(page.locator('#source-synthetic-upstream-en')).toContainText('not evidence');
   await nav.getByRole('link', { name: 'CV', exact: true }).click();
-  await expect(page.getByText(/REQ-007 remains a release blocker/)).toBeVisible();
-  expect(await page.locator('a[href$=".pdf"]').count()).toBe(0);
+  await expect(page.locator('[data-public-cv]')).toBeVisible();
+  expect(await page.locator('a[href$=".pdf"]').count()).toBe(1);
   await page.getByRole('link', { name: 'Example CV', exact: true }).click();
   await expect(page.getByText('Synthetic example · not Szymon’s history', { exact: true })).toBeVisible();
   await expect(page.getByText(/fixture-v1/)).toBeVisible();
   await nav.getByRole('link', { name: 'Contact', exact: true }).click();
-  await expect(page.getByText(/each await individual approval/)).toBeVisible();
-  expect(await page.locator('a[href^="mailto:"], form, iframe').count()).toBe(0);
+  await expect(page.getByRole('link', { name: 'Email', exact: true })).toHaveAttribute('href', 'mailto:szymon@iwacz.pl');
+  expect(await page.locator('form, iframe').count()).toBe(0);
   await nav.getByRole('link', { name: 'About', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'About me', exact: true })).toBeVisible();
   await expect(page.getByText(/Owner-reported; original diploma not inspected/)).toBeVisible();

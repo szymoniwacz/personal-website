@@ -12,3 +12,7 @@ import { releaseWriting } from '../src/lib/writing.ts';
 console.log(`Writing valid: ${releaseWriting(writing).length} approved synthetic article examples`);
 
 console.log(`GitHub snapshot cache valid: ${githubSnapshots.length}/${githubAllowlist.length} reviewed repositories`);
+
+import { verifyCvArtifacts } from './verify-cv.ts';
+await verifyCvArtifacts();
+console.log('CV/contact: cleared projections and reviewed PDF hashes/text match');

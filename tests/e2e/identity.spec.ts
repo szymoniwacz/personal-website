@@ -24,8 +24,8 @@ for (const locale of ['en', 'pl'] as const) {
     await page.locator('#identity-sources a[href$="#source-identity-krakow2013-' + locale + '"]').click();
     await expect(page.locator('a[href="https://railsgirls.com/krakow2013.html"]')).toHaveAttribute('rel', 'noreferrer');
     await page.goto(`${prefix}/cv/`);
-    await expect(page.locator('main')).toContainText('REQ-007');
-    await expect(page.locator('a[href$=".pdf"]')).toHaveCount(0);
+    await expect(page.locator('[data-public-cv]')).toContainText('2026-12-05.1');
+    await expect(page.locator('a[href$=".pdf"]')).toHaveCount(1);
     expect(remote).toEqual([]);
     await context.close();
   });

@@ -75,3 +75,7 @@ form { max-width: 42rem; margin-block: var(--space-6); }
 form label { display: block; font-weight: 650; }
 form input, form select { width: 100%; min-width: 0; margin-bottom: var(--space-4); }
 [data-results] li { margin-bottom: var(--space-8); }
+
+[data-public-cv] { max-width: 76ch; }
+[data-public-cv] p, .contact-destinations p { overflow-wrap: anywhere; }
+[data-public-cv] .cv-entry + .cv-entry { margin-top: var(--space-6); }

@@ -233,3 +233,14 @@ cleared project/contribution records; it grants no blanket publication waiver.
 D-001–D-037 and all historical REQ/VAL/PE/SRC/HYP IDs retain their scope.
 Item-specific authorization does not supply independent credential/employment,
 personality, teaching-outcome, audience or full release verification.
+
+
+## G12 local CV and direct contact publication
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-039 | Execute Goal #30 locally after G08 #26 and G11 #35 merged into main `140d59d` with passing prerequisite/main checks. Publish only individually authorized CV-01–05 and CONTACT-01–03 in EN/PL after bounded accuracy/confidentiality/rights/translation checks. One released-record projection and semantic renderer serve HTML and locally generated, audited PDF; exact hash/text/source validation binds committed artifacts to the current projection in offline CI. | Owner's explicit publication and local start instruction, 2026-12-05. [CV/contact evidence](../../docs/public-cv-contact.md) records dispositions, source/format limits, tool/font licensing and actual checks. No raw input, other private fields, forms, tracking, new runtime dependencies, production origin, indexing, later-goal execution, automatic delegation, auto-merge or deployment. Signed independently reviewed PR; human merge. |
+
+D-001–D-038 and historical acceptance/source/claim IDs retain their scope. The
+cleared version resolves the missing-source/asset part of REQ-007; manual,
+empirical, P2, DG-02 and D-022 gates remain separate.

@@ -240,3 +240,13 @@ technical fixture evidence from incomplete factual content, manual accessibility
 participant/privacy readiness and release gates. It includes Polish search labels,
 initial theme rendering and Playwright reassessment. All eight HYP remain untested;
 no collection, publication approval, merge or deployment follows.
+
+
+## G12 public CV and direct contact
+
+D-039 / Goal #30 supplies individually cleared CV-01–05 and CONTACT-01–03 in
+EN/PL, using one released-record projection for equivalent HTML/PDF and exact
+approved direct links. [CV/contact evidence](../../docs/public-cv-contact.md)
+records source/asset clearance, local generation, offline stale-PDF gates and
+remaining manual/empirical/operational limits. G13/G14 remain separate; no
+merge, auto-merge, deployment, indexing or blanket publication approval.

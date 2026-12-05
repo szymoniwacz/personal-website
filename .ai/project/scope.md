@@ -1,21 +1,21 @@
 # Scope
 
-Current authority: D-038, local Goal #29 after G10 #34 merged as `03893c9`
-with passing prerequisite checks. Individually authorized ID-01–06 may be
-published after bounded accuracy, confidentiality, rights and translation review.
-Validate, independently review and open one signed PR. Human merge only;
-D-001–D-037 retain their historical boundaries.
+Current authority: D-039, local Goal #30 after G11 #35 merged as `140d59d`
+with passing prerequisite and post-merge checks. Individually authorized
+CV-01–05 and CONTACT-01–03 may be published after bounded accuracy,
+confidentiality, rights and translation review. Validate, independently review
+and open one signed PR. Human merge only; D-001–D-038 retain their boundaries.
 
 ## In scope now
 
-- Factual bilingual homepage and About content: approved positioning, biography,
-  engineering principles, owner-reported education and reverified community listings.
-- Narrow identity/source validation and factual featured-work links resolved from
-  the existing released registry; preserve chronology/portfolio and source classes.
-- Text-only layout, static language/navigation/search integration and explicit
-  availability for CV/contact/articles; keep synthetic regressions separately labeled.
-- Negative publication/asset/source tests, accessibility/payload checks, project
-  context and bounded evidence documentation. Never commit the private input.
+- One canonical bilingual public CV projection from released records and
+  individually approved profile/focus/education/languages, equivalent HTML/PDF.
+- Exact approved contact destinations on localized CV/contact pages; real home
+  navigation and separately labeled fictional regressions until G14.
+- Offline stale-artifact/output checks, PDF audit, accessible page/download
+  validation, source/approval mapping and project evidence documentation.
+- No private handoff or recruitment CV in public Git. See
+  [CV/contact evidence](../../docs/public-cv-contact.md).
 
 ## Deferred and excluded
 
