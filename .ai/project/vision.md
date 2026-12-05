@@ -20,3 +20,13 @@ may enter public Git. Runtime AI, real code execution and production services ar
 outside the core; release operations are deferred. The current task prepares
 bootstrap and goals only. [Requirements](../docs/project-requirements.md) and
 [Decisions](decisions.md) own concrete choices, evidence gates and execution scope.
+
+
+## G12 public CV and direct contact
+
+D-039 / Goal #30 supplies individually cleared CV-01–05 and CONTACT-01–03 in
+EN/PL, using one released-record projection for equivalent HTML/PDF and exact
+approved direct links. [CV/contact evidence](../../docs/public-cv-contact.md)
+records source/asset clearance, local generation, offline stale-PDF gates and
+remaining manual/empirical/operational limits. G13/G14 remain separate; no
+merge, auto-merge, deployment, indexing or blanket publication approval.

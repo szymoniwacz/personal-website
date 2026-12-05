@@ -1,0 +1,260 @@
+{
+  "version": "2026-12-05.1",
+  "updated": "2026-12-05",
+  "status": "published",
+  "publishApproved": true,
+  "items": [
+    {
+      "claimId": "CV-01",
+      "locale": "en",
+      "texts": [
+        "Senior Software Engineer — Ruby / Backend",
+        "I have worked with Ruby on Rails since 2009 across SaaS, e-commerce, subscription billing, payments and logistics. My work includes backend applications, APIs, integrations, database performance, production troubleshooting, technical planning, code review and mentoring. In independent projects I explore data architecture, developer tooling and AI-assisted engineering."
+      ],
+      "sourceRefs": [
+        "SRC-044",
+        "EXP-01–12",
+        "ID-01/02",
+        "PROJ-01/03/05"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-01",
+      "locale": "pl",
+      "texts": [
+        "Senior Software Engineer — Ruby / Backend",
+        "Pracuję z Ruby on Rails od 2009 roku, w obszarach SaaS, e-commerce, rozliczeń subskrypcyjnych, płatności i logistyki. Zajmuję się aplikacjami backendowymi, API, integracjami, wydajnością baz danych, diagnostyką produkcyjną, planowaniem technicznym, przeglądem kodu i mentoringiem. W niezależnych projektach rozwijam wiedzę o architekturze danych, narzędziach programistycznych i tworzeniu oprogramowania wspieranym przez AI."
+      ],
+      "sourceRefs": [
+        "SRC-044",
+        "EXP-01–12",
+        "ID-01/02",
+        "PROJ-01/03/05"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-02",
+      "locale": "en",
+      "texts": [
+        "Ruby on Rails; backend development; REST APIs and integrations; SQL and data modeling; production troubleshooting; automated testing and code review; technical planning and mentoring. Selected technologies: Ruby, Rails, SQL, REST, React, Kafka, Spree. Independent projects: PostgreSQL, ClickHouse, Python, Kubernetes, Swift, TypeScript (public contribution), AI-assisted engineering."
+      ],
+      "sourceRefs": [
+        "EXP-01–12",
+        "CASE-05",
+        "PROJ-01–06",
+        "OSS-01/02",
+        "SRC-044"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-02",
+      "locale": "pl",
+      "texts": [
+        "Ruby on Rails; tworzenie backendu; API REST i integracje; SQL i modelowanie danych; diagnostyka produkcyjna; testy automatyczne i przegląd kodu; planowanie techniczne i mentoring. Wybrane technologie: Ruby, Rails, SQL, REST, React, Kafka, Spree. Projekty niezależne: PostgreSQL, ClickHouse, Python, Kubernetes, Swift, TypeScript (wkład publiczny), tworzenie oprogramowania wspierane przez AI."
+      ],
+      "sourceRefs": [
+        "EXP-01–12",
+        "CASE-05",
+        "PROJ-01–06",
+        "OSS-01/02",
+        "SRC-044"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-03",
+      "locale": "en",
+      "texts": [],
+      "sourceRefs": [
+        "EXP-01–12"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-03",
+      "locale": "pl",
+      "texts": [],
+      "sourceRefs": [
+        "EXP-01–12"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-04",
+      "locale": "en",
+      "texts": [],
+      "sourceRefs": [
+        "PROJ-01",
+        "PROJ-03",
+        "PROJ-05",
+        "CASE-05",
+        "OSS-01",
+        "OSS-02"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-04",
+      "locale": "pl",
+      "texts": [],
+      "sourceRefs": [
+        "PROJ-01",
+        "PROJ-03",
+        "PROJ-05",
+        "CASE-05",
+        "OSS-01",
+        "OSS-02"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-05",
+      "locale": "en",
+      "texts": [
+        "Jagiellonian University — Bachelor's degree in Electronic Information Processing, 2007–2011. Rails Girls coach: Kraków (2013), Kraków Youth (2014), Cieszyn (2016). Languages: Polish (native), English (B2, self-assessed)."
+      ],
+      "sourceRefs": [
+        "ID-04/05",
+        "PE-033/034",
+        "SRC-104–106",
+        "SRC-044"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CV-05",
+      "locale": "pl",
+      "texts": [
+        "Uniwersytet Jagielloński — studia licencjackie, elektroniczne przetwarzanie informacji, 2007–2011. Mentor Rails Girls: Kraków (2013), Kraków Youth (2014), Cieszyn (2016). Języki: polski (ojczysty), angielski (B2, samoocena)."
+      ],
+      "sourceRefs": [
+        "ID-04/05",
+        "PE-033/034",
+        "SRC-104–106",
+        "SRC-044"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "claimId": "CONTACT-01",
+      "href": "mailto:szymon@iwacz.pl",
+      "status": "published",
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CONTACT-02",
+      "href": "https://www.linkedin.com/in/szymoniwacz/",
+      "status": "published",
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "claimId": "CONTACT-03",
+      "href": "https://github.com/szymoniwacz",
+      "status": "published",
+      "publishApproved": true,
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    }
+  ],
+  "introduction": {
+    "en": "For professional opportunities, collaboration or questions about my work, you can contact me by email or through LinkedIn. My public projects and contributions are available on GitHub.",
+    "pl": "W sprawie możliwości zawodowych, współpracy lub pytań dotyczących mojej pracy możesz skontaktować się ze mną e-mailem lub przez LinkedIn. Moje publiczne projekty i wkłady są dostępne na GitHubie."
+  }
+}

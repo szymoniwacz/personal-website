@@ -31,10 +31,11 @@ for (const locale of ['en', 'pl'] as const) {
     await page.locator('#sources a').first().click();
     await expect(page).toHaveURL(new RegExp(`${prefix}/evidence/#source-src-047-${locale}$`));
     await expect(page.locator(`a[href="https://github.com/spree/spree/pull/11182"]`)).toHaveAttribute('rel', 'noreferrer');
-    for (const section of ['cv', 'contact']) {
-      await page.goto(`${prefix}/${section}/`);
-      await expect(page.locator('.notice')).toContainText(locale === 'pl' ? /niedostępne|zatwierdzenia/ : /unavailable|approval/);
-    }
+    await page.goto(`${prefix}/cv/`);
+    await expect(page.locator('[data-public-cv]')).toContainText('2026-12-05.1');
+    await expect(page.locator('a[download]')).toHaveCount(1);
+    await page.goto(`${prefix}/contact/`);
+    await expect(page.locator('a[href="mailto:szymon@iwacz.pl"]')).toBeVisible();
     expect(requests).toEqual([]);
     await context.close();
   });
