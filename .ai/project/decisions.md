@@ -187,3 +187,27 @@ checks and production metadata remain content-dependent release gates.
 | ID | Decision | Authority and boundary |
 |---|---|---|
 | D-034 | Execute Agent Goal #16 locally after bootstrap #17 and G01–G07 #19–25 merged into main `8be99d8` with passing PR/main CI. Integrate and validate, independently review, and open one signed PR. Localize search types with stable filter values; apply saved theme using one source-verified local synchronous head asset, without inline code; retain aligned Playwright 1.64.1 pins after stable-bundle reassessment. | Owner’s explicit local instruction, 2026-12-05; [integration and stage 14 handoff](../../docs/integration-readiness.md). Human merge only. No auto-merge, deployment, outreach/collection, publication clearance, empirical closeout or operational/provider decisions. All prior IDs and gates persist. |
+
+
+## G09 local professional-content support
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-035 | Execute Goal #27 locally after #16 / PR #26 merged with passing checks. Reconcile G09–G14 as the planned factual-content sequence, extend the chronology/case schema and publication validation, retain month precision and ongoing work, and align case routes with blueprint `/experience/[slug]/`. | Owner's explicit local instruction, 2026-12-05. The supplied local review input explicitly disclaims publication approval; no individual clearance was established, so no candidate chronology or case copy is committed or released. [Professional-content evidence](../../docs/professional-content.md) records capabilities and gates. Validate, independently review, signed PR, human merge only. No later-goal execution, automatic delegation, auto-merge, participant collection or deployment. |
+
+D-001–D-034 and all REQ/VAL/HYP/source/claim IDs retain their historical scope.
+D-029's synthetic-only restriction is extended only for individually cleared
+factual chronology/cases; the checked-in corpus still contains synthetic fixtures
+only. Preparation delegation never authorizes publication.
+
+
+## G09 item-level publication follow-up
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-036 | Resume Goal #27 in existing PR #33 and publish the individually authorized EN/PL EXP-01–12 and CASE-05 slices after accuracy, confidentiality and rights checks. Reverify the three public PRs, validate, independently review and push a signed forward commit. | Owner's explicit local publication/start instruction, 2026-12-05, superseding D-035's initial omission disposition for these items only. [Review disposition and source evidence](../../docs/professional-content.md#publication-disposition) records owner-reported chronology, bounded public patch evidence and unknown contribution splits. No raw input/CV/private locators, CASE-01–04, unsupported claims, merge or deployment. |
+
+D-001–D-035 and all existing IDs retain their historical scope. Separate factual
+input and synthetic fixture files pass through one core validation/release
+registry. No blanket publication approval, later-goal start or operational gate
+is inferred from this item-level follow-up.

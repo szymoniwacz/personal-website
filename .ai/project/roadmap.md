@@ -177,3 +177,40 @@ or stage 14 empirical acceptance. Stage 14 collection remains blocked by DG-02
 privacy/capacity setup and separate authorization; HYP-001–008 remain untested.
 Stage 15 domain/provider/cost/release operations remain deferred under D-022.
 Human review/merge is required; no auto-merge or deployment.
+
+
+## G09–G14 factual-content follow-up sequence
+
+D-035 reconciles the prepared follow-up backlog with the completed G01–G08
+synthetic foundation. Earlier status paragraphs are historical snapshots.
+G08 #16 / PR #26 is merged into main `a922c98` with passing PR and post-merge CI.
+This sequence adds content readiness work inside existing requirements; it does
+not rewrite historical acceptance, close empirical gaps or authorize later goals.
+
+| Goal | Issue | Planned scope | Prerequisite / current boundary |
+|---|---|---|---|
+| G09 | [#27](https://github.com/szymoniwacz/personal-website/issues/27) | Professional chronology and cases | D-036: EXP-01–12 and CASE-05 individually cleared and added; PR #33 awaits human review/merge |
+| G10 | [#28](https://github.com/szymoniwacz/personal-website/issues/28) | Independent projects, public contributions and reviewed snapshots | G09 merged/verified; separate local start and item clearance |
+| G11 | [#29](https://github.com/szymoniwacz/personal-website/issues/29) | Personal identity and About | G10 merged/verified; separate local start and item/asset clearance |
+| G12 | [#30](https://github.com/szymoniwacz/personal-website/issues/30) | Public HTML/PDF CV and direct contact | G11 merged/verified; separate local start; REQ-007 remains blocked without cleared source/assets |
+| G13 | [#31](https://github.com/szymoniwacz/personal-website/issues/31) | Original editorial content and translations | G12 merged/verified; separate local start and item clearance |
+| G14 | [#32](https://github.com/szymoniwacz/personal-website/issues/32) | Factual product integration and stage 14 handoff | G13 merged/verified; separate local start; exclude fictional career/editorial/evidence release routes while retaining regression fixtures and labeled educational examples |
+
+All six also require G08 to remain merged with passing applicable checks. Public
+artifacts alone do not clear publication or establish sole authorship. Local
+review inputs are not approval records. [G09 evidence](../../docs/professional-content.md)
+records omissions and future editing checks. Stage 14 empirical collection,
+manual accessibility, D-022 operational decisions and stage 15 release remain
+separately gated. No Project Execution, automatic delegation, auto-merge or deployment.
+
+
+### G09 publication follow-up
+
+D-036 supersedes the initial D-035 omission disposition for EXP-01–12 and CASE-05
+only. The bilingual factual slice is now implemented in PR #33 after public PR
+reverification and bounded accuracy/confidentiality/rights review. Chronology
+remains owner-reported; no commercial case detail, impact metric or exact
+individual/team/AI split is inferred. [Current evidence](../../docs/professional-content.md)
+records all exclusions and remaining gates. G10–G14 are still planned and need
+separate local starts after verified predecessor merge. Earlier G09 support-only
+notes are historical snapshots.

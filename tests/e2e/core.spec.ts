@@ -72,3 +72,21 @@ test('excluded content never receives a route', async ({ page }) => {
   const response = await page.goto('/experience/excluded-core-draft/');
   expect(response?.status()).toBe(404);
 });
+
+test('G09 canonical case routes and uncleared-material states work without JavaScript', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage();
+  for (const locale of ['en', 'pl'] as const) {
+    const prefix = locale === 'pl' ? '/pl' : '';
+    await page.goto(`${prefix}/experience/`);
+    await expect(page.getByText(locale === 'pl' ? 'Nie zatwierdzono pozostałych studiów przypadku. Ich brak nie oznacza braku doświadczenia.' : 'Other case studies are not cleared for publication. Their absence makes no claim about experience.', { exact: true })).toBeVisible();
+    const item = released.items.find(item => item.locale === locale && item.kind === 'case')!;
+    await page.getByRole('link', { name: item.title, exact: true }).click();
+    await expect(page).toHaveURL(new RegExp(`${prefix}/experience/${item.slug}/$`));
+    await page.locator('.breadcrumb a').click();
+    await expect(page).toHaveURL(new RegExp(`${prefix}/experience/$`));
+    const response = await page.goto(`${prefix}/cases/${item.slug}/`);
+    expect(response?.status()).toBe(404);
+  }
+  await context.close();
+});

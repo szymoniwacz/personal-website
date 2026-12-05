@@ -9,7 +9,7 @@ started this local goal on 2026-12-05. No merge or deployment is included.
 
 English uses `/`, Polish `/pl/`. Both have `/experience/`, `/projects/`, `/about/`,
 `/contact/`, `/cv/` and `/evidence/`. Each localized release item gets a kind/slug
-detail route; case templates use `/cases/example-decision/`. The CV example is
+detail route; case templates now use canonical `/experience/example-decision/` (G09). The CV example is
 `/cv/example/`; `/cv/` states that the owner's PDF and equivalent HTML are
 unavailable, with no current CV version and an explicit REQ-007 release blocker.
 `fixture-v1` and its review date identify the fictional example, never a real CV.
@@ -133,3 +133,13 @@ shared shell IDs. Source anchors now use a shared `source-` namespace; a regress
 covers reserved control/landmark names and browser checks assert unique DOM IDs.
 The correction is revalidated before PR handoff. No material product decision is
 pending; human review and the documented content/release gates remain required.
+
+
+## G09 factual extension
+
+[Professional-content support](professional-content.md) extends the core for
+individually cleared factual chronology/cases and preserves the synthetic
+regressions. D-036 adds individually cleared EXP-01–12 and CASE-05 in both
+locales through the same registry. The historical G03 notes above describe the
+earlier fixture-only boundary; current facts and remaining gates are recorded
+in the professional-content report.

@@ -4,14 +4,23 @@ export type Kind = 'experience' | 'project' | 'case' | 'about' | 'cv';
 export interface CoreItem {
   id: string; slug: string; locale: Locale; translationKey: string;
   kind: Kind; status: 'draft' | 'published'; title: string; summary: string;
-  maturity: 'synthetic'; scope: 'commercial-example' | 'independent-example' | 'educational-example';
-  role: string; stack: string[]; start: string; end: string; updated: string;
+  maturity: 'synthetic' | 'factual'; scope: 'commercial-example' | 'independent-example' | 'educational-example' | 'commercial' | 'independent' | 'public-contribution';
+  review?: PublicReview; claimIds?: string[];
+  role: string; stack: string[]; start: string; end: string | null; updated: string;
   context: string; decision: string; outcome: string; limitations: string;
   contribution: { individual: string; team: string; ai: string; ownership: 'original' | 'fork'; upstream: string | null };
   sourceIds: string[]; relatedIds: string[];
   publicRightsConfirmed: boolean; publishApproved: boolean;
 }
-export interface CoreSource { id: string; locale: Locale; title: string; statement: string; maturity: 'synthetic' }
+export interface PublicReview {
+  ownerApproved: true; accuracyChecked: true; rightsChecked: true;
+  confidentialityChecked: true; translationChecked: true; reviewed: string;
+}
+export interface CoreSource {
+  id: string; locale: Locale; title: string; statement: string; maturity: 'synthetic' | 'factual';
+  evidenceClass?: 'owner-reported' | 'public-artifact'; claimIds?: string[];
+  review?: PublicReview; url?: string | null;
+}
 export interface CoreCorpus { items: CoreItem[]; sources: CoreSource[] }
 export const sections = ['experience', 'projects', 'about', 'contact', 'cv', 'evidence'] as const;
 export type Section = typeof sections[number];
@@ -20,12 +29,12 @@ export const labels: Record<Locale, Record<Section, string>> = {
   pl: { experience: 'Doświadczenie', projects: 'Projekty', about: 'O mnie', contact: 'Kontakt', cv: 'CV', evidence: 'Źródła' },
 };
 export function scopeLabel(scope: CoreItem['scope'], locale: Locale): string {
-  const labels = { en: { 'commercial-example': 'Fictional commercial context', 'independent-example': 'Fictional independent work', 'educational-example': 'Educational example' }, pl: { 'commercial-example': 'Fikcyjny kontekst komercyjny', 'independent-example': 'Fikcyjna praca niezależna', 'educational-example': 'Przykład edukacyjny' } };
+  const labels = { en: { 'commercial-example': 'Fictional commercial context', 'independent-example': 'Fictional independent work', 'educational-example': 'Educational example', commercial: 'Commercial', independent: 'Independent', 'public-contribution': 'Public contribution' }, pl: { 'commercial-example': 'Fikcyjny kontekst komercyjny', 'independent-example': 'Fikcyjna praca niezależna', 'educational-example': 'Przykład edukacyjny', commercial: 'Komercyjny', independent: 'Niezależny', 'public-contribution': 'Wkład publiczny' } };
   return labels[locale][scope];
 }
 export function sectionRoute(locale: Locale, section: Section): string { return `${locale === 'pl' ? '/pl' : ''}/${section}/`; }
 export function coreRoute(item: CoreItem): string {
-  const section = item.kind === 'project' ? 'projects' : item.kind === 'case' ? 'cases' : item.kind;
+  const section = item.kind === 'project' ? 'projects' : item.kind === 'case' ? 'experience' : item.kind;
   return `${item.locale === 'pl' ? '/pl' : ''}/${section}/${item.slug}/`;
 }
 export function sourceAnchor(source: Pick<CoreSource, 'id'>): string { return `source-${source.id}`; }
@@ -45,29 +54,63 @@ function date(value: unknown): asserts value is string {
   text(value);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || !Number.isFinite(Date.parse(value)) || new Date(value).toISOString().slice(0, 10) !== value) throw new Error('Invalid date');
 }
-/** Fixture-only by design. Approval flags are not a substitute for human clearance.
- * Do not put private originals or even unapproved factual drafts in this corpus. */
+function month(value: unknown): asserts value is string {
+  text(value);
+  if (!/^[1-9]\d{3}-(?:0[1-9]|1[0-2])$/.test(value)) throw new Error('Expected month precision');
+}
+function claims(value: unknown): void {
+  list(value);
+  if (!value.every(value => /^(?:EXP|CASE|PE|SRC)-\d{2,3}$/.test(value))) throw new Error('Invalid claim/source IDs');
+}
+function review(value: unknown, updated?: string): void {
+  const record = object(value, ['ownerApproved', 'accuracyChecked', 'rightsChecked', 'confidentialityChecked', 'translationChecked', 'reviewed']);
+  if (['ownerApproved', 'accuracyChecked', 'rightsChecked', 'confidentialityChecked', 'translationChecked'].some(key => record[key] !== true)) throw new Error('Individual public clearance required, including drafts');
+  date(record.reviewed);
+  if (updated && record.reviewed < updated) throw new Error('Content changed after clearance');
+}
+export function approvedSourceUrl(source: CoreSource): string | null {
+  return source.maturity === 'factual' ? source.url ?? null : null;
+}
+/** Public Git is a publication boundary, including drafts. Review records must
+ * reflect actual item-level owner clearance; flags cannot sanitize private input. */
 export function validateCore(input: unknown): CoreCorpus {
   const corpus = object(input, ['items', 'sources']);
   if (!Array.isArray(corpus.items) || !Array.isArray(corpus.sources)) throw new Error('Expected arrays');
   const sourceIds = new Set<string>();
   for (const raw of corpus.sources) {
-    const source = object(raw, ['id', 'locale', 'title', 'statement', 'maturity']);
+    const factual = (raw as CoreSource)?.maturity === 'factual';
+    const source = object(raw, ['id', 'locale', 'title', 'statement', 'maturity', ...(factual ? ['evidenceClass', 'claimIds', 'review', 'url'] : [])]);
     id(source.id); text(source.title); text(source.statement);
-    if (!oneOf(source.locale, ['en', 'pl']) || source.maturity !== 'synthetic') throw new Error('Synthetic localized sources only');
+    if (!oneOf(source.locale, ['en', 'pl']) || !oneOf(source.maturity, ['synthetic', 'factual'])) throw new Error('Invalid localized source');
+    if (factual) {
+      review(source.review); claims(source.claimIds);
+      if (!oneOf(source.evidenceClass, ['owner-reported', 'public-artifact'])) throw new Error('Explicit evidence class required');
+      // Narrow public code evidence only; private locators and arbitrary domains are excluded.
+      if (source.url !== null && (typeof source.url !== 'string' || (!/^https:\/\/github\.com\/[a-zA-Z0-9_-]+\/[a-zA-Z0-9_.-]+\/pull\/[1-9]\d*$/.test(source.url) || new URL(source.url).href !== source.url))) throw new Error('Invalid public source URL');
+      if ((source.evidenceClass === 'public-artifact') !== (source.url !== null)) throw new Error('Source class/URL mismatch');
+    }
     if (sourceIds.has(source.id)) throw new Error('Duplicate source');
     sourceIds.add(source.id);
   }
   const ids = new Set<string>(); const routes = new Set<string>(); const translations = new Set<string>();
   for (const raw of corpus.items) {
-    const item = object(raw, ['id', 'slug', 'locale', 'translationKey', 'kind', 'status', 'title', 'summary', 'maturity', 'scope', 'role', 'stack', 'start', 'end', 'updated', 'context', 'decision', 'outcome', 'limitations', 'contribution', 'sourceIds', 'relatedIds', 'publicRightsConfirmed', 'publishApproved']);
+    const factual = (raw as CoreItem)?.maturity === 'factual';
+    const item = object(raw, ['id', 'slug', 'locale', 'translationKey', 'kind', 'status', 'title', 'summary', 'maturity', 'scope', 'role', 'stack', 'start', 'end', 'updated', 'context', 'decision', 'outcome', 'limitations', 'contribution', 'sourceIds', 'relatedIds', 'publicRightsConfirmed', 'publishApproved', ...(factual ? ['review', 'claimIds'] : [])]);
     for (const key of ['id', 'slug', 'translationKey']) id(item[key]);
     for (const key of ['title', 'summary', 'role', 'context', 'decision', 'outcome', 'limitations']) text(item[key]);
-    for (const key of ['start', 'end', 'updated']) date(item[key]);
-    if (String(item.start) > String(item.end) || String(item.end) > String(item.updated)) throw new Error('Invalid chronology');
+    date(item.updated);
+    if (factual) {
+      month(item.start); if (item.end !== null) month(item.end);
+      if (item.start > String(item.updated).slice(0, 7) || (item.end !== null && (item.start > String(item.end) || String(item.end) > String(item.updated).slice(0, 7)))) throw new Error('Invalid chronology');
+      review(item.review, String(item.updated)); claims(item.claimIds);
+      if (!oneOf(item.kind, ['experience', 'case'])) throw new Error('Factual scope is chronology/cases only');
+    } else {
+      date(item.start); date(item.end);
+      if (item.start > item.end || item.end > String(item.updated)) throw new Error('Invalid chronology');
+    }
     if (!oneOf(item.locale, ['en', 'pl']) || !oneOf(item.kind, ['experience', 'project', 'case', 'about', 'cv'])) throw new Error('Invalid kind or locale');
-    if (!oneOf(item.scope, ['commercial-example', 'independent-example', 'educational-example'])) throw new Error('Invalid scope');
-    if (item.maturity !== 'synthetic') throw new Error('Only synthetic content is enabled');
+    if (!oneOf(item.scope, factual ? ['commercial', 'independent', 'public-contribution'] : ['commercial-example', 'independent-example', 'educational-example'])) throw new Error('Invalid scope');
+    if (!oneOf(item.maturity, ['synthetic', 'factual'])) throw new Error('Invalid evidence maturity');
     if (item.publicRightsConfirmed !== true) throw new Error('Rights required even for drafts');
     if (typeof item.publishApproved !== 'boolean' || !oneOf(item.status, ['draft', 'published']) || (item.status === 'published' && !item.publishApproved)) throw new Error('Invalid release approval');
     list(item.stack); list(item.sourceIds); item.sourceIds.forEach(id);
@@ -85,7 +128,14 @@ export function validateCore(input: unknown): CoreCorpus {
   }
   const result = corpus as unknown as CoreCorpus;
   for (const item of result.items) {
-    for (const sourceId of item.sourceIds) if (!result.sources.some(source => source.id === sourceId && source.locale === item.locale)) throw new Error('Unresolved localized source');
+    for (const sourceId of item.sourceIds) if (!result.sources.some(source => source.id === sourceId && source.locale === item.locale && source.maturity === item.maturity)) throw new Error('Unresolved localized source');
+    if (item.maturity === 'factual' && !item.claimIds!.every(claim => result.sources.some(source => item.sourceIds.includes(source.id) && source.claimIds?.includes(claim)))) throw new Error('Unresolved claim provenance');
+    const counterpart = result.items.find(other => other.locale !== item.locale && other.translationKey === item.translationKey);
+    if (item.maturity === 'factual' && counterpart && (counterpart.maturity !== item.maturity || counterpart.kind !== item.kind || counterpart.scope !== item.scope || counterpart.start !== item.start || counterpart.end !== item.end || JSON.stringify(counterpart.claimIds) !== JSON.stringify(item.claimIds))) throw new Error('Translation factual mismatch');
+    if (item.maturity === 'factual' && counterpart) {
+      const provenance = (entry: CoreItem) => entry.claimIds!.map(claim => [claim, ...result.sources.filter(source => entry.sourceIds.includes(source.id) && source.claimIds?.includes(claim)).map(source => `${source.evidenceClass}:${source.url ?? ''}`).sort()]).sort();
+      if (JSON.stringify(provenance(item)) !== JSON.stringify(provenance(counterpart))) throw new Error('Translation provenance mismatch');
+    }
     for (const relatedId of item.relatedIds) if (relatedId === item.id || !result.items.some(other => other.id === relatedId && other.locale === item.locale && (item.status !== 'published' || other.status === 'published'))) throw new Error('Unresolved release relationship');
     if (item.status === 'published' && !result.items.some(other => other.locale !== item.locale && other.translationKey === item.translationKey && other.kind === item.kind && other.status === 'published')) throw new Error('Missing published translation');
   }

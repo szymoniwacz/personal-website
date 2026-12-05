@@ -4,9 +4,8 @@ import { releaseContent } from '../src/lib/content.ts';
 
 console.log(`Content valid: ${releaseContent(fixtures).length} approved synthetic release entries`);
 
-import core from '../src/content/core.json' with { type: 'json' };
-import { releaseCore } from '../src/lib/core.ts';
-console.log(`Content core valid: ${releaseCore(core).items.length} synthetic release items`);
+import { core as releasedCore } from '../src/lib/core-registry.ts';
+console.log(`Content core valid: ${releasedCore.items.filter(item => item.maturity === 'synthetic').length} synthetic / ${releasedCore.items.filter(item => item.maturity === 'factual').length} factual release items`);
 
 import writing from '../src/content/writing.json' with { type: 'json' };
 import { releaseWriting } from '../src/lib/writing.ts';

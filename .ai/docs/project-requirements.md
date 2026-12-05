@@ -281,3 +281,25 @@ remain enabled with the reassessed aligned Playwright pin. Historical acceptance
 text and all eight untested HYP remain unchanged. No fixture pass clears approved
 career/CV/contact content, manual accessibility, DG-02 collection readiness,
 empirical or D-022 operational release gates.
+
+## G09 professional-content capability
+
+D-035 / Goal #27 extends factual chronology/case validation and canonical
+experience routes while preserving synthetic regression fixtures. No supplied
+candidate had established individual public clearance, so no factual owner copy
+is added. [Professional-content evidence](../../docs/professional-content.md)
+records provenance/month/translation/rights tests and the unchanged factual,
+manual, empirical and release gates. REQ-001/002/008/018/019/021/022/024 and
+VAL-008/009/010/011/013 retain their existing acceptance wording; support tests
+are not factual-content acceptance. The G09–G14 roadmap is additional planned
+work, with separate starts for later goals and D-022 operational deferral intact.
+
+
+### G09 individually authorized content follow-up
+
+D-036 supersedes the initial omission disposition for EXP-01–12 and CASE-05 only.
+Both locales now carry the owner-reported month chronology and the reverified
+bounded public-contribution case. [Current content/review evidence](../../docs/professional-content.md)
+records per-item clearance, source refresh, exclusions and validation. Existing
+REQ/VAL acceptance wording remains unchanged. This content slice does not close
+CV/contact/identity, manual accessibility, empirical or release gates.
