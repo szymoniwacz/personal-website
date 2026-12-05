@@ -61,22 +61,21 @@ test('RV-04/05/10: prepared queries, retry bounds, migration failure/recovery an
   await expect(page.locator('[data-demo-limitations]')).toContainText('dowodem umiejętności');
 });
 
-test('both locales and themes reflow at 320px with accessible static and enhanced states', async ({ page }) => {
-  test.setTimeout(90_000); await page.setViewportSize({ width: 320, height: 900 });
-  for (const prefix of ['', '/pl']) {
+// Keep each axe scan in a fresh page. Firefox crashed when activating a dynamic
+// module after repeated scanner injections in the same page session on Linux CI.
+for (const prefix of ['', '/pl']) for (const theme of ['light', 'dark']) for (const enhanced of [false, true]) {
+  test(`playground reflow and axe ${prefix || 'en'} ${theme} ${enhanced ? 'enhanced' : 'static'}`, async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 900 });
     await page.goto(`${prefix}/playground/`);
-    for (const theme of ['light', 'dark']) {
-      await page.locator('#theme').selectOption(theme);
-      expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-    }
-    await page.locator('[data-load-demos]').click(); await expect(page.locator('[data-demo-form="terminal"]')).toBeVisible();
-    for (const theme of ['light', 'dark']) {
-      await page.locator('#theme').selectOption(theme);
-      expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
-    }
-  }
-});
+    await page.locator('#theme').selectOption(theme);
+    if (enhanced) {
+      await page.locator('[data-load-demos]').click();
+      await expect(page.locator('[data-demo-form="terminal"]')).toBeVisible();
+    } else await expect(page.locator('[data-demo-form]:visible')).toHaveCount(0);
+    expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  });
+}
 
 test('no-JS text equivalents include both database lessons and ordinary project routes', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false, baseURL: 'http://127.0.0.1:4321' }); const page = await context.newPage();

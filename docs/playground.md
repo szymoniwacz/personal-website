@@ -88,8 +88,15 @@ not CWV, field p75 or production performance evidence.
 
 Actual execution: `npm run validate` passed strict checks, ESLint, 131 unit/command
 tests, content/publication checks and the 36-route static build. All 41 local
-Chromium journeys passed against the final stable build, including the five new
-playground cases and prior regression suites. Shell syntax, adapter contracts,
+Chromium journeys passed against the stable build, including the original five
+playground cases and prior regression suites. Linux PR CI then twice reported a
+Firefox page crash when optional controls loaded after repeated axe scans in one
+page session (122/123 cases passed); push CI on the same commit passed all 123.
+The eight locale/theme/static-or-enhanced scans now run in separate fresh pages,
+retaining every scan and reflow assertion. After this test-only isolation, strict
+checks, lint and all 12 focused Chromium playground cases passed locally. The
+configured suite now has 48 cases per engine; final Linux CI results are recorded
+in the PR handoff. No application, dependency or CI configuration changed. Shell syntax, adapter contracts,
 workflow doctor, workflow leak and whitespace checks passed.
 
 Actual local measurement (Node 22.23.5, Chrome 150.0.7871.125, macOS 12.7.6):
