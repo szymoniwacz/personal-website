@@ -9,6 +9,14 @@ const xmlOutputs: Record<string, string> = { 'rss.xml': rss('en'), 'pl/rss.xml':
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const expected = new Set(['404.html', ...releasePages.map(page => `${page.path.slice(1)}index.html`)]);
 const files = await readdir(root, { recursive: true, withFileTypes: true });
+// One reviewed classic head asset is synchronous to prevent a stored-theme flash.
+// Vite's ?url copies it verbatim. Keep all other classic/inline scripts forbidden.
+const themeSource = await readFile(new URL('../src/scripts/theme-init.js', import.meta.url), 'utf8');
+const themeFiles = files.filter(file => file.isFile() && /^theme-init\.[a-zA-Z0-9_-]+\.js$/.test(file.name));
+if (themeFiles.length !== 1) throw new Error('Expected one theme bootstrap asset');
+const themePath = relative(root, join(themeFiles[0]!.parentPath, themeFiles[0]!.name));
+if (!/^_astro\//.test(themePath) || await readFile(resolve(root, themePath), 'utf8') !== themeSource) throw new Error('Unexpected theme bootstrap content');
+const themeTag = `<script src="/${themePath}"></script>`;
 const html = new Map<string, string>();
 let cssBytes = 0;
 let jsBytes = 0;
@@ -34,7 +42,11 @@ for (const file of files) {
     }
     if (!text.includes(`<html lang="${page.locale}"`) || !text.includes(`href="${feedRoute(page.locale)}"`)) throw new Error(`Incorrect locale/feed: ${path}`);
   }
-  // Only Astro-owned external modules are allowed; inline scripts remain forbidden.
+  if (path.endsWith('.html')) {
+    if (safeText.split(themeTag).length !== 2 || !safeText.slice(0, safeText.indexOf('</head>')).includes(themeTag)) throw new Error(`Missing synchronous head theme bootstrap: ${path}`);
+    safeText = safeText.replace(themeTag, '');
+  }
+  // Only built local modules plus the exact source-verified theme tag above.
   const inspected = safeText.replace(/<script type="module" src="\/_astro\/[a-zA-Z0-9_.-]+\.js"><\/script>/g, '');
   if (/WRITING-DRAFT-SENTINEL|excluded-writing-draft|PUBLIC-SAFE-DRAFT-SENTINEL|CORE-DRAFT-SENTINEL|excluded-core-draft|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(inspected)) throw new Error(`Forbidden content in ${path}`);
   if (path.endsWith('.css')) cssBytes += gzipSync(text).byteLength;

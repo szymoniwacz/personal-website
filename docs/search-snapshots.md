@@ -106,3 +106,13 @@ pin/cache pair with a new signed correction/revert commit on a branch; rerun
 validation and obtain human PR review/merge. Search is regenerated from corrected
 approved sources. Published history stays append-only. No production recovery,
 deployment or automatic merge is performed by this goal.
+
+
+## G08 integration follow-up
+
+Search type options and result metadata now use localized display names (for
+example Polish `Projekt`, `Studium przypadku`, `Artykuł`), while `project`, `case`
+and `writing` remain stable internal filter values. A Polish browser regression
+checks the names, filtered counts, reset and conventional result link. Technical
+integration results and remaining acceptance gates live in the
+[integration/readiness report](integration-readiness.md).

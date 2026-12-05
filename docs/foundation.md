@@ -165,3 +165,11 @@ checks remain enabled; no runtime dependency or CI permission changed.
 actual validation. Revisit when a stable bundle includes the Firefox fix; validate
 all engines before updating. This is development tooling, not production support
 or a waiver of manual accessibility and release gates.
+
+
+## G08 integration follow-up
+
+The [integration/readiness report](integration-readiness.md) records current
+locked offline build, platform/browser reassessment, three-engine CI, lab settings,
+requirement coverage and stage 14 gates. The 1.64.1 tooling pin remains intentional;
+no dependency or CI permission changed. Historical G01 counts above are snapshots.

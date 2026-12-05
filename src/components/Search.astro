@@ -1,6 +1,7 @@
 ---
 import type { Locale } from '../lib/content';
 import { documents } from '../lib/search-registry';
+import { searchKindLabel } from '../lib/search';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const pl = locale === 'pl';
@@ -14,7 +15,7 @@ const entries = documents.filter(item => item.locale === locale);
     <input id="query" type="search" maxlength="200" autocomplete="off" aria-describedby="search-help" />
     <p id="search-help">{pl ? 'Wszystkie słowa muszą pasować. Nie zapisujemy zapytań.' : 'All words must match. Queries are not saved.'}</p>
     <label for="kind">{pl ? 'Rodzaj treści' : 'Content type'}</label>
-    <select id="kind"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(entries.map(item => item.kind))].sort().map(kind => <option value={kind}>{kind}</option>)}</select>
+    <select id="kind"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(entries.map(item => item.kind))].sort().map(kind => <option value={kind}>{searchKindLabel(kind, locale)}</option>)}</select>
     <div class="actions"><button type="submit">{pl ? 'Szukaj' : 'Search'}</button><button type="reset">{pl ? 'Wyczyść' : 'Reset'}</button></div>
   </form>
   <p data-result-count role="status" aria-live="polite" aria-atomic="true">{pl ? 'Wpisy' : 'Entries'}: {entries.length}</p>
@@ -22,7 +23,7 @@ const entries = documents.filter(item => item.locale === locale);
   <p>{pl ? 'Pełny indeks poniżej działa także bez JavaScript. Wyszukiwanie wymaga JavaScript.' : 'The full index below also works without JavaScript. Search controls require JavaScript.'}</p>
   {entries.length === 0 && <p>{pl ? 'Brak zatwierdzonych wpisów w indeksie.' : 'No approved entries are available in the index.'}</p>}
   <ol data-results>{entries.map(item => <li data-search-entry data-path={item.path} data-kind={item.kind} data-tags={JSON.stringify(item.tags)} data-text={item.text}>
-    <article><h2><a href={item.path} data-title>{item.title}</a></h2><p data-summary>{item.summary}</p><p class="meta">{item.kind} · {item.tags.join(', ')}</p></article>
+    <article><h2><a href={item.path} data-title>{item.title}</a></h2><p data-summary>{item.summary}</p><p class="meta">{searchKindLabel(item.kind, locale)} · {item.tags.join(', ')}</p></article>
   </li>)}</ol>
 </div>
 <script>import '../scripts/search';</script>

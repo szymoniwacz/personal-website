@@ -1,26 +1,25 @@
 # Scope
 
-Current authority: D-033, explicit local execution of Agent Goal #15 after merged
-bootstrap #17, G03 #21, G05 #23 and G06 #24, verified on main `75557e9` with
-passing post-merge CI. Implement the bounded synthetic evidence navigator,
-validate, review and open one signed PR. Human merge; no auto-merge or deployment.
-D-001–D-032 retain their historical authority and publication/research boundaries.
+Current authority: D-034, explicit local execution of Agent Goal #16 after merged
+bootstrap #17 and G01–G07 #19–25, verified on main `8be99d8` with passing PR and
+post-merge CI. Integrate and validate the synthetic capabilities, independently
+review and open one signed PR. Human merge; no auto-merge or deployment.
+D-001–D-033 retain their historical authority and publication/research boundaries.
 
 ## In scope now
 
-- Four EN/PL prepared FAQ topics quoting approved public synthetic examples,
-  with localized source links, limitations and conventional full-content routes.
-- Deterministic local word matching, browse/reset/ambiguous/unknown/unavailable
-  states, keyboard/status controls and static no-JS/failed-script fallbacks.
-- Corpus exclusion/attribution, RV desk fixtures, browser/privacy/accessibility
-  checks and editing/recovery documentation; retain existing checks and IDs.
+- Integration checks, Polish search type labels, initial saved-theme rendering,
+  Playwright compatibility reassessment and repeatable prelaunch lab budgets.
+- P0/P1 requirement and RV scenario evidence, honest stage 14 readiness and release
+  gates; review publication/output, editing, translation, approval and recovery.
+- Preserve all scanners, browser engines, budgets, source IDs and empirical limits.
 
 ## Deferred and excluded
 
 - Domain operation/ownership/DNS, provider, actual hosting costs/budget and
   deployment return with owner after building, before stage 15 (D-022).
   D-014 initial domain selection and no initial ruby.pl integration remain intact.
-- G08 implementation, actual LLM/provider interfaces, final personal content/CV/assets,
+- Actual LLM/provider interfaces, final personal content/CV/assets,
   larger labs, live execution/integrations and production release settings.
 - P3 empirical closeout, participant outreach/recruitment or collection, purchases,
   accounts/services, public website content approval, launch and merge.

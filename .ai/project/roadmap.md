@@ -165,3 +165,15 @@ source excerpts and conventional routes, with local matching and static fallback
 [Navigator evidence](../../docs/evidence-navigator.md) records bounded capability
 and unresolved gates. G08 requires separate authority. No stage 14 empirical
 acceptance, factual publication, LLM/provider choice, merge or deployment follows.
+
+
+## G08 integration and stage 14 handoff
+
+D-034 authorizes local Goal #16 after bootstrap and G01–G07 merged with passing
+CI. [Integration/readiness report](../../docs/integration-readiness.md) traces
+P0/P1 requirements and RV-01–RV-10 to fixture evidence and unresolved gates.
+Stage 13 technical integration does not complete real content, manual accessibility
+or stage 14 empirical acceptance. Stage 14 collection remains blocked by DG-02
+privacy/capacity setup and separate authorization; HYP-001–008 remain untested.
+Stage 15 domain/provider/cost/release operations remain deferred under D-022.
+Human review/merge is required; no auto-merge or deployment.

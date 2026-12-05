@@ -269,3 +269,15 @@ gates. RV-03/04/06/07/10 assertions exercise fictional database/contribution/AI
 accountability boundaries; RV-01–RV-10 remain desk-derived, not evaluator results.
 REQ-015 remains a separately gated future interface decision. No factual claim,
 publication, manual accessibility, empirical or release gate closes.
+
+
+## G08 integration evidence and stage 14 boundary
+
+D-034 / Goal #16 supplies the [integration/readiness report](../../docs/integration-readiness.md):
+each P0/P1 requirement, VAL-007–013 and RV-01–RV-10 has explicit technical evidence
+and a product/gap status; REQ-015/016 remain deferred P2. Polish search type names
+and before-body saved-theme rendering now have regressions. Supported CI engines
+remain enabled with the reassessed aligned Playwright pin. Historical acceptance
+text and all eight untested HYP remain unchanged. No fixture pass clears approved
+career/CV/contact content, manual accessibility, DG-02 collection readiness,
+empirical or D-022 operational release gates.
