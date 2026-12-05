@@ -173,3 +173,10 @@ checks and production metadata remain content-dependent release gates.
 | ID | Decision | Authority and boundary |
 |---|---|---|
 | D-032 | Execute Agent Goal #14 locally after bootstrap #17 and G05 #23 merged with passing PR/main CI. Add six bounded EN/PL educational playground examples, complete static explanations and on-request local controls, deterministic tests and separate optional asset measurements. | Owner’s explicit local instruction, 2026-12-05; [playground evidence](../../docs/playground.md). Validate, review and open one signed PR; human merge only. No auto-merge, deployment, live execution/network, G07–G08 start, factual publication approval or empirical closeout. |
+
+
+## G07 local execution
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-033 | Execute Agent Goal #15 locally after merged bootstrap #17, G03 #21, G05 #23 and G06 #24 on main `75557e9` with passing post-merge CI. Implement a deterministic EN/PL FAQ navigator over approved public synthetic excerpts with explicit source/limitation, ambiguity, unknown, unavailable and static fallback states. | Owner’s explicit local instruction, 2026-12-05; [navigator evidence](../../docs/evidence-navigator.md). Validate, review and open one signed PR for human merge. No auto-merge, deployment, G08 start, factual publication approval, LLM/provider/tool dependency or empirical closeout. REQ-015 stays separately gated. |

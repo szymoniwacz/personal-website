@@ -220,3 +220,13 @@ and conventional routes with optional on-request controls. [Playground evidence]
 records deterministic behavior, failure/recovery, maintenance and remaining
 manual accessibility, empirical, publication and release gates. No later goal,
 live execution, factual publication approval, merge or deployment follows.
+
+
+## G07 execution update
+
+D-033 starts local Goal #15 after merged bootstrap #17, G03 #21, G05 #23 and G06
+#24 with passing post-merge CI. The EN/PL local FAQ navigator provides approved
+synthetic excerpts, localized sources and explicit ambiguity/unknown/unavailable
+states with static alternatives. [Navigator evidence](../../docs/evidence-navigator.md)
+records corpus editing, tests and remaining manual/empirical/publication/release
+gates. No owner career claim, LLM service, later goal, merge or deployment follows.

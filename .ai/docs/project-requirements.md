@@ -257,3 +257,15 @@ checks, not observed participant comprehension or proof of owner skill, real
 outcomes, database safety or production reliability. All item-level publication,
 manual screen-reader/device/zoom, empirical and D-022 operational gates remain.
 No requirement acceptance text, HYP, source or prior decision is replaced.
+
+
+## G07 capability evidence (bounded)
+
+D-033 / Goal #15 adds a deterministic EN/PL FAQ navigator over approved public
+synthetic excerpts, with source links, explicit ambiguity/unknown/unavailable
+states and static conventional alternatives. [Navigator evidence](../../docs/evidence-navigator.md)
+records REQ-014/018/019/021/022/024 and VAL-008/010/011/013 test scope and remaining
+gates. RV-03/04/06/07/10 assertions exercise fictional database/contribution/AI
+accountability boundaries; RV-01–RV-10 remain desk-derived, not evaluator results.
+REQ-015 remains a separately gated future interface decision. No factual claim,
+publication, manual accessibility, empirical or release gate closes.

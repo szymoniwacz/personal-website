@@ -8,6 +8,11 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+G07 adds an EN/PL deterministic local evidence navigator with source-backed
+synthetic FAQ excerpts, explicit unknown/ambiguity states and static links.
+[Navigator editing and evidence](docs/evidence-navigator.md) records corpus
+review, behavior, validation and remaining gates.
+
 G06 adds six bounded EN/PL educational playground examples with complete static
 text and optional local controls loaded on request. [Playground editing and evidence](docs/playground.md)
 records behavior, tests, asset measurements and remaining gates.
@@ -91,8 +96,8 @@ validation only. Work on reviewed branches with signed commits; human review and
 merge are required. G01 was explicitly started locally after bootstrap merge.
 G02 was explicitly started after G01 #19 merged; G03 after G02 #20 merged; G04
 after G03 #21 merged. G05 was explicitly started after G04 #22 merged; G06 was
-explicitly started after G05 #23 merged. G07–G08 need their own authorized
-execution. No deployment or production release is included.
+explicitly started after G05 #23 merged. G07 was explicitly started after G06
+#24 merged; G08 needs its own authorized execution. No deployment or production release is included.
 
 ## Limitations and publication
 

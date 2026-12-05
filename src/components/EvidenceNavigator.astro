@@ -1,0 +1,40 @@
+---
+import type { Locale } from '../lib/content';
+import { navigatorCopy } from '../lib/navigator';
+import { publicTopics } from '../lib/navigator-registry';
+import { sectionRoute } from '../lib/core';
+import { searchRoute } from '../lib/search';
+import { playgroundRoute } from '../lib/playground';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = navigatorCopy[locale];
+const entries = publicTopics.filter(topic => topic.locale === locale);
+---
+<h1>{t.title}</h1>
+<p class="lead">{t.lead}</p>
+<aside class="notice" aria-label={t.limitation}><p>{t.boundary}</p></aside>
+<div data-navigator data-locale={locale}>
+  <form hidden role="search" aria-label={t.title}>
+    <label for="evidence-query">{t.query}</label>
+    <input id="evidence-query" type="search" maxlength="200" autocomplete="off" aria-describedby="evidence-help" />
+    <p id="evidence-help">{t.help}</p>
+    <div class="actions"><button type="submit">{t.submit}</button><button type="reset">{t.reset}</button></div>
+  </form>
+  <p data-navigator-status role="status" aria-live="polite" aria-atomic="true">{entries.length ? t.browse : t.unavailable} {t.count}: {entries.length}</p>
+  <p>{t.fallback}</p>
+  <div data-faq>{entries.map(topic => <section data-topic={topic.id} data-keywords={topic.keywords} aria-labelledby={`faq-${topic.id}`}>
+    <h2 id={`faq-${topic.id}`} data-question>{topic.question}</h2>
+    {topic.excerpts.map(excerpt => <p>{excerpt}</p>)}
+    <p>{topic.origin}</p>
+    <p><strong>{t.limitation}:</strong> {topic.limitations}</p>
+    <p><a href={topic.path}>{t.item}: {topic.title}</a></p>
+    <h3>{t.sources}</h3>
+    <ul>{topic.sources.map(source => <li><a href={source.path}>{source.title} ({source.id})</a></li>)}</ul>
+  </section>)}</div>
+</div>
+<section aria-labelledby="navigator-routes"><h2 id="navigator-routes">{t.routes}</h2><ul>
+  <li><a href={searchRoute(locale)}>{t.search}</a></li>
+  <li><a href={sectionRoute(locale, 'evidence')}>{t.evidence}</a></li>
+  <li><a href={playgroundRoute(locale)}>{t.playground}</a></li>
+</ul></section>
+<script>import '../scripts/navigator';</script>
