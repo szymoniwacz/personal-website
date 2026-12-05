@@ -1,4 +1,5 @@
 ---
+import { navigatorRoute } from '../lib/navigator';
 import { labels, sectionRoute, coreRoute } from '../lib/core';
 import { core } from '../lib/core-registry';
 import { playgroundRoute } from '../lib/playground';
@@ -51,3 +52,5 @@ const selected = core.items.find(item => item.locale === locale && item.kind ===
 </section>
 
 <section aria-labelledby="core-title"><h2 id="core-title">{pl ? 'Przegląd treści' : 'Content overview'}</h2><p>{pl ? 'Specjalizacja i historia właściciela nie są jeszcze zatwierdzone. Poniżej wyłącznie fikcyjne role i dowody.' : 'The owner’s specialization and history are not yet approved. The roles and evidence below are fictional only.'}</p><ul>{(['experience', 'projects', 'about'] as const).map(section => <li><a href={sectionRoute(locale, section)}>{labels[locale][section]}</a></li>)}</ul>{selected && <p><a href={coreRoute(selected)}>{pl ? 'Wybrany fikcyjny projekt' : 'Selected fictional project'}</a></p>}</section>
+
+<section><h2><a href={navigatorRoute(locale)}>{pl ? 'Nawigator dowodów' : 'Evidence navigator'}</a></h2><p>{pl ? 'Przygotowane tematy FAQ, syntetyczne fragmenty i ich źródła z jawnymi ograniczeniami.' : 'Prepared FAQ topics, synthetic excerpts and their sources with explicit limitations.'}</p></section>

@@ -155,3 +155,13 @@ and conventional routes with optional on-request controls. [Playground evidence]
 records deterministic behavior, failure/recovery, maintenance and remaining
 manual accessibility, empirical, publication and release gates. No later goal,
 live execution, factual publication approval, merge or deployment follows.
+
+
+## G07 implementation update
+
+D-033 starts local Goal #15 after merged bootstrap #17, G03 #21, G05 #23 and G06
+#24 with passing post-merge CI. Prepared EN/PL synthetic FAQ topics now link
+source excerpts and conventional routes, with local matching and static fallbacks.
+[Navigator evidence](../../docs/evidence-navigator.md) records bounded capability
+and unresolved gates. G08 requires separate authority. No stage 14 empirical
+acceptance, factual publication, LLM/provider choice, merge or deployment follows.
