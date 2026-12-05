@@ -42,7 +42,7 @@ test('Polish search keyboard focus and reflow survive forced colors and reduced 
   await page.emulateMedia({ forcedColors: 'active', reducedMotion: 'reduce' });
   await page.goto('/pl/search/');
   const query = page.getByLabel('Szukaj w treści', { exact: true });
-  await query.focus(); await page.keyboard.type('artykulu'); await page.keyboard.press('Enter');
+  await query.focus(); await page.keyboard.type('prostota'); await page.keyboard.press('Enter');
   await expect(query).toBeFocused();
   await expect(query).toHaveCSS('outline-width', '3px');
   await expect(query).toHaveCSS('transition-duration', '0s');

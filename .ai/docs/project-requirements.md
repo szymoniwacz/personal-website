@@ -339,3 +339,15 @@ checks. This supplies the missing-source/asset part of REQ-007 for version
 REQ-001/008/009/018/019/020/022/024 and VAL-007/008/009/010/011/013 gain bounded
 technical evidence. Historical acceptance is unchanged; manual accessibility,
 empirical research, G13/G14, DG-02 and D-022 release gates stay open.
+
+
+## G13 factual editorial content
+
+D-040 / Goal #31 adds individually authorized ART-01–03 as three EN/PL pairs,
+with owner-adopted AI-assisted provenance, localized source relationships and
+actual editorial dates. [Editorial evidence](../../docs/editorial-content.md)
+records bounded source/translation/rights review and validation. Website launch
+publication dates remain unset; preview/noindex and operational gates persist.
+Fictional writing stays in regression tests outside factual output. G14 site-wide
+integration, manual/empirical, DG-02, P2 and D-022 gates remain separate; no merge,
+auto-merge or deployment follows. Historical requirements and decisions stand.

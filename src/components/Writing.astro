@@ -2,9 +2,9 @@
 import type { Locale } from '../lib/content';
 import type { Article } from '../lib/writing';
 import { articles } from '../lib/writing-registry';
-import { articleRoute, translatedArticle, writingRoute } from '../lib/writing';
+import { core, identity } from '../lib/core-registry';
+import { articleRoute, articleSources, translatedArticle, writingRoute } from '../lib/writing';
 import { feedRoute } from '../lib/release';
-import Notice from './Notice.astro';
 interface Props { locale: Locale; article?: Article | undefined }
 const { locale, article } = Astro.props;
 const pl = locale === 'pl';
@@ -12,19 +12,22 @@ const localized = articles.filter(item => item.locale === locale);
 const englishOnly = pl ? articles.filter(item => item.locale === 'en' && !translatedArticle(item, articles)) : [];
 ---
 <div class="reading">
-  <p class="eyebrow">{pl ? 'Przykłady redakcyjne / nie są artykułami Szymona' : 'Editorial fixtures / not articles by Szymon'}</p>
+  <p class="eyebrow">{pl ? 'Artykuły / Szymon Iwacz' : 'Writing / Szymon Iwacz'}</p>
   <h1>{article?.title ?? (pl ? 'Artykuły' : 'Writing')}</h1>
-  <Notice title={pl ? 'Artykuły właściciela niedostępne' : 'Owner articles unavailable'}>{pl ? 'Nie zatwierdzono żadnego rzeczywistego artykułu. Poniżej są wyłącznie fikcyjne przykłady testowe; tłumaczenia i proces redakcyjny nadal wymagają przeglądu.' : 'No real articles are approved. Only fictional test examples appear here; translations and editorial capacity still require review.'}</Notice>
+  <p class="meta">{pl ? 'Oryginalne teksty przygotowane przy wsparciu AI, przyjęte przez Szymona Iwacza. Odpowiedzialność redakcyjna: Szymon Iwacz.' : 'Original drafts prepared with AI assistance and adopted by Szymon Iwacz. Editorial responsibility: Szymon Iwacz.'}</p>
   {article ? <article>
     <p class="lead">{article.summary}</p>
+    <p>{pl ? 'Autor' : 'By'}: {article.byline}</p>
     <p>{pl ? 'Tematy' : 'Topics'}: {article.topics.join(', ')}</p>
-    <p class="meta">{pl ? 'Publikacja przykładu' : 'Fixture published'}: <time datetime={article.published}>{article.published}</time> · {pl ? 'Aktualizacja' : 'Updated'}: <time datetime={article.updated}>{article.updated}</time></p>
+    <p class="meta">{pl ? 'Przegląd redakcyjny' : 'Editorial review'}: <time datetime={article.editorialDate}>{article.editorialDate}</time> · {pl ? 'Aktualizacja' : 'Updated'}: <time datetime={article.updated}>{article.updated}</time></p>
+    <p class="meta">{article.published ? <>{pl ? 'Publikacja na stronie' : 'Website publication'}: <time datetime={article.published}>{article.published}</time></> : (pl ? 'Podgląd redakcyjny. Data publikacji na stronie nie została ustalona.' : 'Editorial preview. Website publication date has not been set.')}</p>
     {article.paragraphs.map(paragraph => <p>{paragraph}</p>)}
-    <a href={writingRoute(locale)}>{pl ? 'Wszystkie przykłady artykułów' : 'All writing examples'}</a>
+    <section aria-labelledby="article-sources"><h2 id="article-sources">{pl ? 'Źródła i powiązane materiały' : 'Sources and related work'}</h2><ul>{articleSources(article, core, identity).map(source => <li><a href={source.href}>{source.title}</a> <span class="meta">{source.claimId}</span></li>)}</ul><p class="meta">{article.claimId} · {article.sourceRefs?.join(' · ')}</p><p>{pl ? 'Powiązane materiały określają zakres dowodów. Nie uruchomiono ponownie testów ani eksperymentów projektów zewnętrznych.' : 'Linked records describe the evidence and its limits. External project tests and experiments were not rerun.'}</p></section>
+    <a href={writingRoute(locale)}>{pl ? 'Wszystkie artykuły' : 'All writing'}</a>
   </article> : <>
-    <p><a href={feedRoute(locale)}>{pl ? 'RSS po polsku · przykłady' : 'English RSS · examples'}</a></p>
-    <h2>{pl ? 'Syntetyczne przykłady' : 'Synthetic examples'}</h2>
-    {localized.length ? <ul class="editorial-list">{localized.map(item => <li><h3><a href={articleRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.topics.join(', ')} · <time datetime={item.published}>{item.published}</time> · {pl ? 'Aktualizacja' : 'Updated'}: <time datetime={item.updated}>{item.updated}</time></p>{!translatedArticle(item, articles) && <p>{pl ? 'Brak wersji angielskiej.' : 'English only · Polish translation unavailable.'}</p>}</li>)}</ul> : <p>{pl ? 'Brak zatwierdzonych przykładów po polsku.' : 'No approved English examples.'}</p>}
-    {!!englishOnly.length && <section><h2>Przykłady tylko po angielsku</h2><ul>{englishOnly.map(item => <li><a href={articleRoute(item)} lang="en" hreflang="en">{item.title}</a> · Brak polskiego tłumaczenia.</li>)}</ul></section>}
+    <p><a href={feedRoute(locale)}>{pl ? 'RSS po polsku' : 'English RSS'}</a></p>
+    <h2>{pl ? 'Artykuły' : 'Articles'}</h2>
+    {localized.length ? <ul class="editorial-list">{localized.map(item => <li><h3><a href={articleRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.topics.join(', ')} · {pl ? 'Przegląd redakcyjny' : 'Editorial review'}: <time datetime={item.editorialDate}>{item.editorialDate}</time> · {pl ? 'Aktualizacja' : 'Updated'}: <time datetime={item.updated}>{item.updated}</time></p>{!translatedArticle(item, articles) && <p>{pl ? 'Brak wersji angielskiej.' : 'English only · Polish translation unavailable.'}</p>}</li>)}</ul> : <p>{pl ? 'Brak zatwierdzonych artykułów po polsku.' : 'No approved English articles.'}</p>}
+    {!!englishOnly.length && <section><h2>Artykuły tylko po angielsku</h2><ul>{englishOnly.map(item => <li><a href={articleRoute(item)} lang="en" hreflang="en">{item.title}</a> · Brak polskiego tłumaczenia.</li>)}</ul></section>}
   </>}
 </div>

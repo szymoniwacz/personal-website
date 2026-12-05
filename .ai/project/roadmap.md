@@ -192,8 +192,8 @@ not rewrite historical acceptance, close empirical gaps or authorize later goals
 | G09 | [#27](https://github.com/szymoniwacz/personal-website/issues/27) | Professional chronology and cases | D-036: EXP-01–12 and CASE-05 individually cleared and added; PR #33 merged into main `daa61ee` with passing PR checks |
 | G10 | [#28](https://github.com/szymoniwacz/personal-website/issues/28) | Independent projects, public contributions and reviewed snapshots | D-037: locally executed with individual PROJ-01–06 / OSS-01–02 clearance and eight reviewed snapshots; PR #34 merged as `03893c9` with passing checks |
 | G11 | [#29](https://github.com/szymoniwacz/personal-website/issues/29) | Personal identity and About | D-038: PR #35 merged as `140d59d` with passing post-merge CI |
-| G12 | [#30](https://github.com/szymoniwacz/personal-website/issues/30) | Public HTML/PDF CV and direct contact | D-039: cleared bilingual HTML/PDF CV and direct contacts implemented; independent review and human merge required |
-| G13 | [#31](https://github.com/szymoniwacz/personal-website/issues/31) | Original editorial content and translations | G12 merged/verified; separate local start and item clearance |
+| G12 | [#30](https://github.com/szymoniwacz/personal-website/issues/30) | Public HTML/PDF CV and direct contact | D-039: PR #36 merged as `c28946d` with passing post-merge CI |
+| G13 | [#31](https://github.com/szymoniwacz/personal-website/issues/31) | Original editorial content and translations | D-040: ART-01–03 locally implemented with individual clearance; review/human merge pending |
 | G14 | [#32](https://github.com/szymoniwacz/personal-website/issues/32) | Factual product integration and stage 14 handoff | G13 merged/verified; separate local start; exclude fictional career/editorial/evidence release routes while retaining regression fixtures and labeled educational examples |
 
 All six also require G08 to remain merged with passing applicable checks. Public
@@ -246,3 +246,15 @@ generated PDFs, exact direct destinations and offline artifact/publication gates
 classes, limitations, licensing and validation. Missing-source/asset REQ-007
 evidence is supplied for this version; full manual/empirical/operational
 acceptance remains separate. Human review/merge required; G13/G14 not started.
+
+
+### G13 original editorial content
+
+D-040 starts local Goal #31 after verified G08 and G12 merges/checks. Three
+individually authorized EN/PL pairs use owner-adopted AI-assisted provenance,
+registry-resolved localized sources and actual editorial dates. [Editorial
+evidence](../../docs/editorial-content.md) records technical/translation/rights
+review and validation. Website publication dates await separately authorized
+launch. Fictional writing regressions are isolated outside factual output;
+site-wide fixture removal belongs to G14, which has not started. Human review
+and merge remain required; empirical/manual/operational release gates persist.

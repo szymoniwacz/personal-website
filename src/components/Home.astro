@@ -3,7 +3,8 @@ import { core, identity } from '../lib/core-registry';
 import { identityItem, resolveIdentityWork } from '../lib/identity';
 import { coreRoute, sectionRoute, sourceRoute } from '../lib/core';
 import { playgroundRoute } from '../lib/playground';
-import { writingRoute } from '../lib/writing';
+import { articles } from '../lib/writing-registry';
+import { articleRoute, writingRoute } from '../lib/writing';
 import FoundationExamples from './FoundationExamples.astro';
 import IdentityPrinciples from './IdentityPrinciples.astro';
 import type { Locale } from '../lib/content';
@@ -24,6 +25,6 @@ const featured = navigation?.relatedKeys.map(key => resolveIdentityWork(key, loc
 <section id="selected-work" aria-labelledby="selected-work-title"><h2 id="selected-work-title">{navigation?.title ?? (pl ? 'Wybrane projekty' : 'Selected work')}</h2><div class="grid">{featured.filter(item => item.kind === 'project').map(item => <article class="card" data-featured-work={item.translationKey}><p class="eyebrow">{item.role}</p><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p></article>)}</div><p><a href={sectionRoute(locale, 'projects')}>{pl ? 'Wszystkie projekty' : 'All projects'}</a> · <a href={sectionRoute(locale, 'experience')}>{pl ? 'Pełna historia doświadczenia' : 'Full experience history'}</a></p></section>
 <section><h2>{pl ? 'Decyzje inżynierskie' : 'Engineering decisions'}</h2>{featured.filter(item => item.kind === 'case').map(item => <article class="panel"><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p></article>)}</section>
 {principles && <IdentityPrinciples item={principles} />}
-<section><h2>{pl ? 'Artykuły i eksperymenty' : 'Writing and experiments'}</h2><div class="grid"><article class="card"><h3><a href={writingRoute(locale)}>{pl ? 'Artykuły' : 'Writing'}</a></h3><p>{pl ? 'Artykuły właściciela są obecnie niedostępne. Dostępne są oznaczone przykłady syntetyczne.' : 'Owner articles are currently unavailable. Labeled synthetic examples are available.'}</p></article><article class="card"><h3><a href={playgroundRoute(locale)}>{pl ? 'Playground inżynierski' : 'Engineering playground'}</a></h3><p>{pl ? 'Syntetyczne przykłady edukacyjne z opisami i opcjonalnymi kontrolkami.' : 'Synthetic educational examples with text explanations and optional controls.'}</p></article></div></section>
+<section><h2>{pl ? 'Artykuły i eksperymenty' : 'Writing and experiments'}</h2><div class="grid"><article class="card"><h3><a href={writingRoute(locale)}>{pl ? 'Artykuły' : 'Writing'}</a></h3><ul>{articles.filter(item => item.locale === locale).map(item => <li><a href={articleRoute(item)}>{item.title}</a></li>)}</ul></article><article class="card"><h3><a href={playgroundRoute(locale)}>{pl ? 'Playground inżynierski' : 'Engineering playground'}</a></h3><p>{pl ? 'Syntetyczne przykłady edukacyjne z opisami i opcjonalnymi kontrolkami.' : 'Synthetic educational examples with text explanations and optional controls.'}</p></article></div></section>
 <section><h2>{pl ? 'Kontakt' : 'Get in touch'}</h2><p>{pl ? 'Skontaktuj się e-mailem lub przez LinkedIn i zobacz moje projekty na GitHubie.' : 'Contact me by email or LinkedIn and explore my public work on GitHub.'}</p><a href={sectionRoute(locale, 'contact')}>{pl ? 'Kontakt' : 'Contact'}</a></section>
 <FoundationExamples locale={locale} />
