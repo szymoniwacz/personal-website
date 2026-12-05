@@ -274,3 +274,16 @@ historical snapshots. Technical integration is ready for human review after CI,
 not full stage 14 acceptance. All HYP remain untested, DG-02 unresolved,
 REQ-015/016 deferred P2 and D-022 deferred until before stage 15. No production
 config, deployment, outreach, collection or agent merge.
+
+
+### V01 factual preview UX and visual audit
+
+D-042 starts [Goal #39](https://github.com/szymoniwacz/personal-website/issues/39)
+after G14 #38 merged as `677a3be` with actual passing post-merge CI. The
+[rendered audit](../../docs/factual-preview-audit.md) records EN/PL desktop/mobile
+inspection in both themes, bounded presentation fixes and RV-01–10 actual route
+observations. These are expert desk findings, not participant task-success or
+hypothesis results. Technical handoff proceeds through signed PR and verified
+CI for human review/merge. Stage 14 manual accessibility, DG-02/participant
+readiness, empirical validation and D-022 release gates stay open; no later
+goal, outreach, collection, automatic delegation, auto-merge or deployment.

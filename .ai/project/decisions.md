@@ -264,3 +264,13 @@ D-001–D-039 and all historical REQ/VAL/PE/SRC/HYP IDs retain their scope.
 D-001–D-040 and prior REQ/VAL/HYP/PE/SRC/claim IDs retain their historical
 meaning. D-022 operational decisions remain deferred; factual technical
 integration does not constitute stage 14 empirical or accessibility acceptance.
+
+
+## V01 factual preview audit
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-042 | Execute Goal #39 locally after G14 #38 merged as `677a3be` and its actual post-merge CI passed. Inspect factual EN/PL desktop/mobile views in both themes and fix evidenced spacing, metadata/hierarchy and action-target defects while preserving cleared meaning. | Owner's explicit local Goal Executor start, 2026-12-05. [V01 audit](../../docs/factual-preview-audit.md) records rendered environments, reproducible findings, RV-01–10 desk inspection and remaining manual/empirical gates. Signed push, PR, minimal issue comments and remote CI authorized; independent review and human merge required. No participant evidence/collection, new factual claim, production config, auto-merge or deployment. |
+
+D-001–D-041, canonical REQ/VAL/RV/HYP text and prior approvals retain their
+historical meaning. D-022 and P2 remain deferred; stage 14 is not closed.

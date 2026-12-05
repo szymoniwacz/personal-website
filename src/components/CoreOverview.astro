@@ -25,7 +25,7 @@ const factual = chronology(entries.filter(item => item.maturity === 'factual'));
   </Notice>}
   {section === 'experience' && <Notice state="unavailable" title={pl ? 'Pozostałe studia przypadku · niedostępne' : 'Other case studies · unavailable'}>{pl ? 'Nie zatwierdzono pozostałych studiów przypadku. Ich brak nie oznacza braku doświadczenia.' : 'Other case studies are not cleared for publication. Their absence makes no claim about experience.'}</Notice>}
 
-  {section !== 'projects' && factual.length > 0 && <section><h2>{pl ? 'Doświadczenie i wybrane studium przypadku' : 'Experience and selected case study'}</h2><ol class="timeline">{factual.map(item => <li><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role}</p><p>{periodLabel(item)}</p></article></li>)}</ol></section>}
+  {section !== 'projects' && factual.length > 0 && <section><h2>{pl ? 'Doświadczenie i wybrane studium przypadku' : 'Experience and selected case study'}</h2><ol class="timeline">{factual.map(item => <li><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p class="meta">{item.role} · {periodLabel(item)}</p><p>{item.summary}</p></article></li>)}</ol></section>}
   {section === 'projects' && <ProjectList entries={[...factual.filter(item => item.scope === 'independent'), ...factual.filter(item => item.scope === 'public-contribution')]} locale={locale} />}
 
 </>}

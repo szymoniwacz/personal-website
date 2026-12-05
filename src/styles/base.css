@@ -79,3 +79,21 @@ form input, form select { width: 100%; min-width: 0; margin-bottom: var(--space-
 [data-public-cv] { max-width: 76ch; }
 [data-public-cv] p, .contact-destinations p { overflow-wrap: anywhere; }
 [data-public-cv] .cv-entry + .cv-entry { margin-top: var(--space-6); }
+
+/* Factual-preview audit: preserve visible boundaries between records and evidence. */
+.actions > a { display: inline-flex; align-items: center; min-height: 44px; }
+.notice + section, p + section, .actions + section { margin-top: var(--space-8); }
+.panel + .panel { margin-top: var(--space-6); }
+.editorial-list > li + li, [data-project-list] > li + li { margin-top: var(--space-8); }
+.editorial-list > li, [data-project-list] > li { padding-block: var(--space-2); }
+.core-detail dl { margin-block: var(--space-6) var(--space-8); }
+.core-detail dt { font-weight: 650; }
+.core-detail dd { margin-inline-start: 0; }
+.core-detail dd + dt { margin-top: var(--space-4); }
+.core-detail #evidence-context > section { margin-top: var(--space-8); }
+@media (min-width: 640px) {
+  .core-detail dl { display: grid; grid-template-columns: minmax(9rem, 1fr) minmax(0, 3fr); gap: var(--space-4) var(--space-6); }
+  .core-detail dt { grid-column: 1; }
+  .core-detail dd { grid-column: 2; min-width: 0; }
+  .core-detail dd + dt { margin-top: 0; }
+}
