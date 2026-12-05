@@ -190,8 +190,8 @@ not rewrite historical acceptance, close empirical gaps or authorize later goals
 | Goal | Issue | Planned scope | Prerequisite / current boundary |
 |---|---|---|---|
 | G09 | [#27](https://github.com/szymoniwacz/personal-website/issues/27) | Professional chronology and cases | D-036: EXP-01–12 and CASE-05 individually cleared and added; PR #33 merged into main `daa61ee` with passing PR checks |
-| G10 | [#28](https://github.com/szymoniwacz/personal-website/issues/28) | Independent projects, public contributions and reviewed snapshots | D-037: locally executed with individual PROJ-01–06 / OSS-01–02 clearance and eight reviewed snapshots; human review/merge pending |
-| G11 | [#29](https://github.com/szymoniwacz/personal-website/issues/29) | Personal identity and About | G10 merged/verified; separate local start and item/asset clearance |
+| G10 | [#28](https://github.com/szymoniwacz/personal-website/issues/28) | Independent projects, public contributions and reviewed snapshots | D-037: locally executed with individual PROJ-01–06 / OSS-01–02 clearance and eight reviewed snapshots; PR #34 merged as `03893c9` with passing checks |
+| G11 | [#29](https://github.com/szymoniwacz/personal-website/issues/29) | Personal identity and About | D-038: ID-01–06 locally executed with individual clearance; human review/merge pending |
 | G12 | [#30](https://github.com/szymoniwacz/personal-website/issues/30) | Public HTML/PDF CV and direct contact | G11 merged/verified; separate local start; REQ-007 remains blocked without cleared source/assets |
 | G13 | [#31](https://github.com/szymoniwacz/personal-website/issues/31) | Original editorial content and translations | G12 merged/verified; separate local start and item clearance |
 | G14 | [#32](https://github.com/szymoniwacz/personal-website/issues/32) | Factual product integration and stage 14 handoff | G13 merged/verified; separate local start; exclude fictional career/editorial/evidence release routes while retaining regression fixtures and labeled educational examples |
@@ -211,7 +211,7 @@ only. The bilingual factual slice is now implemented in PR #33 after public PR
 reverification and bounded accuracy/confidentiality/rights review. Chronology
 remains owner-reported; no commercial case detail, impact metric or exact
 individual/team/AI split is inferred. [Current evidence](../../docs/professional-content.md)
-records all exclusions and remaining gates. G11–G14 remain planned and need
+records all exclusions and remaining gates. G12–G14 remain planned and need
 separate local starts after verified predecessor merge. Earlier G09 support-only
 notes are historical snapshots.
 
@@ -222,5 +222,16 @@ D-037 extends the factual boundary to the individually authorized PROJ-01–06 a
 OSS-01–02 slices and eight eligible snapshots. [Portfolio evidence](../../docs/project-portfolio.md)
 records immutable source pins, attribution, unknown project periods, PR artifact
 months, snapshot provenance, omissions and validation. Durly remains read-only;
-its contradictory About snapshot is excluded. Human review/merge is pending;
-G11–G14 and all empirical/manual/operational release gates remain separate.
+its contradictory About snapshot is excluded. PR #34 is merged as `03893c9`;
+G12–G14 and all empirical/manual/operational release gates remain separate.
+
+
+### G11 factual homepage and About
+
+D-038 publishes the individually authorized ID-01–06 slice through a validated
+bilingual identity registry. [Identity evidence](../../docs/personal-identity.md)
+records positioning versus held title, owner-reported biography/principles/
+education, exact organizer listings, text-only assets and bounded review. Home
+features PROJ-01/03, OSS-01 and CASE-05 with explicit registry-resolved order.
+Synthetic regressions remain separately labeled until G14. Human review/merge
+is pending; G12–G14 and all manual/empirical/operational release gates remain.

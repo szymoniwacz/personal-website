@@ -222,3 +222,14 @@ is inferred from this item-level follow-up.
 D-001–D-036 and all existing requirement/source/claim IDs retain their historical
 scope. D-029/D-035 factual support is extended only for these individually
 cleared project/contribution records; it grants no blanket publication waiver.
+
+
+## G11 local personal identity publication
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-038 | Execute/resume Goal #29 locally after G08 #26 and G10 #34 merged into main `03893c9` with passing PR/main checks. Publish individually authorized ID-01–06 in EN/PL, using a narrow identity/source registry, factual home/About, explicit featured order and text-only layout. | Owner's explicit publication/start and resume instructions, 2026-12-05. [Identity evidence](../../docs/personal-identity.md) records bounded source/translation/confidentiality/rights review. Biography, principles and education remain owner-reported; organizer evidence confirms only named coach listings. No raw input, photos, private interests/contact values, unverified credentials/awards, later-goal execution, automatic delegation, auto-merge or deployment. Signed independently reviewed PR; human merge. |
+
+D-001–D-037 and all historical REQ/VAL/PE/SRC/HYP IDs retain their scope.
+Item-specific authorization does not supply independent credential/employment,
+personality, teaching-outcome, audience or full release verification.

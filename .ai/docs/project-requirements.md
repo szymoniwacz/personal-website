@@ -315,3 +315,14 @@ source and contribution limits. Numerical benchmark, package-version, award,
 Durly charging/snapshot and unrelated commercial claims remain withheld. Existing
 synthetic fixtures remain labeled until G14. Manual/empirical, CV/contact/identity,
 editorial and operational release gates remain open; human review/merge only.
+
+
+## G11 individually authorized personal identity
+
+D-038 / Goal #29 implements [factual homepage/About content](../../docs/personal-identity.md)
+within REQ-001/006/008/018/019/020/022/024 and VAL-008/009/010/012/013 without
+changing acceptance wording. ID-01–06 carry item-level EN/PL clearance and exact
+source/reference checks; education and personal principles remain owner-reported,
+while three organizer pages corroborate named coach listings only. No images or
+new personal/contact/award claims. CV/contact, articles, final fixture removal,
+manual/empirical and D-022 operational release gates remain separately open.

@@ -1,31 +1,31 @@
 # Scope
 
-Current authority: D-036, item-level publication follow-up to Goal #27 after #16 / PR #26 merged
-into main `a922c98` with passing checks. Extend factual professional-content
-support, reconcile G09–G14, validate, independently review and update existing
-PR #33 with a signed follow-up commit.
-Human merge only. D-001–D-035 retain their historical boundaries.
+Current authority: D-038, local Goal #29 after G10 #34 merged as `03893c9`
+with passing prerequisite checks. Individually authorized ID-01–06 may be
+published after bounded accuracy, confidentiality, rights and translation review.
+Validate, independently review and open one signed PR. Human merge only;
+D-001–D-037 retain their historical boundaries.
 
 ## In scope now
 
-- Individually cleared bilingual chronology/cases with month dates, ongoing work,
-  explicit provenance, contribution and limitations; negative publication tests.
-- Canonical `/experience/[slug]/` case routes, static navigation and language pairing.
-- Publish only authorized EXP-01–12 and CASE-05 after bounded accuracy, rights
-  and confidentiality review; preserve owner-reported/public-artifact labels and
-  unknown contribution splits. Other cases/CV/contact remain unavailable. The
-  supplied local input, raw CV and unapproved drafts must not enter public Git.
-- Project-owned roadmap/decision reconciliation and remaining factual/release gates.
+- Factual bilingual homepage and About content: approved positioning, biography,
+  engineering principles, owner-reported education and reverified community listings.
+- Narrow identity/source validation and factual featured-work links resolved from
+  the existing released registry; preserve chronology/portfolio and source classes.
+- Text-only layout, static language/navigation/search integration and explicit
+  availability for CV/contact/articles; keep synthetic regressions separately labeled.
+- Negative publication/asset/source tests, accessibility/payload checks, project
+  context and bounded evidence documentation. Never commit the private input.
 
 ## Deferred and excluded
 
 - Domain operation/ownership/DNS, provider, actual hosting costs/budget and
   deployment return with owner after building, before stage 15 (D-022).
   D-014 initial domain selection and no initial ruby.pl integration remain intact.
-- Actual LLM/provider interfaces, final personal content/CV/assets,
+- Actual LLM/provider interfaces, other unapproved personal content/CV/assets,
   larger labs, live execution/integrations and production release settings.
 - P3 empirical closeout, participant outreach/recruitment or collection, purchases,
-  accounts/services, public website content approval, launch and merge.
+  accounts/services, blanket publication approval, launch and merge.
 - Private source records, confidential employer material, contact values or assets
   without individual accuracy, attribution, wording, confidentiality and rights review.
 - Project Execution issue, cloud automation/executor setup or trigger comments,

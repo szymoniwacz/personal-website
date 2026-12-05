@@ -1,0 +1,720 @@
+{
+  "items": [
+    {
+      "id": "id-01-en",
+      "translationKey": "id-01",
+      "claimId": "ID-01",
+      "locale": "en",
+      "title": "Senior Software Engineer",
+      "blocks": [
+        {
+          "title": "Engineering beyond code.",
+          "text": "I work primarily with Ruby on Rails, building backend applications, integrations and data-intensive features. My experience spans SaaS, e-commerce, subscription billing, payments and logistics. I also explore software architecture, reliability and practical AI-assisted development through independent projects.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [],
+      "sourceIds": [
+        "identity-career-en"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-02-en",
+      "translationKey": "id-02",
+      "claimId": "ID-02",
+      "locale": "en",
+      "title": "About me",
+      "blocks": [
+        {
+          "title": "",
+          "text": "I've worked with Ruby on Rails since 2009, across commercial software and independent engineering projects. My work has ranged from building APIs and payment integrations to improving database queries, diagnosing production issues and guiding technical decisions in development teams.",
+          "relatedKey": null
+        },
+        {
+          "title": "",
+          "text": "What interests me most is the reasoning behind a solution: how it fits the product, what makes it reliable, what trade-offs it introduces and how the next developer will maintain it. I enjoy moving between a concrete implementation problem and the wider system it belongs to.",
+          "relatedKey": null
+        },
+        {
+          "title": "",
+          "text": "I use independent projects to explore ideas outside my day-to-day specialization. PulseLens brings together Rails, PostgreSQL and ClickHouse. My developer tooling experiments explore code review and maintainability, and Durly takes me into native Swift development. AI-assisted engineering is another area of experimentation, with requirements, tests and review remaining central to the process.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [
+        "proj-01",
+        "proj-03",
+        "proj-05",
+        "proj-06"
+      ],
+      "sourceIds": [
+        "identity-career-en",
+        "identity-preferences-en"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-03-en",
+      "translationKey": "id-03",
+      "claimId": "ID-03",
+      "locale": "en",
+      "title": "How I work",
+      "blocks": [
+        {
+          "title": "Understand the problem",
+          "text": "Start with the product need and constraints before choosing an implementation.",
+          "relatedKey": "exp-04"
+        },
+        {
+          "title": "Make trade-offs explicit",
+          "text": "Prefer the simplest solution that meets the requirements, and explain when additional complexity is justified.",
+          "relatedKey": "proj-01"
+        },
+        {
+          "title": "Build for change",
+          "text": "Treat data evolution, compatibility, tests and maintainability as part of the design.",
+          "relatedKey": "case-05"
+        },
+        {
+          "title": "Keep people accountable",
+          "text": "Use AI to assist engineering, not to replace responsibility for requirements, decisions and review.",
+          "relatedKey": "proj-03"
+        },
+        {
+          "title": "Learn by building",
+          "text": "Explore unfamiliar tools in bounded experiments and distinguish what works from what remains a plan.",
+          "relatedKey": "proj-06"
+        }
+      ],
+      "relatedKeys": [],
+      "sourceIds": [
+        "identity-preferences-en"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-04-en",
+      "translationKey": "id-04",
+      "claimId": "ID-04",
+      "locale": "en",
+      "title": "Education",
+      "blocks": [
+        {
+          "title": "",
+          "text": "Jagiellonian University — Bachelor's degree in Electronic Information Processing, 2007–2011.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [],
+      "sourceIds": [
+        "identity-education-en"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-05-en",
+      "translationKey": "id-05",
+      "claimId": "ID-05",
+      "locale": "en",
+      "title": "Community and mentoring",
+      "blocks": [
+        {
+          "title": "",
+          "text": "I have also shared programming knowledge through community events. Rails Girls organizer pages list me as a coach in Kraków (2013), Kraków Youth (2014) and Cieszyn (2016). I value helping other developers reason through a problem rather than simply handing them an answer.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [],
+      "sourceIds": [
+        "identity-krakow2013-en",
+        "identity-krakow2014-en",
+        "identity-cieszyn-en",
+        "identity-preferences-en"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-06-en",
+      "translationKey": "id-06",
+      "claimId": "ID-06",
+      "locale": "en",
+      "title": "Selected work",
+      "blocks": [
+        {
+          "title": "About me",
+          "text": "I enjoy understanding how systems work and exploring new ideas through small engineering projects.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [
+        "proj-01",
+        "proj-03",
+        "oss-01",
+        "case-05"
+      ],
+      "sourceIds": [
+        "identity-preferences-en"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-01-pl",
+      "translationKey": "id-01",
+      "claimId": "ID-01",
+      "locale": "pl",
+      "title": "Senior Software Engineer",
+      "blocks": [
+        {
+          "title": "Inżynieria to więcej niż kod.",
+          "text": "Pracuję przede wszystkim z Ruby on Rails, tworząc aplikacje backendowe, integracje i funkcjonalności przetwarzające dane. Moje doświadczenie obejmuje SaaS, e-commerce, rozliczenia subskrypcyjne, płatności i logistykę. W niezależnych projektach rozwijam także wiedzę o architekturze, niezawodności i praktycznym wykorzystaniu AI w tworzeniu oprogramowania.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [],
+      "sourceIds": [
+        "identity-career-pl"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-02-pl",
+      "translationKey": "id-02",
+      "claimId": "ID-02",
+      "locale": "pl",
+      "title": "O mnie",
+      "blocks": [
+        {
+          "title": "",
+          "text": "Pracuję z Ruby on Rails od 2009 roku, zarówno przy oprogramowaniu komercyjnym, jak i w niezależnych projektach inżynierskich. Zajmowałem się tworzeniem API i integracji płatniczych, poprawą zapytań bazodanowych, diagnostyką problemów produkcyjnych oraz prowadzeniem prac technicznych w zespołach programistycznych.",
+          "relatedKey": null
+        },
+        {
+          "title": "",
+          "text": "Najbardziej interesuje mnie uzasadnienie rozwiązania: jak wpisuje się ono w potrzeby produktu, co wpływa na jego niezawodność, jakie kompromisy wprowadza i jak będzie je utrzymywał kolejny programista. Lubię przechodzić od konkretnego problemu implementacyjnego do szerszego systemu, którego jest częścią.",
+          "relatedKey": null
+        },
+        {
+          "title": "",
+          "text": "W niezależnych projektach sprawdzam pomysły wykraczające poza moją codzienną specjalizację. PulseLens łączy Rails, PostgreSQL i ClickHouse. Eksperymenty z narzędziami programistycznymi dotyczą przeglądu kodu i jego utrzymywalności, a Durly pozwala mi poznawać natywny development w Swift. Kolejnym obszarem eksperymentów jest tworzenie oprogramowania wspierane przez AI, w którym wymagania, testy i przegląd zmian nadal odgrywają kluczową rolę.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [
+        "proj-01",
+        "proj-03",
+        "proj-05",
+        "proj-06"
+      ],
+      "sourceIds": [
+        "identity-career-pl",
+        "identity-preferences-pl"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-03-pl",
+      "translationKey": "id-03",
+      "claimId": "ID-03",
+      "locale": "pl",
+      "title": "Jak pracuję",
+      "blocks": [
+        {
+          "title": "Zrozumieć problem",
+          "text": "Zacząć od potrzeby produktu i ograniczeń, zanim wybierze się implementację.",
+          "relatedKey": "exp-04"
+        },
+        {
+          "title": "Ujawnić kompromisy",
+          "text": "Wybierać możliwie proste rozwiązanie spełniające wymagania i wyjaśniać, kiedy dodatkowa złożoność ma uzasadnienie.",
+          "relatedKey": "proj-01"
+        },
+        {
+          "title": "Projektować z myślą o zmianach",
+          "text": "Traktować ewolucję danych, kompatybilność, testy i utrzymywalność jako część projektowania.",
+          "relatedKey": "case-05"
+        },
+        {
+          "title": "Zachować odpowiedzialność człowieka",
+          "text": "Wykorzystywać AI jako wsparcie pracy inżynierskiej, nie jako zastępstwo odpowiedzialności za wymagania, decyzje i przegląd zmian.",
+          "relatedKey": "proj-03"
+        },
+        {
+          "title": "Uczyć się przez tworzenie",
+          "text": "Poznawać nowe narzędzia przez ograniczone eksperymenty i odróżniać działające funkcje od planów.",
+          "relatedKey": "proj-06"
+        }
+      ],
+      "relatedKeys": [],
+      "sourceIds": [
+        "identity-preferences-pl"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-04-pl",
+      "translationKey": "id-04",
+      "claimId": "ID-04",
+      "locale": "pl",
+      "title": "Wykształcenie",
+      "blocks": [
+        {
+          "title": "",
+          "text": "Uniwersytet Jagielloński — studia licencjackie, elektroniczne przetwarzanie informacji, 2007–2011.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [],
+      "sourceIds": [
+        "identity-education-pl"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-05-pl",
+      "translationKey": "id-05",
+      "claimId": "ID-05",
+      "locale": "pl",
+      "title": "Społeczność i mentoring",
+      "blocks": [
+        {
+          "title": "",
+          "text": "Dzieliłem się wiedzą programistyczną również podczas wydarzeń społecznościowych. Na stronach organizatorów Rails Girls jestem wymieniony jako mentor w Krakowie (2013), podczas krakowskiej edycji Youth (2014) oraz w Cieszynie (2016). Ważne jest dla mnie wspieranie innych programistów w samodzielnym rozwiązywaniu problemów, zamiast podawania gotowej odpowiedzi.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [],
+      "sourceIds": [
+        "identity-krakow2013-pl",
+        "identity-krakow2014-pl",
+        "identity-cieszyn-pl",
+        "identity-preferences-pl"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    },
+    {
+      "id": "id-06-pl",
+      "translationKey": "id-06",
+      "claimId": "ID-06",
+      "locale": "pl",
+      "title": "Wybrane projekty",
+      "blocks": [
+        {
+          "title": "O mnie",
+          "text": "Lubię rozumieć, jak działają systemy, i sprawdzać nowe pomysły w niewielkich projektach inżynierskich.",
+          "relatedKey": null
+        }
+      ],
+      "relatedKeys": [
+        "proj-01",
+        "proj-03",
+        "oss-01",
+        "case-05"
+      ],
+      "sourceIds": [
+        "identity-preferences-pl"
+      ],
+      "status": "published",
+      "publishApproved": true,
+      "publicRightsConfirmed": true,
+      "updated": "2026-12-05",
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "identity-career-en",
+      "locale": "en",
+      "title": "Professional history",
+      "statement": "Owner-reported career synthesis (SRC-044 / EXP-01–12). Positioning is not a new held job title; since 2009 describes calendar history, not uninterrupted employment. No independent employment verification.",
+      "maturity": "factual",
+      "evidenceClass": "owner-reported",
+      "claimIds": [
+        "ID-01",
+        "ID-02",
+        "SRC-044"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": null
+    },
+    {
+      "id": "identity-preferences-en",
+      "locale": "en",
+      "title": "Engineering preferences",
+      "statement": "Owner-declared preferences and principles, not independently measured traits or proof of mentoring outcomes. Linked public examples illustrate scope; they do not prove personality.",
+      "maturity": "factual",
+      "evidenceClass": "owner-reported",
+      "claimIds": [
+        "ID-02",
+        "ID-03",
+        "ID-05",
+        "ID-06"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": null
+    },
+    {
+      "id": "identity-education-en",
+      "locale": "en",
+      "title": "Education · owner-reported",
+      "statement": "Owner-reported CV wording, PE-033 / SRC-044: Jagiellonian University, Bachelor’s degree in Electronic Information Processing, 2007–2011. Original diploma not inspected; no independent credential verification.",
+      "maturity": "factual",
+      "evidenceClass": "owner-reported",
+      "claimIds": [
+        "ID-04",
+        "PE-033",
+        "SRC-044"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": null
+    },
+    {
+      "id": "identity-krakow2013-en",
+      "locale": "en",
+      "title": "Rails Girls Kraków · 19–20 April 2013",
+      "statement": "Organizer page lists Szymon Iwacz as a coach. The event date is 19–20 April 2013. This corroborates the listing, not measured teaching outcomes or personal mentoring philosophy.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "ID-05",
+        "PE-034",
+        "SRC-104"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://railsgirls.com/krakow2013.html"
+    },
+    {
+      "id": "identity-krakow2014-en",
+      "locale": "en",
+      "title": "Rails Girls Youth Kraków · 5 April 2014",
+      "statement": "Organizer page lists Szymon Iwacz as a coach. The event date is 5 April 2014. This corroborates the listing, not measured teaching outcomes or personal mentoring philosophy.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "ID-05",
+        "PE-034",
+        "SRC-105"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://railsgirls.com/krakow2014.html"
+    },
+    {
+      "id": "identity-cieszyn-en",
+      "locale": "en",
+      "title": "Rails Girls Cieszyn · 15–16 October 2016",
+      "statement": "Organizer page lists Szymon Iwacz as a coach. The event date is 15–16 October 2016. This corroborates the listing, not measured teaching outcomes or personal mentoring philosophy.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "ID-05",
+        "PE-034",
+        "SRC-106"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://railsgirls.com/cieszyn.html"
+    },
+    {
+      "id": "identity-career-pl",
+      "locale": "pl",
+      "title": "Historia zawodowa",
+      "statement": "Synteza historii zawodowej według właściciela (SRC-044 / EXP-01–12). Pozycjonowanie nie oznacza nowego zajmowanego stanowiska; od 2009 roku oznacza historię kalendarzową, nie nieprzerwane zatrudnienie. Bez niezależnej weryfikacji zatrudnienia.",
+      "maturity": "factual",
+      "evidenceClass": "owner-reported",
+      "claimIds": [
+        "ID-01",
+        "ID-02",
+        "SRC-044"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": null
+    },
+    {
+      "id": "identity-preferences-pl",
+      "locale": "pl",
+      "title": "Preferencje inżynierskie",
+      "statement": "Preferencje i zasady deklarowane przez właściciela, nie niezależnie zmierzone cechy ani dowód efektów mentoringu. Powiązane publiczne przykłady ilustrują zakres, nie dowodzą cech osobowości.",
+      "maturity": "factual",
+      "evidenceClass": "owner-reported",
+      "claimIds": [
+        "ID-02",
+        "ID-03",
+        "ID-05",
+        "ID-06"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": null
+    },
+    {
+      "id": "identity-education-pl",
+      "locale": "pl",
+      "title": "Wykształcenie · relacja właściciela",
+      "statement": "Treść CV według właściciela, PE-033 / SRC-044: Uniwersytet Jagielloński, studia licencjackie, elektroniczne przetwarzanie informacji, 2007–2011. Nie sprawdzono oryginalnego dyplomu; bez niezależnej weryfikacji kwalifikacji.",
+      "maturity": "factual",
+      "evidenceClass": "owner-reported",
+      "claimIds": [
+        "ID-04",
+        "PE-033",
+        "SRC-044"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": null
+    },
+    {
+      "id": "identity-krakow2013-pl",
+      "locale": "pl",
+      "title": "Rails Girls Kraków · 19–20 kwietnia 2013",
+      "statement": "Strona organizatorów wymienia Szymona Iwacza jako mentora. Data wydarzenia: 19–20 kwietnia 2013. Potwierdza to wpis na liście, nie zmierzone efekty nauczania ani osobistą filozofię mentoringu.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "ID-05",
+        "PE-034",
+        "SRC-104"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://railsgirls.com/krakow2013.html"
+    },
+    {
+      "id": "identity-krakow2014-pl",
+      "locale": "pl",
+      "title": "Rails Girls Youth Kraków · 5 kwietnia 2014",
+      "statement": "Strona organizatorów wymienia Szymona Iwacza jako mentora. Data wydarzenia: 5 kwietnia 2014. Potwierdza to wpis na liście, nie zmierzone efekty nauczania ani osobistą filozofię mentoringu.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "ID-05",
+        "PE-034",
+        "SRC-105"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://railsgirls.com/krakow2014.html"
+    },
+    {
+      "id": "identity-cieszyn-pl",
+      "locale": "pl",
+      "title": "Rails Girls Cieszyn · 15–16 października 2016",
+      "statement": "Strona organizatorów wymienia Szymona Iwacza jako mentora. Data wydarzenia: 15–16 października 2016. Potwierdza to wpis na liście, nie zmierzone efekty nauczania ani osobistą filozofię mentoringu.",
+      "maturity": "factual",
+      "evidenceClass": "public-artifact",
+      "claimIds": [
+        "ID-05",
+        "PE-034",
+        "SRC-106"
+      ],
+      "review": {
+        "ownerApproved": true,
+        "accuracyChecked": true,
+        "rightsChecked": true,
+        "confidentialityChecked": true,
+        "translationChecked": true,
+        "reviewed": "2026-12-05"
+      },
+      "url": "https://railsgirls.com/cieszyn.html"
+    }
+  ]
+}

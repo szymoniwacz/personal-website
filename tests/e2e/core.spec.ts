@@ -38,7 +38,8 @@ test('RV-01/02/03/05/06/07/08/10 desk-derived paths work without JS', async ({ b
   await expect(page.getByText(/each await individual approval/)).toBeVisible();
   expect(await page.locator('a[href^="mailto:"], form, iframe').count()).toBe(0);
   await nav.getByRole('link', { name: 'About', exact: true }).click();
-  await expect(page.getByText(/photographs await individual approval/)).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'About me', exact: true })).toBeVisible();
+  await expect(page.getByText(/Owner-reported; original diploma not inspected/)).toBeVisible();
   expect(await page.locator('img').count()).toBe(0);
   expect(external).toEqual([]);
   await context.close();

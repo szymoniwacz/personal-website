@@ -49,6 +49,7 @@ for (const locale of ['en', 'pl'] as const) {
     await expect(page.locator('[data-project-list] > li:visible')).toHaveCount(9);
     await page.goto(`${prefix}/search/`);
     const query = page.getByLabel(locale === 'pl' ? 'Szukaj w treści' : 'Search content', { exact: true });
+    await page.getByLabel(locale === 'pl' ? 'Rodzaj treści' : 'Content type', { exact: true }).selectOption('project');
     await query.fill('PulseLens'); await query.press('Enter');
     await expect(page.locator('[data-search-entry]:visible')).toHaveCount(1);
     expect(requests.every(url => new URL(url).hostname === '127.0.0.1')).toBe(true);

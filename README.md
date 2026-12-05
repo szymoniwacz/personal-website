@@ -8,6 +8,12 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+G11 adds the [factual homepage and About section](docs/personal-identity.md):
+individually authorized EN/PL ID-01–06, explicit factual featured-work order,
+owner-reported biography/principles/education and three reverified Rails Girls
+coach listings. The layout is text-only. Labeled fixture demonstrations remain
+separate; CV/contact, articles and final integration retain G12–G14 gates.
+
 G10 adds the [factual project portfolio](docs/project-portfolio.md): individually
 cleared EN/PL PROJ-01–06 and OSS-01–02, bounded public evidence and eight reviewed
 identity-pinned GitHub snapshots. Unknown project periods and PR merge dates have

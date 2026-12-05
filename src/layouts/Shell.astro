@@ -56,7 +56,7 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
         </div>
         <nav id="main-navigation" aria-label={pl ? 'Główna' : 'Main'}>
           <ul class="nav-list">
-            <li><a href={`${home}#examples`}>{pl ? 'Przykłady projektów' : 'Project examples'}</a></li>
+            <li><a href={`${home}#selected-work`}>{pl ? 'Wybrane projekty' : 'Selected work'}</a></li>
             {(['experience', 'projects', 'about', 'contact', 'cv'] as const).map(section => <li><a href={sectionRoute(locale, section)} aria-current={Astro.url.pathname === sectionRoute(locale, section) ? 'page' : undefined}>{labels[locale][section]}</a></li>)}
             <li><a href={writingRoute(locale)} aria-current={Astro.url.pathname === writingRoute(locale) ? 'page' : undefined}>{pl ? 'Artykuły' : 'Writing'}</a></li>
             <li><a href={searchRoute(locale)} aria-current={Astro.url.pathname === searchRoute(locale) ? 'page' : undefined}>{pl ? 'Wyszukiwanie' : 'Search'}</a></li>
@@ -71,7 +71,7 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
       <div class="container">
         <p>{pl ? 'Podgląd portfolio z zatwierdzonymi materiałami zawodowymi i oznaczonymi przykładami syntetycznymi.' : 'Portfolio preview with cleared professional material and labeled synthetic examples.'}</p>
         <p>{pl ? 'Bez JavaScript treść i nawigacja pozostają dostępne; motyw odpowiada ustawieniom systemu.' : 'Without JavaScript, content and navigation remain available; the theme follows your system.'}</p>
-        <a href={home}>{pl ? 'Strona główna przykładu' : 'Fixture home'}</a>
+        <a href={home}>{pl ? 'Strona główna' : 'Home'}</a>
       </div>
     </footer>
     <script>import '../scripts/controls';</script>

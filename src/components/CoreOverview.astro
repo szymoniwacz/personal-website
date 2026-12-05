@@ -1,4 +1,5 @@
 ---
+import About from './About.astro';
 import ProjectList from './ProjectList.astro';
 import SnapshotList from './SnapshotList.astro';
 import Notice from './Notice.astro';
@@ -14,11 +15,12 @@ const entries = core.items.filter(item => item.locale === locale && (item.kind =
 const factual = chronology(entries.filter(item => item.maturity === 'factual'));
 const examples = chronology(core.items.filter(item => item.locale === locale && (item.kind === kind || (section === 'experience' && item.kind === 'case')) && item.maturity === 'synthetic'));
 ---
+{section === 'about' ? <About locale={locale} /> : <>
 <h1>{labels[locale][section]}</h1>
 <p class="lead">{section === 'evidence' ? (pl ? 'Pochodzenie materiałów i ograniczenia dowodów.' : 'Material provenance and evidence limitations.') : factual.length ? (pl ? 'Zatwierdzone materiały zawodowe i osobno oznaczone przykłady.' : 'Cleared professional material and separately labeled examples.') : pl ? 'Materiały tej sekcji wymagają osobnego zatwierdzenia; przykłady syntetyczne są oznaczone.' : 'Material in this section awaits separate approval; synthetic examples are labeled.'}</p>
 {section === 'evidence' ? <section><h2>{pl ? 'Źródła i zakres dowodów' : 'Sources and evidence scope'}</h2><p>{pl ? 'Źródła syntetyczne służą wyłącznie do testów. Materiały faktyczne zachowują własne pochodzenie i ograniczenia.' : 'Synthetic sources are test records only. Factual material retains its own provenance and limitations.'}</p>{core.sources.filter(source => source.locale === locale).map(source => <article id={sourceAnchor(source)} class="panel"><h3>{source.title}</h3><p>{source.statement}</p>{source.maturity === 'factual' && <><p>{source.evidenceClass === 'owner-reported' ? (pl ? 'Relacja właściciela · bez niezależnej weryfikacji' : 'Owner-reported · not independently verified') : (pl ? 'Publiczny artefakt · ograniczony zakres dowodu' : 'Public artifact · bounded evidence')}</p>{approvedSourceUrl(source) && <a href={approvedSourceUrl(source)!} rel="noreferrer">{pl ? 'Zatwierdzone źródło' : 'Approved source'}</a>}</>}<p class="meta">{source.id}{source.claimIds && ` · ${source.claimIds.join(" · ")}`}</p></article>)}</section> : <>
   {factual.length === 0 && <Notice state="unavailable" title={section === 'cv' ? (pl ? 'CV właściciela · niedostępne' : 'Owner CV · unavailable') : (pl ? 'Zatwierdzone materiały · niedostępne' : 'Approved material · unavailable')}>
-    {section === 'cv' ? (pl ? 'Brak zatwierdzonego PDF i równoważnego HTML. REQ-007 pozostaje blokadą wydania. Nie ma aktualnej wersji CV do pobrania.' : 'No approved PDF or equivalent HTML CV. REQ-007 remains a release blocker. There is no current CV version to download.') : section === 'contact' ? (pl ? 'Email, LinkedIn i GitHub wymagają osobnego zatwierdzenia. Brak aktywnych odnośników kontaktowych, formularza i rezerwacji.' : 'Email, LinkedIn and GitHub each await individual approval. No direct contact links, form or scheduling are available.') : section === 'about' ? (pl ? 'Biografia, zainteresowania i zdjęcia wymagają osobnego zatwierdzenia. Nie opublikowano zdjęcia ani danych EXIF.' : 'Biography, interests and photographs await individual approval. No photograph or EXIF data is published.') : (pl ? 'Brak zatwierdzonych wpisów nie oznacza braku doświadczenia.' : 'The absence of approved items makes no claim about experience.')}
+    {section === 'cv' ? (pl ? 'Brak zatwierdzonego PDF i równoważnego HTML. REQ-007 pozostaje blokadą wydania. Nie ma aktualnej wersji CV do pobrania.' : 'No approved PDF or equivalent HTML CV. REQ-007 remains a release blocker. There is no current CV version to download.') : section === 'contact' ? (pl ? 'Email, LinkedIn i GitHub wymagają osobnego zatwierdzenia. Brak aktywnych odnośników kontaktowych, formularza i rezerwacji.' : 'Email, LinkedIn and GitHub each await individual approval. No direct contact links, form or scheduling are available.') : (pl ? 'Brak zatwierdzonych wpisów nie oznacza braku doświadczenia.' : 'The absence of approved items makes no claim about experience.')}
   </Notice>}
   {section === 'experience' && <Notice state="unavailable" title={pl ? 'Pozostałe studia przypadku · niedostępne' : 'Other case studies · unavailable'}>{pl ? 'Nie zatwierdzono pozostałych studiów przypadku. Ich brak nie oznacza braku doświadczenia.' : 'Other case studies are not cleared for publication. Their absence makes no claim about experience.'}</Notice>}
   {section === 'cv' && <p class="meta">{pl ? 'Status sprawdzony' : 'Availability reviewed'}: <time datetime="2026-12-05">2026-12-05</time> · {pl ? 'wersja CV: brak' : 'CV version: unavailable'}</p>}
@@ -29,3 +31,5 @@ const examples = chronology(core.items.filter(item => item.locale === locale && 
 
 {section === 'projects' && <SnapshotList locale={locale} />}
 <script>import '../scripts/project-filters';</script>
+
+</>}
