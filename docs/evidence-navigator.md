@@ -1,5 +1,10 @@
 # Evidence navigator — G07
 
+## G14 factual corpus
+
+The public navigator now quotes four prepared topics per language from cleared OSS-02, PROJ-01 and EXP-01 records. Synthetic career topics remain outside release. [G14 evidence](factual-integration.md) records the actual unknown/ambiguous/source/privacy checks. Earlier fixture results below remain historical desk evidence.
+
+
 The EN `/navigator/` and PL `/pl/navigator/` routes provide four prepared FAQ
 topics: contribution/origin, database trade-offs, AI accountability and outcomes.
 All current content is fictional. It establishes no owner achievement, title,

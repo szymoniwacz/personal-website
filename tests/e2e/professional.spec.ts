@@ -32,7 +32,7 @@ for (const locale of ['en', 'pl'] as const) {
     await expect(page).toHaveURL(new RegExp(`${prefix}/evidence/#source-src-047-${locale}$`));
     await expect(page.locator(`a[href="https://github.com/spree/spree/pull/11182"]`)).toHaveAttribute('rel', 'noreferrer');
     await page.goto(`${prefix}/cv/`);
-    await expect(page.locator('[data-public-cv]')).toContainText('2026-12-05.1');
+    await expect(page.locator('[data-public-cv]')).toContainText('2026-12-05.2');
     await expect(page.locator('a[download]')).toHaveCount(1);
     await page.goto(`${prefix}/contact/`);
     await expect(page.locator('a[href="mailto:szymon@iwacz.pl"]')).toBeVisible();

@@ -8,13 +8,13 @@ const pl = locale === 'pl';
 ---
 <section>
   <h2>{pl ? 'Publiczne repozytoria GitHub' : 'Public GitHub repositories'}</h2>
-  <p>{pl ? 'Sprawdzone migawki publicznych metadanych. Opisy pochodzą od właścicieli repozytoriów; gwiazdki nie dowodzą adopcji ani jakości. Strona nie łączy się z API GitHub.' : 'Reviewed public metadata snapshots. Repository descriptions are supplied by their owners; stars do not establish adoption or quality. This page does not contact the GitHub API.'}</p>
+  <p>{pl ? 'Sprawdzone migawki publicznych metadanych. Opisy pochodzą od właścicieli repozytoriów. Strona nie łączy się z API GitHub.' : 'Reviewed public metadata snapshots. Repository descriptions are supplied by their owners. This page does not contact the GitHub API.'}</p>
   {githubAllowlist.length === 0 && <p>{pl ? 'Dane niedostępne: nie zatwierdzono żadnego repozytorium do publikacji.' : 'Snapshots unavailable: no repository has been approved for publication.'}</p>}
   {githubAllowlist.map(pin => {
     const snapshot = githubSnapshots.find(item => item.repository === pin.name);
     return <article class="panel"><h3>{pin.name}</h3>{snapshot ? <>
       <p>{snapshot.description}</p>
-      <p>{snapshot.language ?? (pl ? 'Język niedostępny' : 'Language unavailable')} · {pl ? 'Gwiazdki w zapisanych danych' : 'Stars in saved snapshot'}: {snapshot.stars}</p>
+      <p>{snapshot.language ?? (pl ? 'Język niedostępny' : 'Language unavailable')}</p>
       <p>{snapshotState(snapshot) === 'stale' ? (pl ? 'Nieaktualne dane' : 'Stale snapshot') : (pl ? 'Zapisane dane' : 'Cached snapshot')} · {pl ? 'Sprawdzono' : 'Last checked'}: <time datetime={snapshot.checkedAt}>{snapshot.checkedAt}</time> · {pl ? 'Aktualizacja źródła' : 'Source updated'}: <time datetime={snapshot.pushedAt}>{snapshot.pushedAt}</time></p>
       <a href={snapshot.source} rel="noreferrer">{pl ? 'Źródło na GitHub' : 'Source on GitHub'}</a>
     </> : <p>{pl ? 'Dane niedostępne. Nie pobieramy ich podczas wizyty.' : 'Snapshot unavailable. No data is fetched during your visit.'}</p>}</article>;

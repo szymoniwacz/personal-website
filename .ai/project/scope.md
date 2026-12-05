@@ -51,3 +51,19 @@ or subsequent goal authority follows from this local execution.
 G03 bounded evidence and unresolved factual/CV/contact acceptance are recorded in
 [content-core evidence](../../docs/content-core.md). Fixture support does not clear
 publication, empirical, manual accessibility or release gates.
+
+
+## G14 current authority (supersedes the G13 execution snapshot above)
+
+D-041 / Goal #32 authorizes local factual integration after verified G13 #37
+merge and post-merge CI. Meaning-preserving EN/PL editorial refinements and the
+owner-reported commercial PostgreSQL correction are expressly authorized,
+subject to accuracy, confidentiality and rights review. Preserve individually
+cleared source/claim boundaries, exact contact destinations and PDF output
+policy. Isolate synthetic career/component regressions from public release;
+retain labeled educational Playground examples. Rebuild the local factual FAQ,
+validate actual output and prepare a signed independently reviewed GitHub PR.
+[Consolidated evidence and remaining gates](../../docs/factual-integration.md)
+separate implemented capability from stage 14 acceptance. No automatic
+delegation, merge, production config, deployment, outreach or collection. P2,
+DG-02 and D-022 remain deferred; historical scope above is unchanged.

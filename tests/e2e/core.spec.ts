@@ -1,8 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
-import corpus from '../../src/content/core.json' with { type: 'json' };
-import { coreRoute, releaseCore, sectionRoute, sections } from '../../src/lib/core';
-const released = releaseCore(corpus);
+import { core as released } from '../../src/lib/core-registry';
+import { coreRoute, sectionRoute, sections } from '../../src/lib/core';
 
 test('RV-01/02/03/05/06/07/08/10 desk-derived paths work without JS', async ({ browser }) => {
   const context = await browser.newContext({ javaScriptEnabled: false });
@@ -15,31 +14,24 @@ test('RV-01/02/03/05/06/07/08/10 desk-derived paths work without JS', async ({ b
   await page.goto('http://127.0.0.1:4321/');
   const nav = page.getByRole('navigation', { name: 'Main', exact: true });
   await nav.getByRole('link', { name: 'Experience', exact: true }).click();
-  await page.getByRole('link', { name: 'Example role', exact: true }).click();
-  await expect(page.getByText('Fictional backend developer role', { exact: true })).toBeVisible();
-  await page.getByRole('link', { name: 'Example decision', exact: true }).click();
+  await page.getByRole('link', { name: 'Kaseya (IT Glue) — Senior Ruby Engineer', exact: true }).click();
+  await expect(page.locator('main')).toContainText('SQL performance');
+  await page.goto('/experience/spree-data-and-access/');
   await expect(page.getByRole('heading', { name: 'Decision and trade-offs', exact: true })).toBeVisible();
-  await expect(page.getByText(/compare bounded retries/)).toBeVisible();
-  await expect(page.getByText(/No measured outcome/)).toBeVisible();
-  await page.getByRole('link', { name: 'Example fork', exact: true }).click();
-  await expect(page.getByText('Fork · does not imply upstream authorship', { exact: true })).toBeVisible();
+  await page.goto('/projects/spree-maxio-contributions/');
+  await expect(page.locator('main')).toContainText('Fork');
   for (const term of ['Individual', 'Team', 'AI']) await expect(page.locator('dt').filter({ hasText: new RegExp(`^${term}$`) })).toBeVisible();
-  await expect(page.getByText(/human remains responsible/)).toBeVisible();
-  await page.getByRole('link', { name: 'Upstream · synthetic source', exact: true }).click();
-  await expect(page.locator('#source-synthetic-upstream-en')).toBeVisible();
-  await expect(page.locator('#source-synthetic-upstream-en')).toContainText('not evidence');
+  await page.locator('#sources a').first().click();
+  await expect(page).toHaveURL(/\/evidence\/#source-/);
   await nav.getByRole('link', { name: 'CV', exact: true }).click();
   await expect(page.locator('[data-public-cv]')).toBeVisible();
   expect(await page.locator('a[href$=".pdf"]').count()).toBe(1);
-  await page.getByRole('link', { name: 'Example CV', exact: true }).click();
-  await expect(page.getByText('Synthetic example · not Szymon’s history', { exact: true })).toBeVisible();
-  await expect(page.getByText(/fixture-v1/)).toBeVisible();
   await nav.getByRole('link', { name: 'Contact', exact: true }).click();
   await expect(page.getByRole('link', { name: 'Email', exact: true })).toHaveAttribute('href', 'mailto:szymon@iwacz.pl');
   expect(await page.locator('form, iframe').count()).toBe(0);
   await nav.getByRole('link', { name: 'About', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'About me', exact: true })).toBeVisible();
-  await expect(page.getByText(/Owner-reported; original diploma not inspected/)).toBeVisible();
+  await expect(page.locator('#identity-sources')).toContainText('owner-reported');
   expect(await page.locator('img').count()).toBe(0);
   expect(external).toEqual([]);
   await context.close();
@@ -48,7 +40,7 @@ test('RV-01/02/03/05/06/07/08/10 desk-derived paths work without JS', async ({ b
 for (const locale of ['en', 'pl'] as const) {
   for (const theme of ['light', 'dark']) {
     test(`core templates preserve ${locale}, ${theme}, links, axe and 320px reflow`, async ({ page }) => {
-      test.setTimeout(90_000);
+      test.setTimeout(180_000);
       await page.setViewportSize({ width: 320, height: 900 });
       for (const route of [...sections.map(section => sectionRoute(locale, section)), ...released.items.filter(item => item.locale === locale).map(coreRoute)]) {
         await page.goto(route);

@@ -29,7 +29,7 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
     <title>{title} — {pl ? 'Podgląd portfolio' : 'Portfolio preview'}</title>
     {releasePage && <link rel="canonical" href={absolute(releasePage.path)} />}
     {translation && [releasePage!, translation].map(page => <link rel="alternate" hreflang={page.locale} href={absolute(page.path)} />)}
-    <link rel="alternate" type="application/rss+xml" title={pl ? 'RSS po polsku · przykłady' : 'English RSS · examples'} href={feedRoute(locale)} />
+    <link rel="alternate" type="application/rss+xml" title={pl ? 'RSS po polsku · artykuły' : 'English RSS · writing'} href={feedRoute(locale)} />
   </head>
   <body>
     <a class="skip-link" href="#main">{pl ? 'Przejdź do treści' : 'Skip to content'}</a>
@@ -69,7 +69,7 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
     <main id="main" class="container" tabindex="-1"><slot /></main>
     <footer class="site-footer">
       <div class="container">
-        <p>{pl ? 'Podgląd portfolio z zatwierdzonymi materiałami zawodowymi i oznaczonymi przykładami syntetycznymi.' : 'Portfolio preview with cleared professional material and labeled synthetic examples.'}</p>
+        <p>{pl ? 'Podgląd portfolio: doświadczenie, publiczne projekty, artykuły i edukacyjny Playground.' : 'Portfolio preview: experience, public projects, writing and an educational Playground.'}</p>
         <p>{pl ? 'Bez JavaScript treść i nawigacja pozostają dostępne; motyw odpowiada ustawieniom systemu.' : 'Without JavaScript, content and navigation remain available; the theme follows your system.'}</p>
         <a href={home}>{pl ? 'Strona główna' : 'Home'}</a>
       </div>

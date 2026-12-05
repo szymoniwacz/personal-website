@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05.1",
+  "version": "2026-12-05.2",
   "updated": "2026-12-05",
   "status": "published",
   "publishApproved": true,
@@ -52,7 +52,7 @@
       "claimId": "CV-02",
       "locale": "en",
       "texts": [
-        "Ruby on Rails; backend development; REST APIs and integrations; SQL and data modeling; production troubleshooting; automated testing and code review; technical planning and mentoring. Selected technologies: Ruby, Rails, SQL, REST, React, Kafka, Spree. Independent projects: PostgreSQL, ClickHouse, Python, Kubernetes, Swift, TypeScript (public contribution), AI-assisted engineering."
+        "Ruby on Rails; backend development; REST APIs and integrations; SQL and data modeling; production troubleshooting; automated testing and code review; technical planning and mentoring. Selected technologies: Ruby, Rails, PostgreSQL, SQL, REST, React, Kafka, Spree. Commercial PostgreSQL experience is owner-reported. Independent projects: ClickHouse, Python, Kubernetes, Swift, TypeScript (public contribution), AI-assisted engineering."
       ],
       "sourceRefs": [
         "EXP-01–12",
@@ -74,7 +74,7 @@
       "claimId": "CV-02",
       "locale": "pl",
       "texts": [
-        "Ruby on Rails; tworzenie backendu; API REST i integracje; SQL i modelowanie danych; diagnostyka produkcyjna; testy automatyczne i przegląd kodu; planowanie techniczne i mentoring. Wybrane technologie: Ruby, Rails, SQL, REST, React, Kafka, Spree. Projekty niezależne: PostgreSQL, ClickHouse, Python, Kubernetes, Swift, TypeScript (wkład publiczny), tworzenie oprogramowania wspierane przez AI."
+        "Ruby on Rails; tworzenie backendu; API REST i integracje; SQL i modelowanie danych; diagnostyka produkcyjna; testy automatyczne i przegląd kodu; planowanie techniczne i mentoring. Wybrane technologie: Ruby, Rails, PostgreSQL, SQL, REST, React, Kafka, Spree. Komercyjne doświadczenie z PostgreSQL jest relacją właściciela. Projekty niezależne: ClickHouse, Python, Kubernetes, Swift, TypeScript (wkład publiczny), tworzenie oprogramowania wspierane przez AI."
       ],
       "sourceRefs": [
         "EXP-01–12",

@@ -1,0 +1,22 @@
+---
+import Shell from '../../../src/layouts/Shell.astro';
+import FoundationExamples from '../../../src/components/FoundationExamples.astro';
+import FixtureDetail from '../../../src/components/FixtureDetail.astro';
+import rawCore from '../../../src/content/core.json';
+import rawFixtures from '../../../src/content/fixtures.json';
+import { releaseCore } from '../../../src/lib/core';
+import { releaseContent, routeFor } from '../../../src/lib/content';
+import type { Entry, Locale } from '../../../src/lib/content';
+export function getStaticPaths() {
+  return [
+    ...(['en', 'pl'] as const).map(locale => ({ params: { route: locale === 'en' ? undefined : 'pl' }, props: { locale } })),
+    ...releaseContent(rawFixtures).map(entry => ({ params: { route: routeFor(entry).slice(1, -1) }, props: { locale: entry.locale, entry } })),
+  ];
+}
+interface Props { locale: Locale; entry?: Entry }
+const { locale, entry } = Astro.props;
+const published = releaseContent(rawFixtures);
+---
+<Shell locale={locale} title={entry?.title ?? 'Component regression fixtures'}>
+{entry ? <FixtureDetail entry={entry} published={published} /> : <><h1>Component regression fixtures</h1><FoundationExamples locale={locale} core={releaseCore(rawCore)} published={published} /></>}
+</Shell>

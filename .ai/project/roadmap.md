@@ -258,3 +258,19 @@ review and validation. Website publication dates await separately authorized
 launch. Fictional writing regressions are isolated outside factual output;
 site-wide fixture removal belongs to G14, which has not started. Human review
 and merge remain required; empirical/manual/operational release gates persist.
+
+
+### G14 factual product integration
+
+D-041 starts local Goal #32 after G13 #37 merged as `0d66dcc` and its actual
+post-merge CI passed. G09–G13 factual slices are integrated; fictional career,
+content and component routes leave public output while synthetic regression
+coverage and labeled educational Playground examples remain. Factual FAQ,
+search/filter/navigation/metadata and equivalent CV/contact paths are checked
+against the actual corpus. [Consolidated report](../../docs/factual-integration.md)
+records executed validation and owners/triggers for remaining stage 14 gates.
+G12 #36 and G13 #37 are merged; older pending/not-started rows above are
+historical snapshots. Technical integration is ready for human review after CI,
+not full stage 14 acceptance. All HYP remain untested, DG-02 unresolved,
+REQ-015/016 deferred P2 and D-022 deferred until before stage 15. No production
+config, deployment, outreach, collection or agent merge.

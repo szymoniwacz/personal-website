@@ -10,7 +10,7 @@ describe('publication-cleared G09 corpus', () => {
   it('releases exactly EXP-01–12 and CASE-05 in both locales while preserving synthetic regressions', () => {
     expect(released.items).toHaveLength(26);
     expect(released.sources).toHaveLength(8);
-    expect(core.items.filter(item => item.maturity === 'synthetic')).toHaveLength(10);
+    expect(core.items.filter(item => item.maturity === 'synthetic')).toHaveLength(0);
     for (const locale of ['en', 'pl'] as const) {
       const entries = released.items.filter(item => item.locale === locale);
       expect(entries.map(item => item.translationKey).sort()).toEqual(['case-05', ...Array.from({ length: 12 }, (_, i) => `exp-${String(i + 1).padStart(2, '0')}`)]);

@@ -1,7 +1,7 @@
 {
   "extends": "astro/tsconfigs/strict",
   "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist", "node_modules", ".ai", ".ai-template"],
+  "exclude": ["dist", ".test-dist", ".test-cache", "node_modules", ".ai", ".ai-template"],
   "compilerOptions": {
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,

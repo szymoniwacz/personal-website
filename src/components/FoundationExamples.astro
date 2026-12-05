@@ -1,12 +1,12 @@
 ---
 import { labels, sectionRoute, coreRoute } from '../lib/core';
-import { core } from '../lib/core-registry';
+import type { CoreCorpus } from '../lib/core';
 import { playgroundRoute } from '../lib/playground';
 import Notice from './Notice.astro';
-import { published } from '../lib/registry';
+import type { Entry } from '../lib/content';
 import { routeFor } from '../lib/content';
-interface Props { locale: 'en' | 'pl' }
-const { locale } = Astro.props;
+interface Props { locale: 'en' | 'pl'; core: CoreCorpus; published: Entry[] }
+const { locale, core, published } = Astro.props;
 const pl = locale === 'pl';
 const selected = core.items.find(item => item.locale === locale && item.kind === 'project' && item.maturity === 'synthetic');
 ---

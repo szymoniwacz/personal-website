@@ -4,9 +4,7 @@ import { searchRoute } from './search.ts';
 import { xml } from './xml.ts';
 export { xml } from './xml.ts';
 import type { Locale } from './content.ts';
-import { routeFor } from './content.ts';
 import { coreRoute, sectionRoute, sections } from './core.ts';
-import { published } from './registry.ts';
 import { core } from './core-registry.ts';
 import { articles } from './writing-registry.ts';
 import { articleRoute, writingRoute } from './writing.ts';
@@ -24,7 +22,6 @@ export const releasePages: ReleasePage[] = [
     { path: navigatorRoute(locale), locale, translationKey: 'navigator' },
     { path: searchRoute(locale), locale, translationKey: 'search' },
   ]),
-  ...published.map(item => ({ path: routeFor(item), locale: item.locale, translationKey: `fixture:${item.translationKey}`, updated: item.updated })),
   ...core.items.map(item => ({ path: coreRoute(item), locale: item.locale, translationKey: `core:${item.kind}:${item.translationKey}`, updated: item.updated })),
   ...articles.map(item => ({ path: articleRoute(item), locale: item.locale, translationKey: `article:${item.translationKey}`, updated: item.updated })),
 ];

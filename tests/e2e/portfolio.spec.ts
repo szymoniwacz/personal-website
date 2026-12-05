@@ -12,7 +12,7 @@ for (const locale of ['en', 'pl'] as const) {
     page.on('request', request => { if (new URL(request.url()).hostname !== '127.0.0.1') remote.push(request.url()); });
     await page.goto(`${prefix}/projects/`);
     await expect(page.locator('[data-project-filters]')).toBeHidden();
-    await expect(page.locator('[data-project-list] > li')).toHaveCount(9);
+    await expect(page.locator('[data-project-list] > li')).toHaveCount(8);
     await expect(page.locator('a[href^="https://github.com/"]')).toHaveCount(8);
     await page.getByRole('link', { name: 'PulseLens', exact: true }).click();
     await expect(page.locator('main')).toContainText(locale === 'pl' ? 'Okres projektu nieustalony' : 'Project period unknown');
@@ -46,7 +46,7 @@ for (const locale of ['en', 'pl'] as const) {
     await page.locator('#project-maturity').selectOption('prototype');
     await expect(page.locator('[data-project-empty]')).toBeVisible();
     await page.getByRole('button', { name: locale === 'pl' ? 'Wyczyść filtry' : 'Reset filters', exact: true }).click();
-    await expect(page.locator('[data-project-list] > li:visible')).toHaveCount(9);
+    await expect(page.locator('[data-project-list] > li:visible')).toHaveCount(8);
     await page.goto(`${prefix}/search/`);
     const query = page.getByLabel(locale === 'pl' ? 'Szukaj w treści' : 'Search content', { exact: true });
     await page.getByLabel(locale === 'pl' ? 'Rodzaj treści' : 'Content type', { exact: true }).selectOption('project');

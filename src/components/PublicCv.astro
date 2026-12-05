@@ -1,7 +1,5 @@
 ---
 import { cvs } from '../lib/cv-registry';
-import { core } from '../lib/core-registry';
-import { coreRoute } from '../lib/core';
 import { pdfPath, renderCv } from '../lib/cv';
 import type { Locale } from '../lib/content';
 interface Props { locale: Locale }
@@ -10,5 +8,3 @@ const cv = cvs[locale];
 const pl = locale === 'pl';
 ---
 {cv ? <><div class="actions"><a class="button" href={pdfPath(locale)} download>{pl ? 'Pobierz CV (PDF, PL)' : 'Download CV (PDF, EN)'}</a><p>{pl ? 'Ten sam tekst w HTML i PDF. HTML jest dostępną alternatywą.' : 'The same text in HTML and PDF. HTML is the accessible alternative.'}</p></div><Fragment set:html={renderCv(cv)} /></> : <><h1>CV</h1><p>{pl ? 'CV niedostępne. REQ-007 pozostaje blokadą wydania.' : 'CV unavailable. REQ-007 remains a release blocker.'}</p></>}
-
-<section><h2>{pl ? 'Wyłącznie fikcyjne przykłady' : 'Fictional examples only'}</h2><p>{pl ? 'Oddzielne przykłady do testów układu; nie stanowią części publicznego CV.' : 'Separate layout regression examples; these are outside the public CV.'}</p><ul>{core.items.filter(item => item.kind === 'cv' && item.locale === locale && item.maturity === 'synthetic').map(item => <li><a href={coreRoute(item)}>{item.title}</a></li>)}</ul></section>

@@ -41,7 +41,7 @@ describe('public-safe writing schema and release', () => {
 describe('one approved release route and metadata manifest', () => {
   it('keeps core parity and reciprocal groups without redirect/fallback', () => {
     expect(releaseConfig).toEqual({ origin: 'https://preview.invalid', indexable: false });
-    expect(releasePages).toHaveLength(82);
+    expect(releasePages).toHaveLength(70);
     for (const page of releasePages) {
       const other = counterpart(page);
       if (other) expect(counterpart(other)).toBe(page);
