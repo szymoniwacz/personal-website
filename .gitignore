@@ -20,3 +20,10 @@
 .env
 .env.*
 !.env.example
+
+# Product dependencies, generated output and local test artifacts.
+node_modules/
+dist/
+.astro/
+playwright-report/
+test-results/

@@ -1,0 +1,20 @@
+---
+import '../styles/base.css';
+interface Props { title: string; locale?: 'en' | 'pl' }
+const { title, locale = 'en' } = Astro.props;
+---
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title} — Foundation fixture</title>
+  </head>
+  <body>
+    <a href="#main">{locale === 'pl' ? 'Przejdź do treści' : 'Skip to content'}</a>
+    <header><nav aria-label={locale === 'pl' ? 'Główna' : 'Main'}><a href="/">English</a> · <a href="/pl/">Polski</a></nav></header>
+    <main id="main"><slot /></main>
+    <footer><p>{locale === 'pl' ? 'Syntetyczny szkielet testowy. To nie jest publiczne portfolio.' : 'Synthetic foundation fixture. This is not a public portfolio.'}</p></footer>
+  </body>
+</html>

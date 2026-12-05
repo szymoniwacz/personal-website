@@ -1,0 +1,50 @@
+[
+  {
+    "id": "fixture-example-en",
+    "slug": "example",
+    "locale": "en",
+    "translationKey": "fixture-example",
+    "status": "published",
+    "title": "Synthetic engineering example",
+    "summary": "A fictional fixture for checking routes and publication rules. This describes no real person, employer or project.",
+    "tags": ["fixture"],
+    "updated": "2026-12-05",
+    "evidenceRefs": ["synthetic-fixture"],
+    "attribution": "Original synthetic test text for this repository.",
+    "maturity": "synthetic",
+    "publicRightsConfirmed": true,
+    "publishApproved": true
+  },
+  {
+    "id": "fixture-example-pl",
+    "slug": "przyklad",
+    "locale": "pl",
+    "translationKey": "fixture-example",
+    "status": "published",
+    "title": "Syntetyczny przykład inżynierski",
+    "summary": "Fikcyjny przykład do sprawdzania adresów i zasad publikacji. Nie opisuje prawdziwej osoby, pracodawcy ani projektu.",
+    "tags": ["fixture"],
+    "updated": "2026-12-05",
+    "evidenceRefs": ["synthetic-fixture"],
+    "attribution": "Oryginalny, syntetyczny tekst testowy tego repozytorium.",
+    "maturity": "synthetic",
+    "publicRightsConfirmed": true,
+    "publishApproved": true
+  },
+  {
+    "id": "fixture-draft-en",
+    "slug": "excluded-draft",
+    "locale": "en",
+    "translationKey": "fixture-draft",
+    "status": "draft",
+    "title": "Synthetic draft sentinel",
+    "summary": "PUBLIC-SAFE-DRAFT-SENTINEL: harmless fixture that must be absent from static output.",
+    "tags": ["fixture"],
+    "updated": "2026-12-05",
+    "evidenceRefs": ["synthetic-fixture"],
+    "attribution": "Original synthetic test text for this repository.",
+    "maturity": "synthetic",
+    "publicRightsConfirmed": true,
+    "publishApproved": false
+  }
+]

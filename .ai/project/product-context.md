@@ -3,6 +3,14 @@
 This document records the owner-approved product brief. It describes intended
 outcomes, not an implemented website or validated research findings.
 
+## Current implementation status
+
+D-027 explicitly starts local Goal #9 after merged bootstrap PR #17. A synthetic
+Astro/strict-TS scaffold now exists, with actual commands and compatibility limits
+in [foundation evidence](../../docs/foundation.md). Only G01 is authorized here;
+no full product/empirical acceptance, publication clearance or deployment follows.
+Earlier preparation-only paragraphs below are historical authorization context.
+
 ## Product
 
 - Name: Personal Website.
@@ -79,10 +87,10 @@ decisions explicitly distinguishable.
 ## Repository
 
 - Main stack: delegated Astro static output + strict TypeScript + semantic HTML/
-  custom CSS/native enhancements, D-021; no stack installed or code created.
+  custom CSS/native enhancements, D-021; G01 synthetic scaffold now installed under D-027.
 - Important commands: existing adapter validation commands are in README.
-  Website setup/dev/build/test/lint/typecheck and pinned versions are explicitly
-  deferred to G01 under the greenfield bootstrap rule; no command is invented.
+  Website commands and pinned versions are now recorded in README/foundation
+  evidence; the G01 greenfield command deferral is resolved.
 - Important boundaries: Project context is maintained in the project-specific
   overlay. Private AI workflow material must remain private and must not be
   included in public website content or published assets.

@@ -115,3 +115,14 @@ and a separate local start instruction. All product requirements remain undelive
 no HYP/DG closes and no individual claim/asset gains permission. D-022 operational
 deferrals and DG-02 collection readiness remain. [Goal index](../../docs/planning/stage13-bootstrap.md)
 records all eight issue references and the ordered dependency chain.
+
+
+## G01 local foundation execution
+
+| ID | Decision | Basis / boundary |
+|---|---|---|
+| D-027 | Execute Agent Goal #9 locally after merged bootstrap #17, validate, independently review and open one signed PR. Pin Node 22.23.5/npm 10.9.9 and Astro 7.4.14 with TS 5.9.3 (supported check peer range), exact tools and lockfile. Use synthetic registry/locale routes, no raw HTML, and ordinary Ubuntu 24.04 product validation CI with adapter boundary retained and no permission expansion. | Owner's explicit local instruction, 2026-12-05; [foundation evidence](../../docs/foundation.md) records official sources, actual commands, macOS 12 compatibility/support limits and unavailable local browsers. No auto-merge/deployment, G02–G08 start, publication waiver, empirical closeout or provider selection. |
+
+D-027 supersedes prior “not started/no scaffold” status only for G01. Historical
+D-001–D-026 and source/requirement IDs remain intact. Foundation tests do not
+resolve full VAL/RV/HYP acceptance or real claim/asset rights.

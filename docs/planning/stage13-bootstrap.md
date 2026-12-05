@@ -91,3 +91,14 @@ D-022 domain operation/hosting cost/provider/deployment returns after building a
 before launch. Participant research retains DG-02 readiness and explicit authority.
 Historical “stage 13 not authorized/no issues” statements in imported records
 remain snapshots; D-025 now authorizes preparation only. No evidence is upgraded.
+
+
+## G01 execution follow-up
+
+Bootstrap PR #17 merged as `274fb2e`; a separate explicit local instruction now
+starts [G01 #9](https://github.com/szymoniwacz/personal-website/issues/9) under D-027.
+The historical bootstrap status/command deferral above describes that earlier PR.
+Current scaffold commands, evidence and compatibility limits live in
+[foundation evidence](../foundation.md). G01 is implemented for PR review; it is
+not merged here. G02–G08 remain unstarted and dependency-gated. No cloud execution,
+auto-merge, deployment, empirical closeout or real-content clearance follows.

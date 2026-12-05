@@ -67,6 +67,16 @@ method/dependency baseline, with execution status recorded separately.
 | 11 / P8 UX/UI design | Blueprint §11 plus D-024 contrast-safe button choices, essential-border candidate, links/focus; specified-pair math recomputed | No rendered prototype/final assets; actual states/adjacent colors/forced colors, accessibility, responsive and task checks pending |
 | 12 / P9 Technical architecture | Blueprint §12 and ADR-001; static Astro/TS unchanged; explicit G01/G02/G06 checks | G01 versions/compatibility/build/typecheck/tests after authority and bootstrap readiness; supplied npm DNS failure is not incompatibility; provider deferred |
 
+## G01 execution update
+
+D-027 starts only Goal #9 locally after merged bootstrap PR #17. The synthetic
+foundation now has pinned tools, working commands and actual local strict/unit/
+static validation. [Foundation evidence](../../docs/foundation.md) and the G01 PR
+record support limits, Linux/browser outcomes and remaining review. No G02–G08,
+full product acceptance, empirical study or release is authorized by this update.
+The following preparation/deferred notes retain their historical scope; G01's
+command/version deferral and bootstrap/start prerequisite are now resolved.
+
 ## Next and deferred
 
 - Human review/merge of the bootstrap PR, then a separate explicit local instruction

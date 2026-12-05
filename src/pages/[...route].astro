@@ -1,0 +1,18 @@
+---
+import Shell from '../layouts/Shell.astro';
+import { published } from '../lib/registry';
+import { routeFor } from '../lib/content';
+import type { Entry } from '../lib/content';
+export function getStaticPaths() {
+  return published.map(entry => ({ params: { route: routeFor(entry).slice(1, -1) }, props: { entry } }));
+}
+interface Props { entry: Entry }
+const { entry } = Astro.props;
+const translation = published.find(other => other.translationKey === entry.translationKey && other.locale !== entry.locale)!;
+---
+<Shell title={entry.title} locale={entry.locale}>
+  <h1>{entry.title}</h1>
+  <p>{entry.summary}</p>
+  <p>{entry.attribution}</p>
+  <a href={routeFor(translation)} lang={translation.locale} hreflang={translation.locale}>{translation.locale === 'pl' ? 'Polski' : 'English'}</a>
+</Shell>
