@@ -2,37 +2,34 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { absolute, counterpart, releasePages } from '../../src/lib/release';
 
-test('RV-09 corresponding language routes and explicit English-only state without JS', async ({ browser }) => {
-  const context = await browser.newContext({ javaScriptEnabled: false, baseURL: 'http://127.0.0.1:4321' });
-  const page = await context.newPage();
-  const external: string[] = [];
+test('RV-09 factual articles, localized sources and counterparts work without JS', async ({ browser }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false });
+  const page = await context.newPage(); const external: string[] = [];
   page.on('request', request => { if (new URL(request.url()).hostname !== '127.0.0.1') external.push(request.url()); });
+  for (const locale of ['en', 'pl'] as const) {
+    const prefix = locale === 'pl' ? '/pl' : '';
+    await page.goto(`${prefix}/`);
+    await page.getByRole('link', { name: locale === 'pl' ? 'Prostota w architekturze backendu' : 'Choosing simplicity in backend architecture', exact: true }).click();
+    await expect(page.locator('main')).toContainText('Szymon Iwacz');
+    await expect(page.locator('main')).toContainText(locale === 'pl' ? 'Data publikacji na stronie nie została ustalona' : 'Website publication date has not been set');
+    await page.locator('#article-sources + ul').getByRole('link', { name: 'PulseLens', exact: true }).click();
+    await expect(page).toHaveURL(`${prefix}/projects/pulselens/`);
+  }
   await page.goto('/writing/');
-  await expect(page.getByText('Owner articles unavailable', { exact: true })).toBeVisible();
-  await page.getByRole('link', { name: 'Synthetic writing example', exact: true }).click();
+  await expect(page.locator('.editorial-list li')).toHaveCount(3);
+  await expect(page.locator('main')).not.toContainText('Synthetic');
+  await page.getByRole('link', { name: 'Engineering beyond passing tests', exact: true }).click();
   const polish = page.getByRole('navigation', { name: 'Language', exact: true }).getByRole('link', { name: 'Polski', exact: true });
-  await polish.focus();
-  await expect(polish).toBeFocused();
-  await page.keyboard.press('Enter');
-  await expect(page).toHaveURL('/pl/writing/przykladowa-notatka/');
-  await expect(page.locator('html')).toHaveAttribute('lang', 'pl');
-  await page.getByRole('link', { name: 'Wszystkie przykłady artykułów', exact: true }).click();
-  await expect(page.getByRole('heading', { name: 'Przykłady tylko po angielsku' })).toBeVisible();
-  const englishOnly = page.getByRole('link', { name: 'English-only synthetic example', exact: true });
-  await expect(englishOnly).toHaveAttribute('hreflang', 'en');
-  await englishOnly.click();
-  await expect(page).toHaveURL('/writing/english-only-example/');
-  await expect(page.getByRole('navigation', { name: 'Language', exact: true })).toContainText('Polish translation unavailable');
-  await expect(page.getByRole('navigation', { name: 'Language', exact: true }).getByRole('link', { name: 'Polski', exact: true })).toHaveCount(0);
-  await expect(page.locator('link[hreflang]')).toHaveCount(0);
-  expect((await page.goto('/pl/writing/excluded-writing-draft/'))?.status()).toBe(404);
-  expect((await page.goto('/pl/writing/english-only-example/'))?.status()).toBe(404);
-  expect(external).toEqual([]);
-  await context.close();
+  await polish.focus(); await expect(polish).toBeFocused(); await page.keyboard.press('Enter');
+  await expect(page).toHaveURL('/pl/writing/inzynieria-to-wiecej-niz-zielone-testy/');
+  await page.locator('#article-sources + ul').getByRole('link', { name: 'Jak pracuję', exact: true }).click();
+  await expect(page.locator('#principles-title')).toBeVisible();
+  for (const path of ['/writing/example-note/', '/writing/english-only-example/', '/pl/writing/excluded-writing-draft/']) expect((await page.goto(path))?.status()).toBe(404);
+  expect(external).toEqual([]); await context.close();
 });
 
 test('XML feeds and sitemap parse, match language and release routes, and escape text', async ({ page }) => {
-  for (const [path, kind, expected] of [['/rss.xml', 'item', 2], ['/pl/rss.xml', 'item', 1], ['/sitemap.xml', 'url', releasePages.length]] as const) {
+  for (const [path, kind, expected] of [['/rss.xml', 'item', 3], ['/pl/rss.xml', 'item', 3], ['/sitemap.xml', 'url', releasePages.length]] as const) {
     const response = await page.request.get(path);
     expect(response.ok()).toBe(true);
     const source = await response.text();
@@ -48,7 +45,7 @@ test('XML feeds and sitemap parse, match language and release routes, and escape
   }
 });
 
-test('writing templates preserve fixture metadata, dates, axe, light/dark and 320px reflow', async ({ page }) => {
+test('writing templates preserve factual metadata, dates, axe, light/dark and 320px reflow', async ({ page }) => {
   test.setTimeout(90_000);
   await page.setViewportSize({ width: 320, height: 900 });
   for (const entry of releasePages.filter(item => item.translationKey === 'writing' || item.translationKey.startsWith('article:'))) {
@@ -63,7 +60,7 @@ test('writing templates preserve fixture metadata, dates, axe, light/dark and 32
     await expect(page.locator('html')).toHaveAttribute('lang', entry.locale);
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow');
     await expect(page.locator('main h1')).toHaveCount(1);
-    await expect(page.locator('main time').first()).toHaveAttribute('datetime', '2026-01-02');
+    await expect(page.locator('main time').first()).toHaveAttribute('datetime', '2026-12-05');
     for (const theme of ['light', 'dark']) {
       await page.getByLabel(entry.locale === 'en' ? 'Theme' : 'Motyw', { exact: true }).selectOption(theme);
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);

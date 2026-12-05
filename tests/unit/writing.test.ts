@@ -1,11 +1,12 @@
+import factual from '../../src/content/writing.json';
 import { describe, expect, it } from 'vitest';
-import input from '../../src/content/writing.json';
+import input from '../fixtures/writing.json';
 import { articleRoute, releaseWriting, translatedArticle, validateWriting } from '../../src/lib/writing';
 import { absolute, counterpart, releaseConfig, releasePages, rss, sitemap, validatePages, xml } from '../../src/lib/release';
 
 describe('public-safe writing schema and release', () => {
   it('releases synthetic examples with distinct localized slugs and truthful missing translation', () => {
-    const articles = releaseWriting(input);
+    const articles = releaseWriting(input, 'synthetic');
     expect(articles).toHaveLength(3);
     const english = articles.find(item => item.locale === 'en' && item.translationKey === 'example-note')!;
     const polish = translatedArticle(english, articles)!;
@@ -40,11 +41,11 @@ describe('public-safe writing schema and release', () => {
 describe('one approved release route and metadata manifest', () => {
   it('keeps core parity and reciprocal groups without redirect/fallback', () => {
     expect(releaseConfig).toEqual({ origin: 'https://preview.invalid', indexable: false });
-    expect(releasePages).toHaveLength(79);
+    expect(releasePages).toHaveLength(82);
     for (const page of releasePages) {
       const other = counterpart(page);
       if (other) expect(counterpart(other)).toBe(page);
-      else expect(page.path).toBe('/writing/english-only-example/');
+      else throw new Error('Current factual articles all have counterparts');
       expect(absolute(page.path)).toBe(`https://preview.invalid${page.path}`);
     }
     expect(releasePages.some(page => /draft/.test(page.path))).toBe(false);
@@ -59,8 +60,8 @@ describe('one approved release route and metadata manifest', () => {
     for (const locale of ['en', 'pl'] as const) {
       const feed = rss(locale);
       expect(feed).toContain(`<language>${locale}</language>`);
-      expect(feed.match(/<item>/g)).toHaveLength(locale === 'en' ? 2 : 1);
-      expect(feed).toContain('<pubDate>Fri, 02 Jan 2026 00:00:00 GMT</pubDate>');
+      expect(feed.match(/<item>/g)).toHaveLength(3);
+      expect(feed).not.toContain('<pubDate>');
       expect(feed).not.toMatch(/WRITING-DRAFT-SENTINEL|excluded-writing-draft/);
       expect(rss(locale, [])).not.toContain('<item>');
     }
@@ -69,7 +70,7 @@ describe('one approved release route and metadata manifest', () => {
     expect(xml('<&>"\'')).toBe('&lt;&amp;&gt;&quot;&apos;');
     expect(() => xml('bad\u0001title')).toThrow('Invalid XML character');
     expect(xml('Zażółć 😀\n')).toBe('Zażółć 😀\n');
-    const changed = { ...releaseWriting(input)[0]!, title: 'A & B < C', summary: '<safe> & escaped', topics: ['A & B'] };
+    const changed = { ...releaseWriting(factual)[0]!, title: 'A & B < C', summary: '<safe> & escaped', topics: ['A & B'] };
     expect(rss(changed.locale, [changed])).toContain('A &amp; B &lt; C');
     expect(rss(changed.locale, [changed])).toContain('&lt;safe&gt; &amp; escaped');
     expect(rss(changed.locale, [{ ...changed, status: 'draft' }])).not.toContain('<item>');

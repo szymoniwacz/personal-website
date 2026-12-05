@@ -114,3 +114,13 @@ re-review reports no unresolved findings. All nine affected core/writing journey
 PR records final remote CI results. Adapter contract, shell syntax and workflow-leak
 checks passed. Manual screen reader, browser-UI zoom, physical devices, real copy
 and participant acceptance remain unperformed.
+
+
+## G13 factual extension
+
+The earlier sections record G04 synthetic capability at that time. D-040 / Goal
+#31 now adds factual editorial support and individually cleared ART-01–03.
+[Current publication, provenance, source, date and editing/recovery evidence](editorial-content.md)
+supersedes the former synthetic-only editing restriction for this slice. Writing
+fixtures now live in tests outside factual output; no other historical acceptance
+or release gate is rewritten.

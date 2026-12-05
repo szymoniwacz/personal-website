@@ -30,3 +30,15 @@ approved direct links. [CV/contact evidence](../../docs/public-cv-contact.md)
 records source/asset clearance, local generation, offline stale-PDF gates and
 remaining manual/empirical/operational limits. G13/G14 remain separate; no
 merge, auto-merge, deployment, indexing or blanket publication approval.
+
+
+## G13 factual editorial content
+
+D-040 / Goal #31 adds individually authorized ART-01–03 as three EN/PL pairs,
+with owner-adopted AI-assisted provenance, localized source relationships and
+actual editorial dates. [Editorial evidence](../../docs/editorial-content.md)
+records bounded source/translation/rights review and validation. Website launch
+publication dates remain unset; preview/noindex and operational gates persist.
+Fictional writing stays in regression tests outside factual output. G14 site-wide
+integration, manual/empirical, DG-02, P2 and D-022 gates remain separate; no merge,
+auto-merge or deployment follows. Historical requirements and decisions stand.

@@ -1,84 +1,284 @@
 [
   {
-    "id": "example-writing-en",
-    "slug": "example-note",
+    "id": "art-01-en",
+    "slug": "engineering-beyond-passing-tests",
     "locale": "en",
-    "translationKey": "example-note",
+    "translationKey": "engineering-beyond-passing-tests",
     "status": "published",
-    "title": "Synthetic writing example",
-    "summary": "A fictional note for testing editorial layout, dates and translations.",
+    "title": "Engineering beyond passing tests",
+    "summary": "Passing tests are essential evidence, but maintainability also requires careful review of the design, change boundaries and assumptions.",
     "topics": [
-      "Editorial example"
+      "Code review",
+      "Maintainability",
+      "Testing"
     ],
-    "published": "2026-01-02",
-    "updated": "2026-02-03",
+    "published": null,
+    "updated": "2026-12-05",
     "paragraphs": [
-      "This original synthetic text tests an article template. It is not an article by Szymon and reports no real engineering work.",
-      "The fictional example has a translated counterpart for testing navigation only. No audience or language value has been established."
+      "A green test suite is a good starting point for a code review. It tells us that the checks we chose to run succeeded. It does not tell us whether we chose the right checks, whether the change is easy to understand, or whether the design will remain practical when requirements evolve.",
+      "Consider a small hypothetical Rails feature. Two implementations produce the same API response. One adds a direct, well-named operation to an existing component. The other introduces several wrappers and abstractions. Both can pass the same tests. The better choice depends on the responsibilities involved, expected variation and whether the abstractions remove real duplication. Counting classes alone cannot settle that question.",
+      "I prefer to review a change from three perspectives: the product behavior it delivers, the boundaries it changes, and the cost of maintaining it. The first is about acceptance criteria and failure cases. The second asks whether responsibilities, dependencies and data ownership still make sense. The third asks whether a future developer can explain and safely modify the code without reconstructing the entire history of the feature.",
+      "My DiffRat and related review-tool experiments explore this problem from a tooling perspective. DiffRat uses deterministic Git diff signals to help prioritize files for review. Repo Drift Detector examines change patterns, and Code Veil Analyzer surfaces maintainability-related heuristics. These tools provide prompts for investigation rather than judgments about the correctness of a change. A high score is not proof of a defect, and a low score is not permission to skip review.",
+      "The useful role of automation is to direct attention, not substitute for judgment. A reviewer can use a large diff or a suspicious dependency change as a reason to inspect the design more closely. The next step is to read the code, understand its context and verify the behavior that actually matters. Sometimes a large change is entirely justified; sometimes a small change crosses a critical boundary.",
+      "For me, a review is successful when the team can explain why a solution fits the problem, what its limitations are and how it can be changed safely. Tests are a central part of that explanation, alongside design reasoning and a clear understanding of the product. Green CI is evidence, not the whole argument."
     ],
-    "maturity": "synthetic",
+    "maturity": "factual",
     "publicRightsConfirmed": true,
-    "publishApproved": true
+    "publishApproved": true,
+    "claimId": "ART-01",
+    "sourceRefs": [
+      "PE-027"
+    ],
+    "relatedClaims": [
+      "PROJ-05",
+      "ID-03"
+    ],
+    "editorialDate": "2026-12-05",
+    "byline": "Szymon Iwacz",
+    "provenance": "original-ai-assisted-owner-adopted",
+    "review": {
+      "ownerApproved": true,
+      "accuracyChecked": true,
+      "rightsChecked": true,
+      "confidentialityChecked": true,
+      "translationChecked": true,
+      "reviewed": "2026-12-05"
+    }
   },
   {
-    "id": "example-writing-pl",
-    "slug": "przykladowa-notatka",
+    "id": "art-01-pl",
+    "slug": "inzynieria-to-wiecej-niz-zielone-testy",
     "locale": "pl",
-    "translationKey": "example-note",
+    "translationKey": "engineering-beyond-passing-tests",
     "status": "published",
-    "title": "Syntetyczny przykład artykułu",
-    "summary": "Fikcyjna notatka do testowania układu, dat i tłumaczeń.",
+    "title": "Inżynieria to więcej niż zielone testy",
+    "summary": "Przechodzące testy są ważnym dowodem, ale utrzymywalność wymaga również oceny projektu, zakresu zmian i przyjętych założeń.",
     "topics": [
-      "Przykład redakcyjny"
+      "Przegląd kodu",
+      "Utrzymywalność",
+      "Testowanie"
     ],
-    "published": "2026-01-02",
-    "updated": "2026-02-03",
+    "published": null,
+    "updated": "2026-12-05",
     "paragraphs": [
-      "Ten oryginalny tekst syntetyczny testuje szablon artykułu. Nie jest artykułem Szymona i nie opisuje rzeczywistej pracy inżynierskiej.",
-      "Fikcyjny przykład ma odpowiednik do testowania nawigacji. Nie potwierdzono wartości językowej ani przydatności dla odbiorców."
+      "Zielony zestaw testów to dobry punkt wyjścia do przeglądu kodu. Informuje, że wybrane przez nas kontrole zakończyły się powodzeniem. Nie mówi jednak, czy wybraliśmy właściwe kontrole, czy zmianę łatwo zrozumieć ani czy projekt pozostanie praktyczny, gdy wymagania się zmienią.",
+      "Wyobraźmy sobie niewielką funkcjonalność w Rails. Dwie implementacje zwracają identyczną odpowiedź API. Pierwsza dodaje bezpośrednią, dobrze nazwaną operację do istniejącego komponentu. Druga wprowadza kilka warstw pośrednich i abstrakcji. Obie mogą przechodzić te same testy. Wybór zależy od odpowiedzialności komponentów, przewidywanej zmienności oraz tego, czy abstrakcje usuwają rzeczywiste powtórzenia. Sama liczba klas nie rozstrzyga tej kwestii.",
+      "Wolę analizować zmianę z trzech perspektyw: zachowania produktu, które dostarcza, granic, które zmienia, oraz kosztu utrzymania. Pierwsza dotyczy kryteriów akceptacji i przypadków błędów. Druga pozwala ocenić, czy odpowiedzialności, zależności i własność danych pozostają sensowne. Trzecia odpowiada na pytanie, czy kolejny programista będzie w stanie wyjaśnić i bezpiecznie zmodyfikować kod bez odtwarzania całej historii funkcjonalności.",
+      "W eksperymentach z DiffRat i powiązanymi narzędziami badam ten problem od strony automatyzacji. DiffRat wykorzystuje deterministyczne sygnały z Git diff, aby pomóc ustalić kolejność przeglądu plików. Repo Drift Detector analizuje charakter zmian, a Code Veil Analyzer wskazuje heurystyczne sygnały związane z utrzymywalnością. Narzędzia te podpowiadają, co zbadać, zamiast rozstrzygać o poprawności zmiany. Wysoki wynik nie dowodzi błędu, a niski nie uzasadnia pominięcia przeglądu.",
+      "Automatyzacja powinna kierować uwagę, a nie zastępować ocenę inżynierską. Duży diff lub podejrzana zmiana zależności może być powodem do dokładniejszej analizy projektu. Kolejny krok to przeczytanie kodu, zrozumienie kontekstu i zweryfikowanie istotnego zachowania. Czasami duża zmiana jest w pełni uzasadniona, a niewielka przekracza ważną granicę systemu.",
+      "Dla mnie dobry przegląd oznacza, że zespół potrafi wyjaśnić, dlaczego rozwiązanie pasuje do problemu, jakie ma ograniczenia i jak bezpiecznie je zmieniać. Testy są kluczowym elementem tego uzasadnienia, obok decyzji projektowych i zrozumienia produktu. Zielone CI jest dowodem, ale nie całym uzasadnieniem."
     ],
-    "maturity": "synthetic",
+    "maturity": "factual",
     "publicRightsConfirmed": true,
-    "publishApproved": true
+    "publishApproved": true,
+    "claimId": "ART-01",
+    "sourceRefs": [
+      "PE-027"
+    ],
+    "relatedClaims": [
+      "PROJ-05",
+      "ID-03"
+    ],
+    "editorialDate": "2026-12-05",
+    "byline": "Szymon Iwacz",
+    "provenance": "original-ai-assisted-owner-adopted",
+    "review": {
+      "ownerApproved": true,
+      "accuracyChecked": true,
+      "rightsChecked": true,
+      "confidentialityChecked": true,
+      "translationChecked": true,
+      "reviewed": "2026-12-05"
+    }
   },
   {
-    "id": "english-only-example",
-    "slug": "english-only-example",
+    "id": "art-02-en",
+    "slug": "engineering-with-ai",
     "locale": "en",
-    "translationKey": "english-only-example",
+    "translationKey": "engineering-with-ai",
     "status": "published",
-    "title": "English-only synthetic example",
-    "summary": "A fictional article with no released Polish translation.",
+    "title": "Engineering with AI: keeping humans accountable",
+    "summary": "AI can assist implementation and review, but requirements, authorization, verification and responsibility still need explicit boundaries.",
     "topics": [
-      "Editorial example"
+      "AI-assisted engineering",
+      "Code review",
+      "Delivery"
     ],
-    "published": "2026-01-02",
-    "updated": "2026-02-03",
+    "published": null,
+    "updated": "2026-12-05",
     "paragraphs": [
-      "This is a synthetic language-state example, not owner writing. No Polish translation is available."
+      "When AI helps write software, producing a patch is only one part of the engineering process. Someone still needs to decide what problem is worth solving, what behavior is acceptable and which consequences are outside the intended scope. Those decisions should not disappear inside a conversation with a coding tool.",
+      "My preferred approach is to give a goal durable context: a description of the outcome, acceptance criteria, constraints and relevant decisions. The implementation can then be checked against something more stable than the last prompt. A review-ready pull request should explain what changed, how it was validated and what remains uncertain.",
+      "The public AI workflow adapter and Feedback Inbox illustrate this approach. The adapter separates reusable private workflow instructions from public project context. Feedback Inbox deliberately limits the product to a small feedback-management demo, making the requirements, implementation and validation easier to inspect. Its public records include a test that reloads persisted feedback in a separate Rails process. These artifacts illustrate a process; they do not establish how much time AI saved.",
+      "Review is especially important when the work involves boundaries that are easy to overlook: permissions, external calls, publication of data, or behavior when an operation is interrupted. A relevant public example is the merged WebMCP extension contribution concerning completed tool history and stopping at a tool-call checkpoint. Preserving the record of completed activity and handling interruption are different concerns from simply producing a fluent response. The change is bounded to the linked contribution, not a guarantee against every possible side effect.",
+      "I find it helpful to separate three responsibilities: defining the desired behavior, implementing a candidate solution, and verifying that the result satisfies the original goal. AI can support each activity. The person approving the change still needs to understand its consequences, examine evidence and decide whether the result should be accepted. A second AI review may uncover problems, but it does not itself constitute independent human approval.",
+      "The goal is not to maximize autonomous activity. It is to make the development process understandable and controllable, with evidence that survives beyond the chat. I want to be able to revisit a decision, see what was tested and identify what still requires judgment. That is what makes AI assistance useful to me as an engineering practice."
     ],
-    "maturity": "synthetic",
+    "maturity": "factual",
     "publicRightsConfirmed": true,
-    "publishApproved": true
+    "publishApproved": true,
+    "claimId": "ART-02",
+    "sourceRefs": [
+      "PE-024",
+      "PE-005"
+    ],
+    "relatedClaims": [
+      "PROJ-03",
+      "OSS-01",
+      "ID-03"
+    ],
+    "editorialDate": "2026-12-05",
+    "byline": "Szymon Iwacz",
+    "provenance": "original-ai-assisted-owner-adopted",
+    "review": {
+      "ownerApproved": true,
+      "accuracyChecked": true,
+      "rightsChecked": true,
+      "confidentialityChecked": true,
+      "translationChecked": true,
+      "reviewed": "2026-12-05"
+    }
   },
   {
-    "id": "writing-draft",
-    "slug": "excluded-writing-draft",
+    "id": "art-02-pl",
+    "slug": "inzynieria-z-ai",
     "locale": "pl",
-    "translationKey": "english-only-example",
-    "status": "draft",
-    "title": "WRITING-DRAFT-SENTINEL",
-    "summary": "A fictional article with no released Polish translation.",
+    "translationKey": "engineering-with-ai",
+    "status": "published",
+    "title": "Inżynieria z AI: odpowiedzialność pozostaje po stronie człowieka",
+    "summary": "AI może wspierać implementację i przegląd, ale wymagania, uprawnienia, weryfikacja oraz odpowiedzialność nadal potrzebują jasnych granic.",
     "topics": [
-      "Editorial example"
+      "Inżynieria wspierana przez AI",
+      "Przegląd kodu",
+      "Dostarczanie oprogramowania"
     ],
-    "published": "2026-01-02",
-    "updated": "2026-02-03",
+    "published": null,
+    "updated": "2026-12-05",
     "paragraphs": [
-      "This is a synthetic language-state example, not owner writing. No Polish translation is available."
+      "Kiedy AI pomaga tworzyć oprogramowanie, przygotowanie zmiany w kodzie jest tylko częścią procesu inżynierskiego. Nadal ktoś musi zdecydować, jaki problem warto rozwiązać, które zachowanie jest akceptowalne i jakie konsekwencje wykraczają poza zamierzony zakres. Te decyzje nie powinny znikać w rozmowie z narzędziem programistycznym.",
+      "Preferuję nadawanie celowi trwałego kontekstu: opisu oczekiwanego rezultatu, kryteriów akceptacji, ograniczeń i istotnych decyzji. Implementację można wtedy oceniać względem czegoś stabilniejszego niż ostatni prompt. Pull request gotowy do recenzji powinien wyjaśniać, co zmieniono, jak zweryfikowano rezultat i co nadal pozostaje niepewne.",
+      "Publiczny adapter workflow AI i Feedback Inbox ilustrują takie podejście. Adapter oddziela prywatne, wielokrotnie wykorzystywane instrukcje procesu od publicznego kontekstu projektu. Feedback Inbox celowo ogranicza produkt do niewielkiej demonstracji obsługi zgłoszeń, co ułatwia analizę wymagań, implementacji i walidacji. Publiczne materiały zawierają test ponownego odczytu zapisanych zgłoszeń w osobnym procesie Rails. Pokazuje to proces, a nie wielkość oszczędności czasu dzięki AI.",
+      "Przegląd ma szczególne znaczenie, gdy praca dotyczy granic, które łatwo przeoczyć: uprawnień, zewnętrznych wywołań, publikacji danych lub zachowania po przerwaniu operacji. Publicznym przykładem jest scalony wkład w rozszerzenie WebMCP dotyczący historii zakończonych wywołań narzędzi i zatrzymywania w punkcie kontrolnym wywołania. Zachowanie zapisu zakończonej aktywności i obsługa przerwania to inne problemy niż samo wygenerowanie płynnej odpowiedzi. Zakres zmiany wynika z powiązanego wkładu; nie jest to gwarancja wyeliminowania wszystkich możliwych skutków ubocznych.",
+      "Pomaga mi rozdzielenie trzech odpowiedzialności: określenia oczekiwanego zachowania, implementacji proponowanego rozwiązania i weryfikacji zgodności z pierwotnym celem. AI może wspierać każdą z tych czynności. Osoba akceptująca zmianę nadal musi rozumieć jej konsekwencje, przeanalizować dowody i zdecydować, czy wynik można przyjąć. Drugi przegląd wykonany przez AI może wykryć problemy, ale sam nie stanowi niezależnej akceptacji człowieka.",
+      "Celem nie jest maksymalizowanie autonomicznej aktywności. Chodzi o zrozumiały i kontrolowalny proces tworzenia oprogramowania, w którym dowody pozostają dostępne również po zakończeniu rozmowy. Chcę móc wrócić do decyzji, zobaczyć, co sprawdzono, i ustalić, co nadal wymaga oceny. Na tym polega dla mnie użyteczność AI jako wsparcia pracy inżynierskiej."
     ],
-    "maturity": "synthetic",
+    "maturity": "factual",
     "publicRightsConfirmed": true,
-    "publishApproved": false
+    "publishApproved": true,
+    "claimId": "ART-02",
+    "sourceRefs": [
+      "PE-024",
+      "PE-005"
+    ],
+    "relatedClaims": [
+      "PROJ-03",
+      "OSS-01",
+      "ID-03"
+    ],
+    "editorialDate": "2026-12-05",
+    "byline": "Szymon Iwacz",
+    "provenance": "original-ai-assisted-owner-adopted",
+    "review": {
+      "ownerApproved": true,
+      "accuracyChecked": true,
+      "rightsChecked": true,
+      "confidentialityChecked": true,
+      "translationChecked": true,
+      "reviewed": "2026-12-05"
+    }
+  },
+  {
+    "id": "art-03-en",
+    "slug": "choosing-simplicity-in-backend-architecture",
+    "locale": "en",
+    "translationKey": "choosing-simplicity-in-backend-architecture",
+    "status": "published",
+    "title": "Choosing simplicity in backend architecture",
+    "summary": "A bounded analytics application illustrates how architectural complexity can be introduced where it serves an actual requirement, while keeping other parts simple.",
+    "topics": [
+      "Backend",
+      "Architecture",
+      "Data"
+    ],
+    "published": null,
+    "updated": "2026-12-05",
+    "paragraphs": [
+      "Simplicity in backend architecture does not necessarily mean using a single technology. It means making each additional component justify its cost. A solution can use two databases and still be simpler for its intended workload than a design that forces every responsibility into one storage model. Conversely, adding a component merely because it might be useful later can introduce operational work without solving a present problem.",
+      "PulseLens is a useful example from my independent projects. The application separates application metadata and API key digests in PostgreSQL from event storage and analytical queries in ClickHouse. Rails provides the API and dashboard. The storage boundary gives each database a distinct responsibility rather than treating both as interchangeable stores.",
+      "The current demo uses synchronous ingestion, fixed query predicates and typed parameters. It does not introduce queues or workers, or claim atomicity across the two databases. That is a deliberate boundary of this implementation. The repository documents a synthetic experiment with one million events, but that experiment is not a measurement of production HTTP throughput or a service-level guarantee.",
+      "An asynchronous ingestion pipeline would change the design substantially. It could decouple request handling from event processing, but it would also require decisions about buffering, retries, duplicate handling, failure visibility and eventual consistency. These are worthwhile concerns when the requirements justify them. They should be designed and tested explicitly, rather than implied by adding a queue to an architecture diagram.",
+      "A similar principle applies to query optimization. Start with the actual query shape and required semantics. Consider whether the database, indexes or data layout suit that workload. Compare meaningful alternatives under a documented workload, and distinguish a local experiment from a production claim. A more sophisticated solution may be appropriate, but its additional maintenance and operational costs are part of the decision.",
+      "My preference is to keep the current design explainable: what each component owns, which failure modes are possible and which capabilities are deliberately absent. If the requirements change, the architecture can change with them. A small, explicit system is not the final answer to every scaling problem; it is a useful baseline against which future complexity can be justified."
+    ],
+    "maturity": "factual",
+    "publicRightsConfirmed": true,
+    "publishApproved": true,
+    "claimId": "ART-03",
+    "sourceRefs": [
+      "PE-021",
+      "PE-022"
+    ],
+    "relatedClaims": [
+      "PROJ-01",
+      "ID-03"
+    ],
+    "editorialDate": "2026-12-05",
+    "byline": "Szymon Iwacz",
+    "provenance": "original-ai-assisted-owner-adopted",
+    "review": {
+      "ownerApproved": true,
+      "accuracyChecked": true,
+      "rightsChecked": true,
+      "confidentialityChecked": true,
+      "translationChecked": true,
+      "reviewed": "2026-12-05"
+    }
+  },
+  {
+    "id": "art-03-pl",
+    "slug": "prostota-w-architekturze-backendu",
+    "locale": "pl",
+    "translationKey": "choosing-simplicity-in-backend-architecture",
+    "status": "published",
+    "title": "Prostota w architekturze backendu",
+    "summary": "Niewielka aplikacja analityczna pokazuje, jak wprowadzać złożoność architektoniczną tam, gdzie odpowiada na konkretne wymaganie, zachowując prostotę pozostałych elementów.",
+    "topics": [
+      "Backend",
+      "Architektura",
+      "Dane"
+    ],
+    "published": null,
+    "updated": "2026-12-05",
+    "paragraphs": [
+      "Prostota architektury backendu nie musi oznaczać korzystania z jednej technologii. Oznacza, że każdy dodatkowy komponent powinien uzasadniać swój koszt. Rozwiązanie wykorzystujące dwie bazy danych może być prostsze dla określonego obciążenia niż projekt wymuszający obsługę wszystkich odpowiedzialności w jednym modelu przechowywania. Z kolei dodanie komponentu tylko dlatego, że może przydać się później, potrafi zwiększyć nakład pracy operacyjnej bez rozwiązania bieżącego problemu.",
+      "Dobrym przykładem z moich niezależnych projektów jest PulseLens. Aplikacja oddziela metadane aplikacji i skróty kluczy API przechowywane w PostgreSQL od danych zdarzeń i zapytań analitycznych w ClickHouse. Rails udostępnia API i panel analityczny. Taka granica przechowywania nadaje każdej bazie osobną odpowiedzialność zamiast traktować obie jako wymienne magazyny danych.",
+      "Aktualne demo wykorzystuje synchroniczny zapis zdarzeń, ustalone warunki zapytań i typowane parametry. Nie wprowadza kolejek ani workerów i nie deklaruje atomowości operacji między dwiema bazami. To świadome ograniczenie tej implementacji. Repozytorium dokumentuje syntetyczny eksperyment z milionem zdarzeń, ale nie jest on pomiarem produkcyjnej przepustowości HTTP ani gwarancją poziomu usług.",
+      "Asynchroniczny potok przyjmowania zdarzeń istotnie zmieniłby projekt. Mógłby rozdzielić obsługę żądań od przetwarzania danych, ale wymagałby również decyzji o buforowaniu, ponawianiu operacji, obsłudze duplikatów, widoczności błędów i spójności ostatecznej. To ważne zagadnienia, gdy uzasadniają je wymagania. Należy je świadomie zaprojektować i przetestować, a nie zakładać ich rozwiązanie przez dodanie kolejki do diagramu architektury.",
+      "Podobna zasada dotyczy optymalizacji zapytań. Warto zacząć od rzeczywistego kształtu zapytania i wymaganej semantyki. Następnie ocenić, czy baza, indeksy i organizacja danych odpowiadają obciążeniu. Porównywać istotne alternatywy w udokumentowanych warunkach i odróżniać lokalny eksperyment od deklaracji produkcyjnej. Bardziej zaawansowane rozwiązanie może być uzasadnione, ale jego koszty utrzymania i obsługi również należą do decyzji.",
+      "Wolę zachować projekt, który można wyjaśnić: co należy do odpowiedzialności poszczególnych komponentów, jakie błędy są możliwe i których funkcji świadomie nie wprowadzono. Kiedy zmienią się wymagania, może zmienić się architektura. Niewielki system o jasno opisanych granicach nie jest ostateczną odpowiedzią na każdy problem skalowania, ale stanowi punkt odniesienia do uzasadniania przyszłej złożoności."
+    ],
+    "maturity": "factual",
+    "publicRightsConfirmed": true,
+    "publishApproved": true,
+    "claimId": "ART-03",
+    "sourceRefs": [
+      "PE-021",
+      "PE-022"
+    ],
+    "relatedClaims": [
+      "PROJ-01",
+      "ID-03"
+    ],
+    "editorialDate": "2026-12-05",
+    "byline": "Szymon Iwacz",
+    "provenance": "original-ai-assisted-owner-adopted",
+    "review": {
+      "ownerApproved": true,
+      "accuracyChecked": true,
+      "rightsChecked": true,
+      "confidentialityChecked": true,
+      "translationChecked": true,
+      "reviewed": "2026-12-05"
+    }
   }
 ]

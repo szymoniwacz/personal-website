@@ -62,7 +62,7 @@ for (const file of files) {
   }
   // Only built local modules plus the exact source-verified theme tag above.
   const inspected = safeText.replace(/<script type="module" src="\/_astro\/[a-zA-Z0-9_.-]+\.js"><\/script>/g, '');
-  if (/WRITING-DRAFT-SENTINEL|excluded-writing-draft|PUBLIC-SAFE-DRAFT-SENTINEL|CORE-DRAFT-SENTINEL|excluded-core-draft|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(inspected)) throw new Error(`Forbidden content in ${path}`);
+  if (/Synthetic writing example|Syntetyczny przykład artykułu|English-only synthetic example|WRITING-DRAFT-SENTINEL|excluded-writing-draft|PUBLIC-SAFE-DRAFT-SENTINEL|CORE-DRAFT-SENTINEL|excluded-core-draft|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(inspected)) throw new Error(`Forbidden content in ${path}`);
   if (path.endsWith('.css')) cssBytes += gzipSync(text).byteLength;
   if (path.endsWith('.js')) jsBytes += gzipSync(text).byteLength;
   if (path.endsWith('.html')) {

@@ -244,3 +244,12 @@ personality, teaching-outcome, audience or full release verification.
 D-001–D-038 and historical acceptance/source/claim IDs retain their scope. The
 cleared version resolves the missing-source/asset part of REQ-007; manual,
 empirical, P2, DG-02 and D-022 gates remain separate.
+
+
+## G13 local editorial publication
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-040 | Execute Goal #31 locally after G08 #26 and G12 #36 merged into main `c28946d` with passing prerequisite and post-merge checks. Publish individually authorized ART-01–03 as three EN/PL pairs with exact source relationships, original AI-assisted provenance, owner-adopted byline and actual editorial dates. Website publication dates remain unset until authorized launch; factual writing output excludes synthetic regression fixtures. | Owner's explicit publication/local-start instruction, 2026-12-05, subject to accuracy/confidentiality/rights checks. [Editorial evidence](../../docs/editorial-content.md) records bounded source/translation review, dates, editing/withdrawal and validation. No raw input, private workflow details, external test rerun, later-goal execution, automatic delegation, auto-merge, indexing or deployment. Signed independently reviewed PR; human merge. |
+
+D-001–D-039 and all historical REQ/VAL/PE/SRC/HYP IDs retain their scope.

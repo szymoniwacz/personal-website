@@ -14,7 +14,7 @@ test('Polish type names localize options and result metadata while filters retai
   await expect(page.locator('[data-search-entry]:visible .meta')).toContainText(['Studium przypadku ·', 'Studium przypadku ·']);
   await expect(page.getByRole('link', { name: 'Spree: ewolucja danych i granice dostępu', exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Wyczyść', exact: true }).click();
-  await expect(page.getByRole('status')).toHaveText('Wyniki: 29');
+  await expect(page.getByRole('status')).toHaveText('Wyniki: 31');
   await page.getByRole('link', { name: 'Przykładowy fork', exact: true }).click();
   await expect(page).toHaveURL('/pl/projects/example-fork/');
 });
@@ -26,9 +26,9 @@ test('local search keyboard query, type, reset and no-result states do not send 
   const initial = await page.locator('[data-search-entry]:visible').count();
   expect(initial).toBeGreaterThan(0);
   const query = page.getByLabel('Search content', { exact: true });
-  await query.fill('writing'); await query.press('Enter');
-  await expect(page.getByRole('status')).toHaveText('Results: 2');
-  await expect(page.getByRole('link', { name: 'Synthetic writing example', exact: true })).toBeVisible();
+  await query.fill('passing tests'); await query.press('Enter');
+  await expect(page.getByRole('status')).toHaveText('Results: 1');
+  await expect(page.getByRole('link', { name: 'Engineering beyond passing tests', exact: true })).toBeVisible();
   await page.getByLabel('Content type', { exact: true }).selectOption('project');
   await expect(page.getByText('No results. Try other words or reset filters.', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Reset', exact: true }).focus();
@@ -50,7 +50,7 @@ test('locale search, portfolio filters and reviewed snapshots remain accessible 
     const prefix = locale === 'pl' ? '/pl' : '';
     await page.goto(`${prefix}/search/`);
     const query = page.getByLabel(locale === 'pl' ? 'Szukaj w treści' : 'Search content', { exact: true });
-    await query.fill(locale === 'pl' ? 'artykulu' : 'writing'); await query.press('Enter');
+    await query.fill(locale === 'pl' ? 'prostota' : 'simplicity'); await query.press('Enter');
     expect(await page.locator('[data-search-entry]:visible').count()).toBeGreaterThan(0);
     for (const theme of ['light', 'dark']) {
       await page.getByLabel(locale === 'pl' ? 'Motyw' : 'Theme', { exact: true }).selectOption(theme);
@@ -74,7 +74,7 @@ test('no-JS static index, conventional result routes, portfolio and language cou
   const page = await context.newPage();
   await page.goto('/search/');
   await expect(page.getByRole('search')).toBeHidden();
-  await expect(page.locator('[data-search-entry]')).toHaveCount(30);
+  await expect(page.locator('[data-search-entry]')).toHaveCount(31);
   await page.getByRole('link', { name: 'Example fork', exact: true }).click();
   await expect(page).toHaveURL('/projects/example-fork/');
   await page.goto('/projects/');
@@ -83,7 +83,7 @@ test('no-JS static index, conventional result routes, portfolio and language cou
   await page.goto('/search/');
   await page.getByRole('navigation', { name: 'Language', exact: true }).getByRole('link', { name: 'Polski', exact: true }).click();
   await expect(page).toHaveURL('/pl/search/');
-  await expect(page.locator('[data-search-entry]')).toHaveCount(29);
+  await expect(page.locator('[data-search-entry]')).toHaveCount(31);
   await expect(page.locator('main')).not.toContainText('SENTINEL');
   await context.close();
 });

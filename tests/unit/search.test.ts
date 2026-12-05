@@ -13,7 +13,7 @@ const documents = searchIndex(releaseContent(fixtures), releaseCore(core).items,
 describe('local public index', () => {
   it('projects only public text; drafts and source/approval/contribution metadata never cross the boundary', () => {
     const raw = JSON.stringify(documents);
-    expect(raw).not.toMatch(/SENTINEL|excluded-.*draft|sourceIds|evidenceRefs|publicRightsConfirmed|publishApproved|translationKey|source-synthetic|ownership|upstream/);
+    expect(raw).not.toMatch(/SENTINEL|excluded-[^"\\]*draft|"(?:sourceIds|evidenceRefs|publicRightsConfirmed|publishApproved|translationKey|ownership|upstream)":|source-synthetic/);
     for (const item of documents) {
       expect(Object.keys(item).sort()).toEqual(['path', 'locale', 'kind', 'title', 'summary', 'text', 'tags'].sort());
       expect(releasePages.some(page => page.path === item.path)).toBe(true);

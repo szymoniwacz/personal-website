@@ -1,21 +1,22 @@
 # Scope
 
-Current authority: D-039, local Goal #30 after G11 #35 merged as `140d59d`
-with passing prerequisite and post-merge checks. Individually authorized
-CV-01–05 and CONTACT-01–03 may be published after bounded accuracy,
-confidentiality, rights and translation review. Validate, independently review
-and open one signed PR. Human merge only; D-001–D-038 retain their boundaries.
+Current authority: D-040, local Goal #31 after G12 #36 merged as `c28946d`
+with passing prerequisite and post-merge checks. Individually authorized ART-01–03
+may be published after bounded accuracy, confidentiality, rights and translation
+review. Validate, independently review and prepare one signed PR. Human merge
+only; D-001–D-039 retain their historical boundaries.
 
 ## In scope now
 
-- One canonical bilingual public CV projection from released records and
-  individually approved profile/focus/education/languages, equivalent HTML/PDF.
-- Exact approved contact destinations on localized CV/contact pages; real home
-  navigation and separately labeled fictional regressions until G14.
-- Offline stale-artifact/output checks, PDF audit, accessible page/download
-  validation, source/approval mapping and project evidence documentation.
-- No private handoff or recruitment CV in public Git. See
-  [CV/contact evidence](../../docs/public-cv-contact.md).
+- Three original owner-adopted AI-assisted article pairs in EN/PL, exact ART/source
+  mapping and localized released project/principle links; explicit byline/provenance.
+- Actual editorial dates, unset website publication dates until authorized launch,
+  factual writing index/detail/home/search/RSS/sitemap integration.
+- Preserve synthetic writing regressions outside factual output and optional
+  article translation behavior; other site fixture removal belongs to G14.
+- Negative publication/source/date/XML/translation checks, no-JS/accessibility and
+  offline validation; [editorial evidence](../../docs/editorial-content.md).
+- Keep the raw review input outside Git; no private workflow or commercial detail.
 
 ## Deferred and excluded
 

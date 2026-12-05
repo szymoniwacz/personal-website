@@ -135,6 +135,13 @@ validation](docs/public-cv-contact.md) describe `npm run cv:generate`, offline
 stale-artifact checks and remaining accessibility/release gates. The private
 input and recruitment CV are excluded.
 
+## Writing and translations
+
+Three individually cleared original article pairs now support English/Polish
+writing, local search and feeds. [Editorial provenance, source review, dates and
+editing/recovery](docs/editorial-content.md) explain the publication boundary.
+Website launch dates remain unset; synthetic writing stays in regression tests.
+
 ## Limitations and publication
 
 P3 remains empirically partial; all eight hypotheses remain untested. No participant
