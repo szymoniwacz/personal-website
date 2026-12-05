@@ -96,7 +96,22 @@ The eight locale/theme/static-or-enhanced scans now run in separate fresh pages,
 retaining every scan and reflow assertion. After this test-only isolation, strict
 checks, lint and all 12 focused Chromium playground cases passed locally. The
 configured suite now has 48 cases per engine; final Linux CI results are recorded
-in the PR handoff. No application, dependency or CI configuration changed. Shell syntax, adapter contracts,
+in the PR handoff. This isolation did not resolve Firefox crashes: subsequent
+CI still crashed during enhanced axe scans. The documented native ARIA reflection
+regression in [Playwright #43967](https://github.com/microsoft/playwright/issues/43967)
+and [#44135](https://github.com/microsoft/playwright/issues/44135) matches the pinned
+Firefox 159/build 1572. Its fixed browser build is on the development branch; npm
+latest stable was still 1.65.2 at this check. Development-only `@playwright/test`
+and its explicit axe peer `playwright-core` are now pinned together to the reported
+last-good stable 1.64.1 (Firefox 157/build 1555), with all scanner rules and engines
+retained. A direct ARIA-reflection/role-lookup assertion guards this boundary.
+Mixed core versions initially produced type mismatches; the explicit peer pin
+keeps one deduplicated version. Installation reported zero known vulnerabilities.
+With the aligned pin, full `npm run validate` and the 12 focused local Chromium
+cases (including the direct reflection assertion) passed; typecheck/lint also
+passed after the assertion was added. No application or CI configuration changed. Revisit this pin after a stable
+Playwright release includes the fixed Firefox build and the complete suite passes.
+Shell syntax, adapter contracts,
 workflow doctor, workflow leak and whitespace checks passed.
 
 Actual local measurement (Node 22.23.5, Chrome 150.0.7871.125, macOS 12.7.6):

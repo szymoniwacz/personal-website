@@ -4,6 +4,9 @@ import { expect, test } from '@playwright/test';
 test('optional controls load only on request; keyboard terminal, Ruby, analytics and reset stay local', async ({ page }) => {
   const requests: string[] = []; page.on('request', request => requests.push(request.url()));
   await page.goto('/playground/');
+  // Guard the Firefox cross-world ARIA reflection regression behind the tooling pin.
+  expect(await page.locator('#terminal').evaluate(element => element.ariaLabelledByElements?.map(label => label.id))).toEqual(['terminal-title']);
+  await expect(page.getByRole('region', { name: 'Allowlisted terminal explorer', exact: true })).toBeVisible();
   const before = requests.filter(url => url.endsWith('.js'));
   expect(before.some(url => /\/playground\.[^/]+\.js$/.test(url))).toBe(false);
   await expect(page.locator('[data-demo-form]:visible')).toHaveCount(0);
@@ -61,8 +64,8 @@ test('RV-04/05/10: prepared queries, retry bounds, migration failure/recovery an
   await expect(page.locator('[data-demo-limitations]')).toContainText('dowodem umiejętności');
 });
 
-// Keep each axe scan in a fresh page. Firefox crashed when activating a dynamic
-// module after repeated scanner injections in the same page session on Linux CI.
+// Keep each locale/theme/state scan independently diagnosable in a fresh page.
+// The pinned Firefox reflection regression also requires the exact package tooling pin.
 for (const prefix of ['', '/pl']) for (const theme of ['light', 'dark']) for (const enhanced of [false, true]) {
   test(`playground reflow and axe ${prefix || 'en'} ${theme} ${enhanced ? 'enhanced' : 'static'}`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 900 });
