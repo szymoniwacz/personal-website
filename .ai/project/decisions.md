@@ -284,3 +284,14 @@ historical meaning. D-022 and P2 remain deferred; stage 14 is not closed.
 
 D-001–D-042 and all canonical REQ/VAL/RV/HYP/PE/SRC/claim IDs retain their
 historical meaning. Stage 14 manual/empirical gates, DG-02 and D-022 stay open.
+
+
+## V03 accessibility validation and remediation
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-044 | Execute Goal #41 locally after G14 #38 and predecessor #46 merged into main `ae74f98` with actual passing post-merge CI. Assess factual EN/PL accessibility, correct reproduced enlarged-text summary overflow, preserve regressions and prepare reproducible manual checks. | Owner's explicit canonical local Goal Executor start, 2026-12-05. [V03 evidence](../../docs/accessibility-validation.md) records environments, findings and pending human checks including both PDFs. Signed push, PR, minimal issue comments and remote CI authorized; independent review and human merge required. No WCAG/PDF/UA certification, empirical acceptance, private input, new claims/assets, outreach/collection, auto-merge or deployment. |
+
+D-001–D-043, canonical REQ/VAL/RV/HYP text and existing approvals retain their
+historical meaning. Human-only listening, browser-UI zoom/native contrast and
+physical-device checks remain pending until performed; DG-02 and D-022 stay open.

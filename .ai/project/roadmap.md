@@ -303,3 +303,17 @@ handoff proceeds through signed independently reviewed PR and verified CI for
 human review/merge. Stage 14 manual accessibility, bilingual maintenance capacity,
 DG-02/participant readiness, empirical and D-022 release gates stay open. No later
 goal, outreach, collection, automatic delegation, auto-merge or deployment.
+
+
+### V03 accessibility validation and remediation
+
+D-044 starts [Goal #41](https://github.com/szymoniwacz/personal-website/issues/41)
+after G14 #38 and predecessor #46 merged into main `ae74f98` with actual passing
+post-merge CI. [V03 evidence](../../docs/accessibility-validation.md) records
+actual factual-route automated/keyboard checks, reproduced enlarged-text overflow
+and regression coverage, read-only PDF structural/parity checks and reproducible
+human protocols. Human-only screen-reader listening including both PDFs, actual
+browser-UI 200%/400% zoom, native contrast and physical devices remain pending.
+Technical handoff proceeds through signed independently reviewed PR and verified
+CI for human review/merge. No WCAG/PDF/UA certification, stage 14 acceptance,
+automatic goal delegation, outreach/collection, auto-merge or deployment.
