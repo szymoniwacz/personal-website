@@ -124,3 +124,13 @@ tokens, native menu/theme and accessibility/asset checks are implemented for
 review; [design-system evidence](../../docs/design-system.md) records actual scope
 and outstanding manual checks. G03–G08, human merge, empirical/publication and
 release gates remain separate. Earlier status paragraphs are historical snapshots.
+
+
+## G03 execution update
+
+D-029 explicitly starts local Goal #11 after bootstrap #17 and G02 #20 merged
+with passing prerequisite CI. The synthetic bilingual content core now provides
+static overview/evidence paths and honest CV/contact/bio unavailability. See
+[content-core evidence](../../docs/content-core.md) for implemented capability,
+publication controls and remaining real-content/manual/empirical gates. No
+subsequent goal, merge or deployment is authorized; older statuses are snapshots.

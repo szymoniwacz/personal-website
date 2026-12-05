@@ -1,0 +1,25 @@
+---
+import Shell from '../layouts/Shell.astro';
+import Notice from './Notice.astro';
+import { published } from '../lib/registry';
+import { routeFor } from '../lib/content';
+import type { Entry } from '../lib/content';
+interface Props { entry: Entry }
+const { entry } = Astro.props;
+const translation = published.find(other => other.translationKey === entry.translationKey && other.locale !== entry.locale)!;
+const pl = entry.locale === 'pl';
+---
+<Shell title={entry.title} locale={entry.locale} translationHref={routeFor(translation)}>
+  <article class="reading">
+    <nav class="breadcrumb" aria-label={pl ? 'Ścieżka' : 'Breadcrumb'}><a href={pl ? '/pl/#examples' : '/#examples'}>{pl ? 'Przykłady projektów' : 'Project examples'}</a> / <span aria-current="page">{pl ? 'Przykład' : 'Example'}</span></nav>
+    <p class="eyebrow">{pl ? 'Przykład syntetyczny / układ szczegółów' : 'Synthetic example / detail layout'}</p>
+    <h1>{entry.title}</h1>
+    <p class="lead">{entry.summary}</p>
+    <p class="meta">{pl ? 'Aktualizacja' : 'Updated'} <time datetime={entry.updated}>{entry.updated}</time></p>
+    <section aria-labelledby="overview"><h2 id="overview">{pl ? 'Przegląd' : 'Overview'}</h2><p>{pl ? 'Przykład prezentuje statyczną stronę z lokalnymi odnośnikami. Nie opisuje rzeczywistej realizacji.' : 'This example presents a static page with local links. It describes no real delivery.'}</p></section>
+    <section aria-labelledby="decisions"><h2 id="decisions">{pl ? 'Decyzje i kontekst' : 'Decisions and context'}</h2><ol class="timeline"><li>{pl ? 'Najpierw przedstaw kontekst.' : 'Establish the context first.'}</li><li>{pl ? 'Wyjaśnij decyzję i jej ograniczenia.' : 'Explain the decision and its limits.'}</li><li>{pl ? 'Połącz wnioski ze sprawdzalnymi dowodami.' : 'Connect conclusions to verifiable evidence.'}</li></ol></section>
+    <section aria-labelledby="evidence"><h2 id="evidence">{pl ? 'Dowody i walidacja' : 'Evidence and validation'}</h2><Notice title={pl ? 'Wyłącznie przykład' : 'Fixture only'}>{pl ? 'Brak rzeczywistych wyników lub metryk. Ten tekst służy wyłącznie do testowania układu.' : 'No real outcomes or metrics. This text is solely for testing the layout.'}</Notice><p>{entry.attribution}</p></section>
+    <section aria-labelledby="limitations"><h2 id="limitations">{pl ? 'Ograniczenia' : 'Limitations'}</h2><p>{pl ? 'Nie oceniono skuteczności tego układu w badaniu z użytkownikami.' : 'The effectiveness of this layout has not been evaluated with participants.'}</p><pre role="region" tabindex="0" aria-label={pl ? 'Przykład kodu, przewijany poziomo' : 'Code example, horizontally scrollable'}><code>example = "synthetic"</code></pre></section>
+    <section aria-labelledby="related"><h2 id="related">{pl ? 'Powiązane strony' : 'Related pages'}</h2><a href={routeFor(translation)} lang={translation.locale} hreflang={translation.locale}>{pl ? 'English' : 'Polski'}</a></section>
+  </article>
+</Shell>

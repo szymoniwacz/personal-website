@@ -1,0 +1,504 @@
+{
+  "items": [
+    {
+      "id": "synthetic-experience-en",
+      "slug": "example-role",
+      "locale": "en",
+      "translationKey": "synthetic-experience",
+      "kind": "experience",
+      "status": "published",
+      "title": "Example role",
+      "summary": "Fictional example. This does not describe the owner’s history.",
+      "maturity": "synthetic",
+      "scope": "commercial-example",
+      "role": "Fictional backend developer role",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "A fictional team examines external API availability and SQL query cost.",
+      "decision": "Example: compare bounded retries with failing early, and a join with separate queries. Schema changes require application-compatible sequencing.",
+      "outcome": "No measured outcome. This example establishes no deployment, adoption or savings.",
+      "limitations": "Synthetic example only; no commercial evidence, participant test or proof of skill.",
+      "contribution": {
+        "individual": "A fictional contributor proposes the comparison; real authorship is not established.",
+        "team": "A fictional team evaluates the solution; do not attribute the whole to one person.",
+        "ai": "Example AI assistance in drafting; a human remains responsible for review. No productivity measurement.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-en"
+      ],
+      "relatedIds": [
+        "synthetic-case-en"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-project-en",
+      "slug": "example-fork",
+      "locale": "en",
+      "translationKey": "synthetic-project",
+      "kind": "project",
+      "status": "published",
+      "title": "Example fork",
+      "summary": "Fictional example. This does not describe the owner’s history.",
+      "maturity": "synthetic",
+      "scope": "educational-example",
+      "role": "Fictional backend developer role",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "A fictional team examines external API availability and SQL query cost.",
+      "decision": "Example: compare bounded retries with failing early, and a join with separate queries. Schema changes require application-compatible sequencing.",
+      "outcome": "No measured outcome. This example establishes no deployment, adoption or savings.",
+      "limitations": "Synthetic example only; no commercial evidence, participant test or proof of skill.",
+      "contribution": {
+        "individual": "A fictional contributor proposes the comparison; real authorship is not established.",
+        "team": "A fictional team evaluates the solution; do not attribute the whole to one person.",
+        "ai": "Example AI assistance in drafting; a human remains responsible for review. No productivity measurement.",
+        "ownership": "fork",
+        "upstream": "synthetic-upstream-en"
+      },
+      "sourceIds": [
+        "synthetic-record-en",
+        "synthetic-upstream-en"
+      ],
+      "relatedIds": [
+        "synthetic-case-en"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-case-en",
+      "slug": "example-decision",
+      "locale": "en",
+      "translationKey": "synthetic-case",
+      "kind": "case",
+      "status": "published",
+      "title": "Example decision",
+      "summary": "Fictional example. This does not describe the owner’s history.",
+      "maturity": "synthetic",
+      "scope": "educational-example",
+      "role": "Fictional backend developer role",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "A fictional team examines external API availability and SQL query cost.",
+      "decision": "Example: compare bounded retries with failing early, and a join with separate queries. Schema changes require application-compatible sequencing.",
+      "outcome": "No measured outcome. This example establishes no deployment, adoption or savings.",
+      "limitations": "Synthetic example only; no commercial evidence, participant test or proof of skill.",
+      "contribution": {
+        "individual": "A fictional contributor proposes the comparison; real authorship is not established.",
+        "team": "A fictional team evaluates the solution; do not attribute the whole to one person.",
+        "ai": "Example AI assistance in drafting; a human remains responsible for review. No productivity measurement.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-en"
+      ],
+      "relatedIds": [
+        "synthetic-project-en"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-about-en",
+      "slug": "example-bio",
+      "locale": "en",
+      "translationKey": "synthetic-about",
+      "kind": "about",
+      "status": "published",
+      "title": "Example biography",
+      "summary": "Fictional example. This does not describe the owner’s history.",
+      "maturity": "synthetic",
+      "scope": "educational-example",
+      "role": "Fictional backend developer role",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "A fictional team examines external API availability and SQL query cost.",
+      "decision": "Example: compare bounded retries with failing early, and a join with separate queries. Schema changes require application-compatible sequencing.",
+      "outcome": "No measured outcome. This example establishes no deployment, adoption or savings.",
+      "limitations": "Synthetic example only; no commercial evidence, participant test or proof of skill.",
+      "contribution": {
+        "individual": "A fictional contributor proposes the comparison; real authorship is not established.",
+        "team": "A fictional team evaluates the solution; do not attribute the whole to one person.",
+        "ai": "Example AI assistance in drafting; a human remains responsible for review. No productivity measurement.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-en"
+      ],
+      "relatedIds": [
+        "synthetic-project-en"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-cv-en",
+      "slug": "example",
+      "locale": "en",
+      "translationKey": "synthetic-cv",
+      "kind": "cv",
+      "status": "published",
+      "title": "Example CV",
+      "summary": "Fictional example. This does not describe the owner’s history.",
+      "maturity": "synthetic",
+      "scope": "educational-example",
+      "role": "Fictional backend developer role",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "A fictional team examines external API availability and SQL query cost.",
+      "decision": "Example: compare bounded retries with failing early, and a join with separate queries. Schema changes require application-compatible sequencing.",
+      "outcome": "No measured outcome. This example establishes no deployment, adoption or savings.",
+      "limitations": "Synthetic example only; no commercial evidence, participant test or proof of skill.",
+      "contribution": {
+        "individual": "A fictional contributor proposes the comparison; real authorship is not established.",
+        "team": "A fictional team evaluates the solution; do not attribute the whole to one person.",
+        "ai": "Example AI assistance in drafting; a human remains responsible for review. No productivity measurement.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-en"
+      ],
+      "relatedIds": [
+        "synthetic-project-en"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-experience-pl",
+      "slug": "example-role",
+      "locale": "pl",
+      "translationKey": "synthetic-experience",
+      "kind": "experience",
+      "status": "published",
+      "title": "Przykładowa rola",
+      "summary": "Fikcyjny przykład. Nie opisuje historii właściciela.",
+      "maturity": "synthetic",
+      "scope": "commercial-example",
+      "role": "Fikcyjna rola programisty backend",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "Fikcyjny zespół analizuje dostępność zewnętrznego API i koszt zapytań SQL.",
+      "decision": "Przykład: porównaj ograniczone ponowienia z błędem oraz koszt złączenia z osobnymi zapytaniami. Zmiany schematu wymagają kolejności zgodnej z aplikacją.",
+      "outcome": "Brak zmierzonego wyniku. Przykład nie wykazuje wdrożenia, adopcji ani oszczędności.",
+      "limitations": "Wyłącznie syntetyczny przykład; brak dowodów komercyjnych, testu uczestników i potwierdzenia umiejętności.",
+      "contribution": {
+        "individual": "Fikcyjny autor proponuje porównanie; autorstwo rzeczywistej pracy nie jest ustalone.",
+        "team": "Fikcyjny zespół ocenia rozwiązanie; nie przypisuj całości jednej osobie.",
+        "ai": "Przykładowa pomoc AI w szkicu; człowiek odpowiada za przegląd. Brak pomiaru produktywności.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-pl"
+      ],
+      "relatedIds": [
+        "synthetic-case-pl"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-project-pl",
+      "slug": "example-fork",
+      "locale": "pl",
+      "translationKey": "synthetic-project",
+      "kind": "project",
+      "status": "published",
+      "title": "Przykładowy fork",
+      "summary": "Fikcyjny przykład. Nie opisuje historii właściciela.",
+      "maturity": "synthetic",
+      "scope": "educational-example",
+      "role": "Fikcyjna rola programisty backend",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "Fikcyjny zespół analizuje dostępność zewnętrznego API i koszt zapytań SQL.",
+      "decision": "Przykład: porównaj ograniczone ponowienia z błędem oraz koszt złączenia z osobnymi zapytaniami. Zmiany schematu wymagają kolejności zgodnej z aplikacją.",
+      "outcome": "Brak zmierzonego wyniku. Przykład nie wykazuje wdrożenia, adopcji ani oszczędności.",
+      "limitations": "Wyłącznie syntetyczny przykład; brak dowodów komercyjnych, testu uczestników i potwierdzenia umiejętności.",
+      "contribution": {
+        "individual": "Fikcyjny autor proponuje porównanie; autorstwo rzeczywistej pracy nie jest ustalone.",
+        "team": "Fikcyjny zespół ocenia rozwiązanie; nie przypisuj całości jednej osobie.",
+        "ai": "Przykładowa pomoc AI w szkicu; człowiek odpowiada za przegląd. Brak pomiaru produktywności.",
+        "ownership": "fork",
+        "upstream": "synthetic-upstream-pl"
+      },
+      "sourceIds": [
+        "synthetic-record-pl",
+        "synthetic-upstream-pl"
+      ],
+      "relatedIds": [
+        "synthetic-case-pl"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-case-pl",
+      "slug": "example-decision",
+      "locale": "pl",
+      "translationKey": "synthetic-case",
+      "kind": "case",
+      "status": "published",
+      "title": "Przykładowa decyzja",
+      "summary": "Fikcyjny przykład. Nie opisuje historii właściciela.",
+      "maturity": "synthetic",
+      "scope": "educational-example",
+      "role": "Fikcyjna rola programisty backend",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "Fikcyjny zespół analizuje dostępność zewnętrznego API i koszt zapytań SQL.",
+      "decision": "Przykład: porównaj ograniczone ponowienia z błędem oraz koszt złączenia z osobnymi zapytaniami. Zmiany schematu wymagają kolejności zgodnej z aplikacją.",
+      "outcome": "Brak zmierzonego wyniku. Przykład nie wykazuje wdrożenia, adopcji ani oszczędności.",
+      "limitations": "Wyłącznie syntetyczny przykład; brak dowodów komercyjnych, testu uczestników i potwierdzenia umiejętności.",
+      "contribution": {
+        "individual": "Fikcyjny autor proponuje porównanie; autorstwo rzeczywistej pracy nie jest ustalone.",
+        "team": "Fikcyjny zespół ocenia rozwiązanie; nie przypisuj całości jednej osobie.",
+        "ai": "Przykładowa pomoc AI w szkicu; człowiek odpowiada za przegląd. Brak pomiaru produktywności.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-pl"
+      ],
+      "relatedIds": [
+        "synthetic-project-pl"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-about-pl",
+      "slug": "example-bio",
+      "locale": "pl",
+      "translationKey": "synthetic-about",
+      "kind": "about",
+      "status": "published",
+      "title": "Przykładowa biografia",
+      "summary": "Fikcyjny przykład. Nie opisuje historii właściciela.",
+      "maturity": "synthetic",
+      "scope": "educational-example",
+      "role": "Fikcyjna rola programisty backend",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "Fikcyjny zespół analizuje dostępność zewnętrznego API i koszt zapytań SQL.",
+      "decision": "Przykład: porównaj ograniczone ponowienia z błędem oraz koszt złączenia z osobnymi zapytaniami. Zmiany schematu wymagają kolejności zgodnej z aplikacją.",
+      "outcome": "Brak zmierzonego wyniku. Przykład nie wykazuje wdrożenia, adopcji ani oszczędności.",
+      "limitations": "Wyłącznie syntetyczny przykład; brak dowodów komercyjnych, testu uczestników i potwierdzenia umiejętności.",
+      "contribution": {
+        "individual": "Fikcyjny autor proponuje porównanie; autorstwo rzeczywistej pracy nie jest ustalone.",
+        "team": "Fikcyjny zespół ocenia rozwiązanie; nie przypisuj całości jednej osobie.",
+        "ai": "Przykładowa pomoc AI w szkicu; człowiek odpowiada za przegląd. Brak pomiaru produktywności.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-pl"
+      ],
+      "relatedIds": [
+        "synthetic-project-pl"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-cv-pl",
+      "slug": "example",
+      "locale": "pl",
+      "translationKey": "synthetic-cv",
+      "kind": "cv",
+      "status": "published",
+      "title": "Przykładowe CV",
+      "summary": "Fikcyjny przykład. Nie opisuje historii właściciela.",
+      "maturity": "synthetic",
+      "scope": "educational-example",
+      "role": "Fikcyjna rola programisty backend",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "Fikcyjny zespół analizuje dostępność zewnętrznego API i koszt zapytań SQL.",
+      "decision": "Przykład: porównaj ograniczone ponowienia z błędem oraz koszt złączenia z osobnymi zapytaniami. Zmiany schematu wymagają kolejności zgodnej z aplikacją.",
+      "outcome": "Brak zmierzonego wyniku. Przykład nie wykazuje wdrożenia, adopcji ani oszczędności.",
+      "limitations": "Wyłącznie syntetyczny przykład; brak dowodów komercyjnych, testu uczestników i potwierdzenia umiejętności.",
+      "contribution": {
+        "individual": "Fikcyjny autor proponuje porównanie; autorstwo rzeczywistej pracy nie jest ustalone.",
+        "team": "Fikcyjny zespół ocenia rozwiązanie; nie przypisuj całości jednej osobie.",
+        "ai": "Przykładowa pomoc AI w szkicu; człowiek odpowiada za przegląd. Brak pomiaru produktywności.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-pl"
+      ],
+      "relatedIds": [
+        "synthetic-project-pl"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": true
+    },
+    {
+      "id": "synthetic-draft-en",
+      "slug": "excluded-core-draft",
+      "locale": "en",
+      "translationKey": "synthetic-draft",
+      "kind": "experience",
+      "status": "draft",
+      "title": "CORE-DRAFT-SENTINEL",
+      "summary": "Fictional example. This does not describe the owner’s history.",
+      "maturity": "synthetic",
+      "scope": "commercial-example",
+      "role": "Fictional backend developer role",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "A fictional team examines external API availability and SQL query cost.",
+      "decision": "Example: compare bounded retries with failing early, and a join with separate queries. Schema changes require application-compatible sequencing.",
+      "outcome": "No measured outcome. This example establishes no deployment, adoption or savings.",
+      "limitations": "Synthetic example only; no commercial evidence, participant test or proof of skill.",
+      "contribution": {
+        "individual": "A fictional contributor proposes the comparison; real authorship is not established.",
+        "team": "A fictional team evaluates the solution; do not attribute the whole to one person.",
+        "ai": "Example AI assistance in drafting; a human remains responsible for review. No productivity measurement.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-en"
+      ],
+      "relatedIds": [
+        "synthetic-case-en"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": false
+    },
+    {
+      "id": "synthetic-draft-pl",
+      "slug": "excluded-core-draft",
+      "locale": "pl",
+      "translationKey": "synthetic-draft",
+      "kind": "experience",
+      "status": "draft",
+      "title": "CORE-DRAFT-SENTINEL",
+      "summary": "Fikcyjny przykład. Nie opisuje historii właściciela.",
+      "maturity": "synthetic",
+      "scope": "commercial-example",
+      "role": "Fikcyjna rola programisty backend",
+      "stack": [
+        "Ruby",
+        "SQL"
+      ],
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "updated": "2026-12-05",
+      "context": "Fikcyjny zespół analizuje dostępność zewnętrznego API i koszt zapytań SQL.",
+      "decision": "Przykład: porównaj ograniczone ponowienia z błędem oraz koszt złączenia z osobnymi zapytaniami. Zmiany schematu wymagają kolejności zgodnej z aplikacją.",
+      "outcome": "Brak zmierzonego wyniku. Przykład nie wykazuje wdrożenia, adopcji ani oszczędności.",
+      "limitations": "Wyłącznie syntetyczny przykład; brak dowodów komercyjnych, testu uczestników i potwierdzenia umiejętności.",
+      "contribution": {
+        "individual": "Fikcyjny autor proponuje porównanie; autorstwo rzeczywistej pracy nie jest ustalone.",
+        "team": "Fikcyjny zespół ocenia rozwiązanie; nie przypisuj całości jednej osobie.",
+        "ai": "Przykładowa pomoc AI w szkicu; człowiek odpowiada za przegląd. Brak pomiaru produktywności.",
+        "ownership": "original",
+        "upstream": null
+      },
+      "sourceIds": [
+        "synthetic-record-pl"
+      ],
+      "relatedIds": [
+        "synthetic-case-pl"
+      ],
+      "publicRightsConfirmed": true,
+      "publishApproved": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "synthetic-record-en",
+      "locale": "en",
+      "title": "Synthetic record",
+      "statement": "Fictional record for testing source relationships. It is not evidence of Szymon’s work.",
+      "maturity": "synthetic"
+    },
+    {
+      "id": "synthetic-upstream-en",
+      "locale": "en",
+      "title": "Synthetic upstream",
+      "statement": "Fictional record for testing source relationships. It is not evidence of Szymon’s work.",
+      "maturity": "synthetic"
+    },
+    {
+      "id": "synthetic-record-pl",
+      "locale": "pl",
+      "title": "Syntetyczny zapis źródłowy",
+      "statement": "Fikcyjny zapis do testowania relacji źródeł. Nie jest dowodem pracy Szymona.",
+      "maturity": "synthetic"
+    },
+    {
+      "id": "synthetic-upstream-pl",
+      "locale": "pl",
+      "title": "Syntetyczne źródło upstream",
+      "statement": "Fikcyjny zapis do testowania relacji źródeł. Nie jest dowodem pracy Szymona.",
+      "maturity": "synthetic"
+    }
+  ]
+}

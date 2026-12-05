@@ -207,3 +207,14 @@ G01. [Design-system evidence](../../docs/design-system.md) records REQ-001/008/0
 019/020/022 fixture coverage and VAL-009/010/012 limits. Manual screen-reader and
 browser-UI zoom, full content/journeys, empirical acceptance, publication and
 release gates remain open. No full requirement completion or WCAG claim follows.
+
+
+## G03 bounded implementation evidence
+
+D-029 authorizes local Goal #11 through one signed reviewed PR. See
+[content-core evidence](../../docs/content-core.md) for the REQ-001–004/006/007/009/
+018/019/022/024 capability/gap matrix and bounded VAL-007/008/010/011/013 evidence.
+Only synthetic templates are enabled; all factual item approvals remain open.
+The real PDF/HTML CV pair is unavailable and REQ-007 blocks release. Direct contact,
+bio/photos, empirical efficacy and manual accessibility acceptance remain open.
+No full requirement, RV participant outcome, HYP or DG gate is marked complete.

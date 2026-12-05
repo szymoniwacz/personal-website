@@ -137,3 +137,15 @@ resolve full VAL/RV/HYP acceptance or real claim/asset rights.
 D-028 extends current implementation authority only for G02. D-001–D-027 and all
 source/requirement IDs remain intact. Missing manual screen-reader/zoom and release
 checks are retained; token/axe results do not prove WCAG conformance.
+
+
+## G03 local content core execution
+
+| ID | Decision | Basis / boundary |
+|---|---|---|
+| D-029 | Execute Agent Goal #11 locally after merged bootstrap #17 and G02 #20; implement synthetic content templates and source/contribution/release checks, validate, review and open one signed PR. | Owner's explicit local instruction, 2026-12-05. [Content-core evidence](../../docs/content-core.md) records capabilities and remaining gates. Human merge; no auto-merge, deployment, G04–G08 start, factual publication approval or empirical closeout. |
+
+The content registry remains deliberately synthetic-only until a separately
+reviewed extension can carry item-level factual/source/rights approval records.
+No approved PDF, bio, photo or direct contact value exists in product data.
+REQ-007 remains a release blocker. D-001–D-028 and all existing IDs are preserved.
