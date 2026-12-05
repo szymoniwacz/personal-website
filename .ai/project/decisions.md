@@ -160,3 +160,9 @@ REQ-007 remains a release blocker. D-001–D-028 and all existing IDs are preser
 D-001–D-029 and existing requirement/source IDs remain intact. Missing real
 articles, approved translations/CV variants, editorial capacity, manual access
 checks and production metadata remain content-dependent release gates.
+
+## G05 local execution
+
+| ID | Decision | Evidence / boundary |
+|---|---|---|
+| D-031 | Execute Agent Goal #13 locally after merged bootstrap #17 and G04 #22 with passing PR/main CI. Add release-only EN/PL local search, portfolio filters and offline reviewed GitHub snapshot preparation. Keep the public repo allowlist/cache empty until item-level clearance; no live network adapter, token, schedule or cloud job. Validate, review and open one signed PR. | Owner's explicit local instruction, 2026-12-05; [search/snapshots evidence](../../docs/search-snapshots.md). Human merge only; no auto-merge, deployment, G06–G08 start, factual publication approval or empirical closeout. |

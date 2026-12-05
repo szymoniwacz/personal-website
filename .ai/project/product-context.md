@@ -199,3 +199,14 @@ canonical/alternate/RSS/sitemap generation are implemented with a reserved fixtu
 origin and noindex. [Writing/locales evidence](../../docs/writing-locales.md) records
 capability versus real-content, manual accessibility and production gates. No later
 goal, factual publication approval, merge or deployment follows.
+
+
+## G05 execution update
+
+D-031 starts local Goal #13 after bootstrap #17 and G04 #22 merged with passing
+PR/main CI. Release-only bilingual local search, portfolio filters and offline
+reviewed snapshot tooling are implemented for review; the public allowlist/cache
+remain empty pending individual publication clearance. [Search/snapshot evidence](../../docs/search-snapshots.md)
+records deterministic behavior, failure/provenance checks and remaining manual,
+empirical, publication and release gates. No live refresh, later goal, merge or
+deployment is authorized; prior status paragraphs remain historical snapshots.

@@ -3,6 +3,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { resolve, relative, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { releasePages, absolute, counterpart, feedRoute, rss, sitemap } from '../src/lib/release.ts';
+import { githubSnapshots } from '../src/lib/github-registry.ts';
 
 const xmlOutputs: Record<string, string> = { 'rss.xml': rss('en'), 'pl/rss.xml': rss('pl'), 'sitemap.xml': sitemap() };
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
@@ -22,6 +23,8 @@ for (const file of files) {
   }
   const page = releasePages.find(page => `${page.path.slice(1)}index.html` === path);
   let safeText = text;
+  // Only reviewed, identity-pinned snapshot source links may be external anchors.
+  for (const snapshot of githubSnapshots) safeText = safeText.replaceAll(`<a href="${snapshot.source}" rel="noreferrer">`, '<a>');
   if (page) {
     const other = counterpart(page);
     const metadata = [`<link rel="canonical" href="${absolute(page.path)}">`, ...(other ? [page, other].map(alt => `<link rel="alternate" hreflang="${alt.locale}" href="${absolute(alt.path)}">`) : [])];
@@ -47,6 +50,7 @@ for (const path of expected) if (!html.has(path)) throw new Error(`Missing route
 for (const [path, text] of html) {
   for (const match of text.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
     const link = match[1]!;
+    if (githubSnapshots.some(snapshot => snapshot.source === link) && text.includes(`<a href="${link}" rel="noreferrer">`)) continue;
     if (link.startsWith('https://preview.invalid/')) {
       const page = releasePages.find(page => `${page.path.slice(1)}index.html` === path);
       if (!page || ![absolute(page.path), ...(counterpart(page) ? [absolute(counterpart(page)!.path)] : [])].includes(link)) throw new Error(`Unexpected absolute URL in ${path}`);

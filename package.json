@@ -18,7 +18,8 @@
     "test:e2e": "playwright test",
     "check:content": "node --experimental-strip-types scripts/check-content.ts",
     "check:output": "node --experimental-strip-types scripts/check-output.ts",
-    "validate": "npm run typecheck && npm run lint && npm test && npm run build"
+    "validate": "npm run typecheck && npm run lint && npm test && npm run build",
+    "snapshots:prepare": "node --experimental-strip-types scripts/prepare-github-snapshot.ts"
   },
   "dependencies": {
     "astro": "7.4.14"
