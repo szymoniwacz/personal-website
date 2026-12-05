@@ -1,7 +1,13 @@
 ---
 import '../styles/base.css';
-interface Props { title: string; locale?: 'en' | 'pl' }
-const { title, locale = 'en' } = Astro.props;
+interface Props { title: string; locale?: 'en' | 'pl'; translationHref?: string }
+const { title, locale = 'en', translationHref } = Astro.props;
+const pl = locale === 'pl';
+const home = pl ? '/pl/' : '/';
+const atHome = Astro.url.pathname === home;
+const currentHref = Astro.url.pathname === '/404/' ? '/404.html' : Astro.url.pathname;
+const alternate = translationHref ?? (pl ? '/' : '/pl/');
+const future = pl ? ['Doświadczenie', 'Artykuły', 'Playground', 'O mnie', 'Kontakt', 'CV', 'Wyszukiwanie'] : ['Experience', 'Writing', 'Playground', 'About', 'Contact', 'CV', 'Search'];
 ---
 <!doctype html>
 <html lang={locale}>
@@ -9,12 +15,47 @@ const { title, locale = 'en' } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>{title} — Foundation fixture</title>
+    <title>{title} — {pl ? 'Przykład syntetyczny' : 'Synthetic fixture'}</title>
+    {translationHref && <link rel="alternate" hreflang={pl ? 'en' : 'pl'} href={alternate} />}
   </head>
   <body>
-    <a href="#main">{locale === 'pl' ? 'Przejdź do treści' : 'Skip to content'}</a>
-    <header><nav aria-label={locale === 'pl' ? 'Główna' : 'Main'}><a href="/">English</a> · <a href="/pl/">Polski</a></nav></header>
-    <main id="main"><slot /></main>
-    <footer><p>{locale === 'pl' ? 'Syntetyczny szkielet testowy. To nie jest publiczne portfolio.' : 'Synthetic foundation fixture. This is not a public portfolio.'}</p></footer>
+    <a class="skip-link" href="#main">{pl ? 'Przejdź do treści' : 'Skip to content'}</a>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="wordmark" href={home} aria-current={atHome ? 'page' : undefined}><span aria-hidden="true">SI /</span>Szymon Iwacz</a>
+          <div class="utilities">
+            <nav class="locale-links" aria-label={pl ? 'Język' : 'Language'}>
+              <a href={pl ? alternate : currentHref} lang="en" hreflang="en" aria-current={!pl ? 'page' : undefined}>English</a>
+              <a href={pl ? currentHref : alternate} lang="pl" hreflang="pl" aria-current={pl ? 'page' : undefined}>{!pl && !translationHref ? 'Polski · strona główna' : 'Polski'}</a>
+            </nav>
+            <div class="theme-control" hidden>
+              <label for="theme">{pl ? 'Motyw' : 'Theme'}</label>
+              <select id="theme" name="theme">
+                <option value="system">{pl ? 'Systemowy' : 'System'}</option>
+                <option value="light">{pl ? 'Jasny' : 'Light'}</option>
+                <option value="dark">{pl ? 'Ciemny' : 'Dark'}</option>
+              </select>
+            </div>
+            <button id="menu-toggle" aria-controls="main-navigation" aria-expanded="false" hidden>{pl ? 'Menu nawigacji' : 'Navigation menu'}</button>
+          </div>
+        </div>
+        <nav id="main-navigation" aria-label={pl ? 'Główna' : 'Main'}>
+          <ul class="nav-list">
+            <li><a href={`${home}#examples`}>{pl ? 'Przykłady projektów' : 'Project examples'}</a></li>
+            {future.map(label => <li><span class="unavailable">{label} · {pl ? 'niedostępne' : 'unavailable'}</span></li>)}
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="container" tabindex="-1"><slot /></main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>{pl ? 'Syntetyczny szkielet testowy. To nie jest publiczne portfolio.' : 'Synthetic foundation fixture. This is not a public portfolio.'}</p>
+        <p>{pl ? 'Bez JavaScript treść i nawigacja pozostają dostępne; motyw odpowiada ustawieniom systemu.' : 'Without JavaScript, content and navigation remain available; the theme follows your system.'}</p>
+        <a href={home}>{pl ? 'Strona główna przykładu' : 'Fixture home'}</a>
+      </div>
+    </footer>
+    <script>import '../scripts/controls';</script>
   </body>
 </html>

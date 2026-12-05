@@ -114,3 +114,13 @@ with a separate local start instruction required before implementation. Research
 sources, IDs, owner ratings and phase order are unchanged. All choices remain
 reversible when implementation or validation later
 reveals issues. Product principles live in [Product Context](product-context.md).
+
+
+## G02 execution update
+
+D-028 locally starts Goal #10 after bootstrap #17 and G01 #19 merged to main
+with successful prerequisite CI. The selected synthetic editorial layouts,
+tokens, native menu/theme and accessibility/asset checks are implemented for
+review; [design-system evidence](../../docs/design-system.md) records actual scope
+and outstanding manual checks. G03–G08, human merge, empirical/publication and
+release gates remain separate. Earlier status paragraphs are historical snapshots.

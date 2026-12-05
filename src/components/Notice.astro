@@ -1,0 +1,8 @@
+---
+interface Props { title: string; state?: 'normal' | 'empty' | 'stale' | 'unavailable' | 'error' }
+const { title, state = 'normal' } = Astro.props;
+---
+<aside class="notice" data-state={state} aria-label={title}>
+  <strong>{title}</strong>
+  <p><slot /></p>
+</aside>

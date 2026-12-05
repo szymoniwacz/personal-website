@@ -1,3 +1,4 @@
+import { gzipSync } from 'node:zlib';
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve, relative, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,12 +9,18 @@ const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const expected = new Set(['index.html', 'pl/index.html', '404.html', ...releaseContent(fixtures).map(entry => `${routeFor(entry).slice(1)}index.html`)]);
 const files = await readdir(root, { recursive: true, withFileTypes: true });
 const html = new Map<string, string>();
+let cssBytes = 0;
+let jsBytes = 0;
 for (const file of files) {
   if (!file.isFile()) continue;
   const path = relative(root, join(file.parentPath, file.name));
-  if (!expected.has(path) && !/^_astro\/[a-zA-Z0-9_.-]+\.css$/.test(path)) throw new Error(`Unexpected static output: ${path}`);
+  if (!expected.has(path) && !/^_astro\/[a-zA-Z0-9_.-]+\.(?:css|js)$/.test(path)) throw new Error(`Unexpected static output: ${path}`);
   const text = await readFile(resolve(root, path), 'utf8');
-  if (/PUBLIC-SAFE-DRAFT-SENTINEL|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(text)) throw new Error(`Forbidden content in ${path}`);
+  // Only Astro-owned external modules are allowed; inline scripts remain forbidden.
+  const inspected = text.replace(/<script type="module" src="\/_astro\/[a-zA-Z0-9_.-]+\.js"><\/script>/g, '');
+  if (/PUBLIC-SAFE-DRAFT-SENTINEL|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(inspected)) throw new Error(`Forbidden content in ${path}`);
+  if (path.endsWith('.css')) cssBytes += gzipSync(text).byteLength;
+  if (path.endsWith('.js')) jsBytes += gzipSync(text).byteLength;
   if (path.endsWith('.html')) {
     html.set(path, text);
     if (!text.includes('noindex, nofollow') || !/<html lang="(en|pl)"/.test(text)) throw new Error(`Missing fixture metadata: ${path}`);
@@ -35,3 +42,8 @@ for (const [path, text] of html) {
   }
 }
 console.log(`Static output valid: ${html.size} routes, local links/anchors/assets, no draft or remote runtime`);
+
+// Conservatively include every emitted CSS/JS asset, even if not used by home.
+const homeBytes = gzipSync(html.get('index.html')!).byteLength + cssBytes + jsBytes;
+if (cssBytes > 40 * 1024 || jsBytes > 50 * 1024 || homeBytes > 500 * 1024) throw new Error('Provisional initial asset budget exceeded');
+console.log(`Gzip bytes (all emitted assets): CSS=${cssBytes}, JS=${jsBytes}; home HTML + all assets=${homeBytes}. Excludes HTTP headers/cache; not CWV or field evidence.`);

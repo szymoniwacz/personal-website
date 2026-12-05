@@ -5,10 +5,11 @@ outcomes, not an implemented website or validated research findings.
 
 ## Current implementation status
 
-D-027 explicitly starts local Goal #9 after merged bootstrap PR #17. A synthetic
-Astro/strict-TS scaffold now exists, with actual commands and compatibility limits
-in [foundation evidence](../../docs/foundation.md). Only G01 is authorized here;
-no full product/empirical acceptance, publication clearance or deployment follows.
+D-028 starts local Goal #10 after merged bootstrap #17 and G01 #19. The synthetic
+Astro/strict-TS scaffold now has the selected design system, localized layouts,
+theme/menu controls and bounded token/axe/browser checks. See [design-system
+evidence](../../docs/design-system.md) and [foundation commands](../../docs/foundation.md).
+No full product/empirical acceptance, publication clearance or deployment follows.
 Earlier preparation-only paragraphs below are historical authorization context.
 
 ## Product

@@ -1,6 +1,6 @@
 # Project Requirements
 
-Delegated planning baseline, 2026-12-04, D-018–D-026; G01 now supplies synthetic foundation evidence only; no full product requirement
+Delegated planning baseline, 2026-12-04, D-018–D-026; G01/G02 now supply bounded synthetic implementation evidence; no full product requirement
 or empirical outcome is claimed complete. This is the canonical requirements and
 validation register. [Blueprint](../../docs/planning/preimplementation-blueprint.md)
 owns design detail and alternatives. Historical Q/FC/PE/EVD/REC/HYP records retain
@@ -82,7 +82,7 @@ for HYP-001–008 remain required, with no hypothesis marked tested.
 | VAL-007 | Stage 14: 2–3 relevant evaluators, including pilot, find role/CV/contact and contribution evidence; distinguish synthetic results. Use RV-01–RV-10 to inform neutral tasks, including database reasoning, technology-scope and synthetic-result interpretation. Record completion, misunderstanding and friction. Any failure revises design; small sample gives no statistical proof. | DG-01/02/08; separately authorized collection only after consent, private storage, access, retention/deletion and capacity readiness. If unavailable, retain unresolved efficacy; no validated-success claim. REQ-001/009 plus all affected journeys. |
 | VAL-008 | Review each PE-linked fact, dates, individual/team/AI contribution, maturity, exact wording, confidentiality and rights; check assets, EXIF removal and reviewed CV equivalence. Future schema/output checks reject unapproved publication, confidential assets and private metadata. RV-01–08/10 supply claim-attribution review scenarios; use public evidence and approved sources, never raw recruitment feedback. PE-027/034 updates do not clear publication or other credentials. | DG-03, D-017; source classes are not permissions. Applies to every public item, including Git; no private drafts committed. REQ-002–007/018. |
 | VAL-009 | Future route/anchor/translation/feed/metadata checks: EN root, PL prefix, accurate lang/alternate URLs, no draft indexing or false fallback. | REQ-005/008/017; production canonical domain config deferred to stage 15. |
-| VAL-010 | Automated axe plus manual keyboard, visible focus, screen reader, 200% zoom, 320 CSS px reflow, contrast and reduced motion; theme and mobile component states. Add G02 automated token checks against the [calculated pairs](../../docs/planning/research-validation-addendum.md#2-calculated-design-token-validation); test actual hover/focus/active/selected/disabled/error, text overlays, adjacent colors and forced colors separately. | REQ-010/019, WCAG 2.2 AA target; tools alone are insufficient. Stage 13 checks and stage 14 evaluation remain unperformed. |
+| VAL-010 | Automated axe plus manual keyboard, visible focus, screen reader, 200% zoom, 320 CSS px reflow, contrast and reduced motion; theme and mobile component states. Add G02 automated token checks against the [calculated pairs](../../docs/planning/research-validation-addendum.md#2-calculated-design-token-validation); test actual hover/focus/active/selected/disabled/error, text overlays, adjacent colors and forced colors separately. | REQ-010/019, WCAG 2.2 AA target; tools alone are insufficient. G02 fixture token/axe/browser evidence and remaining manual checks are recorded in [design-system evidence](../../docs/design-system.md); stage 14 evaluation remains unperformed. |
 | VAL-011 | After stage 13 authority: locked offline build after installation, content/route/link checks, pure logic tests, cross-browser Chromium/Firefox/WebKit e2e; no-JS core, search/FAQ unknowns, snapshot staleness, deterministic demo/reset/text fallback. Exercise RV-01–RV-10 as future route/content fixtures and e2e scenarios, with truthful evidence/synthetic labels; RV-04 includes both new prepared database examples. G01 must first select supported versions, lock dependencies and record actual build/typecheck/test commands and results before subsequent product tasks; use synthetic fixtures only. The supplied isolated npm EAI_AGAIN probe was not a repository test or compatibility result. Review editing/rollback docs. | REQ-011–014/021/023/024; Node/package/browser versions pinned then, no mandatory remote calls, no deployment job. |
 | VAL-012 | Reproducible prelaunch lab profile records device/network/tool versions and compressed JS/CSS/home transfer budgets. Post-launch field p75 LCP/INP/CLS by device only if sufficient data. | REQ-020; budgets provisional, lab is not field evidence; low traffic or absent measurements remain unknown. |
 | VAL-013 | Dependency/secret/output review, safe rendering, allowlisted links, no tracking/private calls by default. LLM extension requires provider/budget/threat/factuality/abuse/privacy review; newsletter/scheduling requires separate consent and operations review. | REQ-015/016/022; workflow leak check is not a full secret scan. Services remain disabled/deferred. |
@@ -179,9 +179,10 @@ not grant publication, empirical acceptance, subsequent goal execution or launch
 | Bootstrap markers removed | pass in project-owned files | Private templates/adapter fixtures retained |
 | License and ownership decided | pass | MIT retained; real assets/claims still need separate rights clearance |
 | CI, branch rules, and approvals decided | pass as policy | Adapter retained; Ubuntu product validation; signed branch/human merge, no permissions/settings change |
-| Project ready for first product task | G01 foundation implemented, review pending | Bootstrap merged; explicit local start; local validation passes. Linux/browser evidence and PR review recorded in handoff; G02 requires its own dependency preflight after merge |
+| Project ready for first product task | G01 merged; G02 implemented for review | Bootstrap #17/G01 #19 merged with successful CI; D-028 explicitly starts G02 after READY dependency preflight. See design-system evidence; later goals need their own checks |
 
-No local browser success is claimed: Playwright rejects macOS 12. Host Node runs,
+G01 bundled-browser execution was unavailable: Playwright rejects macOS 12.
+G02 records separately observed system-Chrome results in design-system evidence. Host Node runs,
 but vendor-EOL OS support is excluded by upstream policy. Linux CI is the supported
 browser validation boundary; no platform limit is silently waived.
 
@@ -197,3 +198,12 @@ Unresolved release-only content, domain/operations and empirical questions do no
 by themselves block a safe synthetic-fixture local foundation. This distinction
 does not mark the project ready or waive actual G01 checks, claim publication
 (including Git) or DG-02 collection gates. REQ-014 remains deterministic; no LLM.
+
+
+## G02 bounded implementation evidence
+
+D-028 authorizes only local Goal #10 through a signed reviewed PR after merged
+G01. [Design-system evidence](../../docs/design-system.md) records REQ-001/008/010/
+019/020/022 fixture coverage and VAL-009/010/012 limits. Manual screen-reader and
+browser-UI zoom, full content/journeys, empirical acceptance, publication and
+release gates remain open. No full requirement completion or WCAG claim follows.
