@@ -1,18 +1,18 @@
 # Scope
 
-Current authority: D-034, explicit local execution of Agent Goal #16 after merged
-bootstrap #17 and G01–G07 #19–25, verified on main `8be99d8` with passing PR and
-post-merge CI. Integrate and validate the synthetic capabilities, independently
-review and open one signed PR. Human merge; no auto-merge or deployment.
-D-001–D-033 retain their historical authority and publication/research boundaries.
+Current authority: D-035, local execution of Goal #27 after #16 / PR #26 merged
+into main `a922c98` with passing checks. Extend factual professional-content
+support, reconcile G09–G14, validate, independently review and open a signed PR.
+Human merge only. D-001–D-034 retain their historical boundaries.
 
 ## In scope now
 
-- Integration checks, Polish search type labels, initial saved-theme rendering,
-  Playwright compatibility reassessment and repeatable prelaunch lab budgets.
-- P0/P1 requirement and RV scenario evidence, honest stage 14 readiness and release
-  gates; review publication/output, editing, translation, approval and recovery.
-- Preserve all scanners, browser engines, budgets, source IDs and empirical limits.
+- Individually cleared bilingual chronology/cases with month dates, ongoing work,
+  explicit provenance, contribution and limitations; negative publication tests.
+- Canonical `/experience/[slug]/` case routes, static navigation and language pairing.
+- Omit uncleared candidate copy; retain truthful unavailable states. The supplied
+  local input and unapproved drafts must not enter public Git.
+- Project-owned roadmap/decision reconciliation and remaining factual/release gates.
 
 ## Deferred and excluded
 

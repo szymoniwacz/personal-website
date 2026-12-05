@@ -6,7 +6,8 @@ console.log(`Content valid: ${releaseContent(fixtures).length} approved syntheti
 
 import core from '../src/content/core.json' with { type: 'json' };
 import { releaseCore } from '../src/lib/core.ts';
-console.log(`Content core valid: ${releaseCore(core).items.length} synthetic release items`);
+const releasedCore = releaseCore(core);
+console.log(`Content core valid: ${releasedCore.items.filter(item => item.maturity === 'synthetic').length} synthetic / ${releasedCore.items.filter(item => item.maturity === 'factual').length} factual release items`);
 
 import writing from '../src/content/writing.json' with { type: 'json' };
 import { releaseWriting } from '../src/lib/writing.ts';

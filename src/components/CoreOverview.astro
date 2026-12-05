@@ -2,22 +2,25 @@
 import SnapshotList from './SnapshotList.astro';
 import Notice from './Notice.astro';
 import { core } from '../lib/core-registry';
-import { sourceAnchor, scopeLabel, chronology, coreRoute, labels } from '../lib/core';
+import { approvedSourceUrl, sourceAnchor, scopeLabel, chronology, coreRoute, labels } from '../lib/core';
 import type { Section } from '../lib/core';
 import type { Locale } from '../lib/content';
 interface Props { section: Section; locale: Locale }
 const { section, locale } = Astro.props;
 const pl = locale === 'pl';
 const kind = section === 'projects' ? 'project' : section;
-const examples = chronology(core.items.filter(item => item.locale === locale && item.kind === kind));
+const entries = core.items.filter(item => item.locale === locale && (item.kind === kind || (section === 'experience' && item.kind === 'case')));
+const factual = chronology(entries.filter(item => item.maturity === 'factual'));
+const examples = chronology(core.items.filter(item => item.locale === locale && (item.kind === kind || (section === 'experience' && item.kind === 'case')) && item.maturity === 'synthetic'));
 ---
 <h1>{labels[locale][section]}</h1>
-<p class="lead">{pl ? 'Syntetyczny szkielet treści. Brak zatwierdzonych danych zawodowych.' : 'Synthetic content core. No approved career material is available.'}</p>
-{section === 'evidence' ? <section><h2>{pl ? 'Źródła przykładów' : 'Example sources'}</h2><p>{pl ? 'Te zapisy służą wyłącznie do testowania odnośników. Nie są źródłami faktów o właścicielu.' : 'These records test links only. They are not factual sources about the owner.'}</p>{core.sources.filter(source => source.locale === locale).map(source => <article id={sourceAnchor(source)} class="panel"><h3>{source.title}</h3><p>{source.statement}</p><p class="meta">{source.id}</p></article>)}</section> : <>
-  <Notice state="unavailable" title={section === 'cv' ? (pl ? 'CV właściciela · niedostępne' : 'Owner CV · unavailable') : (pl ? 'Zatwierdzone materiały · niedostępne' : 'Approved material · unavailable')}>
+<p class="lead">{section === 'evidence' ? (pl ? 'Pochodzenie materiałów i ograniczenia dowodów.' : 'Material provenance and evidence limitations.') : factual.length ? (pl ? 'Zatwierdzone materiały zawodowe i osobno oznaczone przykłady.' : 'Cleared professional material and separately labeled examples.') : pl ? 'Syntetyczny szkielet treści. Brak zatwierdzonych danych zawodowych.' : 'Synthetic content core. No approved career material is available.'}</p>
+{section === 'evidence' ? <section><h2>{pl ? 'Źródła i zakres dowodów' : 'Sources and evidence scope'}</h2><p>{pl ? 'Źródła syntetyczne służą wyłącznie do testów. Materiały faktyczne zachowują własne pochodzenie i ograniczenia.' : 'Synthetic sources are test records only. Factual material retains its own provenance and limitations.'}</p>{core.sources.filter(source => source.locale === locale).map(source => <article id={sourceAnchor(source)} class="panel"><h3>{source.title}</h3><p>{source.statement}</p>{source.maturity === 'factual' && <><p>{source.evidenceClass === 'owner-reported' ? (pl ? 'Relacja właściciela · bez niezależnej weryfikacji' : 'Owner-reported · not independently verified') : (pl ? 'Publiczny artefakt · ograniczony zakres dowodu' : 'Public artifact · bounded evidence')}</p>{approvedSourceUrl(source) && <a href={approvedSourceUrl(source)!} rel="noreferrer">{pl ? 'Zatwierdzone źródło' : 'Approved source'}</a>}</>}<p class="meta">{source.id}{source.claimIds && ` · ${source.claimIds.join(" · ")}`}</p></article>)}</section> : <>
+  {factual.length === 0 && <Notice state="unavailable" title={section === 'cv' ? (pl ? 'CV właściciela · niedostępne' : 'Owner CV · unavailable') : (pl ? 'Zatwierdzone materiały · niedostępne' : 'Approved material · unavailable')}>
     {section === 'cv' ? (pl ? 'Brak zatwierdzonego PDF i równoważnego HTML. REQ-007 pozostaje blokadą wydania. Nie ma aktualnej wersji CV do pobrania.' : 'No approved PDF or equivalent HTML CV. REQ-007 remains a release blocker. There is no current CV version to download.') : section === 'contact' ? (pl ? 'Email, LinkedIn i GitHub wymagają osobnego zatwierdzenia. Brak aktywnych odnośników kontaktowych, formularza i rezerwacji.' : 'Email, LinkedIn and GitHub each await individual approval. No direct contact links, form or scheduling are available.') : section === 'about' ? (pl ? 'Biografia, zainteresowania i zdjęcia wymagają osobnego zatwierdzenia. Nie opublikowano zdjęcia ani danych EXIF.' : 'Biography, interests and photographs await individual approval. No photograph or EXIF data is published.') : (pl ? 'Brak zatwierdzonych wpisów nie oznacza braku doświadczenia.' : 'The absence of approved items makes no claim about experience.')}
-  </Notice>
+  </Notice>}
   {section === 'cv' && <p class="meta">{pl ? 'Status sprawdzony' : 'Availability reviewed'}: <time datetime="2026-12-05">2026-12-05</time> · {pl ? 'wersja CV: brak' : 'CV version: unavailable'}</p>}
+  {factual.length > 0 && <section><h2>{pl ? 'Zatwierdzone materiały zawodowe' : 'Cleared professional material'}</h2><ol class="timeline">{factual.map(item => <li><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role}</p><p><time datetime={item.start}>{item.start}</time> – {item.end ? <time datetime={item.end}>{item.end}</time> : (pl ? 'obecnie' : 'present')}</p></article></li>)}</ol></section>}
   {examples.length > 0 && <section><h2>{pl ? 'Wyłącznie fikcyjne przykłady' : 'Fictional examples only'}</h2>{section === 'projects' && <form data-project-filters hidden>
     <label for="project-stack">{pl ? 'Technologie' : 'Technology'}</label><select id="project-stack" name="stack"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(examples.flatMap(item => item.stack))].sort().map(stack => <option>{stack}</option>)}</select>
     <label for="project-scope">{pl ? 'Kontekst' : 'Context'}</label><select id="project-scope" name="scope"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(examples.map(item => item.scope))].sort().map(scope => <option value={scope}>{scopeLabel(scope, locale)}</option>)}</select>

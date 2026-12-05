@@ -8,6 +8,13 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+G09 adds [factual professional-content support](docs/professional-content.md),
+month-level chronology, explicit public clearance/provenance checks and canonical
+case routes. No supplied candidate had established item-level publication
+clearance; the corpus remains synthetic and unavailable states remain truthful.
+The [roadmap](.ai/project/roadmap.md#g09g14-factual-content-follow-up-sequence)
+records the additional G09–G14 sequence; later goals require separate starts.
+
 G08 integrates the synthetic capabilities and records [stage 14 readiness and
 release gates](docs/integration-readiness.md), including requirement/RV evidence,
 Polish search type labels, initial saved-theme rendering, browser compatibility
