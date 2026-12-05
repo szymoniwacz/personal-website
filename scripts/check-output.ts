@@ -2,14 +2,11 @@ import { gzipSync } from 'node:zlib';
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve, relative, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import fixtures from '../src/content/fixtures.json' with { type: 'json' };
-import { releaseContent, routeFor } from '../src/lib/content.ts';
+import { releasePages, absolute, counterpart, feedRoute, rss, sitemap } from '../src/lib/release.ts';
 
-import core from '../src/content/core.json' with { type: 'json' };
-import { releaseCore, coreRoute, sectionRoute, sections } from '../src/lib/core.ts';
-
+const xmlOutputs: Record<string, string> = { 'rss.xml': rss('en'), 'pl/rss.xml': rss('pl'), 'sitemap.xml': sitemap() };
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
-const expected = new Set(['index.html', 'pl/index.html', '404.html', ...(['en', 'pl'] as const).flatMap(locale => sections.map(section => `${sectionRoute(locale, section).slice(1)}index.html`)), ...releaseCore(core).items.map(item => `${coreRoute(item).slice(1)}index.html`), ...releaseContent(fixtures).map(entry => `${routeFor(entry).slice(1)}index.html`)]);
+const expected = new Set(['404.html', ...releasePages.map(page => `${page.path.slice(1)}index.html`)]);
 const files = await readdir(root, { recursive: true, withFileTypes: true });
 const html = new Map<string, string>();
 let cssBytes = 0;
@@ -17,11 +14,26 @@ let jsBytes = 0;
 for (const file of files) {
   if (!file.isFile()) continue;
   const path = relative(root, join(file.parentPath, file.name));
-  if (!expected.has(path) && !/^_astro\/[a-zA-Z0-9_.-]+\.(?:css|js)$/.test(path)) throw new Error(`Unexpected static output: ${path}`);
+  if (!expected.has(path) && !(path in xmlOutputs) && !/^_astro\/[a-zA-Z0-9_.-]+\.(?:css|js)$/.test(path)) throw new Error(`Unexpected static output: ${path}`);
   const text = await readFile(resolve(root, path), 'utf8');
+  if (path in xmlOutputs) {
+    if (text !== xmlOutputs[path] || /WRITING-DRAFT-SENTINEL|excluded-writing-draft/.test(text)) throw new Error(`Incorrect XML output: ${path}`);
+    continue;
+  }
+  const page = releasePages.find(page => `${page.path.slice(1)}index.html` === path);
+  let safeText = text;
+  if (page) {
+    const other = counterpart(page);
+    const metadata = [`<link rel="canonical" href="${absolute(page.path)}">`, ...(other ? [page, other].map(alt => `<link rel="alternate" hreflang="${alt.locale}" href="${absolute(alt.path)}">`) : [])];
+    for (const tag of metadata) {
+      if (safeText.split(tag).length !== 2) throw new Error(`Missing or duplicate metadata: ${path}`);
+      safeText = safeText.replace(tag, '');
+    }
+    if (!text.includes(`<html lang="${page.locale}"`) || !text.includes(`href="${feedRoute(page.locale)}"`)) throw new Error(`Incorrect locale/feed: ${path}`);
+  }
   // Only Astro-owned external modules are allowed; inline scripts remain forbidden.
-  const inspected = text.replace(/<script type="module" src="\/_astro\/[a-zA-Z0-9_.-]+\.js"><\/script>/g, '');
-  if (/PUBLIC-SAFE-DRAFT-SENTINEL|CORE-DRAFT-SENTINEL|excluded-core-draft|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(inspected)) throw new Error(`Forbidden content in ${path}`);
+  const inspected = safeText.replace(/<script type="module" src="\/_astro\/[a-zA-Z0-9_.-]+\.js"><\/script>/g, '');
+  if (/WRITING-DRAFT-SENTINEL|excluded-writing-draft|PUBLIC-SAFE-DRAFT-SENTINEL|CORE-DRAFT-SENTINEL|excluded-core-draft|excluded-draft|\.ai-template|\.ai\/|sourceMappingURL|https?:\/\/|<script\b|<iframe\b/i.test(inspected)) throw new Error(`Forbidden content in ${path}`);
   if (path.endsWith('.css')) cssBytes += gzipSync(text).byteLength;
   if (path.endsWith('.js')) jsBytes += gzipSync(text).byteLength;
   if (path.endsWith('.html')) {
@@ -29,11 +41,18 @@ for (const file of files) {
     if (!text.includes('noindex, nofollow') || !/<html lang="(en|pl)"/.test(text)) throw new Error(`Missing fixture metadata: ${path}`);
   }
 }
+for (const path of Object.keys(xmlOutputs)) if (!files.some(file => file.isFile() && relative(root, join(file.parentPath, file.name)) === path)) throw new Error(`Missing XML output ${path}`);
 for (const path of expected) if (!html.has(path)) throw new Error(`Missing route: ${path}`);
 // Bounded to this foundation's generated, quoted href/src/id attributes.
 for (const [path, text] of html) {
   for (const match of text.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
     const link = match[1]!;
+    if (link.startsWith('https://preview.invalid/')) {
+      const page = releasePages.find(page => `${page.path.slice(1)}index.html` === path);
+      if (!page || ![absolute(page.path), ...(counterpart(page) ? [absolute(counterpart(page)!.path)] : [])].includes(link)) throw new Error(`Unexpected absolute URL in ${path}`);
+      // Only metadata tags were removed before the stricter forbidden-content check.
+      continue;
+    }
     if (!link.startsWith('/') && !link.startsWith('#')) throw new Error(`Non-local link in ${path}: ${link}`);
     const [urlPath, anchor] = link.split('#');
     const target = urlPath ? (urlPath.endsWith('/') ? `${urlPath.slice(1)}index.html` : urlPath.slice(1)) : path;

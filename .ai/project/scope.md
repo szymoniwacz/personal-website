@@ -1,24 +1,24 @@
 # Scope
 
-Current authority: D-029, explicit local execution of Agent Goal #11 after merged
-bootstrap #17 and G02 #20. Implement the synthetic content core, validate, review
-and open one signed PR. Human merge; no auto-merge or deployment.
-D-025–D-028 remain historical bootstrap/foundation/design authority.
+Current authority: D-030, explicit local execution of Agent Goal #12 after merged
+bootstrap #17 and G03 #21. Implement synthetic writing/locales and fixture metadata,
+validate, review and open one signed PR. Human merge; no auto-merge or deployment.
+D-025–D-029 remain historical bootstrap/foundation/design/content authority.
 
 ## In scope now
 
-- Static bilingual overview, experience, project/case, About, Contact and HTML CV
-  example templates with explicit unavailable real-content states.
-- Strict synthetic source/contribution/chronology/release checks, desk-derived
-  navigation tests, editing and item-level publication documentation.
-- Relevant project evidence updates; no private workflow changes.
+- Synthetic writing indexes/articles, explicit optional article translations and
+  bilingual core routing/metadata using approved synthetic release registries.
+- Language RSS, sitemap and canonical/alternate checks with a non-production
+  fixture origin and noindex; date/slug/language failure tests and RV-09.
+- Editing/translation/review documentation and project evidence updates.
 
 ## Deferred and excluded
 
 - Domain operation/ownership/DNS, provider, actual hosting costs/budget and
   deployment return with owner after building, before stage 15 (D-022).
   D-014 initial domain selection and no initial ruby.pl integration remain intact.
-- G04–G08 implementation, final personal content/CV/assets, search/demos,
+- G05–G08 implementation, final personal content/CV/assets, search/demos,
   live integrations and production release settings.
 - P3 empirical closeout, participant outreach/recruitment or collection, purchases,
   accounts/services, public website content approval, launch and merge.
