@@ -80,8 +80,9 @@ decisions explicitly distinguishable.
 
 - Main stack: delegated Astro static output + strict TypeScript + semantic HTML/
   custom CSS/native enhancements, D-021; no stack installed or code created.
-- Important commands: No website build, test, or deployment commands are
-  established by this task.
+- Important commands: existing adapter validation commands are in README.
+  Website setup/dev/build/test/lint/typecheck and pinned versions are explicitly
+  deferred to G01 under the greenfield bootstrap rule; no command is invented.
 - Important boundaries: Project context is maintained in the project-specific
   overlay. Private AI workflow material must remain private and must not be
   included in public website content or published assets.
@@ -95,7 +96,8 @@ decisions explicitly distinguishable.
   language strategy.
 
 The following D-014–D-016 scope statements describe historical import tasks;
-D-018 supplies current planning authority through stage 12 only.
+D-018 supplied planning authority through stage 12; current D-025/D-026
+now permit local bootstrap and issue preparation, with implementation still stopped.
 
 - D-014 authorizes importing the owner-approved P3 handoff, updating documentation
   and roadmap, validation, independent review and a review-ready PR. P3 is partial;
@@ -142,16 +144,29 @@ preserves the original candidate capture, including the Interactive Engineering
 Playground idea; selected mappings now live in
 [requirements](../docs/project-requirements.md). The [gap register](../../docs/research/discovery-gaps.md)
 retains dependent evidence and approval gates. D-018 now permits a reversible
-planning baseline through P9 (stage 12); stage 13 remains unauthorized. No
-empirical P3 closeout, publication waiver or implementation follows.
+planning baseline through P9 (stage 12); D-025/D-026 now extend preparation
+to stage 13 bootstrap and G01–G08 backlog only. No empirical P3 closeout,
+publication waiver or product implementation follows.
 
 ## Local foundation and release gates
 
-G01 remains a future task after merge, separate stage 13 authority and bootstrap
-readiness. It must use synthetic fixtures, resolve supported versions, lock
+Stage 13 is authorized for local preparation, not immediate execution. G01
+remains a future task after bootstrap human review/merge, readiness checks and
+a separate explicit local start instruction. It must use synthetic fixtures, resolve supported versions, lock
 packages and run/record actual build, typecheck and tests before subsequent
 product tasks. A supplied separate-environment npm DNS failure is not evidence
 of Astro incompatibility or repository failure. Domain control, hosting cost and
 deployment investigations remain deferred under D-022 and do not by themselves
 block this safe local foundation. No private collection, content publication,
 credential approval, merge or deployment follows from this documentation update.
+
+## Bootstrap and execution policy
+
+[Stage 13 bootstrap](../../docs/planning/stage13-bootstrap.md) records the current
+check evidence and prepared goals. The project-owned TypeScript/Astro profile,
+product README/agent role, vision/glossary and existing MIT ownership are recorded
+under D-026. Product commands/scaffold are deferred to G01; no implementation,
+cloud executor or Project Execution issue is created. Existing PR CI remains
+validation. Signed reviewed branches and human merge are policy; the protection
+API reported main unprotected, and no setting was changed. Rights, privacy,
+empirical and release gates persist independently of this preparation.

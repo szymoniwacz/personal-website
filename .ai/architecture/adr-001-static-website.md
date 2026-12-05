@@ -1,5 +1,11 @@
 # ADR-001 — Static website with isolated local enhancements
 
+Current preparation boundary: D-025/D-026 now authorize local bootstrap/backlog
+only, documented in the [bootstrap record](../../docs/planning/stage13-bootstrap.md).
+The architecture remains unimplemented; G01 owns actual scaffold/version/command
+checks after bootstrap review/merge and a separate explicit local instruction.
+Historical decision/evidence scopes below remain unchanged.
+
 Date: 2026-12-04. Status: selected delegated design baseline under D-018/D-021;
 not implemented, benchmarked, compatibility-tested or a deployment decision.
 

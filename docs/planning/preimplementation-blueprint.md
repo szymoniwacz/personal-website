@@ -1,5 +1,11 @@
 # Personal website — pre-implementation blueprint
 
+> Current stage 13 boundary — D-025/D-026 authorize local bootstrap and G01–G08
+> Agent Goal preparation. [Bootstrap/goal index](stage13-bootstrap.md) records
+> readiness, greenfield command deferral and issues. No implementation starts here;
+> bootstrap human review/merge and a separate local start instruction remain.
+> Historical source/import statements below retain their original scope and IDs.
+
 > Current refinement — D-023/D-024 imports the [research validation addendum](research-validation-addendum.md).
 > It owns the bounded contrast calculation and RV desk-scenario record; sections
 > 11/12 and G01/G02/G06 below incorporate its selected refinements. Historical

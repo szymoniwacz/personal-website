@@ -32,6 +32,8 @@ completed research or discovery.
 | D-022 | Defer domain operation/ownership/DNS, hosting/provider selection, actual hosting costs and budget, production configuration and deployment until after building, returning with the owner before stage 15 launch. Retain D-014's initial domain szymon.iwacz.pl and no initial ruby.pl integration. No domain control, free-tier eligibility, paid commitment or deployment readiness is assumed. | Owner's explicit current deferral and SRC-097; does not block this documentation task or mandate deployment before local building. Stage 13 still needs separate authority/readiness. |
 | D-023 | Import SRC-103 into existing PR #8 at matched head 83aff8c, reconcile affected documentation, validate, independently review, sign a forward commit and push. Preserve D-001–D-022, source/claim/requirement/hypothesis IDs, research limitations and publication gates. Distinguish supplied private-material synthesis and failed npm probe from fresh public-source checks and recalculated token ratios. No merge, deployment, stage 13 code, outreach/collection or purchase. | Owner's explicit import/resume brief and [addendum](../../docs/planning/research-validation-addendum.md), 2026-12-04; earlier private analysis is reported, not independently inspected. |
 | D-024 | Under delegated design authority, refine REQ-013/G06 with two small prepared educational examples (Rails query/eager-loading and migration sequencing); retain existing demos, priority and G01–G08 order. Select contrast-safe button foregrounds, essential-border candidate, underlined inline links and adjacent-color focus checks from the addendum. Link RV-01–RV-10 desk scenarios and token/build checks to VAL-007/008/010/011. No user-tested design or live database/migration guarantee; larger labs stay optional. | SRC-103 sections 2–5; [requirements](../docs/project-requirements.md), [blueprint](../../docs/planning/preimplementation-blueprint.md); all eight HYP remain empirically untested. D-022 operational deferrals remain; separate stage 13 authority after merge and bootstrap readiness still required. |
+| D-025 | Authorize stage 13 preparation now: complete local readiness-safe project bootstrap and create G01–G08 Agent Goal issues with dependencies, requirement traces and acceptance criteria. No implementation starts in this task. No Project Execution issue, cloud executor setup/trigger, automatic delegation, merge, deployment, outreach/collection or purchase. Later goal execution requires a separate explicit local instruction, merged bootstrap and prerequisite verification. | Owner's explicit stage 13 authorization and local-only bootstrap/backlog brief; baseline main 15c9595, merged PR #8. |
+| D-026 | Retain existing MIT License and Copyright 2026 Szymon Iwacz for covered repository material; owner remains maintainer, with third-party/private/claim rights separate. Select project-owned personal-website TypeScript/Astro profile. Use canonical greenfield exception: defer real website commands, supported/pinned versions, scaffold and applicable product checks to G01; no placeholder packaging. Retain signed reviewed branches, human merge and existing adapter CI; no branch-protection or automation changes. | Existing LICENSE, accepted ADR-001/REQ baseline and bootstrap task; [bootstrap record](../../docs/planning/stage13-bootstrap.md), [active profile](../stack-profiles/personal-website.md). |
 
 ## Open decisions
 
@@ -102,3 +104,14 @@ incompatibility or this repository's test result. Foundation readiness is still
 pending: G01 must resolve versions and run actual fixture-only build/typecheck/tests
 under separate authority after merge. Domain, cost and deployment investigations
 are not prerequisites to that local foundation; they remain D-022 release gates.
+
+## Stage 13 preparation status
+
+D-025 supersedes earlier task-scoped “stage 13 not authorized” statements only
+for bootstrap and backlog preparation. Those historical decisions and supplied
+source records remain unchanged. D-026 records current project choices; readiness
+is for G01's synthetic-fixture scaffold, subject to bootstrap human review/merge
+and a separate local start instruction. All product requirements remain undelivered;
+no HYP/DG closes and no individual claim/asset gains permission. D-022 operational
+deferrals and DG-02 collection readiness remain. [Goal index](../../docs/planning/stage13-bootstrap.md)
+records all eight issue references and the ordered dependency chain.

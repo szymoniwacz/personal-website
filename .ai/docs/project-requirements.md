@@ -1,6 +1,6 @@
 # Project Requirements
 
-Delegated planning baseline, 2026-12-04, D-018–D-024; no product requirement is
+Delegated planning baseline, 2026-12-04, D-018–D-026; no product requirement is
 implemented or empirically validated. This is the canonical requirements and
 validation register. [Blueprint](../../docs/planning/preimplementation-blueprint.md)
 owns design detail and alternatives. Historical Q/FC/PE/EVD/REC/HYP records retain
@@ -23,9 +23,9 @@ analytics collection is assumed.
 ## First useful version and boundaries
 
 P0 is the core release scope; P1 is the enhanced first release after core and
-requires its own checks. P2 is separately gated. Stage 13 still requires explicit
-authority and project readiness. No runtime, scaffold, implementation issues,
-service, purchase, outreach or publication starts in this documentation task.
+requires its own checks. P2 is separately gated. D-025 authorizes stage 13
+bootstrap and issue preparation only; a separate local instruction is required to start a goal.
+No runtime, scaffold, service, purchase, outreach or publication starts here.
 Optional LLM, newsletter, appointment scheduling and live execution remain gated;
 contact form, accounts, production database and server are outside the core.
 
@@ -119,7 +119,8 @@ stage 15 work after building. Existing adapter CI and Git rules remain intact.
 `decided` here means a reversible delegated baseline, not empirical validation,
 publication approval, delivered behavior or permission to implement. Deferred
 items do not block this documentation task; they may gate later product/release
-work at the stated trigger. D-001–D-017 remain historical decisions unchanged.
+work at the stated trigger. D-001–D-024 remain historical decisions unchanged. D-025/D-026 authorize
+local bootstrap/backlog preparation and the greenfield command deferral only.
 
 | Area | Status | Value / notes | Link / location / return trigger |
 |---|---|---|---|
@@ -128,7 +129,7 @@ work at the stated trigger. D-001–D-017 remain historical decisions unchanged.
 | Outcomes | decided | Role, evidence, CV and contact accessible; no uplift promised | REQ-001–009; blueprint §7 |
 | Success criteria | decided | REQ acceptance and VAL methods; budgets provisional | REQ-001–024; VAL-007–013 |
 | First useful version | decided | P0 core, P1 enhanced release, P2 gated | Requirements table; D-020 |
-| Non-goals | decided | No implementation now; no core server/accounts/form; no private publication | Boundaries above; D-018/021 |
+| Non-goals | decided | No implementation now; no core server/accounts/form or private publication; no cloud execution or Project Execution issue | Boundaries above; D-021/025 |
 | Interfaces | decided | Static bilingual website, direct links, PDF/HTML CV, optional local UI | REQ-001–014; blueprint §10–11 |
 | Inputs and outputs | decided | Approved content/assets and synthetic fixtures → static output/index/feeds | Data section; blueprint §12 |
 | Architecture shape | decided | Astro static, strict TS, custom CSS, native enhancements | ADR-001; D-021 |
@@ -138,39 +139,52 @@ work at the stated trigger. D-001–D-017 remain historical decisions unchanged.
 | Integrations and failure handling | decided | Approved direct links, curated snapshots with stale fallback, local search | REQ-009/011/012; LLM gated REQ-015 |
 | Authentication and authorization | not-applicable | No visitor accounts or private API in core | REQ-009/022; blueprint §12 |
 | Secrets, privacy, and sensitive data | decided | No secrets/private corpus/tracking; item-level rights and approval | REQ-018/022; VAL-008/013 |
-| Language, framework, and dependencies | decided | Astro + strict TS + native DOM + custom CSS; npm lockfile | ADR-001; versions verified/pinned at authorized bootstrap |
-| Environments and deployment | deferred | Local static build planned; provider/deployment postponed after build | D-022; owner at stage 15, before launch |
+| Language, framework, and dependencies | decided | Astro + strict TS + native DOM + custom CSS; project profile selected; npm lockfile when scaffold exists | ADR-001; active profile below; G01 verifies/pins versions under greenfield exception |
+| Environments and deployment | decided | Local development/build/test only; production/domain/provider/deploy explicitly deferred under D-022 | D-025/026; G01 establishes local commands; owner returns to release operations after build, before stage 15 |
 | Configuration | decided | Local build config; public release domain set later, no browser token | REQ-017/021/022; stage 15 production config |
 | Logging, monitoring, and errors | deferred | Static 404 and UI stale/error states selected; production analytics/monitoring unknown | REQ-003/012/021; owner before stage 15 privacy/operations review |
-| Tests, lint, typecheck, performance | decided | Blueprint tooling intent and VAL gates, no product commands yet | REQ-019–024; VAL-010–013; bootstrap selects commands |
+| Tests, lint, typecheck, performance | decided | Existing adapter checks and planned product VAL gates; no website commands yet | REQ-019–024; G01 owns real commands/version compatibility and scaffold, G02–08 extend checks |
 | Scale, reliability, and cost | deferred | Static resilience and provisional budgets selected, actual load/cost unknown | REQ-020/021; D-022; owner before stage 15 |
-| Supported platforms and compatibility | deferred | Chromium/Firefox/WebKit and mobile planned; exact versions/Node LTS not pinned | VAL-011; verify macOS and Linux at authorized bootstrap |
+| Supported platforms and compatibility | deferred | Chromium/Firefox/WebKit/mobile intent; no scaffold to verify exact runtime/browser versions yet | G01 verifies local macOS and product CI Linux compatibility and records support; no block to bootstrap; VAL-011 |
 | Accessibility and localization | decided | WCAG 2.2 AA target, EN root/PL core parity | REQ-008/019; VAL-009/010 |
-| Compliance, backup, and recovery | deferred | Content commit rollback documented intent; legal applicability and deployed recovery unverified | REQ-024; owner before collection/services/launch as applicable |
-| Branching, CI, release, and rollback | decided | Canonical reviewed PR process and adapter CI; product CI intent, no deploy job | REQ-023/024; D-018; production rollback at stage 15 |
-| License, ownership, and documentation expectations | deferred | Existing repository LICENSE unchanged; asset/font/third-party rights item-specific | D-017; REQ-006/018/024; owner before adding or publishing assets |
+| Compliance, backup, and recovery | decided | Local source in Git; signed forward correction/revert via reviewed PR, no database/migration or confidential data in core | REQ-024; G01 records actual recovery/edit commands; legal/production backup/restore review returns with owner before collection/services/launch; D-022 |
+| Branching, CI, release, and rollback | decided | Signed feature branches, human review/merge, append-only published history, adapter CI retained; G01 owns product checks, no deploy job | D-025/026; policy is not proof of enforced branch protection (API reports main unprotected); production rollback at stage 15 |
+| License, ownership, and documentation expectations | decided | Retain MIT License, Copyright 2026 Szymon Iwacz, owner-maintained repository/docs; private and third-party rights separate | D-026; LICENSE/README; item-level asset/claim permission before public Git or product publication under D-017/REQ-018 |
+
+## Active stack profile
+
+[Personal Website TypeScript/Astro](../stack-profiles/personal-website.md) is the
+active project-owned profile. Reusable unselected profiles stay local and unchanged.
+The real setup/install, dev, build, unit/e2e, lint and typecheck commands and pinned
+versions are explicitly deferred to **G01**, the first scaffold-producing goal.
+No packaging or placeholder command is created to satisfy readiness. G01 must
+run and record real commands and applicable product CI before handoff/subsequent
+product work, as allowed by the canonical greenfield bootstrap rule.
 
 ## Project readiness
 
-Definition coverage is documented; readiness is not granted by this import.
-No product bootstrap checklist was executed. Domain/cost/deployment deferral does
-not itself require deployment before local building; stage 13 authority and
-bootstrap readiness remain separately necessary.
+Local readiness-safe customization/checks are complete for a G01 fixture-only
+scaffold goal; this is not product validation or permission to start implementation
+now. The [bootstrap record](../../docs/planning/stage13-bootstrap.md) supplies
+check evidence, source baseline, goal links and remaining gates. Canonical bootstrap
+completion still requires human review of the bootstrap PR; G01 also waits for its
+merge and a separate explicit local start instruction. No missing product command
+is silently passed or fabricated.
 
 | Check | Result | Notes |
 |---|---|---|
-| Definition coverage complete | yes, planning baseline | All decision areas classified above |
-| No `blocking-question` remains | yes for documentation | No owner question blocks import; research/release gates persist |
-| All `deferred` items have reason and return trigger | yes | Per-area triggers and D-022; no current product authorization |
-| Template customization complete | not verified | Separate bootstrap checklist before product work |
-| Stack profile selected or marked N/A | pending | Select/customize TypeScript web profile at authorized bootstrap; no profile changed now |
-| Real project commands recorded | partial | Adapter commands in CI; no website commands exist |
-| Root README describes the product | pending | Still adapter-oriented; product front door at authorized bootstrap |
-| `AGENTS.md` describes repository role | partial | Canonical workflow adapter exists; bootstrap review pending |
-| Bootstrap markers removed | not verified | No unrelated template cleanup in this import |
-| License and ownership decided | partial | Existing LICENSE retained; content/asset rights gate pending |
-| CI, branch rules, and approvals decided | partial | Adapter rules retained; product checks specified, not configured |
-| Project ready for first product task | no | Stage 13 not authorized; bootstrap/readiness review still required |
+| Definition coverage complete | pass | All 26 contract areas classified; actual unknowns/deferrals have owners/triggers |
+| No `blocking-question` remains | pass for local foundation | Release evidence/operations are not local fixture-build blockers; no claims/participants collected |
+| All `deferred` items have reason and return trigger | pass | Return to owner before collection/release, or G01 for unselected versions; none blocks bootstrap |
+| Template customization complete | pass locally | README/AGENTS/vision/glossary/profile customized; no app scaffold created |
+| Stack profile selected or marked N/A | pass | Active personal-website profile; Astro/TS decision retained |
+| Real project commands recorded | pass via greenfield exception | Adapter commands real; absent website setup/dev/build/test/lint/typecheck explicitly deferred to G01 |
+| Root README describes the product | pass | Audience, status, limitations, context, setup and license |
+| `AGENTS.md` describes repository role | pass | Product role plus canonical workflow entry; local-only boundary |
+| Bootstrap markers removed | pass in project-owned files | No bootstrap markers in customized/tracked product context; private templates/fixtures retained |
+| License and ownership decided | pass | Existing MIT / Copyright 2026 Szymon Iwacz retained; asset/claim rights separate |
+| CI, branch rules, and approvals decided | pass as policy | Existing adapter CI; signed reviewed branches/human merge. Main protection API reports unprotected; no settings changed |
+| Project ready for first product task | conditional for G01 only | Local checks pass with command deferral; human bootstrap review/merge and separate local start instruction remain; no implementation now |
 
 ## Readiness clarification from SRC-103
 
@@ -178,8 +192,8 @@ bootstrap readiness remain separately necessary.
 Node v22.16.0/npm 10.9.2 registry probe failing with EAI_AGAIN and no listed cached
 Astro package in a separate analysis environment. No installation/build or version
 compatibility was established or rerun here. G01 resolves this technical unknown
-with actual commands and results after separate authority, merge and canonical
-bootstrap readiness. Do not copy the isolated versions as selected project versions.
+with actual commands and results after bootstrap human review/merge, readiness
+and a separate explicit local start instruction under D-025. Do not copy the isolated versions as selected project versions.
 Unresolved release-only content, domain/operations and empirical questions do not
 by themselves block a safe synthetic-fixture local foundation. This distinction
 does not mark the project ready or waive actual G01 checks, claim publication
