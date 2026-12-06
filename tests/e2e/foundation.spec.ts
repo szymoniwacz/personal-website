@@ -14,7 +14,7 @@ test('factual route, translation, retired fixtures and error shell', async ({ pa
     return route.continue();
   });
   await page.goto('/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Engineering beyond code.');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Szymon Iwacz.');
   await page.getByRole('link', { name: 'PulseLens', exact: true }).click();
   await expect(page).toHaveURL(/\/projects\/pulselens\/$/);
   await page.getByRole('navigation', { name: 'Language' }).getByRole('link', { name: 'Polski' }).click();

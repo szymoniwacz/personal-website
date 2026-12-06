@@ -12,7 +12,7 @@ for (const locale of ['en', 'pl'] as const) {
     const page = await context.newPage(); const remote: string[] = [];
     page.on('request', request => { if (new URL(request.url()).hostname !== '127.0.0.1') remote.push(request.url()); });
     await page.goto(`${prefix}/`);
-    await page.locator('.hero').getByRole('link', { name: 'CV', exact: true }).click();
+    await page.locator('.hero').getByRole('link', { name: locale === 'en' ? 'View CV' : 'Zobacz CV', exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`${prefix}/cv/$`));
     const cv = projectCv(input, core, locale)!;
     expect(normalizeCvText(await page.locator('[data-public-cv]').innerText())).toBe(normalizeCvText(cvText(cv)));

@@ -23,7 +23,7 @@ test('RV-01/02/03/05/06/07/08/10 desk-derived paths work without JS', async ({ b
   for (const term of ['Individual', 'Team', 'AI']) await expect(page.locator('dt').filter({ hasText: new RegExp(`^${term}$`) })).toBeVisible();
   await page.locator('#sources a').first().click();
   await expect(page).toHaveURL(/\/evidence\/#source-/);
-  await nav.getByRole('link', { name: 'CV', exact: true }).click();
+  await page.getByRole('navigation', { name: 'Further resources', exact: true }).getByRole('link', { name: 'CV', exact: true }).click();
   await expect(page.locator('[data-public-cv]')).toBeVisible();
   expect(await page.locator('a[href$=".pdf"]').count()).toBe(1);
   await nav.getByRole('link', { name: 'Contact', exact: true }).click();
