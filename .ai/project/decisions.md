@@ -344,3 +344,9 @@ recorded acceptance gates; this execution and its PR merge grant none.
 | ID | Decision | Authority and boundary |
 |---|---|---|
 | D-049 | Execute local Goal #53 after #51 / PR #52 merged into main `5c853e3` with passing actual post-merge CI. Record the owner's delegated single Product Portfolio / Signature 2D direction, applying the latest readability-first refinement, with concrete annotated desktop/mobile mockups. | Explicit local owner start, 2026-12-06. [R01 specification](../../docs/readability-first-design.md) records layout, typography, palette, states, asset fallbacks and EN/PL references. Signed independently reviewed PR and remote CI authorized; human review/merge. No production redesign, fabricated evidence, new factual claim, later-goal execution, acceptance of R05, release, deployment or auto-merge. Existing factual, CV/contact, privacy/noindex, native/manual/empirical and stage 14 gates remain binding. |
+
+## R02 authentic project visual materials
+
+| ID | Decision | Authority / evidence and bounds |
+|---|---|---|
+| D-050 | Execute local Goal #54 after R01 #53 / PR #58 merged into main `7c21a15` with passing actual post-merge CI. Prepare authentic local synthetic PulseLens / Feedback Inbox captures and original readable EN/PL 2D assets, with exact inventory, rights/provenance, passive-markup and payload checks. | Explicit owner start and signed push/PR/comments/remote-CI authority, 2026-12-06. [R02 evidence](../../docs/project-visual-assets.md) records pinned sources, isolated demos, actual capture environment, responsive crops, full-size views and retained limits. Assets remain outside production output pending later integration; final subjective acceptance remains R05. Human review/merge, no auto-merge, deployment, later-goal execution, private asset clearance or new factual claims. Existing corpus, CV/contact, preview/noindex and manual/empirical/operational gates remain binding. |
