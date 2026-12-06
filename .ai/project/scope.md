@@ -107,3 +107,18 @@ independently reviewed PR and remote CI are authorized; human review/merge only.
 No new factual claim/asset, private input, auth/trust model, production config,
 automatic goal delegation, later-goal execution, outreach, collection, auto-merge
 or deployment. Earlier current-authority sections remain historical snapshots.
+
+
+## V06 acceptance consolidation authority
+
+D-047 / Goal #44 authorizes local documentation consolidation after G14 #38 and
+V05 #49 merged into main `22a0654` with actual passing post-merge CI. The
+[acceptance record](../../docs/stage14-acceptance.md) reconciles every REQ/VAL/RV/HYP
+with actual evidence/limits and remaining gate owners, triggers and decisions;
+it prepares stage 15 discussion under D-022. Preserve canonical acceptance text,
+historical IDs, clearances and prior decisions. Signed independently reviewed
+PR and remote CI are authorized; human review/merge required. Human acceptance
+is pending, native manual accessibility and evaluators not run, DG-02 blocked,
+all HYP untested, field CWV unknown and P2 deferred. No release authority,
+participant work, private setup changes, provider/domain configuration,
+purchases, indexing, deployment, automatic goal delegation or auto-merge.

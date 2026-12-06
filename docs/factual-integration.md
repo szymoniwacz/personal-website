@@ -211,3 +211,16 @@ BLOCKED until owner protocol approval and verified private setup, with separate
 authority required for recruitment and collection. No sessions, participant
 records, outreach, private setup changes or empirical findings are produced.
 All HYP, VAL-007 empirical acceptance and other stage 14 release gates remain open.
+
+
+## V06 acceptance evidence consolidation
+
+D-047 / Goal #44 adds the [stage 14 acceptance record](stage14-acceptance.md)
+after G14 #38 and V05 #49 merged into main `22a0654` with actual passing
+post-merge CI. It reconciles each REQ/VAL/RV/HYP, current technical evidence,
+unperformed manual/empirical work and remaining owners/triggers/decisions. Its
+gate table consolidates the earlier handoff above without changing historical
+acceptance or clearances. Human acceptance remains pending; all HYP are untested,
+DG-02 blocked, field CWV unknown and P2 deferred. Stage 15 is prepared for owner
+discussion under D-022 only; separate explicit release authority is required.
+No collection, outreach, production configuration, indexing, deployment or merge.
