@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>R01 · Szymon Iwacz · PL design study</title>
+<link rel="stylesheet" href="mockup.css">
+</head>
+<body>
+<div class="study">Studium projektu R01 · jeden wybrany kierunek · końcowa akceptacja wizualna w R05</div>
+<header>
+<div class="wrap header">
+<a class="wordmark" href="#main">Szymon Iwacz</a>
+<nav aria-label="Główna">
+<a class="" href="#work">Projekty</a>
+<a class="" href="#experience">Doświadczenie</a>
+<a class="" href="#about">O mnie</a>
+<a class="" href="#writing">Artykuły</a>
+<a class="" href="#contact">Kontakt</a>
+</nav>
+<div class="utilities">
+<a class="" href="index.html">EN</a>
+<span>/</span>
+<a class="" href="pl.html" aria-current="page">PL</a>
+<span>Motyw systemowy</span>
+</div>
+</div>
+</header>
+<main id="main" class="wrap">
+<section class="hero">
+<div>
+<h1>Szymon Iwacz</h1>
+<p class="role">Senior Software Engineer</p>
+<p>Pracuję przede wszystkim z Ruby on Rails, tworząc aplikacje backendowe, integracje i funkcjonalności przetwarzające dane.</p>
+<div class="actions">
+<a class="button" href="#work">Zobacz moje projekty</a>
+<a class="button secondary" href="/pl/cv/">Zobacz CV</a>
+</div>
+</div>
+<figure class="focus-graphic">
+<p class="figure-title">Obszary pracy</p>
+<div class="focus-list">
+<div class="focus-item">
+<b>Ruby / Rails</b>
+<span>Aplikacje backendowe</span>
+</div>
+<div class="focus-item">
+<b>API i integracje</b>
+<span>Łączenie usług</span>
+</div>
+<div class="focus-item">
+<b>Dane</b>
+<span>PostgreSQL / ClickHouse</span>
+</div>
+<div class="focus-item">
+<b>Praca wspierana przez AI</b>
+<span>Wymagania, testy, przegląd</span>
+</div>
+</div>
+<figcaption>Backend, integracje, dane i praktyczne tworzenie oprogramowania z pomocą AI.</figcaption>
+</figure>
+</section>
+<section id="work">
+<div class="section-head">
+<h2>Wybrane projekty</h2>
+<a class="" href="/pl/projects/">Wszystkie projekty →</a>
+</div>
+<article class="feature">
+<div>
+<p class="kicker">Projekt niezależny · Demo</p>
+<h3>PulseLens</h3>
+<p>Niezależna aplikacja analityczna rozdzielająca metadane aplikacji w PostgreSQL od danych zdarzeń w ClickHouse.</p>
+<p class="small">Publiczne repozytorium dokumentuje eksperyment na milionie syntetycznych zdarzeń; pominięto liczbowe wyniki benchmarku.</p>
+<p class="small">Bez deklaracji skali produkcyjnej, przepustowości HTTP, kolejki czy atomowości między bazami. Nie uruchomiono ponownie benchmarków ani testów projektu.</p>
+<a class="project-link" href="/pl/projects/pulselens/">Opis projektu →</a>
+</div>
+<figure class="diagram">
+<p class="figure-title">Dwie role przechowywania danych</p>
+<div class="node">
+<b>Rails</b>
+<span>API i panel</span>
+</div>
+<div class="fork">
+<div class="node">
+<b>PostgreSQL</b>
+<span>Metadane aplikacji</span>
+</div>
+<div class="node">
+<b>ClickHouse</b>
+<span>Zdarzenia</span>
+</div>
+</div>
+<figcaption>Oryginalny diagram objaśniający · brak udostępnionego zrzutu panelu. Równoległe magazyny, nie sekwencyjny potok.</figcaption>
+</figure>
+</article>
+<article class="project ">
+<div class="project-copy">
+<p class="kicker">Projekt niezależny</p>
+<h3>Adapter workflow AI + Feedback Inbox</h3>
+<p>Publiczny adapter pokazuje, jak ponownie wykorzystywać instrukcje repozytorium w narzędziach programistycznych wspieranych przez AI, oddzielając prywatny workflow.</p>
+<p class="small">Nie opublikowano wnętrza prywatnego workflow ani pomiaru wzrostu produktywności. Test restartu przejrzano, ale nie uruchomiono go ponownie.</p>
+<a class="project-link" href="/pl/projects/ai-workflow-feedback/">Opis projektu →</a>
+</div>
+<figure class="diagram">
+<p class="figure-title">Jawne granice pracy</p>
+<div class="flow">
+<div class="node">
+<b class="step">01</b>
+<span>Zakres i kryteria akceptacji</span>
+</div>
+<div class="node">
+<b class="step">02</b>
+<span>Testy i trwałość danych</span>
+</div>
+<div class="node">
+<b class="step">03</b>
+<span>Przegląd przez człowieka</span>
+</div>
+</div>
+<figcaption>Redakcyjny skrót publicznego przykładu; bez szczegółów prywatnego procesu.</figcaption>
+</figure>
+</article>
+<article class="project reverse">
+<div class="project-copy">
+<p class="kicker">Wkład publiczny</p>
+<h3>WebMCP: historia narzędzi</h3>
+<p>Scalona zmiana w GoogleChromeLabs WebMCP dotycząca zachowania agenta przy przerwaniu pracy: zachowanie zakończonych wywołań narzędzi, unikanie duplikatów historii i obsługa zatrzymania w punkcie kontrolnym wywołania.</p>
+<p class="small">Zgłoszenie nie dowodzi wyłącznego autorstwa kodu ani zatrudnienia w Google. Testów zewnętrznych nie uruchomiono ponownie; zmiana nie gwarantuje wyeliminowania wszystkich skutków działania agentów.</p>
+<a class="project-link" href="/pl/projects/webmcp-tool-history/">Opis projektu →</a>
+</div>
+<figure class="diagram">
+<p class="figure-title">Zatrzymanie z zachowaniem historii</p>
+<div class="flow">
+<div class="node">
+<b>Zakończone działania narzędzi</b>
+<span>Zachowana historia</span>
+</div>
+<div class="node">
+<b>Punkt zatrzymania wywołania</b>
+<span>Zatrzymanie wykonania</span>
+</div>
+</div>
+<figcaption>Schemat zmiany · bez interfejsu produktu i gwarancji braku wszelkich skutków ubocznych.</figcaption>
+</figure>
+</article>
+<article class="project">
+<div>
+<p class="kicker">Decyzje inżynierskie · Spree</p>
+<h3>Spree: ewolucja danych i granice dostępu</h3>
+</div>
+<div>
+<p>Wybrane scalone zmiany w Spree pokazują trzy aspekty rozwoju backendu: zmianę referencji z integer na bigint, powiązanie środków store credit ze sklepami i ograniczenie listy kart w Storefront do bieżącego użytkownika.</p>
+<p class="small">Trzy PR-y zostały scalone w kwietniu i lipcu 2021 r. Nie ustalono wyników biznesowych ani efektów wdrożenia produkcyjnego.</p>
+<a class="project-link" href="/pl/experience/spree-data-and-access/">Opis przypadku →</a>
+</div>
+</article>
+</section>
+<section id="experience">
+<div class="section-head">
+<h2>Wybrane doświadczenie</h2>
+<a class="" href="/pl/experience/">Pełna historia →</a>
+</div>
+<ol class="history" role="list">
+<li>
+<time>2026-04 — trwa</time>
+<div>
+<h3>Niezależne projekty inżynierskie</h3>
+<p>Rozwijanie projektów backendowych, analitycznych i narzędzi developerskich oraz eksperymentowanie z procesami pracy wspieranymi przez AI.</p>
+</div>
+</li>
+<li>
+<time>2024-09 — 2026-03</time>
+<div>
+<h3>Kaseya (IT Glue) — Senior Ruby Engineer</h3>
+<p>Funkcjonalności SaaS w Rails, procesy wymagające dbałości o bezpieczeństwo, integracje API, wydajność SQL i diagnostyka produkcyjna.</p>
+</div>
+</li>
+<li>
+<time>2022-06 — 2024-02</time>
+<div>
+<h3>Spark Solutions — Tech Lead Developer</h3>
+<p>Planowanie techniczne, projektowanie i implementacja backendu e-commerce w Rails, przeglądy kodu i mentoring.</p>
+</div>
+</li>
+<li>
+<time>2018-10 — 2020-05</time>
+<div>
+<h3>Chargify — Ruby on Rails Developer</h3>
+<p>Rozliczenia subskrypcyjne, płatności cykliczne, integracje bramek płatniczych i kompatybilność wsteczna.</p>
+</div>
+</li>
+</ol>
+<p class="small career-note">Wybrane wpisy · relacja właściciela, bez niezależnej weryfikacji zatrudnienia. Projekty niezależne nie oznaczają zatrudnienia.</p>
+</section>
+<section id="writing">
+<div class="section-head">
+<h2>Artykuły</h2>
+<a class="" href="/pl/writing/">Wszystkie artykuły →</a>
+</div>
+<ul class="writing" role="list">
+<li>
+<span class="mini-graphic" aria-hidden="true">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</span>
+<div>
+<h3>
+<a class="" href="/pl/writing/inzynieria-to-wiecej-niz-zielone-testy/">Inżynieria to więcej niż zielone testy</a>
+</h3>
+<p class="small">Przegląd kodu · Utrzymywalność · Testowanie</p>
+</div>
+</li>
+<li>
+<span class="mini-graphic" aria-hidden="true">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</span>
+<div>
+<h3>
+<a class="" href="/pl/writing/inzynieria-z-ai/">Inżynieria z AI: odpowiedzialność pozostaje po stronie człowieka</a>
+</h3>
+<p class="small">Inżynieria wspierana przez AI · Przegląd kodu · Dostarczanie oprogramowania</p>
+</div>
+</li>
+<li>
+<span class="mini-graphic" aria-hidden="true">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+</span>
+<div>
+<h3>
+<a class="" href="/pl/writing/prostota-w-architekturze-backendu/">Prostota w architekturze backendu</a>
+</h3>
+<p class="small">Backend · Architektura · Dane</p>
+</div>
+</li>
+</ul>
+</section>
+<section id="about" class="about">
+<div>
+<h2>O mnie</h2>
+<p>Pracuję z Ruby on Rails od 2009 roku, zarówno przy oprogramowaniu komercyjnym, jak i w niezależnych projektach inżynierskich. Zajmowałem się tworzeniem API i integracji płatniczych, poprawą zapytań bazodanowych, diagnostyką problemów produkcyjnych oraz prowadzeniem prac technicznych w zespołach programistycznych.</p>
+<a class="project-link" href="/pl/about/">Więcej o mnie →</a>
+<a class="project-link" href="/pl/evidence/#source-identity-career-pl">Źródło profilu · relacja właściciela</a>
+</div>
+<div>
+<h2>Jak pracuję</h2>
+<ul class="principles" role="list">
+<li>
+<span class="quiet-icon" aria-hidden="true">✓</span>
+<div>
+<b>Zrozumieć problem</b>
+<p>Zacząć od potrzeby produktu i ograniczeń, zanim wybierze się implementację.</p>
+</div>
+</li>
+<li>
+<span class="quiet-icon" aria-hidden="true">✓</span>
+<div>
+<b>Ujawnić kompromisy</b>
+<p>Wybierać możliwie proste rozwiązanie spełniające wymagania i wyjaśniać, kiedy dodatkowa złożoność ma uzasadnienie.</p>
+</div>
+</li>
+<li>
+<span class="quiet-icon" aria-hidden="true">✓</span>
+<div>
+<b>Projektować z myślą o zmianach</b>
+<p>Traktować ewolucję danych, kompatybilność, testy i utrzymywalność jako część projektowania.</p>
+</div>
+</li>
+<li>
+<span class="quiet-icon" aria-hidden="true">✓</span>
+<div>
+<b>Zachować odpowiedzialność człowieka</b>
+<p>Wykorzystywać AI jako wsparcie pracy inżynierskiej, nie jako zastępstwo odpowiedzialności za wymagania, decyzje i przegląd zmian.</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<section id="contact" class="contact">
+<div>
+<h2>Porozmawiajmy.</h2>
+<p>Skontaktuj się e-mailem lub przez LinkedIn i zobacz moje projekty na GitHubie.</p>
+</div>
+<a class="button" href="/pl/contact/">Kontakt</a>
+</section>
+</main>
+<footer class="wrap">
+<nav aria-label="Dodatkowe zasoby">
+<a class="" href="/pl/projects/">Wszystkie projekty</a>
+<a class="" href="/pl/cv/">CV</a>
+<a class="" href="/pl/search/">Wyszukiwanie</a>
+<a class="" href="/pl/navigator/">Nawigator dowodów</a>
+<a class="" href="/pl/playground/">Playground</a>
+<a class="" href="/pl/evidence/">Źródła i zakres</a>
+</nav>
+<p class="small">Podgląd portfolio · istniejące ścieżki CV i kontaktu bez zmian.</p>
+<aside class="spec-notes">
+<h2>Adnotacje układu</h2>
+<ol>
+<li>Hero: równe kolumny; odstęp 48px, nazwisko 64px, tekst 18px. Cztery obszary podsumowują zatwierdzone pozycjonowanie.</li>
+<li>Projekty: margines wewnętrzny i odstęp 32px; diagram jest jawnym wariantem zastępczym. Zatwierdzony zrzut zajmie tę kolumnę, a architektura znajdzie się pod nim.</li>
+<li>Pozostałe projekty: 7/5, potem 5/7. Na telefonie tekst poprzedza grafikę; diagramy pozostają widoczne.</li>
+<li>Kariera: wybrane wpisy zachowują dokładne miesiące i role. Pełna historia jest na osobnej stronie.</li>
+<li>Przy 390px: marginesy boczne 24px, tekst 17px, nazwisko 40px; jedna kolumna i odstępy sekcji 48px.</li>
+<li>To wzorzec projektu. Linki zachowują istniejące ścieżki; otwieraj je w działającym portfolio. Motyw wynika z ustawień systemu.</li>
+</ol>
+<p class="small">Wyłącznie materiał do przeglądu; bez wdrożenia, przebudowy produkcyjnej ani nowych twierdzeń.</p>
+</aside>
+</footer>
+</body>
+</html>

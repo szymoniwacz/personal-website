@@ -135,3 +135,17 @@ the hierarchy and validation. Signed independently reviewed PR and remote CI
 are authorized; human review/merge. No release, deployment, new factual claim,
 private input, new dependency/asset, outreach/collection, automatic later-goal
 execution or auto-merge. Existing manual/empirical acceptance gates remain open.
+
+
+## R01 design-reference authority
+
+D-049 / local Goal #53 authorizes the delegated single Product Portfolio /
+Signature 2D specification after verified #51 / PR #52 merge and post-merge CI
+on main `5c853e3`. The latest readability-first refinement governs the
+[specification and concrete EN/PL desktop/mobile mockups](../../docs/readability-first-design.md).
+These review artifacts remain outside production output; they preserve cleared
+facts, exact existing CV/contact routes and evidence limitations. Signed push,
+independent review, PR and remote CI are authorized; human review/merge. Final
+rendered acceptance remains R05. No production redesign, new factual claims,
+private assets, later-goal execution, release, deployment or auto-merge. Prior
+source/claim clearances and native/manual/empirical gates retain their meaning.
