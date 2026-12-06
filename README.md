@@ -29,6 +29,11 @@ enlarged-text overflow, regression coverage and reproducible human checks. Actua
 screen-reader/PDF listening, browser-UI zoom/native contrast and physical devices
 remain pending; no WCAG or PDF/UA certification is claimed.
 
+[V04 technical verification](docs/technical-verification.md) records output-gate
+repairs, working Playground reload recovery, offline determinism, dependency and
+runtime privacy checks, and bounded payload/lab results. Production security,
+field CWV, human accessibility and release acceptance remain separate gates.
+
 
 G11 adds the [factual homepage and About section](docs/personal-identity.md):
 individually authorized EN/PL ID-01–06, explicit factual featured-work order,

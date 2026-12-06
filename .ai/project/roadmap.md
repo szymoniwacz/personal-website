@@ -317,3 +317,16 @@ browser-UI 200%/400% zoom, native contrast and physical devices remain pending.
 Technical handoff proceeds through signed independently reviewed PR and verified
 CI for human review/merge. No WCAG/PDF/UA certification, stage 14 acceptance,
 automatic goal delegation, outreach/collection, auto-merge or deployment.
+
+
+### V04 technical, privacy and performance verification
+
+D-045 starts [Goal #42](https://github.com/szymoniwacz/personal-website/issues/42)
+after G14 #38 and predecessor #47 merged into main `020dc73` with actual passing
+post-merge CI. [V04 evidence](../../docs/technical-verification.md) records repairs
+to actual output-gate bypasses and optional-module reload recovery, pinned
+validation, offline determinism, dependency/output/runtime/PDF checks and bounded
+payload/lab measurements. Signed independently reviewed PR and remote CI proceed
+for human review/merge; no production security or field CWV claim. V03 human
+accessibility checks, all HYP, DG-02, P2 and D-022 remain open. No later-goal
+execution, automatic goal delegation, outreach/collection, auto-merge or deployment.

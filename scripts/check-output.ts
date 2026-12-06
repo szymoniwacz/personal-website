@@ -14,6 +14,7 @@ import { releaseCore, coreRoute, sourceRoute } from '../src/lib/core.ts';
 import { releaseContent, routeFor } from '../src/lib/content.ts';
 import { approvedSourceUrl, sectionRoute } from '../src/lib/core.ts';
 import { githubSnapshots } from '../src/lib/github-registry.ts';
+import { assertOutputEntries, assertPassiveHtml, assertResourceFreeCss } from './static-output-policy.ts';
 
 await verifyCvArtifacts('dist');
 const retiredReferences = [...releaseCore(syntheticCore).items.map(coreRoute), ...releaseContent(syntheticEntries).map(routeFor), ...releaseCore(syntheticCore).sources.map(sourceRoute)];
@@ -22,6 +23,7 @@ const xmlOutputs: Record<string, string> = { 'rss.xml': rss('en'), 'pl/rss.xml':
 const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const expected = new Set(['404.html', ...releasePages.map(page => `${page.path.slice(1)}index.html`)]);
 const files = await readdir(root, { recursive: true, withFileTypes: true });
+assertOutputEntries(files);
 // One reviewed classic head asset is synchronous to prevent a stored-theme flash.
 // Vite's ?url copies it verbatim. Keep all other classic/inline scripts forbidden.
 const themeSource = await readFile(new URL('../src/scripts/theme-init.js', import.meta.url), 'utf8');
@@ -39,6 +41,8 @@ for (const file of files) {
   if (pdfPaths.has(path)) continue; // Exact reviewed bytes/projection verified above.
   if (!expected.has(path) && !(path in xmlOutputs) && !/^_astro\/[a-zA-Z0-9_.-]+\.(?:css|js)$/.test(path)) throw new Error(`Unexpected static output: ${path}`);
   const text = await readFile(resolve(root, path), 'utf8');
+  if (path.endsWith('.html')) assertPassiveHtml(text);
+  if (path.endsWith('.css')) assertResourceFreeCss(text);
   if (retiredReferences.some(reference => text.includes(reference)) || /Example role|Example decision|Example fork|Example CV|Example bio|Synthetic engineering example|Przykładowy fork|Przykładowa rola|Syntetyczny przykład inżynierski/.test(text)) throw new Error(`Retired fictional evidence in ${path}`);
   if (path in xmlOutputs) {
     if (text !== xmlOutputs[path] || /WRITING-DRAFT-SENTINEL|excluded-writing-draft/.test(text)) throw new Error(`Incorrect XML output: ${path}`);
