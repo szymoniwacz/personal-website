@@ -48,6 +48,31 @@ describe('generated HTML security/privacy drift checks', () => {
   ])('rejects unreviewed active markup: %s', html => {
     expect(() => assertPassiveHtml(html)).toThrow();
   });
+  it.each([
+    `<button title=x" onclick=alert(1)>Probe</button>`,
+    `<button title=x' onclick=alert(1)>Probe</button>`,
+    `<form title=x" action=//unapproved.invalid/>Probe</form>`,
+    `<form title=x' action=//unapproved.invalid/>Probe</form>`,
+    `<img title=x" src=//unapproved.invalid/pixel>`,
+    `<img title=x' src=//unapproved.invalid/pixel>`,
+    `<button title="unfinished>`,
+    `<button title='unfinished>`,
+    '<button',
+    '<p title="complete"',
+    '<BUTTON title=x" onclick=alert(1)>Probe</BUTTON>',
+    '<!-- unreviewed comment -->',
+    '<!unreviewed declaration>',
+    '<?unreviewed instruction>',
+    '</p title="unreviewed">',
+  ])('fails closed at every malformed markup boundary: %s', html => {
+    // Valid surrounding markup must not let a searching tokenizer skip the gap.
+    for (const surrounding of [false, true]) {
+      expect(() => assertPassiveHtml(surrounding ? `<main><p>Before</p>${html}<p>After</p></main>` : html)).toThrow();
+    }
+  });
+  it('consumes markup-like quoted text without treating it as another tag', () => {
+    expect(() => assertPassiveHtml('<!DOCTYPE html><div data-text="<button onclick=probe> > and single quotes \'here\'">&lt;img&gt;</div>')).not.toThrow();
+  });
   it('accepts actual module/form/metadata patterns and escaped code as public text', () => {
     const html = '<html lang="en"><meta name="robots" content="noindex, nofollow"><script type="module" src="/_astro/search.hash.js"></script><main><form hidden role="search"><input type="search" aria-describedby="help"/><button type="submit">Search</button></form><a href="/" download>Home</a><p>&lt;button onclick=&quot;void 0&quot;&gt;</p><div data-text="Learn onclick= safely > then continue" data-other="onfocus" data-flag>Text</div></main></html>';
     expect(() => assertPassiveHtml(html)).not.toThrow();

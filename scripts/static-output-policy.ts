@@ -12,8 +12,26 @@ const attributesAllowed = new Set('autocomplete charset class content datetime d
 export function assertPassiveHtml(text: string): void {
   // Consume quoted values as a whole so markup-like public text in data attributes
   // is not mistaken for executable attributes (including values containing >).
-  const tags = text.matchAll(/<([a-z][^\t\n\f\r />]*)(?:"[^"]*"|'[^']*'|[^'">])*>/gi);
-  for (const tag of tags) {
+  // Match at each markup boundary, never search past malformed markup. Public
+  // text uses escaped <; only the emitted doctype and canonical end tags may
+  // bypass opening-tag inspection. Comments/other declarations are not emitted.
+  const opening = /<([a-z][^\t\n\f\r />]*)(?:"[^"]*"|'[^']*'|[^'">])*>/y;
+  const other = /<!DOCTYPE html>|<\/([a-z][a-z0-9]*)>/y;
+  let cursor = 0;
+  while (true) {
+    const start = text.indexOf('<', cursor);
+    if (start === -1) break;
+    other.lastIndex = start;
+    const nonOpening = other.exec(text);
+    if (nonOpening) {
+      if (nonOpening[1] && !tagsAllowed.has(nonOpening[1])) throw new Error('Unreviewed HTML element');
+      cursor = other.lastIndex;
+      continue;
+    }
+    opening.lastIndex = start;
+    const tag = opening.exec(text);
+    if (!tag) throw new Error('Malformed or noncanonical HTML token');
+    cursor = opening.lastIndex;
     if (!tagsAllowed.has(tag[1]!)) throw new Error('Unreviewed HTML element');
     let remaining = tag[0].slice(tag[1]!.length + 1, -1);
     // Downstream href/src checks inspect lowercase, double-quoted attributes.

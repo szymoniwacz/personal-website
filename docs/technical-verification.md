@@ -172,3 +172,39 @@ remain deferred P2. [Stage 14 and release gates](factual-integration.md#stage-14
 remain authoritative. Human review is required for the security-sensitive output
 gate. Rollback uses a reviewed signed forward revert; published history remains
 append-only. No outreach, collection, auto-merge, deployment or stage 14 closeout.
+
+## PR #48 follow-up: fail-closed markup tokenization
+
+The owner's explicit resume identified another gap in `assertPassiveHtml`:
+`matchAll` searched past opening tags containing unmatched quotes in unquoted
+attribute values. The previous guard accepted, for example,
+`<button title=x" onclick=alert(1)>Probe</button>` and
+`<form title=x' action=//unapproved.invalid/>Probe</form>`, as well as an
+unreviewed `img` tag with the same syntax and an unterminated quoted tag.
+Browser error recovery can recognize such unquoted attributes; the output guard
+must reject them rather than silently omit their containing opening tag.
+
+Tokenization now starts exactly at every literal `<` and fails if a token cannot
+be consumed. Only the canonical emitted doctype and allowed end tags bypass
+opening-tag attribute inspection. Comments, other declarations, noncanonical
+end tags and incomplete tokens fail closed; public text must escape literal `<`
+outside quoted attributes. Complete quoted values still consume embedded `<`,
+`>` and single quotes without inspecting their text as markup. The existing
+attribute vocabulary and downstream exact URL/module checks are retained.
+
+Sixteen additional unit cases cover both unmatched quote characters, event/form/
+resource variants, incomplete tokens, declarations/comments/end tags, surrounding
+valid markup and a valid quoted markup-like value. This repairs the existing
+generated-output boundary, without changing factual content, assets, runtime,
+dependencies, production configuration or the report's security limitations.
+
+Follow-up validation: pinned strict checks, lint, all **332 unit tests** and the
+**71-page** build/output check pass. Six actual-home-output mutations are accepted
+by the previous guard and rejected by the corrected output CLI. All **86 output
+hashes** are restored after the probes and the positive output check passes.
+Shell syntax, adapter contracts, workflow doctor/leak and whitespace checks pass.
+Independent read-only review reproduced the original skip, checked additional
+malformed tokens, accepted every actual HTML page and ran all **54 policy tests**;
+no actionable finding remained. Full supported-browser CI for the new signed
+forward commit is verified separately in the existing PR #48 handoff. No new PR
+or merge is authorized.
