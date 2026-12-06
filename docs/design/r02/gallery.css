@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #22262c; background: #f7f7f5; font-size: 18px; line-height: 1.65; }
+* { box-sizing: border-box; }
+body { max-width: 1008px; margin: auto; padding: 32px 24px; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; font-weight: 600; }
+h2 { font-size: 1.7rem; font-weight: 600; }
+a { color: #315b95; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+nav a { display: inline-flex; min-height: 44px; align-items: center; padding-right: 24px; }
+section { margin-block: 72px; }
+p, figcaption { max-width: 70ch; }
+figure { margin: 24px 0; }
+img { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 12px; }
+figcaption { margin-top: 16px; font-size: 1rem; }
+footer { margin-top: 64px; }
+@media (max-width:600px) { body { padding: 24px; } section { margin-block:48px; } img { max-width:390px; } }
+@media (prefers-color-scheme: dark) { :root { color:#f3f4f5; background:#181a1d; } a { color:#a9c6e8; } }
+@media (forced-colors: active) { :root { color:CanvasText; background:Canvas; } a { color:LinkText; } img { border:1px solid CanvasText; } }

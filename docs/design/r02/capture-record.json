@@ -1,0 +1,122 @@
+[
+  {
+    "project": "pulselens",
+    "viewport": {
+      "width": 960,
+      "height": 1000
+    },
+    "crop": {
+      "x": 20,
+      "y": 575,
+      "width": 920,
+      "height": 546
+    },
+    "main": null,
+    "detail": "pulselens-960-detail.webp",
+    "totalEvents": "2000",
+    "uniqueUsers": "212",
+    "capturedAt": "2026-12-06T22:29:06.054Z",
+    "browser": "150.0.7871.125",
+    "externalRequests": 0
+  },
+  {
+    "project": "pulselens",
+    "viewport": {
+      "width": 600,
+      "height": 1000
+    },
+    "crop": {
+      "x": 20,
+      "y": 753,
+      "width": 560,
+      "height": 143
+    },
+    "main": "pulselens-600.webp",
+    "detail": null,
+    "totalEvents": "2000",
+    "uniqueUsers": "212",
+    "capturedAt": "2026-12-06T22:29:07.493Z",
+    "browser": "150.0.7871.125",
+    "externalRequests": 0
+  },
+  {
+    "project": "pulselens",
+    "viewport": {
+      "width": 390,
+      "height": 1000
+    },
+    "crop": {
+      "x": 12,
+      "y": 935,
+      "width": 366,
+      "height": 283
+    },
+    "main": "pulselens-390.webp",
+    "detail": "pulselens-390-detail.webp",
+    "totalEvents": "2000",
+    "uniqueUsers": "212",
+    "capturedAt": "2026-12-06T22:29:09.144Z",
+    "browser": "150.0.7871.125",
+    "externalRequests": 0
+  },
+  {
+    "project": "feedback",
+    "viewport": {
+      "width": 960,
+      "height": 1000
+    },
+    "crop": {
+      "x": 0,
+      "y": 21,
+      "width": 960,
+      "height": 373
+    },
+    "main": null,
+    "detail": "feedback-960-detail.webp",
+    "totalEvents": null,
+    "uniqueUsers": null,
+    "capturedAt": "2026-12-06T22:29:10.653Z",
+    "browser": "150.0.7871.125",
+    "externalRequests": 0
+  },
+  {
+    "project": "feedback",
+    "viewport": {
+      "width": 600,
+      "height": 1000
+    },
+    "crop": {
+      "x": 0,
+      "y": 21,
+      "width": 600,
+      "height": 373
+    },
+    "main": "feedback-600.webp",
+    "detail": null,
+    "totalEvents": null,
+    "uniqueUsers": null,
+    "capturedAt": "2026-12-06T22:29:12.041Z",
+    "browser": "150.0.7871.125",
+    "externalRequests": 0
+  },
+  {
+    "project": "feedback",
+    "viewport": {
+      "width": 390,
+      "height": 1000
+    },
+    "crop": {
+      "x": 0,
+      "y": 21,
+      "width": 390,
+      "height": 438
+    },
+    "main": "feedback-390.webp",
+    "detail": "feedback-390-detail.webp",
+    "totalEvents": null,
+    "uniqueUsers": null,
+    "capturedAt": "2026-12-06T22:29:13.522Z",
+    "browser": "150.0.7871.125",
+    "externalRequests": 0
+  }
+]

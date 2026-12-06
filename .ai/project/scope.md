@@ -149,3 +149,17 @@ independent review, PR and remote CI are authorized; human review/merge. Final
 rendered acceptance remains R05. No production redesign, new factual claims,
 private assets, later-goal execution, release, deployment or auto-merge. Prior
 source/claim clearances and native/manual/empirical gates retain their meaning.
+
+
+## R02 visual asset preparation authority
+
+D-050 / local Goal #54 authorizes authentic public-project synthetic captures and
+original public-safe EN/PL 2D diagrams after verified R01 #53 / PR #58 merge and
+passing post-merge CI on `7c21a15`. [R02 evidence](../../docs/project-visual-assets.md)
+and its exact inventory govern source, rights, alt/caption, allowed future
+routes and image budgets. Assets remain under docs outside production output;
+layout integration and R05 rendered acceptance remain separate. Signed PR and
+remote CI are authorized; human review/merge. Preserve existing claim IDs,
+CV/contact, preview/noindex and manual/empirical/operational boundaries. No new
+factual claim, private asset, production configuration, automatic later-goal
+execution, auto-merge or deployment. Unrelated `mise.toml` remains untouched.
