@@ -305,3 +305,15 @@ physical-device checks remain pending until performed; DG-02 and D-022 stay open
 
 D-001–D-044, canonical REQ/VAL/RV/HYP text and existing approvals retain their
 historical meaning. V03 human checks, DG-02, P2 and D-022 stay open.
+
+
+## V05 evaluator study preparation
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-046 | Execute Goal #43 locally after G14 #38 and predecessor #48 merged into main `cc630fe` with actual passing post-merge CI. Prepare a neutral evaluator protocol against the factual preview, preserving RV/HYP history, with disconfirmation criteria, blank private-use schemas and a proposed DG-02 owner checklist. | Owner's explicit canonical local Goal Executor start, 2026-12-06. [V05 protocol](../../docs/evaluator-study-protocol.md) is preparation only: timing, consent/notice, accommodations, storage/access, backups, retention/deletion, capacity and withdrawal remain proposed and unverified. Signed independently reviewed PR and remote CI; human review/merge. No recruitment, contact, participant collection/records, private setup changes, auto-merge or deployment. |
+
+D-001–D-045, canonical acceptance text and all REQ/VAL/RV/HYP/source IDs retain
+historical meaning. DG-02 remains BLOCKED until owner approves the protocol and
+verifies private setup; separate explicit authority is required for recruitment
+and collection, including pilot. All HYP remain untested; stage 14 is not closed.

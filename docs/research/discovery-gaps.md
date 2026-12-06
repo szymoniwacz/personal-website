@@ -119,3 +119,17 @@ comparative user experiments, direct website evidence or full audits.
 [Requirements](../../.ai/docs/project-requirements.md) links RV and calculation
 records to VAL-007/008/010/011. G01–G08 order, 24 REQ IDs, nine content categories
 and all earlier decisions remain. No purchase, merge, deployment or collection.
+
+
+## V05 evaluator preparation — 2026-12-06
+
+D-046 / Goal #43 prepares the current [evaluator study protocol](../evaluator-study-protocol.md)
+against factual main `cc630fe`. It reconciles the historical RV/HYP scenarios,
+provides neutral tasks/disconfirmation and blank private-use schemas, and exposes
+owner decisions for consent/notice, accommodations, capacity, storage/access,
+backups, withdrawal and retention/deletion. These are proposals, not approved or
+verified operations. DG-02 remains **BLOCKED** until owner approves the protocol
+and verifies private setup; recruitment and collection additionally require
+separate explicit authority, including pilot. No participant records, outreach,
+collection or private setup changes occur here. DG-01/08 and all HYP remain
+unresolved/untested; a preparation PR merge cannot clear empirical acceptance.

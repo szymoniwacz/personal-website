@@ -198,3 +198,16 @@ Stage 14 participant collection is NOT READY. Technical completion cannot close
 these gates. Human review/merge remains required; no merge or deployment was
 performed by this execution. Source maintenance rollback uses a signed forward
 revert PR; public artifacts and their bindings must move together.
+
+
+## V05 evaluator protocol preparation
+
+D-046 / Goal #43 prepares the [current evaluator protocol](evaluator-study-protocol.md)
+after verified V04 merge/post-merge CI on `cc630fe`. Historical RV/HYP meanings
+remain intact; tasks use actual factual destinations and explicitly identify
+missing historical cases. Proposed private controls and blank schemas are ready
+for owner review, not approved study operations. DG-02 study readiness stays
+BLOCKED until owner protocol approval and verified private setup, with separate
+authority required for recruitment and collection. No sessions, participant
+records, outreach, private setup changes or empirical findings are produced.
+All HYP, VAL-007 empirical acceptance and other stage 14 release gates remain open.
