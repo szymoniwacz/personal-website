@@ -330,3 +330,20 @@ payload/lab measurements. Signed independently reviewed PR and remote CI proceed
 for human review/merge; no production security or field CWV claim. V03 human
 accessibility checks, all HYP, DG-02, P2 and D-022 remain open. No later-goal
 execution, automatic goal delegation, outreach/collection, auto-merge or deployment.
+
+
+### V05 evaluator study preparation
+
+D-046 starts [Goal #43](https://github.com/szymoniwacz/personal-website/issues/43)
+after G14 #38 and predecessor #48 merged into main `cc630fe` with actual passing
+post-merge CI. The [V05 protocol](../../docs/evaluator-study-protocol.md) reconciles
+RV-01–10 and HYP-001–008 with the actual factual preview, including absent
+historical cases and article-entry HYP-004. It prepares neutral tasks, comparison
+limits, disconfirmation, blank private-use templates and proposed consent,
+accommodation, capacity, storage/access, backup, withdrawal and deletion controls.
+Protocol preparation is distinct from study readiness: DG-02 remains BLOCKED
+until owner approval and verified private setup, with separate recruitment and
+collection authority required even for the pilot. No outreach, participant data,
+private setup changes, later-goal execution, auto-merge or deployment. Signed
+independently reviewed PR and remote CI proceed for human review/merge; VAL-007,
+all HYP, manual accessibility, field CWV, P2 and D-022 gates remain open.
