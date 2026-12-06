@@ -8,6 +8,11 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+[Recruiter-first redesign](docs/recruiter-redesign.md) refines the EN/PL visual
+hierarchy, makes selected work the main showcase and moves secondary tools to
+the footer. Approved factual records, evidence limitations and preview/release
+gates remain in place. Recruiting effectiveness is not empirically established.
+
 G14 integrates the cleared factual portfolio and removes fictional career and
 component routes from the public build. Experience, projects, writing, About,
 CV/contact and a deterministic factual navigator are available in EN/PL;

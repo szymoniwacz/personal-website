@@ -31,7 +31,11 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark']) for (c
       if (await entries.count() > 1) {
         const first = await entries.nth(0).boundingBox();
         const second = await entries.nth(1).boundingBox();
-        expect(second!.y - first!.y - first!.height).toBeGreaterThanOrEqual(23);
+        if (route === 'writing/' || route === 'projects/') {
+          // Editorial rows now share a divider; padding separates their content.
+          expect(second!.y - first!.y - first!.height).toBeGreaterThanOrEqual(0);
+          expect(await entries.nth(1).evaluate(node => parseFloat(getComputedStyle(node).paddingTop))).toBeGreaterThanOrEqual(24);
+        } else expect(second!.y - first!.y - first!.height).toBeGreaterThanOrEqual(23);
       }
     }
   });

@@ -27,7 +27,7 @@ const englishOnly = pl ? articles.filter(item => item.locale === 'en' && !transl
   </article> : <>
     <p><a href={feedRoute(locale)}>{pl ? 'RSS po polsku' : 'English RSS'}</a></p>
     <h2>{pl ? 'Artykuły' : 'Articles'}</h2>
-    {localized.length ? <ul class="editorial-list">{localized.map(item => <li><h3><a href={articleRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.topics.join(', ')} · {pl ? 'Przegląd redakcyjny' : 'Editorial review'}: <time datetime={item.editorialDate}>{item.editorialDate}</time> · {pl ? 'Aktualizacja' : 'Updated'}: <time datetime={item.updated}>{item.updated}</time></p>{!translatedArticle(item, articles) && <p>{pl ? 'Brak wersji angielskiej.' : 'English only · Polish translation unavailable.'}</p>}</li>)}</ul> : <p>{pl ? 'Brak zatwierdzonych artykułów po polsku.' : 'No approved English articles.'}</p>}
+    {localized.length ? <ul class="editorial-list" role="list">{localized.map(item => <li><h3><a href={articleRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.topics.join(', ')} · {pl ? 'Przegląd redakcyjny' : 'Editorial review'}: <time datetime={item.editorialDate}>{item.editorialDate}</time> · {pl ? 'Aktualizacja' : 'Updated'}: <time datetime={item.updated}>{item.updated}</time></p>{!translatedArticle(item, articles) && <p>{pl ? 'Brak wersji angielskiej.' : 'English only · Polish translation unavailable.'}</p>}</li>)}</ul> : <p>{pl ? 'Brak zatwierdzonych artykułów po polsku.' : 'No approved English articles.'}</p>}
     {!!englishOnly.length && <section><h2>Artykuły tylko po angielsku</h2><ul>{englishOnly.map(item => <li><a href={articleRoute(item)} lang="en" hreflang="en">{item.title}</a> · Brak polskiego tłumaczenia.</li>)}</ul></section>}
   </>}
 </div>

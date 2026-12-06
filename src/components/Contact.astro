@@ -9,5 +9,5 @@ const pl = locale === 'pl';
 ---
 <h1>{pl ? 'Kontakt' : 'Contact'}</h1>
 {contacts.length === 3 ? <p class="lead">{cvContact.introduction[locale]}</p> : <p>{pl ? 'Zatwierdzone sposoby kontaktu są wymienione poniżej.' : 'Approved contact paths are listed below.'}</p>}
-<ul class="contact-destinations">{contacts.map(contact => <li><a href={contact.href} rel="noreferrer">{contactLabel(cvContact.contacts.indexOf(contact), locale)}</a><p>{contact.href.replace('mailto:', '')}</p></li>)}</ul>
+<ul class="contact-destinations" role="list">{contacts.map(contact => <li><a href={contact.href} rel="noreferrer">{contactLabel(cvContact.contacts.indexOf(contact), locale)}</a><p>{contact.href.replace('mailto:', '')}</p></li>)}</ul>
 {contacts.length === 0 && <p>{pl ? 'Dane kontaktowe niedostępne.' : 'Contact details unavailable.'}</p>}

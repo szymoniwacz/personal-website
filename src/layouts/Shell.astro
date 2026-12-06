@@ -36,7 +36,7 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
     <header class="site-header">
       <div class="container">
         <div class="header-row">
-          <a class="wordmark" href={home} aria-current={atHome ? 'page' : undefined}><span aria-hidden="true">SI /</span>Szymon Iwacz</a>
+          <a class="wordmark" href={home} aria-current={atHome ? 'page' : undefined}>Szymon Iwacz<span aria-hidden="true">.</span></a>
           <div class="utilities">
             <nav class="locale-links" aria-label={pl ? 'Język' : 'Language'}>
               {(!pl || alternate) && <a href={pl ? alternate : currentHref} lang="en" hreflang="en" aria-current={!pl ? 'page' : undefined}>English</a>}
@@ -57,11 +57,9 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
         <nav id="main-navigation" aria-label={pl ? 'Główna' : 'Main'}>
           <ul class="nav-list">
             <li><a href={`${home}#selected-work`}>{pl ? 'Wybrane projekty' : 'Selected work'}</a></li>
-            {(['experience', 'projects', 'about', 'contact', 'cv'] as const).map(section => <li><a href={sectionRoute(locale, section)} aria-current={Astro.url.pathname === sectionRoute(locale, section) ? 'page' : undefined}>{labels[locale][section]}</a></li>)}
+            {(['experience', 'about'] as const).map(section => <li><a href={sectionRoute(locale, section)} aria-current={Astro.url.pathname === sectionRoute(locale, section) ? 'page' : undefined}>{labels[locale][section]}</a></li>)}
             <li><a href={writingRoute(locale)} aria-current={Astro.url.pathname === writingRoute(locale) ? 'page' : undefined}>{pl ? 'Artykuły' : 'Writing'}</a></li>
-            <li><a href={searchRoute(locale)} aria-current={Astro.url.pathname === searchRoute(locale) ? 'page' : undefined}>{pl ? 'Wyszukiwanie' : 'Search'}</a></li>
-            <li><a href={navigatorRoute(locale)} aria-current={Astro.url.pathname === navigatorRoute(locale) ? 'page' : undefined}>{pl ? 'Nawigator dowodów' : 'Evidence navigator'}</a></li>
-            <li><a href={playgroundRoute(locale)} aria-current={Astro.url.pathname === playgroundRoute(locale) ? 'page' : undefined}>Playground</a></li>
+            <li><a href={sectionRoute(locale, 'contact')} aria-current={Astro.url.pathname === sectionRoute(locale, 'contact') ? 'page' : undefined}>{labels[locale].contact}</a></li>
           </ul>
         </nav>
       </div>
@@ -69,9 +67,16 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
     <main id="main" class="container" tabindex="-1"><slot /></main>
     <footer class="site-footer">
       <div class="container">
-        <p>{pl ? 'Podgląd portfolio: doświadczenie, publiczne projekty, artykuły i edukacyjny Playground.' : 'Portfolio preview: experience, public projects, writing and an educational Playground.'}</p>
-        <p>{pl ? 'Bez JavaScript treść i nawigacja pozostają dostępne; motyw odpowiada ustawieniom systemu.' : 'Without JavaScript, content and navigation remain available; the theme follows your system.'}</p>
-        <a href={home}>{pl ? 'Strona główna' : 'Home'}</a>
+        <div class="footer-heading"><a class="wordmark" href={home}>Szymon Iwacz<span aria-hidden="true">.</span></a><p>{pl ? 'Podgląd portfolio' : 'Portfolio preview'}</p></div>
+        <nav aria-label={pl ? 'Dodatkowe zasoby' : 'Further resources'}><ul class="footer-links">
+          <li><a href={sectionRoute(locale, 'projects')}>{pl ? 'Wszystkie projekty' : 'All projects'}</a></li>
+          <li><a href={sectionRoute(locale, 'cv')}>CV</a></li>
+          <li><a href={searchRoute(locale)}>{pl ? 'Wyszukiwanie' : 'Search'}</a></li>
+          <li><a href={navigatorRoute(locale)}>{pl ? 'Nawigator dowodów' : 'Evidence navigator'}</a></li>
+          <li><a href={playgroundRoute(locale)}>Playground</a></li>
+          <li><a href={sectionRoute(locale, 'evidence')}>{pl ? 'Źródła i zakres' : 'Sources and scope'}</a></li>
+        </ul></nav>
+        <p class="footer-note">{pl ? 'Bez JavaScript treść i nawigacja pozostają dostępne; motyw odpowiada ustawieniom systemu.' : 'Without JavaScript, content and navigation remain available; the theme follows your system.'}</p>
       </div>
     </footer>
     <script>import '../scripts/controls';</script>

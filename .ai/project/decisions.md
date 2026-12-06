@@ -330,3 +330,10 @@ their meaning. Stage 14 acceptance is pending, all HYP untested, DG-02 blocked,
 field CWV unknown and REQ-015/016 deferred P2. Stage 15 requires a separate
 explicit owner release instruction after D-022 operational decisions and the
 recorded acceptance gates; this execution and its PR merge grant none.
+
+
+## Recruiter-first visual redesign
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-048 | Execute local Goal #51: premium minimalist EN/PL portfolio presentation, recruiter-first hero and selected work, five primary navigation links and secondary footer tools, refined light/dark typography and editorial layouts. | Owner's explicit local redesign brief, 2026-12-06. Preserve cleared facts, evidence semantics, accessibility/privacy, static/no-JS access and preview safeguards. Validate and independently review one signed PR through CI; human review/merge. No deployment, release, new claims/assets/dependencies, participant work or empirical success claim. [Design record](../../docs/recruiter-redesign.md). |

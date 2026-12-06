@@ -122,3 +122,16 @@ is pending, native manual accessibility and evaluators not run, DG-02 blocked,
 all HYP untested, field CWV unknown and P2 deferred. No release authority,
 participant work, private setup changes, provider/domain configuration,
 purchases, indexing, deployment, automatic goal delegation or auto-merge.
+
+
+## Recruiter-first redesign authority
+
+D-048 / local Goal #51 authorizes the owner's recruiter-first visual redesign
+of the current cleared EN/PL portfolio on main `7752fbf`. Rework the hero,
+selected-work showcase, navigation and shared presentation; retain secondary
+tools in the footer and all factual/evidence, privacy, accessibility and static
+rendering boundaries. [Design record](../../docs/recruiter-redesign.md) explains
+the hierarchy and validation. Signed independently reviewed PR and remote CI
+are authorized; human review/merge. No release, deployment, new factual claim,
+private input, new dependency/asset, outreach/collection, automatic later-goal
+execution or auto-merge. Existing manual/empirical acceptance gates remain open.

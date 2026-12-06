@@ -17,5 +17,5 @@ const maturities = [...new Set(entries.map(item => item.projectMaturity ?? item.
     <p role="status" aria-live="polite" aria-atomic="true" data-project-count data-label={pl ? 'Projekty' : 'Projects'}></p>
     <p data-project-empty hidden>{pl ? 'Brak pasujących projektów.' : 'No matching projects.'}</p>
   </form>
-  <ol data-project-list>{entries.map(item => <li data-stack={JSON.stringify(item.stack)} data-scope={item.scope} data-maturity={item.projectMaturity ?? item.maturity}><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role} · {maturityLabel(item)} · {scopeLabel(item.scope, item.locale)}</p><p class="meta">{periodLabel(item)}</p></article></li>)}</ol>
+  <ol data-project-list role="list">{entries.map(item => <li data-stack={JSON.stringify(item.stack)} data-scope={item.scope} data-maturity={item.projectMaturity ?? item.maturity}><article><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.role} · {maturityLabel(item)} · {scopeLabel(item.scope, item.locale)}</p><p class="meta">{periodLabel(item)}</p></article></li>)}</ol>
 </section>
