@@ -347,3 +347,22 @@ collection authority required even for the pilot. No outreach, participant data,
 private setup changes, later-goal execution, auto-merge or deployment. Signed
 independently reviewed PR and remote CI proceed for human review/merge; VAL-007,
 all HYP, manual accessibility, field CWV, P2 and D-022 gates remain open.
+
+
+### V06 stage 14 acceptance evidence and stage 15 handoff
+
+D-047 starts [Goal #44](https://github.com/szymoniwacz/personal-website/issues/44)
+after G14 #38 and V05 #49 merged into main `22a0654` with actual successful
+post-merge CI, including run 47676546335. The
+[acceptance record](../../docs/stage14-acceptance.md) consolidates every REQ/VAL/RV/HYP
+against actual evidence and limits, unresolved gate owners/triggers/decisions
+and a D-022 stage 15 discussion handoff. This dated update supersedes earlier
+not-started/missing-content snapshots for the bounded technical work only.
+Human stage 14 acceptance remains pending; native human accessibility and
+evaluator sessions are not run, DG-02 blocked, all HYP untested and field CWV
+unknown. REQ-015/016 remain deferred P2. Stage 15 is not started or authorized;
+explicit owner release authority is required after operational/acceptance
+decisions. Signed independently reviewed PR and remote CI proceed for human
+review/merge. No later-goal execution, automatic goal delegation, outreach,
+collection, provider/domain configuration, purchase, indexing, deployment or
+auto-merge follows from this record or its merge.

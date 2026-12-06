@@ -317,3 +317,16 @@ D-001–D-045, canonical acceptance text and all REQ/VAL/RV/HYP/source IDs retai
 historical meaning. DG-02 remains BLOCKED until owner approves the protocol and
 verifies private setup; separate explicit authority is required for recruitment
 and collection, including pilot. All HYP remain untested; stage 14 is not closed.
+
+
+## V06 stage 14 acceptance evidence and launch-readiness handoff
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-047 | Execute Goal #44 locally after G14 #38 and V05 #49 merged into main `22a0654` with actual passing post-merge CI. Consolidate each REQ/VAL/RV/HYP's actual evidence and remaining limits, gate owners/triggers/decisions and the stage 15 discussion under D-022. | Owner's explicit canonical local Goal Executor start, 2026-12-06. [V06 acceptance record](../../docs/stage14-acceptance.md) is a human decision input, not stage 14 acceptance or release authority. Signed independently reviewed PR and remote CI; human review/merge. No native human accessibility/evaluator result is invented; no field metrics, private input, collection, outreach, provider/domain configuration, purchases, indexing, deployment or auto-merge. |
+
+D-001–D-046, canonical acceptance text and all historical IDs/clearances retain
+their meaning. Stage 14 acceptance is pending, all HYP untested, DG-02 blocked,
+field CWV unknown and REQ-015/016 deferred P2. Stage 15 requires a separate
+explicit owner release instruction after D-022 operational decisions and the
+recorded acceptance gates; this execution and its PR merge grant none.

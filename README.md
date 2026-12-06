@@ -34,6 +34,12 @@ repairs, working Playground reload recovery, offline determinism, dependency and
 runtime privacy checks, and bounded payload/lab results. Production security,
 field CWV, human accessibility and release acceptance remain separate gates.
 
+[V06 stage 14 acceptance record](docs/stage14-acceptance.md) reconciles every
+REQ/VAL/RV/HYP with actual evidence and limits, names remaining gate owners and
+decisions, and prepares the D-022 stage 15 discussion. Human acceptance remains
+pending; evaluator sessions and native accessibility checks are not run, field
+CWV is unknown, and release requires separate explicit owner authority.
+
 
 G11 adds the [factual homepage and About section](docs/personal-identity.md):
 individually authorized EN/PL ID-01–06, explicit factual featured-work order,
