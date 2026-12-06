@@ -337,3 +337,10 @@ recorded acceptance gates; this execution and its PR merge grant none.
 | ID | Decision | Authority and boundary |
 |---|---|---|
 | D-048 | Execute local Goal #51: premium minimalist EN/PL portfolio presentation, recruiter-first hero and selected work, five primary navigation links and secondary footer tools, refined light/dark typography and editorial layouts. | Owner's explicit local redesign brief, 2026-12-06. Preserve cleared facts, evidence semantics, accessibility/privacy, static/no-JS access and preview safeguards. Validate and independently review one signed PR through CI; human review/merge. No deployment, release, new claims/assets/dependencies, participant work or empirical success claim. [Design record](../../docs/recruiter-redesign.md). |
+
+
+## R01 readability-first design specification
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-049 | Execute local Goal #53 after #51 / PR #52 merged into main `5c853e3` with passing actual post-merge CI. Record the owner's delegated single Product Portfolio / Signature 2D direction, applying the latest readability-first refinement, with concrete annotated desktop/mobile mockups. | Explicit local owner start, 2026-12-06. [R01 specification](../../docs/readability-first-design.md) records layout, typography, palette, states, asset fallbacks and EN/PL references. Signed independently reviewed PR and remote CI authorized; human review/merge. No production redesign, fabricated evidence, new factual claim, later-goal execution, acceptance of R05, release, deployment or auto-merge. Existing factual, CV/contact, privacy/noindex, native/manual/empirical and stage 14 gates remain binding. |

@@ -64,3 +64,10 @@ mobile acceptance retain the [existing pending gates](stage14-acceptance.md).
 No new factual claim, content clearance, stronger evidence inference, PDF change,
 production configuration, deployment or merge is included. Roll back via a reviewed
 signed forward revert; published history remains append-only.
+
+## Subsequent design direction
+
+Goal #53's [R01 readability-first specification](readability-first-design.md)
+supersedes this appearance as the next design reference. It includes concrete
+annotated desktop/mobile mockups; it changes no production presentation. The
+record above remains evidence of #51, and R05 final visual acceptance stays open.
