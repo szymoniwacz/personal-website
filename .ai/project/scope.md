@@ -93,3 +93,17 @@ contact boundaries remain binding; CV version 2026-12-05.2 is unchanged. Signed
 independently reviewed PR and remote CI are authorized; human review/merge,
 manual/empirical gates and all existing exclusions remain. No automatic goal
 delegation, later-goal execution, auto-merge, deployment, outreach or collection.
+
+
+## V04 execution update
+
+D-045 / Goal #42 authorizes local technical, security/privacy and performance
+verification after G14 #38 and V03 #47 merged with passing actual post-merge CI.
+Repair verified defects inside the approved static/public-only design, preserve
+regressions, verify pinned build/browser/offline/output behavior and record
+bounded dependency/privacy/payload/lab evidence. [V04 report](../../docs/technical-verification.md)
+retains human accessibility, empirical, DG-02, P2 and D-022 release gates. Signed
+independently reviewed PR and remote CI are authorized; human review/merge only.
+No new factual claim/asset, private input, auth/trust model, production config,
+automatic goal delegation, later-goal execution, outreach, collection, auto-merge
+or deployment. Earlier current-authority sections remain historical snapshots.

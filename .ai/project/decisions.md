@@ -295,3 +295,13 @@ historical meaning. Stage 14 manual/empirical gates, DG-02 and D-022 stay open.
 D-001–D-043, canonical REQ/VAL/RV/HYP text and existing approvals retain their
 historical meaning. Human-only listening, browser-UI zoom/native contrast and
 physical-device checks remain pending until performed; DG-02 and D-022 stay open.
+
+
+## V04 technical, privacy and performance verification
+
+| ID | Decision | Authority and boundary |
+|---|---|---|
+| D-045 | Execute Goal #42 locally after G14 #38 and predecessor #47 merged into main `020dc73` with actual passing post-merge CI. Reverify factual behavior, safe output/privacy boundaries, offline determinism and payload/lab budgets; repair reproduced output-gate bypasses and ineffective optional-module recovery. | Owner's explicit canonical local Goal Executor start and verified technical/security/privacy/performance fix authority, 2026-12-06. [V04 evidence](../../docs/technical-verification.md) records actual environments, probes, dependency/runtime/output/PDF checks and lab methodology. Existing approved static/public-only design is enforced; no new auth, trust, contact, factual-content or production boundary. Signed independently reviewed PR and remote CI; human review/merge. No production security, field CWV, manual accessibility or empirical acceptance, private input, outreach/collection, auto-merge or deployment. |
+
+D-001–D-044, canonical REQ/VAL/RV/HYP text and existing approvals retain their
+historical meaning. V03 human checks, DG-02, P2 and D-022 stay open.

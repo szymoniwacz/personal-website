@@ -96,14 +96,25 @@ test('no-JS text equivalents include both database lessons and ordinary project 
   await context.close();
 });
 
-test('failed optional module keeps static lessons usable and exposes retry', async ({ page }) => {
-  await page.goto('/playground/');
-  // Every subsequent script is the optional dynamic module; initial loader has already run.
-  await expect(page.locator('[data-load-demos]')).toBeVisible();
+for (const locale of ['en', 'pl'] as const) test(`failed optional module preserves text and recovers after explicit reload ${locale}`, async ({ page }) => {
+  await page.goto(`${locale === 'pl' ? '/pl' : ''}/playground/`);
+  await page.locator('#theme').selectOption('dark');
+  const load = page.locator('[data-load-demos]');
+  await expect(load).toBeVisible();
+  // Initial loader is ready; block only the subsequent optional module request.
   await page.route('**/*.js', route => route.abort());
-  await page.locator('[data-load-demos]').click();
-  await expect(page.locator('[data-load-status]')).toContainText('Controls unavailable');
-  await expect(page.locator('[data-load-demos]')).toBeEnabled();
+  await load.focus(); await page.keyboard.press('Enter');
+  await expect(page.locator('[data-load-status]')).toContainText(locale === 'pl' ? 'Kontrolki niedostępne' : 'Controls unavailable');
+  await expect(load).toHaveText(locale === 'pl' ? 'Odśwież stronę, aby spróbować ponownie' : 'Reload page to retry');
+  await expect(load).toBeEnabled(); await expect(load).toBeFocused();
   await expect(page.locator('#migration')).toContainText('checkpoint');
   await expect(page.locator('[data-demo-form]:visible')).toHaveCount(0);
+  await page.unroute('**/*.js');
+  await Promise.all([page.waitForEvent('load'), load.press('Enter')]);
+  await expect(load).toHaveText(locale === 'pl' ? 'Wczytaj lokalne kontrolki' : 'Load local controls');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await load.press('Enter');
+  await expect(page.locator('[data-demo-form]:visible')).toHaveCount(6);
+  await expect(page.locator('#demo-command')).toBeFocused();
+  await expect(page.locator('[data-load-status]')).toHaveText(locale === 'pl' ? 'Lokalne kontrolki gotowe.' : 'Local controls ready.');
 });
