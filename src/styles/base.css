@@ -374,7 +374,7 @@ figcaption { margin-top: 24px; }
 .header-settings > details { min-width: 0; }
 .header-settings summary { min-height: 44px; padding: 0 8px; color: var(--muted); font-size: .6667rem; line-height: 1.4; border-radius: 7px; }
 .language-disclosure > summary { justify-content: end; }
-.theme-control::before { content: ''; position: absolute; top: 15px; height: 14px; border-inline-start: 1px solid var(--decoration); }
+.header-settings .theme-control::before { content: ''; position: absolute; top: 50%; transform: translateY(-50%); height: 14px; border-inline-start: 1px solid var(--decoration); }
 .header-settings .header-panel { inset-inline: -1px; top: calc(100% + 5px); }
 .header-panel { position: absolute; top: calc(100% + 4px); inset-inline: 0; z-index: 5; display: flex; flex-direction: column; padding: 4px; background: var(--bg); border: 1px solid var(--decoration); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .12); }
 .header-disclosure:not([open]) > .header-panel { display: none; }
@@ -382,6 +382,13 @@ figcaption { margin-top: 24px; }
 .header-panel a, .header-panel button { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 4px 6px; margin: 0; border: 0; border-radius: 4px; background: transparent; color: var(--muted); font-size: .7778rem; line-height: 1.4; text-align: start; text-decoration: none; font-weight: 400; overflow-wrap: anywhere; }
 .header-panel a:hover, .header-panel button:hover, .header-panel [aria-current], .header-panel [aria-pressed='true'] { background: var(--surface); color: var(--ink); }
 .header-panel .unavailable { padding: 6px; font-size: .7778rem; }
+/* UI-03: compact desktop settings; retain roomy touch and small-screen targets. */
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+ .header-settings summary, .header-settings .header-panel a, .header-settings .header-panel button { min-height: 28px; }
+}
+@media (any-pointer: coarse) {
+ .header-settings summary, .header-settings .header-panel a, .header-settings .header-panel button { min-height: 44px; }
+}
 .control-chevron { display: inline-block; flex: 0 0 auto; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); margin-inline: 2px; }
 .control-check { margin-inline-start: auto; flex: 0 0 auto; width: 8px; height: 5px; border: solid currentColor; border-width: 0 0 1px 1px; transform: rotate(-45deg); visibility: hidden; }
 [aria-current] > .control-check, [aria-pressed='true'] > .control-check { visibility: visible; }

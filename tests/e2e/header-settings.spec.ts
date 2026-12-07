@@ -9,6 +9,19 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
     await page.goto(locale === 'pl' ? '/pl/' : '/');
     await selectTheme(page, theme);
     const settings = page.locator('.header-settings');
+    const targetHeight = width >= 768 ? 28 : 44;
+    const triggers = await settings.locator('summary').all();
+    for (const trigger of triggers) {
+      const bounds = (await trigger.boundingBox())!;
+      expect(bounds.height).toBeCloseTo(targetHeight, 1);
+      expect(bounds.width).toBeGreaterThanOrEqual(24);
+    }
+    const languageBounds = (await settings.locator('summary').nth(0).boundingBox())!;
+    const themeBounds = (await settings.locator('summary').nth(1).boundingBox())!;
+    expect(languageBounds.x + languageBounds.width).toBeLessThanOrEqual(themeBounds.x);
+    for (const link of await page.locator('#main-navigation > .nav-list > li > a, .more-disclosure summary').all()) {
+      expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    }
     const before = await page.locator('main').boundingBox();
     for (const name of ['language', 'theme']) {
       const details = page.locator(`.${name === 'theme' ? 'theme-control' : 'language-disclosure'}`);
@@ -20,6 +33,14 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
       expect(panel!.width).toBeCloseTo(control!.width, 1);
       expect(panel!.y - control!.y - control!.height).toBeCloseTo(4, 1);
       expect(await page.locator('main').boundingBox()).toEqual(before);
+      let previousBottom = 0;
+      for (const row of await details.locator('.header-panel a, .header-panel button').all()) {
+        const bounds = (await row.boundingBox())!;
+        expect(bounds.height).toBeCloseTo(targetHeight, 1);
+        expect(bounds.width).toBeGreaterThanOrEqual(24);
+        expect(bounds.y).toBeGreaterThanOrEqual(previousBottom);
+        previousBottom = bounds.y + bounds.height;
+      }
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
       await page.keyboard.press('ArrowDown');
       await expect(details.locator('.header-panel a, .header-panel button').first()).toBeFocused();
@@ -40,6 +61,7 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
     await expect(page.locator('#more-links')).toBeHidden();
     await page.locator('.more-disclosure summary').click();
     const more = page.locator('#more-links');
+    for (const row of await more.locator('a').all()) expect((await row.boundingBox())!.height).toBeGreaterThanOrEqual(44);
     const bounds = await more.boundingBox();
     expect(bounds!.x).toBeGreaterThanOrEqual(0);
     expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(width);
@@ -60,8 +82,32 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
   });
 }
 
-test('native header fallback and unavailable translations retain honest routes', async ({ browser, baseURL }) => {
-  const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 320, height: 900 }, colorScheme: 'dark' });
+test.describe('UI-03 coarse-pointer targets', () => {
+  test.use({ hasTouch: true });
+  for (const width of [390, 1440]) for (const locale of ['en', 'pl']) {
+    test(`settings retain touch targets ${locale} ${width}`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(locale === 'pl' ? '/pl/' : '/');
+      expect(await page.evaluate(() => matchMedia('(any-pointer: coarse)').matches)).toBe(true);
+      for (const theme of ['light', 'dark'] as const) {
+        await selectTheme(page, theme);
+        for (const selector of ['.language-disclosure', '.theme-control']) {
+          const disclosure = page.locator(selector);
+          const trigger = disclosure.locator('summary');
+          expect((await trigger.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+          await trigger.tap();
+          for (const row of await disclosure.locator('.header-panel a, .header-panel button').all()) {
+            expect((await row.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+          }
+          await page.keyboard.press('Escape');
+        }
+      }
+    });
+  }
+});
+
+for (const width of [320, 1440]) test(`native header fallback and unavailable translations retain honest routes ${width}`, async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width, height: 900 }, colorScheme: 'dark' });
   const page = await context.newPage();
   for (const prefix of ['', '/pl']) {
     await page.goto(`${baseURL}${prefix}/`);
