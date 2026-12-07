@@ -8,6 +8,11 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+[R03 homepage implementation](docs/homepage-design.md) applies the merged R01
+readability-first design, reviewed R02 assets and chart/delivery corrections;
+[rendered EN/PL desktop/mobile evidence](docs/design/r03/README.md) retains the
+separate R05 owner acceptance gate.
+
 [Recruiter-first redesign](docs/recruiter-redesign.md) refines the EN/PL visual
 hierarchy, makes selected work the main showcase and moves secondary tools to
 the footer. Approved factual records, evidence limitations and preview/release

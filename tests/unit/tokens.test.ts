@@ -20,9 +20,9 @@ describe.each(['light', 'dark'])('%s palette (unrounded thresholds, not rendered
     for (const text of ['ink', 'muted', 'accent']) {
       it(`${text} text on ${surface} >= 4.5:1`, () => expect(contrast(`${theme}-${text}`, `${theme}-${surface}`)).toBeGreaterThanOrEqual(4.5));
     }
-    it(`essential control border on ${surface} >= 3:1`, () => expect(contrast('essential-border', `${theme}-${surface}`)).toBeGreaterThanOrEqual(3));
-    // Focus uses ink outside a bg-colored 3px gap, across bg and surface containers.
-    it(`focus ring against adjacent ${surface} >= 3:1`, () => expect(contrast(`${theme}-ink`, `${theme}-${surface}`)).toBeGreaterThanOrEqual(3));
+    it(`essential control border on ${surface} >= 3:1`, () => expect(contrast(`${theme}-essential-border`, `${theme}-${surface}`)).toBeGreaterThanOrEqual(3));
+    // Focus uses accent outside a bg-colored 3px gap, across bg and surface containers.
+    it(`focus ring against adjacent ${surface} >= 3:1`, () => expect(contrast(`${theme}-accent`, `${theme}-${surface}`)).toBeGreaterThanOrEqual(3));
   }
   it('button foreground on accent >= 4.5:1', () => expect(contrast(`${theme}-on-accent`, `${theme}-accent`)).toBeGreaterThanOrEqual(4.5));
   it('decorative border is not an essential-control substitute', () => expect(contrast(`${theme}-decoration`, `${theme}-bg`)).toBeLessThan(3));

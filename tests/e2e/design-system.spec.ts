@@ -10,37 +10,30 @@ for (const theme of ['light', 'dark'] as const) {
       expect(results.violations).toEqual([]);
     });
   }
-  test(`mobile menu, states and reflow ${theme}`, async ({ page }) => {
+  test(`always-visible navigation, states and reflow ${theme}`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 800 });
     await page.goto('/');
     await page.locator('#theme').selectOption(theme);
-    const menu = page.getByRole('button', { name: 'Navigation menu' });
-    await expect(page.getByRole('navigation', { name: 'Main', exact: true })).toBeHidden();
-    await menu.focus();
-    await page.keyboard.press('Enter');
-    await expect(menu).toHaveAttribute('aria-expanded', 'true');
-    await page.keyboard.press('Tab');
-    await expect(page.getByRole('link', { name: 'Selected work', exact: true })).toBeFocused();
-    await expect(page.getByRole('link', { name: 'Selected work', exact: true })).toHaveCSS('outline-width', '3px');
+    const navigation = page.getByRole('navigation', { name: 'Main', exact: true });
+    await expect(navigation).toBeVisible();
+    await expect(navigation.getByRole('link')).toHaveCount(5);
+    const work = page.getByRole('link', { name: 'Selected work', exact: true });
+    await work.focus();
+    await expect(work).toHaveCSS('outline-width', '3px');
     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-    await page.keyboard.press('Escape');
-    await expect(menu).toBeFocused();
-    await expect(menu).toHaveAttribute('aria-expanded', 'false');
-    await menu.click();
-    await page.getByRole('link', { name: 'Selected work', exact: true }).click();
-    await expect(menu).toHaveAttribute('aria-expanded', 'false');
+    await work.press('Enter');
+    await expect(page).toHaveURL('/#selected-work');
     await page.goto('http://127.0.0.1:4322/');
     await expect(page.getByRole('button', { name: 'Download PDF · unavailable' })).toBeDisabled();
     for (const state of ['empty', 'stale', 'unavailable', 'error']) await expect(page.locator(`[data-state="${state}"]`)).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-    // An open mobile nav also remains reachable when resizing to desktop and back.
-    await page.goto('/');
-    await page.setViewportSize({ width: 1280, height: 800 });
-    await expect(menu).toBeHidden();
-    await expect(page.getByRole('navigation', { name: 'Main', exact: true })).toBeVisible();
-    await page.getByRole('link', { name: 'Selected work', exact: true }).focus();
-    await page.setViewportSize({ width: 320, height: 800 });
-    await expect(menu).toBeFocused();
+    for (const width of [1280, 320]) {
+      await page.goto('/');
+      await page.setViewportSize({ width, height: 800 });
+      await expect(navigation).toBeVisible();
+      await work.focus();
+      await expect(work).toBeFocused();
+    }
   });
 }
 
@@ -51,7 +44,7 @@ test('keyboard skip, locale context, theme persistence and live system preferenc
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused();
   await page.keyboard.press('Enter');
   await expect(page.locator('#main')).toBeFocused();
-  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(25, 29, 26)');
+  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(24, 26, 29)');
   const theme = page.getByLabel('Theme', { exact: true });
   await theme.focus();
   // Native-select typeahead is keyboard operable across host popup implementations.
@@ -63,9 +56,9 @@ test('keyboard skip, locale context, theme persistence and live system preferenc
   await expect(theme).toHaveValue('light');
   await theme.selectOption('system');
   await page.emulateMedia({ colorScheme: 'light' });
-  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(247, 246, 242)');
+  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(247, 247, 245)');
   await page.emulateMedia({ colorScheme: 'dark' });
-  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(25, 29, 26)');
+  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(24, 26, 29)');
   await page.goto('/projects/pulselens/');
   await page.getByRole('navigation', { name: 'Language' }).getByRole('link', { name: 'Polski', exact: true }).click();
   await expect(page).toHaveURL('/pl/projects/pulselens/');
@@ -135,7 +128,7 @@ test('no-JS mobile fallback keeps core navigation and translated details availab
   await page.getByRole('link', { name: 'PulseLens', exact: true }).click();
   await page.getByRole('navigation', { name: 'Language' }).getByRole('link', { name: 'Polski' }).click();
   await expect(page.locator('html')).toHaveAttribute('lang', 'pl');
-  expect(await page.locator('html').evaluate(node => getComputedStyle(node).backgroundColor)).toBe('rgb(25, 29, 26)');
+  expect(await page.locator('html').evaluate(node => getComputedStyle(node).backgroundColor)).toBe('rgb(24, 26, 29)');
   await context.close();
 });
 

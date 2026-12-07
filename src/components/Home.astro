@@ -1,7 +1,8 @@
 ---
+import HomeVisual from './HomeVisual.astro';
 import { core, identity } from '../lib/core-registry';
 import { identityItem, resolveIdentityWork } from '../lib/identity';
-import { coreRoute, maturityLabel, scopeLabel, sectionRoute, sourceRoute } from '../lib/core';
+import { coreRoute, maturityLabel, scopeLabel, sectionRoute, sourceRoute, periodLabel } from '../lib/core';
 import { articles } from '../lib/writing-registry';
 import { articleRoute, writingRoute } from '../lib/writing';
 import type { Locale } from '../lib/content';
@@ -9,47 +10,43 @@ interface Props { locale: Locale }
 const { locale } = Astro.props;
 const pl = locale === 'pl';
 const hero = identityItem(identity, 'id-01', locale);
+const bio = identityItem(identity, 'id-02', locale);
+const principles = identityItem(identity, 'id-03', locale);
 const navigation = identityItem(identity, 'id-06', locale);
 const featured = navigation?.relatedKeys.map(key => resolveIdentityWork(key, locale, core.items)) ?? [];
-// Keep the approved positioning verbatim, moving its supporting context below the showcase.
-const [positioning, ...context] = hero?.blocks[0]?.text.split(/(?<=\.)\s+/) ?? [];
+const career = ['exp-01', 'exp-02', 'exp-04', 'exp-06'].map(key => resolveIdentityWork(key, locale, core.items));
+const positioning = hero?.blocks[0]?.text.split(/(?<=\.)\s+/)[0];
+const focus = pl ? [['Ruby / Rails', 'Aplikacje backendowe'], ['API i integracje', 'Połączone usługi'], ['Dane', 'PostgreSQL / ClickHouse'], ['Praca wspierana AI', 'Wymagania, testy, przegląd']] : [['Ruby / Rails', 'Backend applications'], ['APIs & integrations', 'Connected services'], ['Data', 'PostgreSQL / ClickHouse'], ['AI-assisted work', 'Requirements, tests, review']];
+const delivery = pl ? ['Zakres i kryteria akceptacji', 'Testy i trwałość danych', 'Przegląd przez człowieka'] : ['Scope & acceptance', 'Tests & persistence', 'Human review'];
 ---
 <div class="portfolio-home">
   <section class="hero" aria-labelledby="page-title">
-    <p class="eyebrow">{hero?.title ?? (pl ? 'Profil niedostępny' : 'Profile unavailable')}</p>
-    <h1 id="page-title">Szymon Iwacz<span aria-hidden="true">.</span></h1>
-    <p class="hero-statement">{hero?.blocks[0]?.title}</p>
-    {positioning && <p class="lead">{positioning}</p>}
-    <div class="actions">
-      <a class="button" href="#selected-work">{pl ? 'Zobacz moje projekty' : 'Explore my work'}<span aria-hidden="true">↘</span></a>
-      <a class="button button-secondary" href={sectionRoute(locale, 'cv')}>{pl ? 'Zobacz CV' : 'View CV'}<span aria-hidden="true">↗</span></a>
+    <div><h1 id="page-title">Szymon Iwacz</h1>
+      <p class="hero-role">{hero?.title ?? (pl ? 'Profil niedostępny' : 'Profile unavailable')}</p>
+      {positioning && <p>{positioning}</p>}
+      <div class="actions"><a class="button" href="#selected-work">{pl ? 'Zobacz moje projekty' : 'Explore my work'}</a><a class="button button-secondary" href={sectionRoute(locale, 'cv')}>{pl ? 'Zobacz CV' : 'View CV'}</a></div>
     </div>
+    <figure class="focus-graphic"><p class="figure-title">{pl ? 'Obszary pracy' : 'Engineering focus'}</p><div class="focus-list">{focus.map(([title, text]) => <div><strong>{title}</strong><span>{text}</span></div>)}</div><figcaption>{pl ? 'Backend, integracje, dane i praktyczna praca wspierana AI.' : 'Backend, integrations, data and practical AI-assisted development.'}</figcaption></figure>
   </section>
 
   <section id="selected-work" class="work-showcase" aria-labelledby="selected-work-title">
-    <div class="section-heading"><h2 id="selected-work-title">{navigation?.title ?? (pl ? 'Wybrane projekty' : 'Selected work')}</h2><a href={sectionRoute(locale, 'projects')}>{pl ? 'Wszystkie projekty' : 'All projects'} <span aria-hidden="true">↗</span></a></div>
-    <div class="work-grid">{featured.filter(item => item.kind === 'project').map((item, index) => <article class:list={['work-card', { 'work-card-featured': index === 0 }]} data-featured-work={item.translationKey}>
-      <div class="work-card-top"><p class="eyebrow">{scopeLabel(item.scope, locale)}</p><span class="work-number" aria-hidden="true">0{index + 1}</span></div>
-      <h3><a href={coreRoute(item)}>{item.title}<span aria-hidden="true">↗</span></a></h3>
-      <p>{item.summary}</p>
-      {item.translationKey === 'proj-01' && <p class="meta work-limitation">{item.outcome}</p>}
-      <p class="meta work-caption">{item.role} · {maturityLabel(item, locale)}</p>
-    </article>)}</div>
-    {featured.filter(item => item.kind === 'case').map(item => <article class="case-feature"><div><p class="eyebrow">{pl ? 'Decyzje inżynierskie' : 'Engineering decisions'}</p><h3><a href={coreRoute(item)}>{item.title} <span aria-hidden="true">↗</span></a></h3></div><p>{item.summary}</p></article>)}
+    <div class="section-heading"><h2 id="selected-work-title">{navigation?.title ?? (pl ? 'Wybrane projekty' : 'Selected work')}</h2><a href={sectionRoute(locale, 'projects')}>{pl ? 'Wszystkie projekty' : 'All projects'} <span aria-hidden="true">→</span></a></div>
+    {featured.filter(item => item.kind === 'project').map((item, index) => <article class:list={['home-project', { flagship: index === 0, reverse: item.translationKey === 'oss-01' }]} data-featured-work={item.translationKey}>
+      <div class="project-copy"><p class="eyebrow">{scopeLabel(item.scope, locale)} · {maturityLabel(item, locale)}</p><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p>
+        <p class="meta">{item.translationKey === 'proj-01' ? item.outcome : item.limitations}</p>
+        {item.translationKey === 'proj-01' && <p class="meta">{item.limitations}</p>}
+        <a class="project-link" href={coreRoute(item)}>{pl ? 'Opis projektu' : 'Read project'} <span aria-hidden="true">→</span></a>
+      </div>
+      {item.translationKey === 'proj-01' ? <HomeVisual group="pulselens" locale={locale}/> : item.translationKey === 'oss-01' ? <HomeVisual group="webmcp" locale={locale}/> : <figure class="delivery-graphic"><p class="figure-title">{pl ? 'Jasne granice realizacji' : 'Explicit delivery boundaries'}</p><ol role="list">{delivery.map((label, i) => <li><span aria-hidden="true">0{i + 1}</span><strong>{label}</strong></li>)}</ol><figcaption>{pl ? 'Redakcyjne podsumowanie publicznego przykładu; bez szczegółów prywatnego workflow. Schemat, nie interfejs produktu.' : 'Editorial summary of the public example; private workflow internals excluded. Concept, not product UI.'}</figcaption></figure>}
+    </article>)}
+    {featured.filter(item => item.kind === 'case').map(item => <article class="case-feature"><div><p class="eyebrow">{pl ? 'Decyzje inżynierskie · Spree' : 'Engineering decisions · Spree'}</p><h3><a href={coreRoute(item)}>{item.title}</a></h3></div><div><p>{item.summary}</p><p class="meta">{item.outcome}</p><a class="project-link" href={coreRoute(item)}>{pl ? 'Opis przypadku' : 'Read case study'} <span aria-hidden="true">→</span></a></div></article>)}
   </section>
 
-  <section class="profile-section" aria-labelledby="profile-title">
-    <div><p class="eyebrow">{pl ? 'Doświadczenie i podejście' : 'Experience and approach'}</p><h2 id="profile-title">{navigation?.blocks[0]?.title ?? (pl ? 'O mnie' : 'About me')}</h2></div>
-    <div class="profile-copy">{context.length > 0 && <p class="lead">{context.join(' ')}</p>}{navigation && <p>{navigation.blocks[0]!.text}</p>}
-      <div class="actions"><a href={sectionRoute(locale, 'experience')}>{pl ? 'Pełna historia doświadczenia' : 'Full experience history'} <span aria-hidden="true">↗</span></a><a href={sectionRoute(locale, 'about')}>{pl ? 'Więcej o mnie' : 'More about me'} <span aria-hidden="true">↗</span></a></div>
-      {hero && <p class="meta profile-source"><a href={sourceRoute(identity.sources.find(source => source.id === hero.sourceIds[0])!)}>{pl ? 'Źródło profilu · relacja właściciela' : 'Profile source · owner-reported'}</a></p>}
-    </div>
-  </section>
+  <section aria-labelledby="career-title"><div class="section-heading"><h2 id="career-title">{pl ? 'Wybrane doświadczenie' : 'Selected experience'}</h2><a href={sectionRoute(locale, 'experience')}>{pl ? 'Pełna historia doświadczenia' : 'Full experience history'} <span aria-hidden="true">→</span></a></div><ol class="home-history" role="list">{career.map(item => <li><p class="career-period">{periodLabel(item)}</p><div><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p></div></li>)}</ol><p class="meta">{pl ? 'Wybrane wpisy · relacja właściciela; zatrudnienie nie zostało niezależnie zweryfikowane. Projekty niezależne nie oznaczają zatrudnienia.' : 'Selected entries · owner-reported; employment not independently verified. Independent projects do not imply employment.'}</p></section>
 
-  <section class="home-writing" aria-labelledby="writing-title">
-    <div class="section-heading"><h2 id="writing-title">{pl ? 'Artykuły' : 'Writing'}</h2><a href={writingRoute(locale)}>{pl ? 'Wszystkie artykuły' : 'All writing'} <span aria-hidden="true">↗</span></a></div>
-    <ul class="writing-preview" role="list">{articles.filter(item => item.locale === locale).map(item => <li><h3><a href={articleRoute(item)}>{item.title}<span aria-hidden="true">↗</span></a></h3><p class="meta">{item.topics.join(' · ')}</p></li>)}</ul>
-  </section>
+  <section class="home-writing" aria-labelledby="writing-title"><div class="section-heading"><h2 id="writing-title">{pl ? 'Artykuły' : 'Writing'}</h2><a href={writingRoute(locale)}>{pl ? 'Wszystkie artykuły' : 'All writing'} <span aria-hidden="true">→</span></a></div><ul class="writing-preview" role="list">{articles.filter(item => item.locale === locale).map(item => <li><span class="mini-graphic" aria-hidden="true"><span></span><span></span><span></span></span><div><h3><a href={articleRoute(item)}>{item.title}</a></h3><p class="meta">{item.topics.join(' · ')}</p></div></li>)}</ul></section>
 
-  <section class="contact-invitation" aria-labelledby="contact-title"><p class="eyebrow">{pl ? 'Kontakt' : 'Contact'}</p><h2 id="contact-title">{pl ? 'Porozmawiajmy.' : 'Let’s talk.'}</h2><p>{pl ? 'Skontaktuj się e-mailem lub przez LinkedIn i zobacz moje projekty na GitHubie.' : 'Contact me by email or LinkedIn and explore my public work on GitHub.'}</p><a class="button" href={sectionRoute(locale, 'contact')}>{pl ? 'Kontakt' : 'Get in touch'} <span aria-hidden="true">↗</span></a></section>
+  <section class="home-about" aria-labelledby="profile-title"><div><h2 id="profile-title">{pl ? 'O mnie' : 'About me'}</h2>{bio && <p>{bio.blocks[0]!.text}</p>}<a class="project-link" href={sectionRoute(locale, 'about')}>{pl ? 'Więcej o mnie' : 'More about me'} <span aria-hidden="true">→</span></a>{hero && <a class="project-link meta" href={sourceRoute(identity.sources.find(source => source.id === hero.sourceIds[0])!)}>{pl ? 'Źródło profilu · relacja właściciela' : 'Profile source · owner-reported'}</a>}</div><div><h2>{principles?.title}</h2><ul class="home-principles" role="list">{principles?.blocks.slice(0, 4).map(block => <li><span aria-hidden="true">✓</span><div><strong>{block.title}</strong><p>{block.text}</p></div></li>)}</ul></div></section>
+
+  <section class="contact-invitation" aria-labelledby="contact-title"><div><h2 id="contact-title">{pl ? 'Porozmawiajmy.' : 'Let’s talk.'}</h2><p>{pl ? 'Skontaktuj się e-mailem lub przez LinkedIn i zobacz moje projekty na GitHubie.' : 'Contact me by email or LinkedIn and explore my public work on GitHub.'}</p></div><a class="button" href={sectionRoute(locale, 'contact')}>{pl ? 'Kontakt' : 'Get in touch'} <span aria-hidden="true">→</span></a></section>
 </div>

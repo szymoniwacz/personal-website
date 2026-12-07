@@ -20,7 +20,7 @@ for (const saved of ['light', 'dark', 'system', 'invalid', 'denied']) {
     await page.goto('/pl/');
     const expected = saved === 'light' || saved === 'dark' ? saved : 'system';
     await expect(page.locator('html')).toHaveAttribute('data-theme-at-body', expected);
-    await expect(page.locator('html')).toHaveCSS('background-color', saved === 'dark' ? 'rgb(25, 29, 26)' : 'rgb(247, 246, 242)');
+    await expect(page.locator('html')).toHaveCSS('background-color', saved === 'dark' ? 'rgb(24, 26, 29)' : 'rgb(247, 247, 245)');
     await expect(page.locator('.theme-control')).toBeHidden();
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   });
@@ -31,7 +31,7 @@ test('failed theme bootstrap retains system CSS and the module restores the save
   await page.route('**/theme-init.*.js', route => route.abort());
   await page.goto('/');
   await expect(page.getByLabel('Theme', { exact: true })).toHaveValue('dark');
-  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(25, 29, 26)');
+  await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(24, 26, 29)');
   await page.getByLabel('Theme', { exact: true }).selectOption('system');
   await page.emulateMedia({ colorScheme: 'light' });
   await expect(page.locator('html')).not.toHaveAttribute('data-theme');

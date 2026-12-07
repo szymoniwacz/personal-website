@@ -350,3 +350,9 @@ recorded acceptance gates; this execution and its PR merge grant none.
 | ID | Decision | Authority / evidence and bounds |
 |---|---|---|
 | D-050 | Execute local Goal #54 after R01 #53 / PR #58 merged into main `7c21a15` with passing actual post-merge CI. Prepare authentic local synthetic PulseLens / Feedback Inbox captures and original readable EN/PL 2D assets, with exact inventory, rights/provenance, passive-markup and payload checks. | Explicit owner start and signed push/PR/comments/remote-CI authority, 2026-12-06. [R02 evidence](../../docs/project-visual-assets.md) records pinned sources, isolated demos, actual capture environment, responsive crops, full-size views and retained limits. Assets remain outside production output pending later integration; final subjective acceptance remains R05. Human review/merge, no auto-merge, deployment, later-goal execution, private asset clearance or new factual claims. Existing corpus, CV/contact, preview/noindex and manual/empirical/operational gates remain binding. |
+
+## R03 homepage implementation
+
+| ID | Decision | Authority / evidence and bounds |
+|---|---|---|
+| D-051 | Execute local Goal #55 after R02 #54 / PR #59 merged into main `891c0bf` with passing post-merge CI. Implement merged R01 composition and reviewed R02 assets, including the chart crop and original Feedback Inbox delivery graphic corrections in the issue. | Explicit local owner start, 2026-12-07; signed push, PR, trace comments and remote CI authorized. [R03 implementation](../../docs/homepage-design.md) records exact production assets, source/rights scope and rendered evidence. Human review/merge and R05 subjective visual acceptance remain required. No auto-merge, deployment, later-goal execution, new dependency or factual claim. Existing CV/contact, source/claim, preview/noindex and native/manual/empirical/operational gates remain binding; unrelated `mise.toml` untouched. |
