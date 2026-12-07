@@ -13,6 +13,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -27,6 +30,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 160.5625,
+      "panelX": 1121.09375,
+      "panelWidth": 182.90625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -41,6 +47,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 207.75,
+      "panelX": 1121.09375,
+      "panelWidth": 182.90625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -55,6 +64,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 309.078125,
+      "panelX": 629.671875,
+      "panelWidth": 458.421875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -69,6 +81,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 127.296875,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -83,6 +98,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 127.296875,
       "panelBottom": 219.71875,
+      "panelX": 515.421875,
+      "panelWidth": 182.90625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -97,6 +115,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 127.296875,
       "panelBottom": 266.90625,
+      "panelX": 515.421875,
+      "panelWidth": 182.90625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -111,6 +132,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 127.296875,
       "panelBottom": 368.234375,
+      "panelX": 24,
+      "panelWidth": 458.421875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -125,6 +149,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 227.859375,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -139,6 +166,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 227.859375,
       "panelBottom": 327.234375,
+      "panelX": 16,
+      "panelWidth": 182.90625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -153,6 +183,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 227.859375,
       "panelBottom": 374.421875,
+      "panelX": 16,
+      "panelWidth": 182.90625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -167,6 +200,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 227.859375,
       "panelBottom": 414.796875,
+      "panelX": 16,
+      "panelWidth": 288,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -181,6 +217,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -195,6 +234,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 160.5625,
+      "panelX": 1124.765625,
+      "panelWidth": 179.234375,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -209,6 +251,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 207.75,
+      "panelX": 1124.765625,
+      "panelWidth": 179.234375,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -223,6 +268,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 309.078125,
+      "panelX": 633.34375,
+      "panelWidth": 458.421875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -237,6 +285,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 127.296875,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -251,6 +302,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 127.296875,
       "panelBottom": 219.71875,
+      "panelX": 515.421875,
+      "panelWidth": 179.234375,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -265,6 +319,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 127.296875,
       "panelBottom": 266.90625,
+      "panelX": 515.421875,
+      "panelWidth": 179.234375,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -279,6 +336,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 127.296875,
       "panelBottom": 368.234375,
+      "panelX": 24,
+      "panelWidth": 458.421875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -293,6 +353,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 227.859375,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -307,6 +370,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 227.859375,
       "panelBottom": 327.234375,
+      "panelX": 16,
+      "panelWidth": 179.234375,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -321,6 +387,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 227.859375,
       "panelBottom": 374.421875,
+      "panelX": 16,
+      "panelWidth": 179.234375,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -335,6 +404,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 227.859375,
       "panelBottom": 414.796875,
+      "panelX": 16,
+      "panelWidth": 288,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -349,6 +421,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -363,6 +438,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 160.5625,
+      "panelX": 1116.3125,
+      "panelWidth": 187.6875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -377,6 +455,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 246.9375,
+      "panelX": 1116.3125,
+      "panelWidth": 187.6875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -391,6 +472,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 309.078125,
+      "panelX": 566.171875,
+      "panelWidth": 517.140625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -405,6 +489,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 176.796875,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -419,6 +506,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 176.796875,
       "panelBottom": 244.46875,
+      "panelX": 556.3125,
+      "panelWidth": 187.6875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -433,6 +523,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 176.796875,
       "panelBottom": 330.84375,
+      "panelX": 556.3125,
+      "panelWidth": 187.6875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -447,6 +540,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 176.796875,
       "panelBottom": 417.734375,
+      "panelX": 24,
+      "panelWidth": 499.3125,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -461,6 +557,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 277.359375,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -475,6 +574,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 277.359375,
       "panelBottom": 376.734375,
+      "panelX": 16,
+      "panelWidth": 187.6875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -489,6 +591,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 277.359375,
       "panelBottom": 463.109375,
+      "panelX": 16,
+      "panelWidth": 187.6875,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -503,6 +608,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 277.359375,
       "panelBottom": 464.296875,
+      "panelX": 16,
+      "panelWidth": 288,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -517,6 +625,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -531,6 +642,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 160.5625,
+      "panelX": 1097.984375,
+      "panelWidth": 206.015625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -545,6 +659,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 207.75,
+      "panelX": 1097.984375,
+      "panelWidth": 206.015625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -559,6 +676,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 69.796875,
       "panelBottom": 309.078125,
+      "panelX": 547.84375,
+      "panelWidth": 517.140625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -573,6 +693,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 176.796875,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -587,6 +710,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 176.796875,
       "panelBottom": 244.46875,
+      "panelX": 537.984375,
+      "panelWidth": 206.015625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -601,6 +727,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 176.796875,
       "panelBottom": 291.65625,
+      "panelX": 537.984375,
+      "panelWidth": 206.015625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -615,6 +744,9 @@
       "enlargedNavigation": 29.9988,
       "headerHeight": 176.796875,
       "panelBottom": 417.734375,
+      "panelX": 24,
+      "panelWidth": 480.984375,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -629,6 +761,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 277.359375,
       "panelBottom": 0,
+      "panelX": null,
+      "panelWidth": null,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -643,6 +778,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 277.359375,
       "panelBottom": 376.734375,
+      "panelX": 16,
+      "panelWidth": 206.015625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -657,6 +795,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 277.359375,
       "panelBottom": 423.921875,
+      "panelX": 16,
+      "panelWidth": 206.015625,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     },
@@ -671,6 +812,9 @@
       "enlargedNavigation": 30.0016,
       "headerHeight": 277.359375,
       "panelBottom": 464.296875,
+      "panelX": 16,
+      "panelWidth": 288,
+      "panelOutsideViewport": false,
       "overflow": false,
       "clipped": []
     }

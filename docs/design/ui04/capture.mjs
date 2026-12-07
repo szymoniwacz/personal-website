@@ -51,10 +51,10 @@ for(const locale of ['en','pl']) for(const theme of ['light','dark']) for(const 
   const geometry=await page.evaluate(()=>{
    const header=document.querySelector('.site-header').getBoundingClientRect();
    const panel=document.querySelector('details[open] .header-panel')?.getBoundingClientRect();
-   return {headerHeight:header.height,panelBottom:panel?.bottom??0,overflow:document.documentElement.scrollWidth>innerWidth,clipped:[...document.querySelectorAll('.site-header a,.site-header summary,.site-header button')].filter(e=>e.getBoundingClientRect().width && (e.scrollWidth>e.clientWidth+1 || e.scrollHeight>e.clientHeight+1)).map(e=>e.textContent.trim())};
+   return {headerHeight:header.height,panelBottom:panel?.bottom??0,panelX:panel?.x??null,panelWidth:panel?.width??null,panelOutsideViewport:!!panel && (panel.x < 0 || panel.right > innerWidth),overflow:document.documentElement.scrollWidth>innerWidth,clipped:[...document.querySelectorAll('.site-header a,.site-header summary,.site-header button')].filter(e=>e.getBoundingClientRect().width && (e.scrollWidth>e.clientWidth+1 || e.scrollHeight>e.clientHeight+1)).map(e=>e.textContent.trim())};
   });
   const name=`${locale}-${width}-${theme}-text-200-${state}.png`;
-  if((locale==='pl' && width===320 && theme==='dark' && state==='theme') || (locale==='en' && width===1440 && theme==='light' && state==='closed')) await page.screenshot({path:`${root}/${name}`,clip:{x:0,y:0,width,height:Math.ceil(Math.max(geometry.headerHeight,geometry.panelBottom)+40)}});
+  if((locale==='pl' && width===320 && theme==='dark' && state==='theme') || (locale==='en' && width===1440 && theme==='light' && state==='closed') || (locale==='pl' && width===768 && theme==='dark' && state==='more')) await page.screenshot({path:`${root}/${name}`,clip:{x:0,y:0,width,height:Math.ceil(Math.max(geometry.headerHeight,geometry.panelBottom)+40)}});
   textRecords.push({name,locale,theme,width,...sizes,...geometry});
  }
  await context.close();

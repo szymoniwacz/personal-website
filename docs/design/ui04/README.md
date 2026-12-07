@@ -57,9 +57,14 @@ EN/PL × light/dark × 1440/768/320px × all four disclosure states. The script
 reads the initial computed root size and doubles it: 18→36px on desktop/tablet,
 17→34px on mobile. Navigation also doubles, rather than merely setting the root
 to 200% of the browser's default 16px. No measured state has horizontal overflow
-or clipped visible header text.
+or clipped visible header text. Every open menu is also measured against both
+viewport edges. At enlarged tablet sizes, More is capped to the available
+navigation width; a viewport-only width cap previously allowed its right-aligned
+panel to extend off the left edge. Menu font sizes and default alignment remain
+unchanged.
 
-Representative [EN desktop](after/en-1440-light-text-200-closed.png) and
+Representative [EN desktop](after/en-1440-light-text-200-closed.png),
+[PL tablet More menu](after/pl-768-dark-text-200-more.png) and
 [PL narrow theme menu](after/pl-320-dark-text-200-theme.png) show actual enlarged
 renders. Header height grows naturally: about 69.8px at 1440px, 127.3/176.8px at
 768px (EN/PL), and 227.9/277.4px at 320px. There are no fixed header heights.

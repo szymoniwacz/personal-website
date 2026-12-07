@@ -218,6 +218,9 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
     for (const selector of ['.more-disclosure', '.language-disclosure', '.theme-control']) {
       const disclosure = page.locator(selector);
       await disclosure.locator('summary').press('Enter');
+      const panel = (await disclosure.locator('.header-panel').boundingBox())!;
+      expect(cssPixels(panel.x)).toBeGreaterThanOrEqual(0);
+      expect(cssPixels(panel.x + panel.width)).toBeLessThanOrEqual(width);
       for (const row of await disclosure.locator('.header-panel a, .header-panel button').all()) {
         expect(await row.evaluate(node => node.scrollWidth <= node.clientWidth + 1 && node.scrollHeight <= node.clientHeight + 1)).toBe(true);
       }

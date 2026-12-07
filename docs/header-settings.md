@@ -143,7 +143,9 @@ the existing 3px outline. Desktop vertical padding is 8px around at least 44px
 navigation targets: the actual header is 61px with a fine pointer and 63px with
 coarse-pointer settings. Header content can grow and reflow; no fixed height is
 introduced. The divider stays inside the navigation/settings group and is
-removed on narrow layouts.
+removed on narrow layouts. More menus are bounded by the navigation region so
+enlarged tablet text cannot push their left edge outside the viewport. Dropdown
+text remains at its existing size.
 
 UI-03 settings fonts, icons, labels, widths, borders, 28/44px targets, 14px inner
 divider and full-width menus with a 4px gap are retained. The wrapper changes

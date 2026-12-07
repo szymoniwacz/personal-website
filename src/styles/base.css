@@ -376,7 +376,7 @@ figcaption { margin-top: 24px; }
 .header-disclosure summary:hover, .header-disclosure[open] > summary { color: var(--ink); background: var(--surface); }
 .nav-list a:hover, .nav-list [aria-current], .nav-list [data-active] { color: var(--ink); text-decoration: underline; text-underline-offset: .3em; }
 .more-item { margin-inline-start: auto; }
-.more-disclosure { position: relative; }
+.more-disclosure { position: static; }
 .header-settings { position: relative; display: flex; align-items: center; border: 1px solid var(--decoration); border-radius: 8px; max-width: 100%; }
 .header-settings > details { min-width: 0; }
 .header-settings summary { min-height: 44px; padding: 0 8px; color: var(--muted); font-size: .6667rem; line-height: 1.4; border-radius: 7px; }
@@ -385,7 +385,7 @@ figcaption { margin-top: 24px; }
 .header-settings .header-panel { inset-inline: -1px; top: calc(100% + 5px); }
 .header-panel { position: absolute; top: calc(100% + 4px); inset-inline: 0; z-index: 5; display: flex; flex-direction: column; padding: 4px; background: var(--bg); border: 1px solid var(--decoration); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / .12); }
 .header-disclosure:not([open]) > .header-panel { display: none; }
-.more-disclosure > .header-panel { inset-inline-start: auto; width: min(15rem, calc(100vw - 32px)); }
+.more-disclosure > .header-panel { inset-inline-start: auto; inset-inline-end: 17px; width: min(15rem, calc(100vw - 32px)); max-width: calc(100% - 17px); }
 .header-panel a, .header-panel button { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 4px 6px; margin: 0; border: 0; border-radius: 4px; background: transparent; color: var(--muted); font-size: .7778rem; line-height: 1.4; text-align: start; text-decoration: none; font-weight: 400; overflow-wrap: anywhere; }
 .header-panel a:hover, .header-panel button:hover, .header-panel [aria-current], .header-panel [aria-pressed='true'] { background: var(--surface); color: var(--ink); }
 .header-panel .unavailable { padding: 6px; font-size: .7778rem; }
@@ -418,6 +418,7 @@ figcaption { margin-top: 24px; }
  .header-controls { flex-wrap: wrap; gap: 8px 16px; }
  .header-controls > nav { padding-inline-end: 0; }
  .header-controls > nav::after { content: none; }
+ .more-disclosure > .header-panel { inset-inline-end: 0; max-width: 100%; }
  .header-settings summary { font-size: .706rem; }
  .nav-list a, .nav-list summary { font-size: .8824rem; }
  .header-panel a, .header-panel button, .header-panel .unavailable { font-size: .8236rem; }
