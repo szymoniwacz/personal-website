@@ -7,9 +7,13 @@ for (const locale of ['en', 'pl'] as const) {
     const page = await context.newPage();
     await page.goto(`${prefix}/`);
     const navigation = page.getByRole('navigation', { name: locale === 'en' ? 'Main' : 'Główna', exact: true });
-    await expect(navigation.getByRole('link')).toHaveCount(5);
+    await expect(navigation.getByRole('link')).toHaveCount(3);
+    await expect(navigation.locator('a')).toHaveCount(8);
     for (const route of ['search', 'navigator', 'playground']) {
-      await expect(navigation.locator(`a[href="${prefix}/${route}/"]`)).toHaveCount(0);
+      await navigation.locator('.more-disclosure summary').click();
+      await navigation.locator(`a[href="${prefix}/${route}/"]`).click();
+      await expect(page).toHaveURL(`${prefix}/${route}/`);
+      await page.goto(`${prefix}/`);
       const secondary = page.locator(`footer a[href="${prefix}/${route}/"]`);
       await secondary.click();
       await expect(page).toHaveURL(`${prefix}/${route}/`);

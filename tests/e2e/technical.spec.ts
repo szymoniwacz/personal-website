@@ -1,3 +1,4 @@
+import { selectTheme } from './header-helpers';
 import { expect, test } from '@playwright/test';
 import { releasePages } from '../../src/lib/release';
 
@@ -49,7 +50,7 @@ for (const locale of ['en', 'pl'] as const) for (const mode of ['enabled', 'bloc
       await expect(page.locator('main h1')).toHaveCount(1);
       // Each navigation gets a fresh instrumentation log. Only the explicit theme
       // action may persist anything; repeat it so every route is checked.
-      if (mode === 'enabled') await page.locator('#theme').selectOption('dark');
+      if (mode === 'enabled') await selectTheme(page, 'dark');
       else {
         await expect(page.locator('.theme-control')).toBeHidden();
         await expect(page.locator('#main-navigation')).toBeVisible();
@@ -79,7 +80,7 @@ for (const locale of ['en', 'pl'] as const) for (const mode of ['enabled', 'bloc
       await page.locator('#demo-command').fill(canary);
       await page.locator('#demo-command').press('Enter');
       await expect(page.locator('main img')).toHaveCount(0);
-      await page.locator('#theme').selectOption('light');
+      await selectTheme(page, 'light');
       await assertState();
       expect(requests.some(url => /\/playground\.[^/]+\.js$/.test(new URL(url).pathname))).toBe(true);
     }

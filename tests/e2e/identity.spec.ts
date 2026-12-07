@@ -1,3 +1,4 @@
+import { selectTheme, openLanguage } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
@@ -18,6 +19,7 @@ for (const locale of ['en', 'pl'] as const) {
     await expect(page.locator('main')).toContainText(locale === 'en' ? "I've worked with Ruby on Rails since 2009" : 'Pracuję z Ruby on Rails od 2009 roku');
     await expect(page.locator('main')).toContainText('2007–2011');
     await expect(page.locator('main img, main iframe, main form')).toHaveCount(0);
+    await openLanguage(page);
     await page.getByRole('link', { name: locale === 'en' ? 'Polski' : 'English', exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`${locale === 'en' ? '/pl' : ''}/about/$`));
     await page.goto(`${prefix}/about/`);
@@ -35,7 +37,7 @@ for (const locale of ['en', 'pl'] as const) {
       await page.setViewportSize({ width: 320, height: 900 });
       for (const route of [`${prefix}/`, `${prefix}/about/`, `${prefix}/evidence/`]) {
         await page.goto(route);
-        await page.getByLabel(locale === 'en' ? 'Theme' : 'Motyw', { exact: true }).selectOption(theme);
+        await selectTheme(page, theme);
         await expect(page.locator('main h1')).toHaveCount(1);
         expect((await new AxeBuilder({ page }).analyze()).violations, route).toEqual([]);
         expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);

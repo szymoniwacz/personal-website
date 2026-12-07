@@ -366,3 +366,13 @@ records actual corpus/output validation and remaining owner/manual/empirical
 stage 14 gates. Existing REQ/VAL/HYP acceptance remains unchanged; no stage 14
 closeout, field CWV result, participant collection, merge or deployment follows.
 D-022 and P2 remain deferred.
+
+## UI-01 / UI-02 header refinement
+
+D-054 / Goal #63 adds a compact combined language/theme disclosure and unified
+recruiter-first header within REQ-001/006/008/009/010/018/019/020/022/024, preserving
+canonical acceptance wording. [Header evidence](../../docs/header-settings.md)
+records actual EN/PL theme/route/fallback, geometry and keyboard checks. Exact
+CV/PDF/contact bindings and all prior manual, empirical and release gates remain.
+Site-wide CV removal requires a separate owner scope decision; this goal changes
+header navigation only and grants no merge, deployment or stage 14 acceptance.

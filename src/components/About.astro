@@ -1,7 +1,7 @@
 ---
 import { core, identity } from '../lib/core-registry';
 import { identityItem, identityWorkRoute } from '../lib/identity';
-import { sourceRoute } from '../lib/core';
+import { sectionRoute, sourceRoute } from '../lib/core';
 import IdentityPrinciples from './IdentityPrinciples.astro';
 import type { Locale } from '../lib/content';
 interface Props { locale: Locale }
@@ -17,6 +17,7 @@ const sourceIds = new Set([bio, principles, education, community].flatMap(item =
 <div class="about-story"><div>
 {bio ? <><div class="reading">{bio.blocks.map(block => <p>{block.text}</p>)}</div><p>{bio.relatedKeys.map((key, index) => <>{index > 0 && ' · '}<a href={identityWorkRoute(key, locale, core.items)}>{core.items.find(item => item.translationKey === key && item.locale === locale)!.title}</a></>)}</p></> : <p>{pl ? 'Biografia niedostępna.' : 'Biography unavailable.'}</p>}
 </div>{principles && <IdentityPrinciples item={principles} />}</div>
+<p class="actions"><a href={sectionRoute(locale, 'contact')}>{pl ? 'Kontakt · email i LinkedIn' : 'Contact · email and LinkedIn'}</a></p>
 <div class="about-background">
 {education && <section class="reading"><h2>{education.title}</h2>{education.blocks.map(block => <p>{block.text}</p>)}</section>}
 {community && <section class="reading"><h2>{community.title}</h2>{community.blocks.map(block => <p>{block.text}</p>)}</section>}

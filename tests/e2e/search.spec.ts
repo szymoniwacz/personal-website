@@ -1,3 +1,4 @@
+import { selectTheme, openLanguage } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
@@ -53,7 +54,7 @@ test('locale search, portfolio filters and reviewed snapshots remain accessible 
     await query.fill(locale === 'pl' ? 'prostota' : 'simplicity'); await query.press('Enter');
     expect(await page.locator('[data-search-entry]:visible').count()).toBeGreaterThan(0);
     for (const theme of ['light', 'dark']) {
-      await page.getByLabel(locale === 'pl' ? 'Motyw' : 'Theme', { exact: true }).selectOption(theme);
+      await selectTheme(page, theme);
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
     }
@@ -83,6 +84,7 @@ test('no-JS static index, conventional result routes, portfolio and language cou
   await expect(page.locator('[data-project-filters]')).toBeHidden();
   await expect(page.getByRole('link', { name: 'PulseLens', exact: true })).toBeVisible();
   await page.goto('/search/');
+  await openLanguage(page);
   await page.getByRole('navigation', { name: 'Language', exact: true }).getByRole('link', { name: 'Polski', exact: true }).click();
   await expect(page).toHaveURL('/pl/search/');
   await expect(page.locator('[data-search-entry]')).toHaveCount(27);

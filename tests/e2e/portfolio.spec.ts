@@ -1,3 +1,4 @@
+import { selectTheme, openLanguage } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { core } from '../../src/lib/core-registry';
@@ -18,6 +19,7 @@ for (const locale of ['en', 'pl'] as const) {
     await expect(page.locator('main')).toContainText(locale === 'pl' ? 'Okres projektu nieustalony' : 'Project period unknown');
     await expect(page.locator('main')).toContainText(locale === 'pl' ? 'Demonstrator' : 'Demo');
     await expect(page.locator('time[datetime="null"]')).toHaveCount(0);
+    await openLanguage(page);
     await page.getByRole('link', { name: locale === 'pl' ? 'English' : 'Polski', exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`${locale === 'pl' ? '' : '/pl'}/projects/pulselens/$`));
     await page.goto(`${prefix}/projects/webmcp-tool-history/`);
@@ -60,7 +62,7 @@ for (const locale of ['en', 'pl'] as const) {
       await page.setViewportSize({ width: 320, height: 900 });
       for (const item of core.items.filter(item => item.locale === locale && item.kind === 'project' && item.maturity === 'factual')) {
         await page.goto(coreRoute(item));
-        await page.getByLabel(locale === 'pl' ? 'Motyw' : 'Theme', { exact: true }).selectOption(theme);
+        await selectTheme(page, theme);
         await expect(page.locator('main h1')).toHaveText(item.title);
         await expect(page.locator('main')).not.toContainText(locale === 'pl' ? 'Wyłącznie fikcja' : 'Fiction only');
         expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);

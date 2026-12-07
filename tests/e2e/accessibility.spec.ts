@@ -1,3 +1,4 @@
+import { selectTheme } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { releasePages } from '../../src/lib/release';
@@ -17,7 +18,7 @@ for (const locale of ['en', 'pl'] as const) for (const [name, css] of Object.ent
       await page.goto(route);
       await page.addStyleTag({ content: css });
       for (const theme of ['light', 'dark']) {
-        await page.locator('#theme').selectOption(theme);
+        await selectTheme(page, theme);
         expect(await page.evaluate(() => document.documentElement.scrollWidth), `${route}, ${name}, ${theme}`).toBeLessThanOrEqual(320);
         // Catch internal prose overflow too; preformatted code has its own named scroll region.
         const overflowing = await page.locator('main p, main li').evaluateAll(nodes => nodes.filter(node => node.scrollWidth > node.clientWidth + 1).map(node => node.textContent));

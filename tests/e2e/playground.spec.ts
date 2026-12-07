@@ -1,3 +1,4 @@
+import { selectTheme, openLanguage } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
@@ -59,6 +60,7 @@ test('RV-04/05/10: prepared queries, retry bounds, migration failure/recovery an
   await migration.getByRole('button', { name: 'Reset', exact: true }).click(); await expect(next).toBeFocused();
   await expect(migration.getByRole('status')).toContainText('Expand:');
   await expect(page.locator('[data-demo-limitations]')).toContainText('not measured owner outcomes');
+  await openLanguage(page);
   await page.getByRole('navigation', { name: 'Language', exact: true }).getByRole('link', { name: 'Polski', exact: true }).click();
   await expect(page).toHaveURL('/pl/playground/');
   await expect(page.locator('[data-demo-limitations]')).toContainText('dowodem umiejętności');
@@ -70,7 +72,7 @@ for (const prefix of ['', '/pl']) for (const theme of ['light', 'dark']) for (co
   test(`playground reflow and axe ${prefix || 'en'} ${theme} ${enhanced ? 'enhanced' : 'static'}`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 900 });
     await page.goto(`${prefix}/playground/`);
-    await page.locator('#theme').selectOption(theme);
+    await selectTheme(page, theme);
     if (enhanced) {
       await page.locator('[data-load-demos]').click();
       await expect(page.locator('[data-demo-form="terminal"]')).toBeVisible();
@@ -98,7 +100,7 @@ test('no-JS text equivalents include both database lessons and ordinary project 
 
 for (const locale of ['en', 'pl'] as const) test(`failed optional module preserves text and recovers after explicit reload ${locale}`, async ({ page }) => {
   await page.goto(`${locale === 'pl' ? '/pl' : ''}/playground/`);
-  await page.locator('#theme').selectOption('dark');
+  await selectTheme(page, 'dark');
   const load = page.locator('[data-load-demos]');
   await expect(load).toBeVisible();
   // Initial loader is ready; block only the subsequent optional module request.

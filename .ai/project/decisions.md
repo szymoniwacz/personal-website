@@ -368,3 +368,9 @@ recorded acceptance gates; this execution and its PR merge grant none.
 | ID | Decision | Authority / evidence and bounds |
 |---|---|---|
 | D-053 | Execute local Goal #57 after R04 #56 / PR #61 merged into main `12558ba` with passing actual post-merge CI. Apply latest issue refinements and provide comparable actual before/after EN/PL light/dark captures, bounded visual observations and full regression evidence. | Explicit local owner start, 2026-12-07; signed push, PR, issue comments, independent review and remote CI authorized. [R05 evidence](../../docs/rendered-visual-acceptance.md) records dispositions and [actual screenshots](../../docs/design/r05/README.md). Subjective owner acceptance remains OPEN; native/manual accessibility, empirical, stage 14 and operational gates persist. Preserve cleared factual/source/claim, CV/contact/PDF, exact assets, preview/noindex and privacy boundaries. Human merge only; no auto-merge, deployment, indexing or production configuration. Unrelated `mise.toml` untouched. |
+
+## UI-01 / UI-02 unified header and compact settings
+
+| ID | Decision | Authority / evidence and bounds |
+|---|---|---|
+| D-054 | Execute local Goal #63 after R05 PR #62 merged into main `c2fb5e0` with actual passing post-merge CI. Apply the issue's final compact settings styling and Experience / Projects / Profile / More header together; keep approved contact accessible from Profile. | Explicit local owner start, 2026-12-07; signed commit/push, PR, issue traces, independent/self-correcting review and CI authorized. [Implementation and actual renders](../../docs/header-settings.md) retain existing factual, asset, CV/contact/PDF, noindex/privacy, manual/empirical and operational limits. CV is excluded from header navigation only; site-wide CV removal is a separate unresolved scope decision. Human merge only, no deployment, release, dependency or unrelated redesign; `mise.toml` untouched. |

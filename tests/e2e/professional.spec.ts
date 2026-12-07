@@ -1,3 +1,4 @@
+import { selectTheme, openLanguage } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import input from '../../src/content/professional.json' with { type: 'json' };
@@ -23,6 +24,7 @@ for (const locale of ['en', 'pl'] as const) {
     await expect(page.locator('main')).toContainText(locale === 'pl' ? 'obecnie' : 'present');
     await expect(page.locator('main')).toContainText(locale === 'pl' ? 'bez niezależnej weryfikacji' : 'without independent employment verification');
     expect(await page.locator('time[datetime="null"], time[datetime="2026-04-01"]').count()).toBe(0);
+    await openLanguage(page);
     await page.getByRole('link', { name: locale === 'pl' ? 'English' : 'Polski', exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`${otherPrefix}/experience/independent-engineering/$`));
     await page.goto(`${prefix}/experience/spree-data-and-access/`);
@@ -45,7 +47,7 @@ for (const locale of ['en', 'pl'] as const) {
       await page.setViewportSize({ width: 320, height: 900 });
       for (const item of professional.items.filter(item => item.locale === locale)) {
         await page.goto(coreRoute(item));
-        await page.getByLabel(locale === 'pl' ? 'Motyw' : 'Theme', { exact: true }).selectOption(theme);
+        await selectTheme(page, theme);
         await expect(page.locator('main h1')).toHaveText(item.title);
         await expect(page.locator('main')).not.toContainText(locale === 'pl' ? 'Wyłącznie fikcja' : 'Fiction only');
         expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);

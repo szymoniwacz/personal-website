@@ -62,7 +62,7 @@ test('meaning and project paths survive blocked images and no JavaScript', async
   const page = await context.newPage();
   for (const prefix of ['', '/pl']) {
     await page.goto(`${baseURL}${prefix}/`);
-    await expect(page.locator('#main-navigation a')).toHaveCount(5);
+    await expect(page.locator('#main-navigation a')).toHaveCount(8);
     await expect(page.locator('.hero .actions a')).toHaveCount(2);
     await expect(page.locator('.flagship')).toContainText('ClickHouse');
     await expect(page.locator('.home-visual figcaption').first()).toContainText(prefix ? 'syntetyczne' : 'synthetic');

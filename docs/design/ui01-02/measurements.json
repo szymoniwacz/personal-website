@@ -1,0 +1,1517 @@
+{
+  "browser": "150.0.7871.125",
+  "records": [
+    {
+      "name": "en-1440-light-closed.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1159.421875,
+        "y": 21,
+        "width": 144.578125,
+        "height": 46
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "en-1440-light-more.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1159.421875,
+        "y": 21,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 861.421875,
+        "y": 70,
+        "width": 270,
+        "height": 230
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "en-1440-light-language.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1159.421875,
+        "y": 21,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 1159.421875,
+        "y": 71,
+        "width": 144.578125,
+        "height": 98
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "en-1440-light-theme.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 1440,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1159.421875,
+        "y": 21,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 1159.421875,
+        "y": 71,
+        "width": 144.578125,
+        "height": 142
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "en-390-light-closed.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 144.578125,
+        "height": 46
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-390-light-more.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 111,
+        "y": 100.046875,
+        "width": 255,
+        "height": 230
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-390-light-language.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 24,
+        "y": 154.046875,
+        "width": 144.578125,
+        "height": 98
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-390-light-theme.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 390,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 24,
+        "y": 154.046875,
+        "width": 144.578125,
+        "height": 142
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-320-light-closed.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 144.578125,
+        "height": 46
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 8553.84375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-320-light-more.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 49,
+        "y": 144.046875,
+        "width": 255,
+        "height": 230
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 8553.84375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-320-light-language.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 16,
+        "y": 198.046875,
+        "width": 144.578125,
+        "height": 98
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 8553.84375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-320-light-theme.jpg",
+      "locale": "en",
+      "theme": "light",
+      "width": 320,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 144.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 16,
+        "y": 198.046875,
+        "width": 144.578125,
+        "height": 142
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 8553.84375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-1440-dark-closed.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1161.5,
+        "y": 21,
+        "width": 142.5,
+        "height": 46
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "en-1440-dark-more.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1161.5,
+        "y": 21,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 863.5,
+        "y": 70,
+        "width": 270,
+        "height": 230
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "en-1440-dark-language.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1161.5,
+        "y": 21,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 1161.5,
+        "y": 71,
+        "width": 142.5,
+        "height": 98
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "en-1440-dark-theme.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 1440,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1161.5,
+        "y": 21,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 1161.5,
+        "y": 71,
+        "width": 142.5,
+        "height": 142
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "en-390-dark-closed.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 142.5,
+        "height": 46
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-390-dark-more.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 111,
+        "y": 100.046875,
+        "width": 255,
+        "height": 230
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-390-dark-language.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 24,
+        "y": 154.046875,
+        "width": 142.5,
+        "height": 98
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-390-dark-theme.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 390,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 24,
+        "y": 154.046875,
+        "width": 142.5,
+        "height": 142
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-320-dark-closed.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 142.5,
+        "height": 46
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 8553.84375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-320-dark-more.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 49,
+        "y": 144.046875,
+        "width": 255,
+        "height": 230
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 8553.84375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-320-dark-language.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 16,
+        "y": 198.046875,
+        "width": 142.5,
+        "height": 98
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 8553.84375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "en-320-dark-theme.jpg",
+      "locale": "en",
+      "theme": "dark",
+      "width": 320,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 142.5,
+        "height": 46
+      },
+      "panel": {
+        "x": 16,
+        "y": 198.046875,
+        "width": 142.5,
+        "height": 142
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 8553.84375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-1440-light-closed.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 1440,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1156.90625,
+        "y": 21,
+        "width": 147.09375,
+        "height": 46
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "pl-1440-light-more.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 1440,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1156.90625,
+        "y": 21,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 858.90625,
+        "y": 70,
+        "width": 270,
+        "height": 230
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "pl-1440-light-language.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 1440,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1156.90625,
+        "y": 21,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 1156.90625,
+        "y": 71,
+        "width": 147.09375,
+        "height": 98
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "pl-1440-light-theme.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 1440,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1156.90625,
+        "y": 21,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 1156.90625,
+        "y": 71,
+        "width": 147.09375,
+        "height": 142
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "pl-390-light-closed.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 390,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 147.09375,
+        "height": 46
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-390-light-more.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 390,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 111,
+        "y": 100.046875,
+        "width": 255,
+        "height": 230
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-390-light-language.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 390,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 24,
+        "y": 154.046875,
+        "width": 147.09375,
+        "height": 98
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-390-light-theme.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 390,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 24,
+        "y": 154.046875,
+        "width": 147.09375,
+        "height": 142
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-320-light-closed.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 320,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 147.09375,
+        "height": 46
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 9159.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-320-light-more.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 320,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 49,
+        "y": 144.046875,
+        "width": 255,
+        "height": 230
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 9159.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-320-light-language.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 320,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 16,
+        "y": 198.046875,
+        "width": 147.09375,
+        "height": 98
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 9159.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-320-light-theme.jpg",
+      "locale": "pl",
+      "theme": "light",
+      "width": 320,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 147.09375,
+        "height": 46
+      },
+      "panel": {
+        "x": 16,
+        "y": 198.046875,
+        "width": 147.09375,
+        "height": 142
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 9159.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-1440-dark-closed.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 1440,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1147.421875,
+        "y": 21,
+        "width": 156.578125,
+        "height": 46
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "pl-1440-dark-more.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 1440,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1147.421875,
+        "y": 21,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 849.421875,
+        "y": 70,
+        "width": 270,
+        "height": 230
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "pl-1440-dark-language.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 1440,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1147.421875,
+        "y": 21,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 1147.421875,
+        "y": 71,
+        "width": 156.578125,
+        "height": 98
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "pl-1440-dark-theme.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 1440,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 89
+      },
+      "settings": {
+        "x": 1147.421875,
+        "y": 21,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 1147.421875,
+        "y": 71,
+        "width": 156.578125,
+        "height": 142
+      },
+      "main": {
+        "x": 136,
+        "y": 89,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "overflow": false,
+      "settingsFont": "12.0006px"
+    },
+    {
+      "name": "pl-390-dark-closed.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 390,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 156.578125,
+        "height": 46
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-390-dark-more.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 390,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 111,
+        "y": 100.046875,
+        "width": 255,
+        "height": 230
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-390-dark-language.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 390,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 24,
+        "y": 154.046875,
+        "width": 156.578125,
+        "height": 98
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-390-dark-theme.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 390,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167.046875
+      },
+      "settings": {
+        "x": 24,
+        "y": 104.046875,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 24,
+        "y": 154.046875,
+        "width": 156.578125,
+        "height": 142
+      },
+      "main": {
+        "x": 24,
+        "y": 167.046875,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-320-dark-closed.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 320,
+      "state": "closed",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 156.578125,
+        "height": 46
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 9159.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-320-dark-more.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 320,
+      "state": "more",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 49,
+        "y": 144.046875,
+        "width": 255,
+        "height": 230
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 9159.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-320-dark-language.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 320,
+      "state": "language",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 16,
+        "y": 198.046875,
+        "width": 156.578125,
+        "height": 98
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 9159.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    },
+    {
+      "name": "pl-320-dark-theme.jpg",
+      "locale": "pl",
+      "theme": "dark",
+      "width": 320,
+      "state": "theme",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 211.046875
+      },
+      "settings": {
+        "x": 16,
+        "y": 148.046875,
+        "width": 156.578125,
+        "height": 46
+      },
+      "panel": {
+        "x": 16,
+        "y": 198.046875,
+        "width": 156.578125,
+        "height": 142
+      },
+      "main": {
+        "x": 16,
+        "y": 211.046875,
+        "width": 288,
+        "height": 9159.71875
+      },
+      "overflow": false,
+      "settingsFont": "12.002px"
+    }
+  ]
+}
