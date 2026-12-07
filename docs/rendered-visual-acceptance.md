@@ -99,7 +99,12 @@ test initially timed out in the test harness's style-tag load signaling. It now
 uses the same test-side root font-size assignment as the existing accessibility
 suite. All three affected visual-acceptance tests then pass (including the
 no-JS 320px case), and focused lint passes. This correction changes only the test
-harness; screenshots and production output are unchanged.
+harness; screenshots and production output are unchanged. The first complete
+three-engine CI run then passed 456 cases (two CDP-only lab cases intentionally
+skipped outside Chromium) and exposed four new-test races: Firefox/WebKit read
+lazy-image dimensions before load. The assertion now uses the existing retrying
+image-check pattern while still requiring exactly 660px. Final-head remote CI
+results belong to the PR handoff.
 
 The existing lab passed all six samples. At 1280px CPU1 unthrottled loopback,
 load was 403–426ms, FCP 476–496ms and reconstructed bodies 17,947 B gzip.

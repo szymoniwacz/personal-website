@@ -9,7 +9,7 @@ for (const prefix of ['', '/pl']) test(`R05 refinements retain complete evidence
   }
   const chart = page.locator('.dashboard-visual img').first();
   await chart.scrollIntoViewIfNeeded();
-  expect(await chart.evaluate(i => (i as HTMLImageElement).naturalWidth)).toBe(660);
+  await expect.poll(() => chart.evaluate(i => (i as HTMLImageElement).naturalWidth)).toBe(660);
   await page.locator('.chart-values summary').first().click();
   await expect(page.locator('.chart-values tbody tr')).toHaveCount(7);
   await expect(page.locator('.chart-values tbody tr').last()).toContainText('11-07');
