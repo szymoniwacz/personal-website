@@ -132,3 +132,28 @@ geometry records. Baseline is merged PR #64 at `aed4152`, verified as current
 remote main. The PR handoff records its post-merge CI result, final validation,
 review and normal remote CI. Existing manual/physical-device, subjective owner,
 empirical and operational gates above remain open. No merge or deployment.
+
+## UI-04 — Cohesive header typography and proportions
+
+Goal [#67](https://github.com/szymoniwacz/personal-website/issues/67) applies
+owner-approved variant 3: a 16px medium-weight header name without its decorative
+period, 15px regular muted navigation, 16px link spacing and a subtle 20px
+navigation/settings divider. Active links retain an underline and focus retains
+the existing 3px outline. Desktop vertical padding is 8px around at least 44px
+navigation targets: the actual header is 61px with a fine pointer and 63px with
+coarse-pointer settings. Header content can grow and reflow; no fixed height is
+introduced. The divider stays inside the navigation/settings group and is
+removed on narrow layouts.
+
+UI-03 settings fonts, icons, labels, widths, borders, 28/44px targets, 14px inner
+divider and full-width menus with a 4px gap are retained. The wrapper changes
+layout only; disclosure and theme logic, destinations, CV/PDF artifacts, footer,
+content and dependencies are unchanged.
+
+[Actual before/after renders and dimensions](design/ui04/README.md) include
+EN/PL, both themes, fine/coarse pointers and measured doubling of actual text
+sizes. The prerequisite is current main `21600f5`, verified by passing both jobs
+in [baseline CI](https://github.com/szymoniwacz/personal-website/actions/runs/47904142155)
+after the GitHub Actions outage. The final PR records full validation, review
+and normal cross-browser CI. Owner subjective visual acceptance and existing
+native/manual/empirical/operational gates remain open. No merge or deployment.

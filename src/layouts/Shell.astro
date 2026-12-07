@@ -53,35 +53,37 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
     <a class="skip-link" href="#main">{pl ? 'Przejdź do treści' : 'Skip to content'}</a>
     <header class="site-header">
       <div class="container">
-        <a class="wordmark" href={home} aria-current={atHome ? 'page' : undefined}>Szymon Iwacz<span aria-hidden="true">.</span></a>
-        <nav id="main-navigation" aria-label={pl ? 'Główna' : 'Main'}>
-          <ul class="nav-list">
-            {primary.map(item => <li><a href={item.href} aria-current={active(item.href) ? (currentHref === item.href ? 'page' : 'location') : undefined}>{item.label}</a></li>)}
-            <li class="more-item">
-              <details class="header-disclosure more-disclosure" data-header-disclosure name="header-disclosures">
-                <summary aria-controls="more-links" data-active={secondary.some(item => active(item.href)) ? 'true' : undefined}>{pl ? 'Więcej' : 'More'}<span class="control-chevron" aria-hidden="true"></span></summary>
-                <div class="header-panel" id="more-links">
-                  {secondary.map(item => <a href={item.href} aria-current={active(item.href) ? (currentHref === item.href ? 'page' : 'location') : undefined}>{item.label}</a>)}
-                </div>
-              </details>
-            </li>
-          </ul>
-        </nav>
-        <div class="header-settings">
-          <details class="header-disclosure language-disclosure" data-header-disclosure name="header-disclosures">
-            <summary aria-label={`${pl ? 'Język' : 'Language'}: ${locale.toUpperCase()}`} aria-controls="language-links"><span class="control-icon icon-globe" aria-hidden="true"></span><span id="current-language">{locale.toUpperCase()}</span><span class="control-chevron" aria-hidden="true"></span></summary>
-            <nav class="header-panel locale-links" id="language-links" aria-label={pl ? 'Język' : 'Language'}>
-              {(!pl || alternate) && <a href={pl ? alternate : currentHref} lang="en" hreflang="en" aria-current={!pl ? 'page' : undefined}>English<span class="control-check" aria-hidden="true"></span></a>}
-              {(pl || alternate) && <a href={pl ? currentHref : alternate} lang="pl" hreflang="pl" aria-current={pl ? 'page' : undefined}>Polski<span class="control-check" aria-hidden="true"></span></a>}
-              {!alternate && <span class="unavailable">{pl ? 'Tłumaczenie angielskie niedostępne' : 'Polish translation unavailable'}</span>}
-            </nav>
-          </details>
-          <details class="header-disclosure theme-control" data-header-disclosure name="header-disclosures" hidden>
-            <summary data-theme-name={pl ? 'Motyw' : 'Theme'} aria-label={`${pl ? 'Motyw' : 'Theme'}: ${pl ? 'Systemowy' : 'System'}`} aria-controls="theme-options"><span class="control-icon icon-system" data-theme-icon aria-hidden="true"></span><span data-theme-label id="current-theme">{pl ? 'Systemowy' : 'System'}</span><span class="control-chevron" aria-hidden="true"></span></summary>
-            <div class="header-panel" id="theme-options">
-              {themes.map(item => <button type="button" data-theme-value={item.value} aria-pressed={item.value === 'system' ? 'true' : 'false'}><span class={`control-icon icon-${item.value}`} aria-hidden="true"></span><span>{item.label}</span><span class="control-check" aria-hidden="true"></span></button>)}
-            </div>
-          </details>
+        <a class="wordmark" href={home} aria-current={atHome ? 'page' : undefined}>Szymon Iwacz</a>
+        <div class="header-controls">
+          <nav id="main-navigation" aria-label={pl ? 'Główna' : 'Main'}>
+            <ul class="nav-list">
+              {primary.map(item => <li><a href={item.href} aria-current={active(item.href) ? (currentHref === item.href ? 'page' : 'location') : undefined}>{item.label}</a></li>)}
+              <li class="more-item">
+                <details class="header-disclosure more-disclosure" data-header-disclosure name="header-disclosures">
+                  <summary aria-controls="more-links" data-active={secondary.some(item => active(item.href)) ? 'true' : undefined}>{pl ? 'Więcej' : 'More'}<span class="control-chevron" aria-hidden="true"></span></summary>
+                  <div class="header-panel" id="more-links">
+                    {secondary.map(item => <a href={item.href} aria-current={active(item.href) ? (currentHref === item.href ? 'page' : 'location') : undefined}>{item.label}</a>)}
+                  </div>
+                </details>
+              </li>
+            </ul>
+          </nav>
+          <div class="header-settings">
+            <details class="header-disclosure language-disclosure" data-header-disclosure name="header-disclosures">
+              <summary aria-label={`${pl ? 'Język' : 'Language'}: ${locale.toUpperCase()}`} aria-controls="language-links"><span class="control-icon icon-globe" aria-hidden="true"></span><span id="current-language">{locale.toUpperCase()}</span><span class="control-chevron" aria-hidden="true"></span></summary>
+              <nav class="header-panel locale-links" id="language-links" aria-label={pl ? 'Język' : 'Language'}>
+                {(!pl || alternate) && <a href={pl ? alternate : currentHref} lang="en" hreflang="en" aria-current={!pl ? 'page' : undefined}>English<span class="control-check" aria-hidden="true"></span></a>}
+                {(pl || alternate) && <a href={pl ? currentHref : alternate} lang="pl" hreflang="pl" aria-current={pl ? 'page' : undefined}>Polski<span class="control-check" aria-hidden="true"></span></a>}
+                {!alternate && <span class="unavailable">{pl ? 'Tłumaczenie angielskie niedostępne' : 'Polish translation unavailable'}</span>}
+              </nav>
+            </details>
+            <details class="header-disclosure theme-control" data-header-disclosure name="header-disclosures" hidden>
+              <summary data-theme-name={pl ? 'Motyw' : 'Theme'} aria-label={`${pl ? 'Motyw' : 'Theme'}: ${pl ? 'Systemowy' : 'System'}`} aria-controls="theme-options"><span class="control-icon icon-system" data-theme-icon aria-hidden="true"></span><span data-theme-label id="current-theme">{pl ? 'Systemowy' : 'System'}</span><span class="control-chevron" aria-hidden="true"></span></summary>
+              <div class="header-panel" id="theme-options">
+                {themes.map(item => <button type="button" data-theme-value={item.value} aria-pressed={item.value === 'system' ? 'true' : 'false'}><span class={`control-icon icon-${item.value}`} aria-hidden="true"></span><span>{item.label}</span><span class="control-check" aria-hidden="true"></span></button>)}
+              </div>
+            </details>
+          </div>
         </div>
       </div>
     </header>

@@ -1,0 +1,5406 @@
+{
+  "browser": "150.0.7871.125",
+  "stage": "after",
+  "records": [
+    {
+      "name": "en-desktop-light-closed.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "desktop",
+      "settings": {
+        "x": 1159.421875,
+        "y": 15,
+        "width": 144.578125,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 852.5625,
+        "y": 8,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 852.5625,
+          "y": 8,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 944.40625,
+          "y": 8,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1016.34375,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1076.34375,
+          "y": 8,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1160.421875,
+          "y": 16,
+          "width": 65.0625,
+          "height": 28
+        },
+        {
+          "x": 1225.484375,
+          "y": 16,
+          "width": 77.515625,
+          "height": 28
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "en-desktop-light-language.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "desktop",
+      "settings": {
+        "x": 1159.421875,
+        "y": 15,
+        "width": 144.578125,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 852.5625,
+        "y": 8,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 852.5625,
+          "y": 8,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 944.40625,
+          "y": 8,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1016.34375,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1076.34375,
+          "y": 8,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1160.421875,
+          "y": 16,
+          "width": 65.0625,
+          "height": 28
+        },
+        {
+          "x": 1225.484375,
+          "y": 16,
+          "width": 77.515625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 1159.421875,
+        "y": 49,
+        "width": 144.578125,
+        "height": 66
+      },
+      "rows": [
+        {
+          "x": 1164.421875,
+          "y": 54,
+          "width": 134.578125,
+          "height": 28
+        },
+        {
+          "x": 1164.421875,
+          "y": 82,
+          "width": 134.578125,
+          "height": 28
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "en-desktop-light-theme.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "desktop",
+      "settings": {
+        "x": 1159.421875,
+        "y": 15,
+        "width": 144.578125,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 852.5625,
+        "y": 8,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 852.5625,
+          "y": 8,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 944.40625,
+          "y": 8,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1016.34375,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1076.34375,
+          "y": 8,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1160.421875,
+          "y": 16,
+          "width": 65.0625,
+          "height": 28
+        },
+        {
+          "x": 1225.484375,
+          "y": 16,
+          "width": 77.515625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 1159.421875,
+        "y": 49,
+        "width": 144.578125,
+        "height": 94
+      },
+      "rows": [
+        {
+          "x": 1164.421875,
+          "y": 54,
+          "width": 134.578125,
+          "height": 28
+        },
+        {
+          "x": 1164.421875,
+          "y": 82,
+          "width": 134.578125,
+          "height": 28
+        },
+        {
+          "x": 1164.421875,
+          "y": 110,
+          "width": 134.578125,
+          "height": 28
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "en-desktop-light-more.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "desktop",
+      "settings": {
+        "x": 1159.421875,
+        "y": 15,
+        "width": 144.578125,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 852.5625,
+        "y": 8,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 852.5625,
+          "y": 8,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 944.40625,
+          "y": 8,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1016.34375,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1076.34375,
+          "y": 8,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1160.421875,
+          "y": 16,
+          "width": 65.0625,
+          "height": 28
+        },
+        {
+          "x": 1225.484375,
+          "y": 16,
+          "width": 77.515625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 856.421875,
+        "y": 56,
+        "width": 270,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 861.421875,
+          "y": 61,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 861.421875,
+          "y": 105,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 861.421875,
+          "y": 149,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 861.421875,
+          "y": 193,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 861.421875,
+          "y": 237,
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "en-touch-light-closed.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 144.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 75.890625,
+          "height": 44
+        },
+        {
+          "x": 115.890625,
+          "y": 60,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 187.875,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 315.890625,
+          "y": 60,
+          "width": 50.109375,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 90.0625,
+          "y": 113,
+          "width": 77.515625,
+          "height": 44
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-touch-light-language.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 144.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 75.890625,
+          "height": 44
+        },
+        {
+          "x": 115.890625,
+          "y": 60,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 187.875,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 315.890625,
+          "y": 60,
+          "width": 50.109375,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 90.0625,
+          "y": 113,
+          "width": 77.515625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 24,
+        "y": 162,
+        "width": 144.578125,
+        "height": 98
+      },
+      "rows": [
+        {
+          "x": 29,
+          "y": 167,
+          "width": 134.578125,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 211,
+          "width": 134.578125,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-touch-light-theme.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 144.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 75.890625,
+          "height": 44
+        },
+        {
+          "x": 115.890625,
+          "y": 60,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 187.875,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 315.890625,
+          "y": 60,
+          "width": 50.109375,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 90.0625,
+          "y": 113,
+          "width": 77.515625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 24,
+        "y": 162,
+        "width": 144.578125,
+        "height": 142
+      },
+      "rows": [
+        {
+          "x": 29,
+          "y": 167,
+          "width": 134.578125,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 211,
+          "width": 134.578125,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 255,
+          "width": 134.578125,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-touch-light-more.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 144.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 75.890625,
+          "height": 44
+        },
+        {
+          "x": 115.890625,
+          "y": 60,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 187.875,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 315.890625,
+          "y": 60,
+          "width": 50.109375,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 90.0625,
+          "y": 113,
+          "width": 77.515625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 111,
+        "y": 108,
+        "width": 255,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 116,
+          "y": 113,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 157,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 201,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 245,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 289,
+          "width": 245,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-touch-light-closed.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1159.421875,
+        "y": 8,
+        "width": 144.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 852.5625,
+        "y": 9,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 852.5625,
+          "y": 9,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 944.40625,
+          "y": 9,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1016.34375,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1076.34375,
+          "y": 9,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1160.421875,
+          "y": 9,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 1225.484375,
+          "y": 9,
+          "width": 77.515625,
+          "height": 44
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-touch-light-language.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1159.421875,
+        "y": 8,
+        "width": 144.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 852.5625,
+        "y": 9,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 852.5625,
+          "y": 9,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 944.40625,
+          "y": 9,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1016.34375,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1076.34375,
+          "y": 9,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1160.421875,
+          "y": 9,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 1225.484375,
+          "y": 9,
+          "width": 77.515625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 1159.421875,
+        "y": 58,
+        "width": 144.578125,
+        "height": 98
+      },
+      "rows": [
+        {
+          "x": 1164.421875,
+          "y": 63,
+          "width": 134.578125,
+          "height": 44
+        },
+        {
+          "x": 1164.421875,
+          "y": 107,
+          "width": 134.578125,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-touch-light-theme.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1159.421875,
+        "y": 8,
+        "width": 144.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 852.5625,
+        "y": 9,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 852.5625,
+          "y": 9,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 944.40625,
+          "y": 9,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1016.34375,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1076.34375,
+          "y": 9,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1160.421875,
+          "y": 9,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 1225.484375,
+          "y": 9,
+          "width": 77.515625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 1159.421875,
+        "y": 58,
+        "width": 144.578125,
+        "height": 142
+      },
+      "rows": [
+        {
+          "x": 1164.421875,
+          "y": 63,
+          "width": 134.578125,
+          "height": 44
+        },
+        {
+          "x": 1164.421875,
+          "y": 107,
+          "width": 134.578125,
+          "height": 44
+        },
+        {
+          "x": 1164.421875,
+          "y": 151,
+          "width": 134.578125,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-touch-light-more.png",
+      "locale": "en",
+      "theme": "light",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1159.421875,
+        "y": 8,
+        "width": 144.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 852.5625,
+        "y": 9,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 852.5625,
+          "y": 9,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 944.40625,
+          "y": 9,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1016.34375,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1076.34375,
+          "y": 9,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1160.421875,
+          "y": 9,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 1225.484375,
+          "y": 9,
+          "width": 77.515625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 856.421875,
+        "y": 57,
+        "width": 270,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 861.421875,
+          "y": 62,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 861.421875,
+          "y": 106,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 861.421875,
+          "y": 150,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 861.421875,
+          "y": 194,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 861.421875,
+          "y": 238,
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-dark-closed.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "desktop",
+      "settings": {
+        "x": 1161.5,
+        "y": 15,
+        "width": 142.5,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 854.640625,
+        "y": 8,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 854.640625,
+          "y": 8,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 946.484375,
+          "y": 8,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1018.421875,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1078.421875,
+          "y": 8,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1162.5,
+          "y": 16,
+          "width": 65.0625,
+          "height": 28
+        },
+        {
+          "x": 1227.5625,
+          "y": 16,
+          "width": 75.4375,
+          "height": 28
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "en-desktop-dark-language.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "desktop",
+      "settings": {
+        "x": 1161.5,
+        "y": 15,
+        "width": 142.5,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 854.640625,
+        "y": 8,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 854.640625,
+          "y": 8,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 946.484375,
+          "y": 8,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1018.421875,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1078.421875,
+          "y": 8,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1162.5,
+          "y": 16,
+          "width": 65.0625,
+          "height": 28
+        },
+        {
+          "x": 1227.5625,
+          "y": 16,
+          "width": 75.4375,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 1161.5,
+        "y": 49,
+        "width": 142.5,
+        "height": 66
+      },
+      "rows": [
+        {
+          "x": 1166.5,
+          "y": 54,
+          "width": 132.5,
+          "height": 28
+        },
+        {
+          "x": 1166.5,
+          "y": 82,
+          "width": 132.5,
+          "height": 28
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "en-desktop-dark-theme.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "desktop",
+      "settings": {
+        "x": 1161.5,
+        "y": 15,
+        "width": 142.5,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 854.640625,
+        "y": 8,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 854.640625,
+          "y": 8,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 946.484375,
+          "y": 8,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1018.421875,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1078.421875,
+          "y": 8,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1162.5,
+          "y": 16,
+          "width": 65.0625,
+          "height": 28
+        },
+        {
+          "x": 1227.5625,
+          "y": 16,
+          "width": 75.4375,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 1161.5,
+        "y": 49,
+        "width": 142.5,
+        "height": 94
+      },
+      "rows": [
+        {
+          "x": 1166.5,
+          "y": 54,
+          "width": 132.5,
+          "height": 28
+        },
+        {
+          "x": 1166.5,
+          "y": 82,
+          "width": 132.5,
+          "height": 28
+        },
+        {
+          "x": 1166.5,
+          "y": 110,
+          "width": 132.5,
+          "height": 28
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "en-desktop-dark-more.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "desktop",
+      "settings": {
+        "x": 1161.5,
+        "y": 15,
+        "width": 142.5,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 854.640625,
+        "y": 8,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 854.640625,
+          "y": 8,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 946.484375,
+          "y": 8,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1018.421875,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1078.421875,
+          "y": 8,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1162.5,
+          "y": 16,
+          "width": 65.0625,
+          "height": 28
+        },
+        {
+          "x": 1227.5625,
+          "y": 16,
+          "width": 75.4375,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 858.5,
+        "y": 56,
+        "width": 270,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 863.5,
+          "y": 61,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 863.5,
+          "y": 105,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 863.5,
+          "y": 149,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 863.5,
+          "y": 193,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 863.5,
+          "y": 237,
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "en-touch-dark-closed.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 142.5,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 75.890625,
+          "height": 44
+        },
+        {
+          "x": 115.890625,
+          "y": 60,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 187.875,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 315.890625,
+          "y": 60,
+          "width": 50.109375,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 90.0625,
+          "y": 113,
+          "width": 75.4375,
+          "height": 44
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-touch-dark-language.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 142.5,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 75.890625,
+          "height": 44
+        },
+        {
+          "x": 115.890625,
+          "y": 60,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 187.875,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 315.890625,
+          "y": 60,
+          "width": 50.109375,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 90.0625,
+          "y": 113,
+          "width": 75.4375,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 24,
+        "y": 162,
+        "width": 142.5,
+        "height": 98
+      },
+      "rows": [
+        {
+          "x": 29,
+          "y": 167,
+          "width": 132.5,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 211,
+          "width": 132.5,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-touch-dark-theme.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 142.5,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 75.890625,
+          "height": 44
+        },
+        {
+          "x": 115.890625,
+          "y": 60,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 187.875,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 315.890625,
+          "y": 60,
+          "width": 50.109375,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 90.0625,
+          "y": 113,
+          "width": 75.4375,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 24,
+        "y": 162,
+        "width": 142.5,
+        "height": 142
+      },
+      "rows": [
+        {
+          "x": 29,
+          "y": 167,
+          "width": 132.5,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 211,
+          "width": 132.5,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 255,
+          "width": 132.5,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-touch-dark-more.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 142.5,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 7735.5625
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 75.890625,
+          "height": 44
+        },
+        {
+          "x": 115.890625,
+          "y": 60,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 187.875,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 315.890625,
+          "y": 60,
+          "width": 50.109375,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 90.0625,
+          "y": 113,
+          "width": 75.4375,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 111,
+        "y": 108,
+        "width": 255,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 116,
+          "y": 113,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 157,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 201,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 245,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 289,
+          "width": 245,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-touch-dark-closed.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1161.5,
+        "y": 8,
+        "width": 142.5,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 854.640625,
+        "y": 9,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 854.640625,
+          "y": 9,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 946.484375,
+          "y": 9,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1018.421875,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1078.421875,
+          "y": 9,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1162.5,
+          "y": 9,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 1227.5625,
+          "y": 9,
+          "width": 75.4375,
+          "height": 44
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-touch-dark-language.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1161.5,
+        "y": 8,
+        "width": 142.5,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 854.640625,
+        "y": 9,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 854.640625,
+          "y": 9,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 946.484375,
+          "y": 9,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1018.421875,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1078.421875,
+          "y": 9,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1162.5,
+          "y": 9,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 1227.5625,
+          "y": 9,
+          "width": 75.4375,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 1161.5,
+        "y": 58,
+        "width": 142.5,
+        "height": 98
+      },
+      "rows": [
+        {
+          "x": 1166.5,
+          "y": 63,
+          "width": 132.5,
+          "height": 44
+        },
+        {
+          "x": 1166.5,
+          "y": 107,
+          "width": 132.5,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-touch-dark-theme.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1161.5,
+        "y": 8,
+        "width": 142.5,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 854.640625,
+        "y": 9,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 854.640625,
+          "y": 9,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 946.484375,
+          "y": 9,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1018.421875,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1078.421875,
+          "y": 9,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1162.5,
+          "y": 9,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 1227.5625,
+          "y": 9,
+          "width": 75.4375,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 1161.5,
+        "y": 58,
+        "width": 142.5,
+        "height": 142
+      },
+      "rows": [
+        {
+          "x": 1166.5,
+          "y": 63,
+          "width": 132.5,
+          "height": 44
+        },
+        {
+          "x": 1166.5,
+          "y": 107,
+          "width": 132.5,
+          "height": 44
+        },
+        {
+          "x": 1166.5,
+          "y": 151,
+          "width": 132.5,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "en-desktop-touch-dark-more.png",
+      "locale": "en",
+      "theme": "dark",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1161.5,
+        "y": 8,
+        "width": 142.5,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4709.71875
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 854.640625,
+        "y": 9,
+        "width": 290.859375,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 854.640625,
+          "y": 9,
+          "width": 75.84375,
+          "height": 44
+        },
+        {
+          "x": 946.484375,
+          "y": 9,
+          "width": 55.9375,
+          "height": 44
+        },
+        {
+          "x": 1018.421875,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1078.421875,
+          "y": 9,
+          "width": 50.078125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1162.5,
+          "y": 9,
+          "width": 65.0625,
+          "height": 44
+        },
+        {
+          "x": 1227.5625,
+          "y": 9,
+          "width": 75.4375,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 858.5,
+        "y": 57,
+        "width": 270,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 863.5,
+          "y": 62,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 863.5,
+          "y": 106,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 863.5,
+          "y": 150,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 863.5,
+          "y": 194,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 863.5,
+          "y": 238,
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-light-closed.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "desktop",
+      "settings": {
+        "x": 1156.90625,
+        "y": 15,
+        "width": 147.09375,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 811.9375,
+        "y": 8,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 811.9375,
+          "y": 8,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 930.890625,
+          "y": 8,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 1002.875,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1062.875,
+          "y": 8,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1157.90625,
+          "y": 16,
+          "width": 63.4375,
+          "height": 28
+        },
+        {
+          "x": 1221.34375,
+          "y": 16,
+          "width": 81.65625,
+          "height": 28
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "pl-desktop-light-language.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "desktop",
+      "settings": {
+        "x": 1156.90625,
+        "y": 15,
+        "width": 147.09375,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 811.9375,
+        "y": 8,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 811.9375,
+          "y": 8,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 930.890625,
+          "y": 8,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 1002.875,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1062.875,
+          "y": 8,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1157.90625,
+          "y": 16,
+          "width": 63.4375,
+          "height": 28
+        },
+        {
+          "x": 1221.34375,
+          "y": 16,
+          "width": 81.65625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 1156.90625,
+        "y": 49,
+        "width": 147.09375,
+        "height": 66
+      },
+      "rows": [
+        {
+          "x": 1161.90625,
+          "y": 54,
+          "width": 137.09375,
+          "height": 28
+        },
+        {
+          "x": 1161.90625,
+          "y": 82,
+          "width": 137.09375,
+          "height": 28
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "pl-desktop-light-theme.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "desktop",
+      "settings": {
+        "x": 1156.90625,
+        "y": 15,
+        "width": 147.09375,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 811.9375,
+        "y": 8,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 811.9375,
+          "y": 8,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 930.890625,
+          "y": 8,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 1002.875,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1062.875,
+          "y": 8,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1157.90625,
+          "y": 16,
+          "width": 63.4375,
+          "height": 28
+        },
+        {
+          "x": 1221.34375,
+          "y": 16,
+          "width": 81.65625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 1156.90625,
+        "y": 49,
+        "width": 147.09375,
+        "height": 94
+      },
+      "rows": [
+        {
+          "x": 1161.90625,
+          "y": 54,
+          "width": 137.09375,
+          "height": 28
+        },
+        {
+          "x": 1161.90625,
+          "y": 82,
+          "width": 137.09375,
+          "height": 28
+        },
+        {
+          "x": 1161.90625,
+          "y": 110,
+          "width": 137.09375,
+          "height": 28
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "pl-desktop-light-more.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "desktop",
+      "settings": {
+        "x": 1156.90625,
+        "y": 15,
+        "width": 147.09375,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 811.9375,
+        "y": 8,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 811.9375,
+          "y": 8,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 930.890625,
+          "y": 8,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 1002.875,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1062.875,
+          "y": 8,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1157.90625,
+          "y": 16,
+          "width": 63.4375,
+          "height": 28
+        },
+        {
+          "x": 1221.34375,
+          "y": 16,
+          "width": 81.65625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 853.90625,
+        "y": 56,
+        "width": 270,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 858.90625,
+          "y": 61,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 858.90625,
+          "y": 105,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 858.90625,
+          "y": 149,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 858.90625,
+          "y": 193,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 858.90625,
+          "y": 237,
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "pl-touch-light-closed.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 147.09375,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 103.015625,
+          "height": 44
+        },
+        {
+          "x": 143.015625,
+          "y": 60,
+          "width": 56.015625,
+          "height": 44
+        },
+        {
+          "x": 215.03125,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 304.9375,
+          "y": 60,
+          "width": 61.0625,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 88.4375,
+          "y": 113,
+          "width": 81.65625,
+          "height": 44
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-touch-light-language.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 147.09375,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 103.015625,
+          "height": 44
+        },
+        {
+          "x": 143.015625,
+          "y": 60,
+          "width": 56.015625,
+          "height": 44
+        },
+        {
+          "x": 215.03125,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 304.9375,
+          "y": 60,
+          "width": 61.0625,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 88.4375,
+          "y": 113,
+          "width": 81.65625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 24,
+        "y": 162,
+        "width": 147.09375,
+        "height": 98
+      },
+      "rows": [
+        {
+          "x": 29,
+          "y": 167,
+          "width": 137.09375,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 211,
+          "width": 137.09375,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-touch-light-theme.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 147.09375,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 103.015625,
+          "height": 44
+        },
+        {
+          "x": 143.015625,
+          "y": 60,
+          "width": 56.015625,
+          "height": 44
+        },
+        {
+          "x": 215.03125,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 304.9375,
+          "y": 60,
+          "width": 61.0625,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 88.4375,
+          "y": 113,
+          "width": 81.65625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 24,
+        "y": 162,
+        "width": 147.09375,
+        "height": 142
+      },
+      "rows": [
+        {
+          "x": 29,
+          "y": 167,
+          "width": 137.09375,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 211,
+          "width": 137.09375,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 255,
+          "width": 137.09375,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-touch-light-more.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 147.09375,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 103.015625,
+          "height": 44
+        },
+        {
+          "x": 143.015625,
+          "y": 60,
+          "width": 56.015625,
+          "height": 44
+        },
+        {
+          "x": 215.03125,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 304.9375,
+          "y": 60,
+          "width": 61.0625,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 88.4375,
+          "y": 113,
+          "width": 81.65625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 111,
+        "y": 108,
+        "width": 255,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 116,
+          "y": 113,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 157,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 201,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 245,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 289,
+          "width": 245,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-touch-light-closed.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1156.90625,
+        "y": 8,
+        "width": 147.09375,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 811.9375,
+        "y": 9,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 811.9375,
+          "y": 9,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 930.890625,
+          "y": 9,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 1002.875,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1062.875,
+          "y": 9,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1157.90625,
+          "y": 9,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 1221.34375,
+          "y": 9,
+          "width": 81.65625,
+          "height": 44
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-touch-light-language.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1156.90625,
+        "y": 8,
+        "width": 147.09375,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 811.9375,
+        "y": 9,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 811.9375,
+          "y": 9,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 930.890625,
+          "y": 9,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 1002.875,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1062.875,
+          "y": 9,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1157.90625,
+          "y": 9,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 1221.34375,
+          "y": 9,
+          "width": 81.65625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 1156.90625,
+        "y": 58,
+        "width": 147.09375,
+        "height": 98
+      },
+      "rows": [
+        {
+          "x": 1161.90625,
+          "y": 63,
+          "width": 137.09375,
+          "height": 44
+        },
+        {
+          "x": 1161.90625,
+          "y": 107,
+          "width": 137.09375,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-touch-light-theme.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1156.90625,
+        "y": 8,
+        "width": 147.09375,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 811.9375,
+        "y": 9,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 811.9375,
+          "y": 9,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 930.890625,
+          "y": 9,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 1002.875,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1062.875,
+          "y": 9,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1157.90625,
+          "y": 9,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 1221.34375,
+          "y": 9,
+          "width": 81.65625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 1156.90625,
+        "y": 58,
+        "width": 147.09375,
+        "height": 142
+      },
+      "rows": [
+        {
+          "x": 1161.90625,
+          "y": 63,
+          "width": 137.09375,
+          "height": 44
+        },
+        {
+          "x": 1161.90625,
+          "y": 107,
+          "width": 137.09375,
+          "height": 44
+        },
+        {
+          "x": 1161.90625,
+          "y": 151,
+          "width": 137.09375,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-touch-light-more.png",
+      "locale": "pl",
+      "theme": "light",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1156.90625,
+        "y": 8,
+        "width": 147.09375,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 811.9375,
+        "y": 9,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(34, 38, 44)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(80, 88, 97)"
+      },
+      "navTargets": [
+        {
+          "x": 811.9375,
+          "y": 9,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 930.890625,
+          "y": 9,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 1002.875,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1062.875,
+          "y": 9,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1157.90625,
+          "y": 9,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 1221.34375,
+          "y": 9,
+          "width": 81.65625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 853.90625,
+        "y": 57,
+        "width": 270,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 858.90625,
+          "y": 62,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 858.90625,
+          "y": 106,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 858.90625,
+          "y": 150,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 858.90625,
+          "y": 194,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 858.90625,
+          "y": 238,
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-dark-closed.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "desktop",
+      "settings": {
+        "x": 1147.421875,
+        "y": 15,
+        "width": 156.578125,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 802.453125,
+        "y": 8,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 802.453125,
+          "y": 8,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 921.40625,
+          "y": 8,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 993.390625,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1053.390625,
+          "y": 8,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1148.421875,
+          "y": 16,
+          "width": 63.4375,
+          "height": 28
+        },
+        {
+          "x": 1211.859375,
+          "y": 16,
+          "width": 91.140625,
+          "height": 28
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "pl-desktop-dark-language.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "desktop",
+      "settings": {
+        "x": 1147.421875,
+        "y": 15,
+        "width": 156.578125,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 802.453125,
+        "y": 8,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 802.453125,
+          "y": 8,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 921.40625,
+          "y": 8,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 993.390625,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1053.390625,
+          "y": 8,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1148.421875,
+          "y": 16,
+          "width": 63.4375,
+          "height": 28
+        },
+        {
+          "x": 1211.859375,
+          "y": 16,
+          "width": 91.140625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 1147.421875,
+        "y": 49,
+        "width": 156.578125,
+        "height": 66
+      },
+      "rows": [
+        {
+          "x": 1152.421875,
+          "y": 54,
+          "width": 146.578125,
+          "height": 28
+        },
+        {
+          "x": 1152.421875,
+          "y": 82,
+          "width": 146.578125,
+          "height": 28
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "pl-desktop-dark-theme.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "desktop",
+      "settings": {
+        "x": 1147.421875,
+        "y": 15,
+        "width": 156.578125,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 802.453125,
+        "y": 8,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 802.453125,
+          "y": 8,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 921.40625,
+          "y": 8,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 993.390625,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1053.390625,
+          "y": 8,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1148.421875,
+          "y": 16,
+          "width": 63.4375,
+          "height": 28
+        },
+        {
+          "x": 1211.859375,
+          "y": 16,
+          "width": 91.140625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 1147.421875,
+        "y": 49,
+        "width": 156.578125,
+        "height": 94
+      },
+      "rows": [
+        {
+          "x": 1152.421875,
+          "y": 54,
+          "width": 146.578125,
+          "height": 28
+        },
+        {
+          "x": 1152.421875,
+          "y": 82,
+          "width": 146.578125,
+          "height": 28
+        },
+        {
+          "x": 1152.421875,
+          "y": 110,
+          "width": 146.578125,
+          "height": 28
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "pl-desktop-dark-more.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "desktop",
+      "settings": {
+        "x": 1147.421875,
+        "y": 15,
+        "width": 156.578125,
+        "height": 30
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 61
+      },
+      "main": {
+        "x": 136,
+        "y": 61,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 8,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 802.453125,
+        "y": 8,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 802.453125,
+          "y": 8,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 921.40625,
+          "y": 8,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 993.390625,
+          "y": 8,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1053.390625,
+          "y": 8,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1148.421875,
+          "y": 16,
+          "width": 63.4375,
+          "height": 28
+        },
+        {
+          "x": 1211.859375,
+          "y": 16,
+          "width": 91.140625,
+          "height": 28
+        }
+      ],
+      "panel": {
+        "x": 844.421875,
+        "y": 56,
+        "width": 270,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 849.421875,
+          "y": 61,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 849.421875,
+          "y": 105,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 849.421875,
+          "y": 149,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 849.421875,
+          "y": 193,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 849.421875,
+          "y": 237,
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": true,
+      "pointerCoarse": false
+    },
+    {
+      "name": "pl-touch-dark-closed.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 156.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 103.015625,
+          "height": 44
+        },
+        {
+          "x": 143.015625,
+          "y": 60,
+          "width": 56.015625,
+          "height": 44
+        },
+        {
+          "x": 215.03125,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 304.9375,
+          "y": 60,
+          "width": 61.0625,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 88.4375,
+          "y": 113,
+          "width": 91.140625,
+          "height": 44
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-touch-dark-language.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 156.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 103.015625,
+          "height": 44
+        },
+        {
+          "x": 143.015625,
+          "y": 60,
+          "width": 56.015625,
+          "height": 44
+        },
+        {
+          "x": 215.03125,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 304.9375,
+          "y": 60,
+          "width": 61.0625,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 88.4375,
+          "y": 113,
+          "width": 91.140625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 24,
+        "y": 162,
+        "width": 156.578125,
+        "height": 98
+      },
+      "rows": [
+        {
+          "x": 29,
+          "y": 167,
+          "width": 146.578125,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 211,
+          "width": 146.578125,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-touch-dark-theme.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 156.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 103.015625,
+          "height": 44
+        },
+        {
+          "x": 143.015625,
+          "y": 60,
+          "width": 56.015625,
+          "height": 44
+        },
+        {
+          "x": 215.03125,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 304.9375,
+          "y": 60,
+          "width": 61.0625,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 88.4375,
+          "y": 113,
+          "width": 91.140625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 24,
+        "y": 162,
+        "width": 156.578125,
+        "height": 142
+      },
+      "rows": [
+        {
+          "x": 29,
+          "y": 167,
+          "width": 146.578125,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 211,
+          "width": 146.578125,
+          "height": 44
+        },
+        {
+          "x": 29,
+          "y": 255,
+          "width": 146.578125,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-touch-dark-more.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "touch",
+      "settings": {
+        "x": 24,
+        "y": 112,
+        "width": 156.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 167
+      },
+      "main": {
+        "x": 24,
+        "y": 167,
+        "width": 342,
+        "height": 8194.59375
+      },
+      "wordmark": {
+        "x": 24,
+        "y": 8,
+        "width": 342,
+        "height": 44
+      },
+      "navigation": {
+        "x": 24,
+        "y": 60,
+        "width": 342,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "15.1113px",
+        "fontWeight": "500",
+        "lineHeight": "24.9336px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "15.0008px",
+        "fontWeight": "400",
+        "lineHeight": "24.7513px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 24,
+          "y": 60,
+          "width": 103.015625,
+          "height": 44
+        },
+        {
+          "x": 143.015625,
+          "y": 60,
+          "width": 56.015625,
+          "height": 44
+        },
+        {
+          "x": 215.03125,
+          "y": 60,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 304.9375,
+          "y": 60,
+          "width": 61.0625,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 25,
+          "y": 113,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 88.4375,
+          "y": 113,
+          "width": 91.140625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 111,
+        "y": 108,
+        "width": 255,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 116,
+          "y": 113,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 157,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 201,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 245,
+          "width": 245,
+          "height": 44
+        },
+        {
+          "x": 116,
+          "y": 289,
+          "width": 245,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-touch-dark-closed.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1147.421875,
+        "y": 8,
+        "width": 156.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 802.453125,
+        "y": 9,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 802.453125,
+          "y": 9,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 921.40625,
+          "y": 9,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 993.390625,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1053.390625,
+          "y": 9,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1148.421875,
+          "y": 9,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 1211.859375,
+          "y": 9,
+          "width": 91.140625,
+          "height": 44
+        }
+      ],
+      "panel": null,
+      "rows": [],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-touch-dark-language.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1147.421875,
+        "y": 8,
+        "width": 156.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 802.453125,
+        "y": 9,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 802.453125,
+          "y": 9,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 921.40625,
+          "y": 9,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 993.390625,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1053.390625,
+          "y": 9,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1148.421875,
+          "y": 9,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 1211.859375,
+          "y": 9,
+          "width": 91.140625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 1147.421875,
+        "y": 58,
+        "width": 156.578125,
+        "height": 98
+      },
+      "rows": [
+        {
+          "x": 1152.421875,
+          "y": 63,
+          "width": 146.578125,
+          "height": 44
+        },
+        {
+          "x": 1152.421875,
+          "y": 107,
+          "width": 146.578125,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-touch-dark-theme.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1147.421875,
+        "y": 8,
+        "width": 156.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 802.453125,
+        "y": 9,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 802.453125,
+          "y": 9,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 921.40625,
+          "y": 9,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 993.390625,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1053.390625,
+          "y": 9,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1148.421875,
+          "y": 9,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 1211.859375,
+          "y": 9,
+          "width": 91.140625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 1147.421875,
+        "y": 58,
+        "width": 156.578125,
+        "height": 142
+      },
+      "rows": [
+        {
+          "x": 1152.421875,
+          "y": 63,
+          "width": 146.578125,
+          "height": 44
+        },
+        {
+          "x": 1152.421875,
+          "y": 107,
+          "width": 146.578125,
+          "height": 44
+        },
+        {
+          "x": 1152.421875,
+          "y": 151,
+          "width": 146.578125,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    },
+    {
+      "name": "pl-desktop-touch-dark-more.png",
+      "locale": "pl",
+      "theme": "dark",
+      "profile": "desktop-touch",
+      "settings": {
+        "x": 1147.421875,
+        "y": 8,
+        "width": 156.578125,
+        "height": 46
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 63
+      },
+      "main": {
+        "x": 136,
+        "y": 63,
+        "width": 1168,
+        "height": 4762.5
+      },
+      "wordmark": {
+        "x": 136,
+        "y": 9,
+        "width": 106.21875,
+        "height": 44
+      },
+      "navigation": {
+        "x": 802.453125,
+        "y": 9,
+        "width": 328.96875,
+        "height": 44
+      },
+      "nameStyle": {
+        "fontSize": "16.0002px",
+        "fontWeight": "500",
+        "lineHeight": "26.4003px",
+        "color": "rgb(243, 244, 245)"
+      },
+      "navStyle": {
+        "fontSize": "14.9994px",
+        "fontWeight": "400",
+        "lineHeight": "24.749px",
+        "color": "rgb(196, 201, 208)"
+      },
+      "navTargets": [
+        {
+          "x": 802.453125,
+          "y": 9,
+          "width": 102.953125,
+          "height": 44
+        },
+        {
+          "x": 921.40625,
+          "y": 9,
+          "width": 55.984375,
+          "height": 44
+        },
+        {
+          "x": 993.390625,
+          "y": 9,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "x": 1053.390625,
+          "y": 9,
+          "width": 61.03125,
+          "height": 44
+        }
+      ],
+      "triggers": [
+        {
+          "x": 1148.421875,
+          "y": 9,
+          "width": 63.4375,
+          "height": 44
+        },
+        {
+          "x": 1211.859375,
+          "y": 9,
+          "width": 91.140625,
+          "height": 44
+        }
+      ],
+      "panel": {
+        "x": 844.421875,
+        "y": 57,
+        "width": 270,
+        "height": 230
+      },
+      "rows": [
+        {
+          "x": 849.421875,
+          "y": 62,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 849.421875,
+          "y": 106,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 849.421875,
+          "y": 150,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 849.421875,
+          "y": 194,
+          "width": 260,
+          "height": 44
+        },
+        {
+          "x": 849.421875,
+          "y": 238,
+          "width": 260,
+          "height": 44
+        }
+      ],
+      "overflow": false,
+      "pointerFine": false,
+      "pointerCoarse": true
+    }
+  ]
+}

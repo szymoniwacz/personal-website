@@ -11,6 +11,30 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
     await page.emulateMedia({ colorScheme: theme, reducedMotion: 'reduce' });
     await page.goto(locale === 'pl' ? '/pl/' : '/');
     await selectTheme(page, theme);
+    await expect(page.locator('.site-header .wordmark')).toHaveText('Szymon Iwacz');
+    await expect(page.locator('.site-header .wordmark')).toHaveCSS('font-weight', '500');
+    for (const link of await page.locator('.nav-list > li > a, .more-disclosure summary').all()) {
+      await expect(link).toHaveCSS('font-weight', '400');
+      expect(parseFloat(await link.evaluate(node => getComputedStyle(node).fontSize))).toBeCloseTo(15, 1);
+    }
+    const divider = await page.locator('#main-navigation').evaluate(node => {
+      const style = getComputedStyle(node, '::after');
+      return { content: style.content, height: style.height, width: style.borderInlineStartWidth };
+    });
+    if (width === 1440) {
+      const header = (await page.locator('.site-header').boundingBox())!;
+      expect(header.height).toBeGreaterThanOrEqual(60);
+      expect(header.height).toBeLessThanOrEqual(64);
+      expect(divider.height).toBe('20px');
+      expect(divider.width).toBe('1px');
+      const controls = await page.locator('.site-header .wordmark, #main-navigation, .header-settings').all();
+      for (const control of controls) {
+        const box = (await control.boundingBox())!;
+        expect(box.y + box.height / 2).toBeCloseTo((header.height - 1) / 2, 1);
+      }
+    } else {
+      expect(divider.content).toBe('none');
+    }
     const settings = page.locator('.header-settings');
     const targetHeight = width >= 768 ? 28 : 44;
     const triggers = await settings.locator('summary').all();
@@ -23,7 +47,9 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
     const themeBounds = (await settings.locator('summary').nth(1).boundingBox())!;
     expect(cssPixels(languageBounds.x + languageBounds.width - themeBounds.x)).toBeLessThanOrEqual(0);
     for (const link of await page.locator('#main-navigation > .nav-list > li > a, .more-disclosure summary').all()) {
-      expect(cssPixels((await link.boundingBox())!.height)).toBeGreaterThanOrEqual(44);
+      const target = (await link.boundingBox())!;
+      expect(cssPixels(target.height)).toBeGreaterThanOrEqual(44);
+      expect(cssPixels(target.width)).toBeGreaterThanOrEqual(44);
     }
     const before = await page.locator('main').boundingBox();
     for (const name of ['language', 'theme']) {
@@ -136,7 +162,7 @@ test('enlarged header, forced colors and reduced motion preserve targets and foc
   await page.emulateMedia({ forcedColors: 'active', reducedMotion: 'reduce' });
   for (const path of ['/', '/pl/']) {
     await page.goto(path);
-    await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+    await page.evaluate(() => { document.documentElement.style.fontSize = `${parseFloat(getComputedStyle(document.documentElement).fontSize) * 2}px`; });
     for (const selector of ['.more-disclosure', '.language-disclosure', '.theme-control']) {
       const trigger = page.locator(`${selector} summary`);
       await trigger.focus();
@@ -164,3 +190,39 @@ for (const prefix of ['', '/pl']) test(`every header destination resolves and in
   await expect(page).toHaveURL(`${prefix}/`);
   await expect(page.locator('.site-header .wordmark')).toHaveAttribute('aria-current', 'page');
 });
+
+
+for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as const) for (const width of [1440, 768, 320]) {
+  test(`UI-04 actual 200% text ${locale} ${theme} ${width}`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 1000 });
+    await page.emulateMedia({ colorScheme: theme, forcedColors: 'active', reducedMotion: 'reduce' });
+    await page.goto(locale === 'pl' ? '/pl/' : '/');
+    await selectTheme(page, theme);
+    const navigation = page.locator('.nav-list > li > a').first();
+    const initialSize = await navigation.evaluate(node => parseFloat(getComputedStyle(node).fontSize));
+    await page.evaluate(() => { document.documentElement.style.fontSize = `${parseFloat(getComputedStyle(document.documentElement).fontSize) * 2}px`; });
+    expect(await navigation.evaluate(node => parseFloat(getComputedStyle(node).fontSize))).toBeCloseTo(initialSize * 2, 2);
+    const header = (await page.locator('.site-header').boundingBox())!;
+    for (const control of await page.locator('.site-header .wordmark, .nav-list > li > a, .more-disclosure summary, .header-settings summary').all()) {
+      const box = (await control.boundingBox())!;
+      expect(cssPixels(box.x)).toBeGreaterThanOrEqual(0);
+      expect(cssPixels(box.x + box.width)).toBeLessThanOrEqual(width);
+      expect(cssPixels(box.y + box.height)).toBeLessThanOrEqual(cssPixels(header.height));
+      expect(await control.evaluate(node => node.scrollWidth <= node.clientWidth + 1 && node.scrollHeight <= node.clientHeight + 1)).toBe(true);
+    }
+    if (width >= 768) {
+      const divider = await page.locator('#main-navigation').evaluate(node => getComputedStyle(node, '::after').borderInlineStartColor);
+      const canvasText = await page.evaluate(() => { const element = document.createElement('span'); element.style.color = 'CanvasText'; document.body.append(element); const color = getComputedStyle(element).color; element.remove(); return color; });
+      expect(divider).toBe(canvasText);
+    }
+    for (const selector of ['.more-disclosure', '.language-disclosure', '.theme-control']) {
+      const disclosure = page.locator(selector);
+      await disclosure.locator('summary').press('Enter');
+      for (const row of await disclosure.locator('.header-panel a, .header-panel button').all()) {
+        expect(await row.evaluate(node => node.scrollWidth <= node.clientWidth + 1 && node.scrollHeight <= node.clientHeight + 1)).toBe(true);
+      }
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
+      await page.keyboard.press('Escape');
+    }
+  });
+}
