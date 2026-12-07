@@ -20,7 +20,9 @@
         "docs/project-portfolio.md"
       ],
       "allowedRoutes": [
-        "/"
+        "/",
+        "/projects/",
+        "/projects/webmcp-tool-history/"
       ],
       "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
       "review": {
@@ -60,7 +62,9 @@
         "docs/project-portfolio.md"
       ],
       "allowedRoutes": [
-        "/"
+        "/",
+        "/projects/",
+        "/projects/webmcp-tool-history/"
       ],
       "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
       "review": {
@@ -100,7 +104,9 @@
         "docs/project-portfolio.md"
       ],
       "allowedRoutes": [
-        "/pl/"
+        "/pl/",
+        "/pl/projects/",
+        "/pl/projects/webmcp-tool-history/"
       ],
       "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
       "review": {
@@ -140,7 +146,9 @@
         "docs/project-portfolio.md"
       ],
       "allowedRoutes": [
-        "/pl/"
+        "/pl/",
+        "/pl/projects/",
+        "/pl/projects/webmcp-tool-history/"
       ],
       "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
       "review": {
@@ -181,7 +189,11 @@
       ],
       "allowedRoutes": [
         "/",
-        "/pl/"
+        "/pl/",
+        "/projects/",
+        "/pl/projects/",
+        "/projects/pulselens/",
+        "/pl/projects/pulselens/"
       ],
       "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only. Pixel-exact chart crop authorized in Goal #55.",
       "review": {
@@ -228,7 +240,11 @@
       ],
       "allowedRoutes": [
         "/",
-        "/pl/"
+        "/pl/",
+        "/projects/",
+        "/pl/projects/",
+        "/projects/pulselens/",
+        "/pl/projects/pulselens/"
       ],
       "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only. Pixel-exact chart crop authorized in Goal #55.",
       "review": {
@@ -275,7 +291,11 @@
       ],
       "allowedRoutes": [
         "/",
-        "/pl/"
+        "/pl/",
+        "/projects/",
+        "/pl/projects/",
+        "/projects/pulselens/",
+        "/pl/projects/pulselens/"
       ],
       "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only.",
       "review": {
@@ -301,9 +321,477 @@
       "bytes": 1069,
       "allowedRoutes": [
         "/",
-        "/pl/"
+        "/pl/",
+        "/projects/",
+        "/pl/projects/",
+        "/projects/pulselens/",
+        "/pl/projects/pulselens/",
+        "/projects/ai-workflow-feedback/",
+        "/pl/projects/ai-workflow-feedback/"
       ],
       "kind": "license"
+    },
+    {
+      "path": "/visuals/feedback-390.webp",
+      "sha256": "9e14c72b0d3569edf46466392adb5bc01f86d60e4a14ad546266f29c49460285",
+      "bytes": 12400,
+      "width": 390,
+      "height": 438,
+      "group": "feedback",
+      "kind": "authentic-synthetic-screenshot",
+      "locale": "en-source-ui",
+      "variant": "mobile",
+      "detail": false,
+      "claims": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/feedback-inbox/tree/012dbd250893b1d76c74b1fad12cb5d05491b447"
+      ],
+      "allowedRoutes": [
+        "/projects/ai-workflow-feedback/",
+        "/pl/projects/ai-workflow-feedback/",
+        "/projects/",
+        "/pl/projects/"
+      ],
+      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Real local Feedback Inbox with category filters and a synthetic item about clarifying the default category.",
+        "pl": "Rzeczywisty lokalny Feedback Inbox z filtrami kategorii i syntetycznym wpisem o objaśnieniu kategorii domyślnej."
+      },
+      "caption": {
+        "en": "Authentic interface and supplied synthetic seed data. Crop shows one of three items; full view shows all three. No private workflow UI or measured productivity claim. English source UI is preserved.",
+        "pl": "Autentyczny interfejs i dostarczone dane syntetyczne. Kadr pokazuje jeden z trzech wpisów; pełny widok zawiera wszystkie. Bez prywatnego interfejsu workflow i twierdzeń o zmierzonej produktywności. Zachowano angielski interfejs źródłowy."
+      },
+      "sourceAsset": "docs/design/r02/assets/feedback-390.webp"
+    },
+    {
+      "path": "/visuals/feedback-600.webp",
+      "sha256": "ade100a04b24592d9e8a2650a52e809d935c304623c28f84a65fa17db67f472a",
+      "bytes": 12308,
+      "width": 600,
+      "height": 373,
+      "group": "feedback",
+      "kind": "authentic-synthetic-screenshot",
+      "locale": "en-source-ui",
+      "variant": "desktop",
+      "detail": false,
+      "claims": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/feedback-inbox/tree/012dbd250893b1d76c74b1fad12cb5d05491b447"
+      ],
+      "allowedRoutes": [
+        "/projects/ai-workflow-feedback/",
+        "/pl/projects/ai-workflow-feedback/",
+        "/projects/",
+        "/pl/projects/"
+      ],
+      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Real local Feedback Inbox with category filters and a synthetic item about clarifying the default category.",
+        "pl": "Rzeczywisty lokalny Feedback Inbox z filtrami kategorii i syntetycznym wpisem o objaśnieniu kategorii domyślnej."
+      },
+      "caption": {
+        "en": "Authentic interface and supplied synthetic seed data. Crop shows one of three items; full view shows all three. No private workflow UI or measured productivity claim. English source UI is preserved.",
+        "pl": "Autentyczny interfejs i dostarczone dane syntetyczne. Kadr pokazuje jeden z trzech wpisów; pełny widok zawiera wszystkie. Bez prywatnego interfejsu workflow i twierdzeń o zmierzonej produktywności. Zachowano angielski interfejs źródłowy."
+      },
+      "sourceAsset": "docs/design/r02/assets/feedback-600.webp"
+    },
+    {
+      "path": "/visuals/feedback-960-detail.webp",
+      "sha256": "6f428f6715c725fd46093a877cf1f8c7ce651698ad0ebf5955af0be8fbb18b9c",
+      "bytes": 22190,
+      "width": 960,
+      "height": 1000,
+      "group": "feedback",
+      "kind": "authentic-synthetic-screenshot",
+      "locale": "en-source-ui",
+      "variant": "desktop",
+      "detail": true,
+      "claims": [
+        "PROJ-03",
+        "PE-024"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/feedback-inbox/tree/012dbd250893b1d76c74b1fad12cb5d05491b447"
+      ],
+      "allowedRoutes": [
+        "/projects/ai-workflow-feedback/",
+        "/pl/projects/ai-workflow-feedback/",
+        "/projects/",
+        "/pl/projects/"
+      ],
+      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Real local Feedback Inbox with category filters and a synthetic item about clarifying the default category.",
+        "pl": "Rzeczywisty lokalny Feedback Inbox z filtrami kategorii i syntetycznym wpisem o objaśnieniu kategorii domyślnej."
+      },
+      "caption": {
+        "en": "Authentic interface and supplied synthetic seed data. Crop shows one of three items; full view shows all three. No private workflow UI or measured productivity claim. English source UI is preserved.",
+        "pl": "Autentyczny interfejs i dostarczone dane syntetyczne. Kadr pokazuje jeden z trzech wpisów; pełny widok zawiera wszystkie. Bez prywatnego interfejsu workflow i twierdzeń o zmierzonej produktywności. Zachowano angielski interfejs źródłowy."
+      },
+      "sourceAsset": "docs/design/r02/assets/feedback-960-detail.webp"
+    },
+    {
+      "path": "/visuals/spree-en-desktop.svg",
+      "sha256": "3d24ecdc3b28b12a39c4f4093ca87229c86c710efcea6bbddd814c77627b3968",
+      "bytes": 1260,
+      "width": 720,
+      "height": 400,
+      "group": "spree",
+      "kind": "original-diagram",
+      "locale": "en",
+      "variant": "desktop",
+      "detail": false,
+      "claims": [
+        "CASE-05",
+        "PE-001",
+        "PE-002",
+        "PE-003"
+      ],
+      "source": [
+        "https://github.com/spree/spree/pull/11182",
+        "https://github.com/spree/spree/pull/11155",
+        "https://github.com/spree/spree/pull/11000",
+        "docs/professional-content.md"
+      ],
+      "allowedRoutes": [
+        "/experience/spree-data-and-access/",
+        "/experience/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Three separate changes: integer references to bigint; store credit associated with a store; Storefront card collection limited to the current user.",
+        "pl": "Trzy osobne zmiany: referencje integer na bigint; store credit powiązany ze sklepem; lista kart Storefront ograniczona do bieżącego użytkownika."
+      },
+      "caption": {
+        "en": "Original scope diagram grounded in three merged contributions. Separate changes, not a sequential workflow. No copied code, logo, zero-downtime, tenant-isolation or comprehensive access guarantee. Spree tests were not rerun; submission does not establish sole authorship.",
+        "pl": "Oryginalny schemat zakresu trzech scalonych zmian. Osobne zmiany, nie kolejne kroki procesu. Bez kopiowania kodu i logo, gwarancji migracji bez przestoju, izolacji sklepów czy pełnego bezpieczeństwa dostępu. Testów Spree nie uruchomiono ponownie; zgłoszenie nie dowodzi wyłącznego autorstwa."
+      },
+      "sourceAsset": "docs/design/r02/assets/spree-en-desktop.svg"
+    },
+    {
+      "path": "/visuals/spree-en-mobile.svg",
+      "sha256": "401727504a180933e999de7e95432a1959a4f31590d0eac8674a13f79080ed10",
+      "bytes": 1257,
+      "width": 360,
+      "height": 448,
+      "group": "spree",
+      "kind": "original-diagram",
+      "locale": "en",
+      "variant": "mobile",
+      "detail": false,
+      "claims": [
+        "CASE-05",
+        "PE-001",
+        "PE-002",
+        "PE-003"
+      ],
+      "source": [
+        "https://github.com/spree/spree/pull/11182",
+        "https://github.com/spree/spree/pull/11155",
+        "https://github.com/spree/spree/pull/11000",
+        "docs/professional-content.md"
+      ],
+      "allowedRoutes": [
+        "/experience/spree-data-and-access/",
+        "/experience/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Three separate changes: integer references to bigint; store credit associated with a store; Storefront card collection limited to the current user.",
+        "pl": "Trzy osobne zmiany: referencje integer na bigint; store credit powiązany ze sklepem; lista kart Storefront ograniczona do bieżącego użytkownika."
+      },
+      "caption": {
+        "en": "Original scope diagram grounded in three merged contributions. Separate changes, not a sequential workflow. No copied code, logo, zero-downtime, tenant-isolation or comprehensive access guarantee. Spree tests were not rerun; submission does not establish sole authorship.",
+        "pl": "Oryginalny schemat zakresu trzech scalonych zmian. Osobne zmiany, nie kolejne kroki procesu. Bez kopiowania kodu i logo, gwarancji migracji bez przestoju, izolacji sklepów czy pełnego bezpieczeństwa dostępu. Testów Spree nie uruchomiono ponownie; zgłoszenie nie dowodzi wyłącznego autorstwa."
+      },
+      "sourceAsset": "docs/design/r02/assets/spree-en-mobile.svg"
+    },
+    {
+      "path": "/visuals/spree-pl-desktop.svg",
+      "sha256": "25a38cd243187f19a23a2ce071197ba34cb323e7a09fa637e26a253fdf3161b0",
+      "bytes": 1272,
+      "width": 720,
+      "height": 400,
+      "group": "spree",
+      "kind": "original-diagram",
+      "locale": "pl",
+      "variant": "desktop",
+      "detail": false,
+      "claims": [
+        "CASE-05",
+        "PE-001",
+        "PE-002",
+        "PE-003"
+      ],
+      "source": [
+        "https://github.com/spree/spree/pull/11182",
+        "https://github.com/spree/spree/pull/11155",
+        "https://github.com/spree/spree/pull/11000",
+        "docs/professional-content.md"
+      ],
+      "allowedRoutes": [
+        "/pl/experience/spree-data-and-access/",
+        "/pl/experience/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Three separate changes: integer references to bigint; store credit associated with a store; Storefront card collection limited to the current user.",
+        "pl": "Trzy osobne zmiany: referencje integer na bigint; store credit powiązany ze sklepem; lista kart Storefront ograniczona do bieżącego użytkownika."
+      },
+      "caption": {
+        "en": "Original scope diagram grounded in three merged contributions. Separate changes, not a sequential workflow. No copied code, logo, zero-downtime, tenant-isolation or comprehensive access guarantee. Spree tests were not rerun; submission does not establish sole authorship.",
+        "pl": "Oryginalny schemat zakresu trzech scalonych zmian. Osobne zmiany, nie kolejne kroki procesu. Bez kopiowania kodu i logo, gwarancji migracji bez przestoju, izolacji sklepów czy pełnego bezpieczeństwa dostępu. Testów Spree nie uruchomiono ponownie; zgłoszenie nie dowodzi wyłącznego autorstwa."
+      },
+      "sourceAsset": "docs/design/r02/assets/spree-pl-desktop.svg"
+    },
+    {
+      "path": "/visuals/spree-pl-mobile.svg",
+      "sha256": "e24ad6feb94201f092cb26103e54cd608ac52701c53cd4599d3ade0e8d1557b0",
+      "bytes": 1269,
+      "width": 360,
+      "height": 448,
+      "group": "spree",
+      "kind": "original-diagram",
+      "locale": "pl",
+      "variant": "mobile",
+      "detail": false,
+      "claims": [
+        "CASE-05",
+        "PE-001",
+        "PE-002",
+        "PE-003"
+      ],
+      "source": [
+        "https://github.com/spree/spree/pull/11182",
+        "https://github.com/spree/spree/pull/11155",
+        "https://github.com/spree/spree/pull/11000",
+        "docs/professional-content.md"
+      ],
+      "allowedRoutes": [
+        "/pl/experience/spree-data-and-access/",
+        "/pl/experience/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Three separate changes: integer references to bigint; store credit associated with a store; Storefront card collection limited to the current user.",
+        "pl": "Trzy osobne zmiany: referencje integer na bigint; store credit powiązany ze sklepem; lista kart Storefront ograniczona do bieżącego użytkownika."
+      },
+      "caption": {
+        "en": "Original scope diagram grounded in three merged contributions. Separate changes, not a sequential workflow. No copied code, logo, zero-downtime, tenant-isolation or comprehensive access guarantee. Spree tests were not rerun; submission does not establish sole authorship.",
+        "pl": "Oryginalny schemat zakresu trzech scalonych zmian. Osobne zmiany, nie kolejne kroki procesu. Bez kopiowania kodu i logo, gwarancji migracji bez przestoju, izolacji sklepów czy pełnego bezpieczeństwa dostępu. Testów Spree nie uruchomiono ponownie; zgłoszenie nie dowodzi wyłącznego autorstwa."
+      },
+      "sourceAsset": "docs/design/r02/assets/spree-pl-mobile.svg"
+    },
+    {
+      "path": "/visuals/storage-en-desktop.svg",
+      "sha256": "2d3488cdc92607e11e53c69733bc643f829eaf03d62263e0344444784233c327",
+      "bytes": 1386,
+      "width": 720,
+      "height": 400,
+      "group": "storage",
+      "kind": "original-diagram",
+      "locale": "en",
+      "variant": "desktop",
+      "detail": false,
+      "claims": [
+        "PROJ-01",
+        "PE-021"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/README.md"
+      ],
+      "allowedRoutes": [
+        "/projects/pulselens/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Rails connects separately to PostgreSQL for application metadata and ClickHouse for events. Neither store feeds the other.",
+        "pl": "Rails łączy się osobno z PostgreSQL dla metadanych aplikacji i ClickHouse dla zdarzeń. Magazyny nie tworzą łańcucha."
+      },
+      "caption": {
+        "en": "Original architecture diagram. Local demo; no queue, cross-database atomicity or production-scale guarantee.",
+        "pl": "Oryginalny schemat architektury. Lokalne demo; bez gwarancji kolejek, atomowości między bazami i skali produkcyjnej."
+      },
+      "sourceAsset": "docs/design/r02/assets/storage-en-desktop.svg"
+    },
+    {
+      "path": "/visuals/storage-en-mobile.svg",
+      "sha256": "49096abd39137114b35daa28ba57887507ebf46b19484bb67e44b171d4c15078",
+      "bytes": 1385,
+      "width": 360,
+      "height": 448,
+      "group": "storage",
+      "kind": "original-diagram",
+      "locale": "en",
+      "variant": "mobile",
+      "detail": false,
+      "claims": [
+        "PROJ-01",
+        "PE-021"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/README.md"
+      ],
+      "allowedRoutes": [
+        "/projects/pulselens/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Rails connects separately to PostgreSQL for application metadata and ClickHouse for events. Neither store feeds the other.",
+        "pl": "Rails łączy się osobno z PostgreSQL dla metadanych aplikacji i ClickHouse dla zdarzeń. Magazyny nie tworzą łańcucha."
+      },
+      "caption": {
+        "en": "Original architecture diagram. Local demo; no queue, cross-database atomicity or production-scale guarantee.",
+        "pl": "Oryginalny schemat architektury. Lokalne demo; bez gwarancji kolejek, atomowości między bazami i skali produkcyjnej."
+      },
+      "sourceAsset": "docs/design/r02/assets/storage-en-mobile.svg"
+    },
+    {
+      "path": "/visuals/storage-pl-desktop.svg",
+      "sha256": "d8aaaa3e2d19c869f503639fffe606d1ac2eb9f685dd9f311a86ce340eda3de3",
+      "bytes": 1386,
+      "width": 720,
+      "height": 400,
+      "group": "storage",
+      "kind": "original-diagram",
+      "locale": "pl",
+      "variant": "desktop",
+      "detail": false,
+      "claims": [
+        "PROJ-01",
+        "PE-021"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/README.md"
+      ],
+      "allowedRoutes": [
+        "/pl/projects/pulselens/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Rails connects separately to PostgreSQL for application metadata and ClickHouse for events. Neither store feeds the other.",
+        "pl": "Rails łączy się osobno z PostgreSQL dla metadanych aplikacji i ClickHouse dla zdarzeń. Magazyny nie tworzą łańcucha."
+      },
+      "caption": {
+        "en": "Original architecture diagram. Local demo; no queue, cross-database atomicity or production-scale guarantee.",
+        "pl": "Oryginalny schemat architektury. Lokalne demo; bez gwarancji kolejek, atomowości między bazami i skali produkcyjnej."
+      },
+      "sourceAsset": "docs/design/r02/assets/storage-pl-desktop.svg"
+    },
+    {
+      "path": "/visuals/storage-pl-mobile.svg",
+      "sha256": "8ed6227103ee446b2af11807b38af3076314295c7d017b87cbb60d4d428dd740",
+      "bytes": 1385,
+      "width": 360,
+      "height": 448,
+      "group": "storage",
+      "kind": "original-diagram",
+      "locale": "pl",
+      "variant": "mobile",
+      "detail": false,
+      "claims": [
+        "PROJ-01",
+        "PE-021"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/pulselens/blob/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7/README.md"
+      ],
+      "allowedRoutes": [
+        "/pl/projects/pulselens/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Rails connects separately to PostgreSQL for application metadata and ClickHouse for events. Neither store feeds the other.",
+        "pl": "Rails łączy się osobno z PostgreSQL dla metadanych aplikacji i ClickHouse dla zdarzeń. Magazyny nie tworzą łańcucha."
+      },
+      "caption": {
+        "en": "Original architecture diagram. Local demo; no queue, cross-database atomicity or production-scale guarantee.",
+        "pl": "Oryginalny schemat architektury. Lokalne demo; bez gwarancji kolejek, atomowości między bazami i skali produkcyjnej."
+      },
+      "sourceAsset": "docs/design/r02/assets/storage-pl-mobile.svg"
     }
   ]
 }

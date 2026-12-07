@@ -29,3 +29,18 @@ it('chart crops preserve exact reviewed source pixels and intrinsic dimensions',
     expect(await output.ensureAlpha().raw().toBuffer()).toEqual(source);
   }
 });
+
+it('bounds supporting-page images to the reviewed route, locale and exact picture', () => {
+  const escape = (text: string) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  for (const [group, path] of [['feedback', '/projects/ai-workflow-feedback/'], ['storage', '/projects/pulselens/'], ['spree', '/experience/spree-data-and-access/'], ['webmcp', '/projects/webmcp-tool-history/']]) {
+    const desktop = homeVisuals.find(a => a.group === group && a.variant === 'desktop' && !a.detail && ['en', 'en-source-ui'].includes(a.locale!))!;
+    const mobile = homeVisuals.find(a => a.group === group && a.variant === 'mobile' && !a.detail && ['en', 'en-source-ui'].includes(a.locale!))!;
+    const picture = `<picture><source media="(max-width: 600px)" srcset="${mobile.path}" width="${mobile.width}" height="${mobile.height}"><img src="${desktop.path}" width="${desktop.width}" height="${desktop.height}" alt="${escape(desktop.alt!.en)}" loading="lazy" decoding="async"></picture>`;
+    expect(() => assertPassiveHtml(reviewedHomeMarkup(picture, path!))).not.toThrow();
+    for (const bad of [picture.replace('decoding="async"', 'onload="probe"'), picture.replace('srcset="', 'srcset="https://unapproved.invalid/'), picture.replace('width="', 'width="9')]) {
+      expect(() => assertPassiveHtml(reviewedHomeMarkup(bad, path!))).toThrow();
+    }
+    expect(() => assertPassiveHtml(reviewedHomeMarkup(picture, '/contact/'))).toThrow();
+    if (group !== 'feedback') expect(() => assertPassiveHtml(reviewedHomeMarkup(picture, `/pl${path}`))).toThrow();
+  }
+});

@@ -63,7 +63,7 @@ if (translationHref && translationHref !== alternate) throw new Error('Translati
         </nav>
       </div>
     </header>
-    <main id="main" class="container" tabindex="-1"><slot /></main>
+    <main id="main" class:list={["container", { "supporting-page": !atHome }]} tabindex="-1"><slot /></main>
     <footer class="site-footer">
       <div class="container">
         <div class="footer-heading"><a class="wordmark" href={home}>Szymon Iwacz<span aria-hidden="true">.</span></a><p>{pl ? 'Podgląd portfolio' : 'Portfolio preview'}</p></div>
