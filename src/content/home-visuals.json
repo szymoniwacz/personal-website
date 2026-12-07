@@ -1,0 +1,309 @@
+{
+  "assets": [
+    {
+      "path": "/visuals/webmcp-en-desktop.svg",
+      "sha256": "f4af5a9266f800f5b389174004cd872b7f7db2d329ca084c59e6244922cbbcfb",
+      "bytes": 1262,
+      "width": 720,
+      "height": 400,
+      "group": "webmcp",
+      "kind": "original-diagram",
+      "locale": "en",
+      "variant": "desktop",
+      "detail": false,
+      "claims": [
+        "OSS-01",
+        "PE-005"
+      ],
+      "source": [
+        "https://github.com/GoogleChromeLabs/webmcp-extension/pull/82",
+        "docs/project-portfolio.md"
+      ],
+      "allowedRoutes": [
+        "/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Before stopping: completed activity and a pending tool call. After stopping: completed history is retained and the pending call is stopped.",
+        "pl": "Przed zatrzymaniem: zakończone działania i oczekujące wywołanie narzędzia. Po zatrzymaniu: historia pozostaje zachowana, a oczekujące wywołanie jest zatrzymane."
+      },
+      "caption": {
+        "en": "Original conceptual before/after diagram of selected merged PR #82 behavior, not a product screenshot or universal side-effect guarantee. Submission does not establish sole authorship or Google employment; external tests were not rerun.",
+        "pl": "Oryginalny schemat przed/po wybranego zachowania scalonego PR #82, nie zrzut produktu ani gwarancja braku wszystkich skutków ubocznych. Zgłoszenie nie dowodzi wyłącznego autorstwa ani zatrudnienia w Google; zewnętrznych testów nie uruchomiono ponownie."
+      },
+      "sourceAsset": "docs/design/r02/assets/webmcp-en-desktop.svg"
+    },
+    {
+      "path": "/visuals/webmcp-en-mobile.svg",
+      "sha256": "aeb12a77183cc33abe26f4e17c14aea2371c7ebdf8fe8522e3e5af202e626be4",
+      "bytes": 1181,
+      "width": 360,
+      "height": 520,
+      "group": "webmcp",
+      "kind": "original-diagram",
+      "locale": "en",
+      "variant": "mobile",
+      "detail": false,
+      "claims": [
+        "OSS-01",
+        "PE-005"
+      ],
+      "source": [
+        "https://github.com/GoogleChromeLabs/webmcp-extension/pull/82",
+        "docs/project-portfolio.md"
+      ],
+      "allowedRoutes": [
+        "/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Before stopping: completed activity and a pending tool call. After stopping: completed history is retained and the pending call is stopped.",
+        "pl": "Przed zatrzymaniem: zakończone działania i oczekujące wywołanie narzędzia. Po zatrzymaniu: historia pozostaje zachowana, a oczekujące wywołanie jest zatrzymane."
+      },
+      "caption": {
+        "en": "Original conceptual before/after diagram of selected merged PR #82 behavior, not a product screenshot or universal side-effect guarantee. Submission does not establish sole authorship or Google employment; external tests were not rerun.",
+        "pl": "Oryginalny schemat przed/po wybranego zachowania scalonego PR #82, nie zrzut produktu ani gwarancja braku wszystkich skutków ubocznych. Zgłoszenie nie dowodzi wyłącznego autorstwa ani zatrudnienia w Google; zewnętrznych testów nie uruchomiono ponownie."
+      },
+      "sourceAsset": "docs/design/r02/assets/webmcp-en-mobile.svg"
+    },
+    {
+      "path": "/visuals/webmcp-pl-desktop.svg",
+      "sha256": "3f4cfe200eea62998bcffa24515ced06285c8330d970325a3666f07dfaa73283",
+      "bytes": 1310,
+      "width": 720,
+      "height": 400,
+      "group": "webmcp",
+      "kind": "original-diagram",
+      "locale": "pl",
+      "variant": "desktop",
+      "detail": false,
+      "claims": [
+        "OSS-01",
+        "PE-005"
+      ],
+      "source": [
+        "https://github.com/GoogleChromeLabs/webmcp-extension/pull/82",
+        "docs/project-portfolio.md"
+      ],
+      "allowedRoutes": [
+        "/pl/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Before stopping: completed activity and a pending tool call. After stopping: completed history is retained and the pending call is stopped.",
+        "pl": "Przed zatrzymaniem: zakończone działania i oczekujące wywołanie narzędzia. Po zatrzymaniu: historia pozostaje zachowana, a oczekujące wywołanie jest zatrzymane."
+      },
+      "caption": {
+        "en": "Original conceptual before/after diagram of selected merged PR #82 behavior, not a product screenshot or universal side-effect guarantee. Submission does not establish sole authorship or Google employment; external tests were not rerun.",
+        "pl": "Oryginalny schemat przed/po wybranego zachowania scalonego PR #82, nie zrzut produktu ani gwarancja braku wszystkich skutków ubocznych. Zgłoszenie nie dowodzi wyłącznego autorstwa ani zatrudnienia w Google; zewnętrznych testów nie uruchomiono ponownie."
+      },
+      "sourceAsset": "docs/design/r02/assets/webmcp-pl-desktop.svg"
+    },
+    {
+      "path": "/visuals/webmcp-pl-mobile.svg",
+      "sha256": "a2b3a15aab8ebe11bd8e6ad33e4d6866ce894cba5af3e00636e27cb20092f6ec",
+      "bytes": 1229,
+      "width": 360,
+      "height": 520,
+      "group": "webmcp",
+      "kind": "original-diagram",
+      "locale": "pl",
+      "variant": "mobile",
+      "detail": false,
+      "claims": [
+        "OSS-01",
+        "PE-005"
+      ],
+      "source": [
+        "https://github.com/GoogleChromeLabs/webmcp-extension/pull/82",
+        "docs/project-portfolio.md"
+      ],
+      "allowedRoutes": [
+        "/pl/"
+      ],
+      "rights": "Original public-safe diagram, MIT repository license; owner delegated in Goal #54.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Before stopping: completed activity and a pending tool call. After stopping: completed history is retained and the pending call is stopped.",
+        "pl": "Przed zatrzymaniem: zakończone działania i oczekujące wywołanie narzędzia. Po zatrzymaniu: historia pozostaje zachowana, a oczekujące wywołanie jest zatrzymane."
+      },
+      "caption": {
+        "en": "Original conceptual before/after diagram of selected merged PR #82 behavior, not a product screenshot or universal side-effect guarantee. Submission does not establish sole authorship or Google employment; external tests were not rerun.",
+        "pl": "Oryginalny schemat przed/po wybranego zachowania scalonego PR #82, nie zrzut produktu ani gwarancja braku wszystkich skutków ubocznych. Zgłoszenie nie dowodzi wyłącznego autorstwa ani zatrudnienia w Google; zewnętrznych testów nie uruchomiono ponownie."
+      },
+      "sourceAsset": "docs/design/r02/assets/webmcp-pl-mobile.svg"
+    },
+    {
+      "path": "/visuals/pulselens-chart-desktop.webp",
+      "sha256": "161cce81232b22055f7b2572824af9421ce7b41afe8626cb9ab6c930e7de5314",
+      "bytes": 6876,
+      "width": 660,
+      "height": 365,
+      "group": "pulselens",
+      "kind": "authentic-synthetic-screenshot",
+      "locale": "en-source-ui",
+      "variant": "desktop",
+      "detail": false,
+      "claims": [
+        "PROJ-01",
+        "PE-021",
+        "PE-022"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/pulselens/tree/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7"
+      ],
+      "allowedRoutes": [
+        "/",
+        "/pl/"
+      ],
+      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only. Pixel-exact chart crop authorized in Goal #55.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Daily activity chart from the real local PulseLens demo. Blue bars show events; green bars show active users. Synthetic data only.",
+        "pl": "Wykres dziennej aktywności z prawdziwego lokalnego demo PulseLens. Niebieskie słupki: zdarzenia; zielone: aktywni użytkownicy. Wyłącznie dane syntetyczne."
+      },
+      "caption": {
+        "en": "Authentic local demo · synthetic data, not achievement metrics. The mobile crop retains the source’s partial chart; the full-size view includes all seven days and exact values.",
+        "pl": "Prawdziwe lokalne demo · dane syntetyczne, nie miary osiągnięć. Kadr mobilny zachowuje częściowy wykres źródła; pełny widok zawiera siedem dni i dokładne wartości."
+      },
+      "sourceAsset": "docs/design/r02/assets/pulselens-960-detail.webp",
+      "crop": {
+        "left": 20,
+        "top": 754,
+        "width": 660,
+        "height": 365
+      }
+    },
+    {
+      "path": "/visuals/pulselens-chart-mobile.webp",
+      "sha256": "1dad03cba9a9435ebb14545f3e45fb69d748823997db22315e0b6c2e4e4c6caa",
+      "bytes": 5470,
+      "width": 366,
+      "height": 365,
+      "group": "pulselens",
+      "kind": "authentic-synthetic-screenshot",
+      "locale": "en-source-ui",
+      "variant": "mobile",
+      "detail": false,
+      "claims": [
+        "PROJ-01",
+        "PE-021",
+        "PE-022"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/pulselens/tree/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7"
+      ],
+      "allowedRoutes": [
+        "/",
+        "/pl/"
+      ],
+      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only. Pixel-exact chart crop authorized in Goal #55.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Daily activity chart from the real local PulseLens demo. Blue bars show events; green bars show active users. Synthetic data only.",
+        "pl": "Wykres dziennej aktywności z prawdziwego lokalnego demo PulseLens. Niebieskie słupki: zdarzenia; zielone: aktywni użytkownicy. Wyłącznie dane syntetyczne."
+      },
+      "caption": {
+        "en": "Authentic local demo · synthetic data, not achievement metrics. The mobile crop retains the source’s partial chart; the full-size view includes all seven days and exact values.",
+        "pl": "Prawdziwe lokalne demo · dane syntetyczne, nie miary osiągnięć. Kadr mobilny zachowuje częściowy wykres źródła; pełny widok zawiera siedem dni i dokładne wartości."
+      },
+      "sourceAsset": "docs/design/r02/assets/pulselens-390-detail.webp",
+      "crop": {
+        "left": 12,
+        "top": 1239,
+        "width": 366,
+        "height": 365
+      }
+    },
+    {
+      "path": "/visuals/pulselens-full.webp",
+      "sha256": "e473ab1455cb0fa0668aceddfd48b2b7c0620fd07d42addd763adcd940e8febc",
+      "bytes": 49540,
+      "width": 960,
+      "height": 1952,
+      "group": "pulselens",
+      "kind": "authentic-synthetic-screenshot",
+      "locale": "en-source-ui",
+      "variant": "desktop",
+      "detail": true,
+      "claims": [
+        "PROJ-01",
+        "PE-021",
+        "PE-022"
+      ],
+      "source": [
+        "https://github.com/szymoniwacz/pulselens/tree/7a8740c536b51a5d0c4dafcc8f34c409b4fa06d7"
+      ],
+      "allowedRoutes": [
+        "/",
+        "/pl/"
+      ],
+      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only.",
+      "review": {
+        "accuracy": true,
+        "rights": true,
+        "confidentiality": true,
+        "metadata": true,
+        "alternativeText": true
+      },
+      "alt": {
+        "en": "Real local PulseLens dashboard showing 2,000 synthetic events and 212 synthetic users.",
+        "pl": "Rzeczywisty lokalny panel PulseLens: 2000 syntetycznych zdarzeń i 212 syntetycznych użytkowników."
+      },
+      "caption": {
+        "en": "Authentic interface, synthetic data. Generated demo values, not throughput, adoption or benchmark results. English source UI is preserved.",
+        "pl": "Autentyczny interfejs, dane syntetyczne. Wartości demonstracyjne, nie wyniki przepustowości, popularności ani benchmarku. Zachowano angielski interfejs źródłowy."
+      },
+      "sourceAsset": "docs/design/r02/assets/pulselens-960-detail.webp"
+    },
+    {
+      "path": "/visuals/PROJECT-LICENSE.txt",
+      "sha256": "d2925f36dc431f941c3c0d17b5c9154fd6fa6cc2817a7756d753516f93d1f608",
+      "bytes": 1069,
+      "allowedRoutes": [
+        "/",
+        "/pl/"
+      ],
+      "kind": "license"
+    }
+  ]
+}

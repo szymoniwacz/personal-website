@@ -1,0 +1,14 @@
+---
+import inventory from '../content/home-visuals.json';
+import type { Locale } from '../lib/content';
+interface Props { group: 'pulselens' | 'webmcp'; locale: Locale }
+const { group, locale } = Astro.props;
+const desktop = inventory.assets.find(a => a.group === group && a.variant === 'desktop' && !a.detail && (group === 'pulselens' || a.locale === locale))!;
+const mobile = inventory.assets.find(a => a.group === group && a.variant === 'mobile' && !a.detail && (group === 'pulselens' || a.locale === locale))!;
+---
+<figure class:list={['home-visual', { 'dashboard-visual': group === 'pulselens' }]}>
+  <picture><source media="(max-width: 600px)" srcset={mobile.path} width={mobile.width} height={mobile.height}/><img src={desktop.path} width={desktop.width} height={desktop.height} alt={desktop.alt![locale]} loading="lazy" decoding="async"/></picture>
+  <figcaption>{desktop.caption![locale]}
+    {group === 'pulselens' && <span class="visual-links"><a href="/visuals/pulselens-full.webp">{locale === 'pl' ? 'Pełny zrzut i dokładne wartości' : 'Full capture and exact values'}</a><a href="/visuals/PROJECT-LICENSE.txt">{locale === 'pl' ? 'Licencja źródła' : 'Source license'}</a></span>}
+  </figcaption>
+</figure>

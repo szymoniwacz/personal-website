@@ -1,3 +1,4 @@
+import { homeVisuals, verifyHomeVisual, reviewedHomeMarkup } from './home-visual-policy.ts';
 import { contactAllowed, reviewedContactMarkup } from '../src/lib/contact-output-policy.ts';
 import { pdfPath } from '../src/lib/cv.ts';
 import { cvContact } from '../src/lib/cv-registry.ts';
@@ -38,10 +39,11 @@ let jsBytes = 0;
 for (const file of files) {
   if (!file.isFile()) continue;
   const path = relative(root, join(file.parentPath, file.name));
+  if (path.startsWith('visuals/')) { verifyHomeVisual(`/${path}`, await readFile(resolve(root, path))); continue; }
   if (pdfPaths.has(path)) continue; // Exact reviewed bytes/projection verified above.
   if (!expected.has(path) && !(path in xmlOutputs) && !/^_astro\/[a-zA-Z0-9_.-]+\.(?:css|js)$/.test(path)) throw new Error(`Unexpected static output: ${path}`);
   const text = await readFile(resolve(root, path), 'utf8');
-  if (path.endsWith('.html')) assertPassiveHtml(text);
+  if (path.endsWith('.html')) assertPassiveHtml(reviewedHomeMarkup(text, path === 'index.html' ? '/' : `/${path.replace(/index\.html$/, '')}`));
   if (path.endsWith('.css')) assertResourceFreeCss(text);
   if (retiredReferences.some(reference => text.includes(reference)) || /Example role|Example decision|Example fork|Example CV|Example bio|Synthetic engineering example|Przykładowy fork|Przykładowa rola|Syntetyczny przykład inżynierski/.test(text)) throw new Error(`Retired fictional evidence in ${path}`);
   if (path in xmlOutputs) {
@@ -109,10 +111,17 @@ for (const [path, text] of html) {
 }
 console.log(`Static output valid: ${html.size} routes, local links/anchors/assets, no draft or remote runtime`);
 
-// Conservatively include every emitted CSS/JS asset, even if not used by home.
-const homeBytes = gzipSync(html.get('index.html')!).byteLength + cssBytes + jsBytes;
+// Verify complete reviewed output, even assets referenced only in srcset/full-size links.
+for (const asset of homeVisuals) {
+  verifyHomeVisual(asset.path, await readFile(resolve(root, asset.path.slice(1))));
+}
+// Conservatively include every emitted CSS/JS and visual asset, including variants,
+// lazy images, the full-size capture and source license; no lazy-loading exemption.
+const imageBytes = homeVisuals.reduce((sum, asset) => sum + asset.bytes, 0);
+if (imageBytes > 300 * 1024 || homeVisuals.some(a => a.bytes > 150 * 1024)) throw new Error('Home image budget exceeded');
+const homeBytes = Math.max(...['index.html', 'pl/index.html'].map(path => gzipSync(html.get(path)!).byteLength)) + cssBytes + jsBytes + imageBytes;
 if (cssBytes > 40 * 1024 || jsBytes > 50 * 1024 || homeBytes > 500 * 1024) throw new Error('Provisional initial asset budget exceeded');
-console.log(`Gzip bytes (all emitted assets): CSS=${cssBytes}, JS=${jsBytes}; home HTML + all assets=${homeBytes}. Excludes HTTP headers/cache; not CWV or field evidence.`);
+console.log(`Gzip bytes (all emitted assets): CSS=${cssBytes}, JS=${jsBytes}; home HTML + all assets=${homeBytes}; raw visuals=${imageBytes}. Excludes HTTP headers/cache; not CWV or field evidence.`);
 
 // Supplement the unchanged conservative all-emitted budget with direct page assets
 // and the optional dynamic module. Browser request tests verify the loading boundary.

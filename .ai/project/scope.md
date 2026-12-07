@@ -163,3 +163,14 @@ remote CI are authorized; human review/merge. Preserve existing claim IDs,
 CV/contact, preview/noindex and manual/empirical/operational boundaries. No new
 factual claim, private asset, production configuration, automatic later-goal
 execution, auto-merge or deployment. Unrelated `mise.toml` remains untouched.
+
+## R03 homepage implementation authority
+
+D-051 / local Goal #55 implements merged R01 and reviewed R02 on verified main
+`891c0bf`, including chart-containing pixel-exact PulseLens crops and an original
+PROJ-03 delivery graphic. [Implementation and rendered evidence](../../docs/homepage-design.md)
+record the exact production asset boundary, shared navigation/design tokens and
+EN/PL desktop/mobile verification. Signed PR and remote CI are authorized;
+human review/merge and R05 subjective acceptance remain required. Existing facts,
+source IDs, CV/contact/PDF, noindex/privacy and stage 14 gates remain binding.
+No auto-merge, deployment, new dependency or subsequent goal is authorized.

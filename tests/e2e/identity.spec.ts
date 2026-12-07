@@ -9,7 +9,7 @@ for (const locale of ['en', 'pl'] as const) {
     const remote: string[] = [];
     page.on('request', request => { if (new URL(request.url()).hostname !== '127.0.0.1') remote.push(request.url()); });
     await page.goto(`${prefix}/`);
-    await expect(page.locator('main h1')).toHaveText('Szymon Iwacz.');
+    await expect(page.locator('main h1')).toHaveText('Szymon Iwacz');
     await expect(page.locator('.hero')).toContainText('Senior Software Engineer');
     expect(await page.locator('[data-featured-work]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-featured-work')))).toEqual(['proj-01', 'proj-03', 'oss-01']);
     await expect(page.locator('.hero')).not.toContainText(locale === 'en' ? 'Foundation fixture' : 'Syntetyczny szkielet');

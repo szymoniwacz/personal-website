@@ -1,25 +1,27 @@
-/* Editorial portfolio palette. Decorative borders never identify controls. */
+/* R01 readability-first palette. Decorative borders never identify controls. */
 :root {
-  --light-bg: #F7F6F2;
+  --light-bg: #F7F7F5;
   --light-surface: #FFFFFF;
-  --light-ink: #252923;
-  --light-muted: #5C6259;
-  --light-accent: #3E5946;
+  --light-ink: #22262C;
+  --light-muted: #505861;
+  --light-accent: #315B95;
   --light-on-accent: #FFFFFF;
-  --dark-bg: #191D1A;
-  --dark-surface: #222823;
-  --dark-ink: #EEEFE8;
-  --dark-muted: #B3BDAF;
-  --dark-accent: #BCD7B3;
-  --dark-on-accent: #191D1A;
-  --essential-border: #768272;
-  --light-decoration: #DADDD3;
-  --dark-decoration: #3B453C;
+  --dark-bg: #181A1D;
+  --dark-surface: #23262B;
+  --dark-ink: #F3F4F5;
+  --dark-muted: #C4C9D0;
+  --dark-accent: #A9C6E8;
+  --dark-on-accent: #181A1D;
+  --light-essential-border: #687383;
+  --dark-essential-border: #8994A3;
+  --light-decoration: #D5D8DD;
+  --dark-decoration: #3C424B;
   --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
   --space-6: 24px; --space-8: 32px; --space-12: 48px; --space-16: 64px; --space-24: 96px;
   --text-xs: .875rem; --text-sm: 1rem; --text-md: 1.125rem;
   --text-lg: 1.5rem; --text-xl: 2rem; --text-hero: 3.5rem;
-  --radius-sm: 6px; --radius-lg: 10px;
+  --radius-sm: 8px; --radius-lg: 12px;
+  --essential-border: var(--light-essential-border);
   --bg: var(--light-bg); --surface: var(--light-surface); --ink: var(--light-ink);
   --muted: var(--light-muted); --accent: var(--light-accent);
   --on-accent: var(--light-on-accent); --decoration: var(--light-decoration);
@@ -27,6 +29,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
+    --essential-border: var(--dark-essential-border);
     --bg: var(--dark-bg); --surface: var(--dark-surface); --ink: var(--dark-ink);
     --muted: var(--dark-muted); --accent: var(--dark-accent);
     --on-accent: var(--dark-on-accent); --decoration: var(--dark-decoration);
@@ -34,6 +37,7 @@
   }
 }
 :root[data-theme='dark'] {
+  --essential-border: var(--dark-essential-border);
   --bg: var(--dark-bg); --surface: var(--dark-surface); --ink: var(--dark-ink);
   --muted: var(--dark-muted); --accent: var(--dark-accent);
   --on-accent: var(--dark-on-accent); --decoration: var(--dark-decoration);

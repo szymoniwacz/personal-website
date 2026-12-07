@@ -6,7 +6,7 @@ export function assertOutputEntries(entries: readonly Pick<Dirent, 'isFile' | 'i
   if (entries.some(entry => !entry.isFile() && !entry.isDirectory())) throw new Error('Unreviewed non-regular output entry');
 }
 
-const tagsAllowed = new Set('a article aside body button code dd div dl dt footer form h1 h2 h3 head header html input label li link main meta nav ol option output p pre script section select span strong time title ul'.split(' '));
+const tagsAllowed = new Set('a article aside body button code dd div dl dt footer form figure figcaption h1 h2 h3 head header html input label li link main meta nav ol option output p pre script section select span strong time title ul'.split(' '));
 const attributesAllowed = new Set('autocomplete charset class content datetime download for hidden href hreflang id lang maxlength name rel role spellcheck src tabindex title type value'.split(' '));
 
 export function assertPassiveHtml(text: string): void {
