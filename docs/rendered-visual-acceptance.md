@@ -94,6 +94,20 @@ Fresh final checks (pinned Node 22.23.5 / npm 10.9.9):
 - Workflow doctor/leak, adapter contracts, shell syntax, Markdown local targets
   and whitespace checks pass. No reusable workflow or dependency change.
 
+The full installed-Chrome run passed 153 cases; the new no-JavaScript enlarged-text
+test initially timed out in the test harness's style-tag load signaling. It now
+uses the same test-side root font-size assignment as the existing accessibility
+suite. All three affected visual-acceptance tests then pass (including the
+no-JS 320px case), and focused lint passes. This correction changes only the test
+harness; screenshots and production output are unchanged.
+
+The existing lab passed all six samples. At 1280px CPU1 unthrottled loopback,
+load was 403–426ms, FCP 476–496ms and reconstructed bodies 17,947 B gzip.
+At 390px CPU4, 150ms latency and 1.6Mbps/750Kbps, load was 1,547–1,567ms,
+FCP 1,572–1,600ms and bodies 10,530–17,429 B gzip. Native lazy-image requests
+vary across samples; the all-assets budget below does not depend on that timing.
+These are local emulation samples, not physical-device or field results.
+
 Final static payload: CSS **5,712 B**, JS **11,176 B** gzip; raw visual/license
 bytes **126,841 B**. Home HTML plus every emitted runtime/visual asset is
 **148,759 B**, within the existing 500 KiB bound. This conservative total includes

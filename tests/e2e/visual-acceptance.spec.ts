@@ -32,7 +32,8 @@ test('native evidence disclosures work without JavaScript at enlarged 320px', as
   const page = await context.newPage();
   for (const prefix of ['', '/pl']) {
     await page.goto(`${baseURL}${prefix}/projects/`);
-    await page.addStyleTag({ content: ':root { font-size: 200% !important; }' });
+    // Style-tag load signaling requires page JS; mirror the existing no-JS harness.
+    await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
     const summary = page.locator('.repository-list summary').first();
     await summary.focus();
     await page.keyboard.press('Enter');
