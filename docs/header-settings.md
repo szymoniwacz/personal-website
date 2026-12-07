@@ -107,3 +107,28 @@ participant, empirical or field-CWV acceptance is claimed. Existing stage 14,
 R05 subjective owner review and D-022 operational gates remain separate. Human
 merge is required; no merge or deployment is included. Rollback is a signed
 forward revert on a review branch.
+
+## UI-03 — Settings vertical spacing
+
+Goal [#65](https://github.com/szymoniwacz/personal-website/issues/65) narrows the
+settings triggers and dropdown rows to **28px** minimum height on viewports at
+least 768px wide with a fine primary pointer and hover. Small screens and any
+coarse pointer retain **44px**, including desktop-size touch emulation. Content
+can grow with enlarged or wrapped text; no fixed height clips labels. The 14px
+separator stays vertically centered at either size. Typography, horizontal
+padding, intrinsic control width, borders, icons, full-width dropdown alignment
+and 4px gap are retained. The change is scoped to `.header-settings`; primary
+navigation and More keep their existing targets.
+
+The desktop targets exceed the [WCAG 2.5.8 minimum 24 × 24 CSS pixel size](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html).
+Regression checks measure both target dimensions and non-overlap; existing axe,
+keyboard, focus, no-JS routes, theme persistence/system fallback and reflow
+checks remain enabled. This is bounded target-size evidence, not a general
+WCAG conformance claim.
+
+[UI-03 rendered comparison](design/ui03/README.md) contains representative actual
+before/after screenshots and complete EN/PL × light/dark × desktop/touch
+geometry records. Baseline is merged PR #64 at `aed4152`, verified as current
+remote main. The PR handoff records its post-merge CI result, final validation,
+review and normal remote CI. Existing manual/physical-device, subjective owner,
+empirical and operational gates above remain open. No merge or deployment.
