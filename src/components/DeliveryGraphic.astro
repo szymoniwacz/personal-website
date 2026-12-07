@@ -1,0 +1,8 @@
+---
+import type { Locale } from '../lib/content';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const pl = locale === 'pl';
+const delivery = pl ? ['Zakres i kryteria akceptacji', 'Testy i trwałość danych', 'Przegląd przez człowieka'] : ['Scope & acceptance', 'Tests & persistence', 'Human review'];
+---
+<figure class="delivery-graphic"><p class="figure-title">{pl ? 'Jasne granice realizacji' : 'Explicit delivery boundaries'}</p><ol role="list">{delivery.map((label, i) => <li><span aria-hidden="true">0{i + 1}</span><strong>{label}</strong></li>)}</ol><figcaption>{pl ? 'Redakcyjne podsumowanie publicznego przykładu; bez szczegółów prywatnego workflow. Schemat, nie interfejs produktu.' : 'Editorial summary of the public example; private workflow internals excluded. Concept, not product UI.'}</figcaption></figure>

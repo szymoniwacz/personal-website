@@ -2,6 +2,7 @@
 import type { CoreItem } from '../lib/core';
 import type { Locale } from '../lib/content';
 import { coreRoute, maturityLabel, periodLabel, scopeLabel } from '../lib/core';
+import DeliveryGraphic from './DeliveryGraphic.astro';
 import HomeVisual from './HomeVisual.astro';
 interface Props { entries: CoreItem[]; locale: Locale }
 const { entries, locale } = Astro.props;
@@ -9,7 +10,7 @@ const pl = locale === 'pl';
 const maturities = [...new Set(entries.map(item => item.projectMaturity ?? item.maturity))];
 ---
 <section>
-  <h2>{pl ? 'Projekty i wkład publiczny' : 'Projects and public contributions'}</h2>
+  <h2>{pl ? 'Wybrane realizacje' : 'Selected engineering work'}</h2>
   <form data-project-filters hidden>
     <div><label for="project-stack">{pl ? 'Technologie' : 'Technology'}</label><select id="project-stack" name="stack"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(entries.flatMap(item => item.stack))].sort().map(stack => <option>{stack}</option>)}</select></div>
     <div><label for="project-scope">{pl ? 'Kontekst' : 'Context'}</label><select id="project-scope" name="scope"><option value="">{pl ? 'Wszystkie' : 'All'}</option>{[...new Set(entries.map(item => item.scope))].sort().map(scope => <option value={scope}>{scopeLabel(scope, locale)}</option>)}</select></div>
@@ -20,7 +21,7 @@ const maturities = [...new Set(entries.map(item => item.projectMaturity ?? item.
   </form>
   <ol class="portfolio-index" data-project-list role="list">{entries.map(item => <li class:list={{ 'visual-project': ['proj-01', 'proj-03', 'oss-01'].includes(item.translationKey), 'index-flagship': item.translationKey === 'proj-01', 'index-contribution': item.translationKey === 'oss-01' }} data-stack={JSON.stringify(item.stack)} data-scope={item.scope} data-maturity={item.projectMaturity ?? item.maturity}><article><div><p class="eyebrow">{maturityLabel(item)} · {scopeLabel(item.scope, item.locale)}</p><h3><a href={coreRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p class="meta">{item.role} · {periodLabel(item)}</p><p class="meta">{item.limitations}</p><a class="project-link" href={coreRoute(item)}>{pl ? 'Opis projektu i źródła' : 'Project story and sources'}</a></div>
     {item.translationKey === 'proj-01' && <HomeVisual group="pulselens" locale={locale} />}
-    {item.translationKey === 'proj-03' && <HomeVisual group="feedback" locale={locale} />}
+    {item.translationKey === 'proj-03' && <DeliveryGraphic locale={locale} />}
     {item.translationKey === 'oss-01' && <HomeVisual group="webmcp" locale={locale} />}
   </article></li>)}</ol>
 </section>

@@ -62,6 +62,8 @@ test('locale search, portfolio filters and reviewed snapshots remain accessible 
     await expect(page.locator('[data-project-count]')).toHaveText(`${locale === 'pl' ? 'Projekty' : 'Projects'}: 5`);
     await page.getByRole('button', { name: locale === 'pl' ? 'Wyczyść filtry' : 'Reset filters', exact: true }).click();
     await expect(page.locator('[data-project-filters] select').first()).toHaveValue('');
+    await page.locator('.repository-list summary').filter({ hasText: 'szymoniwacz/pulselens' }).focus();
+    await page.keyboard.press('Enter');
     await expect(page.locator('a[href="https://github.com/szymoniwacz/pulselens"]')).toBeVisible();
     await expect(page.locator('a[href="https://github.com/szymoniwacz/durly"]')).toHaveCount(0);
     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);

@@ -186,3 +186,15 @@ acceptance remain required. Existing content/source, CV/contact/PDF, preview,
 privacy and stage 14 boundaries persist. No later-goal execution, auto-merge,
 production configuration, deployment or new factual/asset claim is authorized.
 The unrelated `mise.toml` remains untouched.
+
+## R05 rendered validation authority
+
+D-053 / local Goal #57 authorizes final rendered review material and the issue's
+latest bounded refinements after verified R04 main `12558ba` and passing actual
+post-merge CI. [R05 evidence](../../docs/rendered-visual-acceptance.md) records
+actual paired screenshots, objective observations, validation and retained limits.
+Signed independently reviewed PR and remote CI are authorized; human review/merge
+and owner subjective visual acceptance remain required. No factual/rights/CV
+change, auto-merge, deployment, indexing, production configuration or stage 14
+closeout. Native/manual/empirical and operational gates persist. Unrelated
+`mise.toml` remains untouched.

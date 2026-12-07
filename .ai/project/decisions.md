@@ -362,3 +362,9 @@ recorded acceptance gates; this execution and its PR merge grant none.
 | ID | Decision | Authority / evidence and bounds |
 |---|---|---|
 | D-052 | Execute local Goal #56 after R03 #55 / PR #60 merged into main `c0eb26e` with passing actual post-merge CI. Apply merged R01–R03 to the supporting portfolio using exact reviewed assets, distinct project narratives, complete vertical chronology and readable secondary pages. | Explicit local owner start, 2026-12-07; signed push, PR, issue traces, independent review and remote CI authorized. [R04 evidence](../../docs/supporting-page-design.md) records layouts and the exact extended asset/route boundary. Existing factual corpus, source IDs, contact/CV/PDF, preview/noindex and native/manual/empirical gates persist. Human review/merge and R05 owner visual acceptance remain required. No auto-merge, deployment, production configuration, new dependency or later-goal execution. Unrelated `mise.toml` untouched. |
+
+## R05 rendered visual review
+
+| ID | Decision | Authority / evidence and bounds |
+|---|---|---|
+| D-053 | Execute local Goal #57 after R04 #56 / PR #61 merged into main `12558ba` with passing actual post-merge CI. Apply latest issue refinements and provide comparable actual before/after EN/PL light/dark captures, bounded visual observations and full regression evidence. | Explicit local owner start, 2026-12-07; signed push, PR, issue comments, independent review and remote CI authorized. [R05 evidence](../../docs/rendered-visual-acceptance.md) records dispositions and [actual screenshots](../../docs/design/r05/README.md). Subjective owner acceptance remains OPEN; native/manual accessibility, empirical, stage 14 and operational gates persist. Preserve cleared factual/source/claim, CV/contact/PDF, exact assets, preview/noindex and privacy boundaries. Human merge only; no auto-merge, deployment, indexing or production configuration. Unrelated `mise.toml` untouched. |
