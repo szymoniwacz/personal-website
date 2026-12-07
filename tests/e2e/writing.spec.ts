@@ -1,3 +1,4 @@
+import { openLanguage, selectTheme } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { absolute, counterpart, releasePages } from '../../src/lib/release';
@@ -19,6 +20,7 @@ test('RV-09 factual articles, localized sources and counterparts work without JS
   await expect(page.locator('.editorial-list li')).toHaveCount(3);
   await expect(page.locator('main')).not.toContainText('Synthetic');
   await page.getByRole('link', { name: 'Engineering beyond passing tests', exact: true }).click();
+  await openLanguage(page);
   const polish = page.getByRole('navigation', { name: 'Language', exact: true }).getByRole('link', { name: 'Polski', exact: true });
   await polish.focus(); await expect(polish).toBeFocused(); await page.keyboard.press('Enter');
   await expect(page).toHaveURL('/pl/writing/inzynieria-to-wiecej-niz-zielone-testy/');
@@ -62,7 +64,7 @@ test('writing templates preserve factual metadata, dates, axe, light/dark and 32
     await expect(page.locator('main h1')).toHaveCount(1);
     await expect(page.locator('main time').first()).toHaveAttribute('datetime', '2026-12-05');
     for (const theme of ['light', 'dark']) {
-      await page.getByLabel(entry.locale === 'en' ? 'Theme' : 'Motyw', { exact: true }).selectOption(theme);
+      await selectTheme(page, theme);
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
       expect((await new AxeBuilder({ page }).analyze()).violations, entry.path).toEqual([]);
     }

@@ -198,3 +198,15 @@ and owner subjective visual acceptance remain required. No factual/rights/CV
 change, auto-merge, deployment, indexing, production configuration or stage 14
 closeout. Native/manual/empirical and operational gates persist. Unrelated
 `mise.toml` remains untouched.
+
+## UI-01 / UI-02 incremental header refinement
+
+D-054 / local Goal #63 authorizes the latest compact combined settings control
+and recruiter-first unified header after verified R05 PR #62 merge at `c2fb5e0`
+and passing post-merge CI. [Implementation and rendered evidence](../../docs/header-settings.md)
+cover native navigation fallbacks, EN/PL themes, disclosure geometry and focus.
+Preserve R05 presentation, factual/source/claim boundaries, exact contact/CV/PDF
+bindings, preview/privacy and existing manual/empirical gates. Site-wide CV
+removal remains an unresolved separate scope decision. Signed PR, independent
+and self-correcting review, and remote CI are authorized; no merge or deployment.
+The unrelated `mise.toml` remains untouched.

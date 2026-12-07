@@ -1,3 +1,4 @@
+import { selectTheme } from './header-helpers';
 import { gzipSync } from 'node:zlib';
 import { expect, test } from '@playwright/test';
 
@@ -30,9 +31,9 @@ test('failed theme bootstrap retains system CSS and the module restores the save
   await page.addInitScript(() => localStorage.setItem('theme', 'dark'));
   await page.route('**/theme-init.*.js', route => route.abort());
   await page.goto('/');
-  await expect(page.getByLabel('Theme', { exact: true })).toHaveValue('dark');
+  await expect(page.locator('[data-theme-value="dark"]')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('html')).toHaveCSS('background-color', 'rgb(24, 26, 29)');
-  await page.getByLabel('Theme', { exact: true }).selectOption('system');
+  await selectTheme(page, 'system');
   await page.emulateMedia({ colorScheme: 'light' });
   await expect(page.locator('html')).not.toHaveAttribute('data-theme');
 });
@@ -76,7 +77,7 @@ test('repeatable prelaunch lab home payload and navigation samples', async ({ br
       return { path: new URL(response.url()).pathname, type: response.request().resourceType(), raw: body.byteLength, gzip: gzipSync(body).byteLength };
     })()));
     await page.goto('http://127.0.0.1:4321/');
-    await expect(page.getByLabel('Theme', { exact: true })).toBeVisible();
+    await expect(page.locator('.theme-control > summary')).toBeVisible();
     await page.waitForLoadState('networkidle');
     const resources = await Promise.all(pending);
     expect(external).toEqual([]);

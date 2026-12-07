@@ -1,3 +1,4 @@
+import { selectTheme, openLanguage } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { createHash } from 'node:crypto';
@@ -29,6 +30,7 @@ for (const locale of ['en', 'pl'] as const) {
     await page.goto(`${prefix}/contact/`);
     for (const contact of input.contacts) await expect(page.locator(`a[href="${contact.href}"]`)).toHaveAttribute('rel', 'noreferrer');
     await expect(page.locator('form,iframe,img')).toHaveCount(0);
+    await openLanguage(page);
     await page.getByRole('link', { name: locale === 'en' ? 'Polski' : 'English', exact: true }).click();
     await expect(page).toHaveURL(new RegExp(`${locale === 'en' ? '/pl' : ''}/contact/$`));
     expect(remote).toEqual([]); await context.close();
@@ -37,7 +39,7 @@ for (const locale of ['en', 'pl'] as const) {
     test.setTimeout(60_000); await page.setViewportSize({ width: 320, height: 900 });
     for (const section of ['cv', 'contact']) {
       await page.goto(`${prefix}/${section}/`);
-      await page.getByLabel(locale === 'en' ? 'Theme' : 'Motyw', { exact: true }).selectOption(theme);
+      await selectTheme(page, theme);
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
       const link = page.locator('main a').first(); await link.focus(); await expect(link).toBeFocused(); await expect(link).toHaveCSS('outline-width', '3px');

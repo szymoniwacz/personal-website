@@ -8,6 +8,11 @@ These are working design choices, not verified claims of hiring effectiveness.
 
 ## Status
 
+[UI-01 / UI-02 header refinement](docs/header-settings.md) adds compact combined
+language/theme settings and Experience, Projects, Profile and More navigation,
+with native no-JS discovery and actual rendered review captures. Existing CV
+artifacts and contact destinations remain; site-wide CV removal is unresolved.
+
 [R03 homepage implementation](docs/homepage-design.md) applies the merged R01
 readability-first design, reviewed R02 assets and chart/delivery corrections;
 [rendered EN/PL desktop/mobile evidence](docs/design/r03/README.md) retains the

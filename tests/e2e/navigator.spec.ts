@@ -1,3 +1,4 @@
+import { selectTheme, openLanguage } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
@@ -30,7 +31,7 @@ for (const prefix of ['', '/pl']) for (const theme of ['light', 'dark']) {
   test(`navigator locale, keyboard and axe/reflow ${prefix || 'en'} ${theme}`, async ({ page }) => {
     const pl = !!prefix;
     await page.setViewportSize({ width: 320, height: 900 });
-    await page.goto(`${prefix}/navigator/`); await page.locator('#theme').selectOption(theme);
+    await page.goto(`${prefix}/navigator/`); await selectTheme(page, theme);
     const query = page.getByLabel(pl ? 'Znajdź temat dowodów' : 'Find an evidence topic', { exact: true });
     await query.fill('AI'); await query.press('Enter');
     await expect(page.locator('[data-topic="ai"]')).toContainText(pl ? 'nie został ustalony' : 'not established');
@@ -41,6 +42,7 @@ for (const prefix of ['', '/pl']) for (const theme of ['light', 'dark']) {
     await page.getByRole('button', { name: pl ? 'Resetuj' : 'Reset', exact: true }).click();
     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+    await openLanguage(page);
     await page.getByRole('navigation', { name: pl ? 'Język' : 'Language', exact: true }).getByRole('link', { name: pl ? 'English' : 'Polski', exact: true }).click();
     await expect(page).toHaveURL(pl ? '/navigator/' : '/pl/navigator/');
   });

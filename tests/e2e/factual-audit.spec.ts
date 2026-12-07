@@ -1,3 +1,4 @@
+import { selectTheme } from './header-helpers';
 import { expect, test } from '@playwright/test';
 
 for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark']) for (const width of [320, 1280]) {
@@ -5,7 +6,7 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark']) for (c
     await page.setViewportSize({ width, height: 900 });
     const home = locale === 'pl' ? '/pl/' : '/';
     await page.goto(home);
-    await page.locator('#theme').selectOption(theme);
+    await selectTheme(page, theme);
     for (const action of await page.locator('.hero .actions a').all()) {
       const box = await action.boundingBox();
       expect(box!.height).toBeGreaterThanOrEqual(44);

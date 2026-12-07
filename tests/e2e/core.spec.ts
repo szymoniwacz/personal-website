@@ -1,3 +1,4 @@
+import { selectTheme } from './header-helpers';
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { core as released } from '../../src/lib/core-registry';
@@ -26,10 +27,11 @@ test('RV-01/02/03/05/06/07/08/10 desk-derived paths work without JS', async ({ b
   await page.getByRole('navigation', { name: 'Further resources', exact: true }).getByRole('link', { name: 'CV', exact: true }).click();
   await expect(page.locator('[data-public-cv]')).toBeVisible();
   expect(await page.locator('a[href$=".pdf"]').count()).toBe(1);
-  await nav.getByRole('link', { name: 'Contact', exact: true }).click();
+  await nav.getByRole('link', { name: 'Profile', exact: true }).click();
+  await page.locator('main').getByRole('link', { name: 'Contact · email and LinkedIn' }).click();
   await expect(page.getByRole('link', { name: 'Email', exact: true })).toHaveAttribute('href', 'mailto:szymon@iwacz.pl');
   expect(await page.locator('form, iframe').count()).toBe(0);
-  await nav.getByRole('link', { name: 'About', exact: true }).click();
+  await nav.getByRole('link', { name: 'Profile', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'About me', exact: true })).toBeVisible();
   await expect(page.locator('#identity-sources')).toContainText('owner-reported');
   expect(await page.locator('img').count()).toBe(0);
@@ -44,7 +46,7 @@ for (const locale of ['en', 'pl'] as const) {
       await page.setViewportSize({ width: 320, height: 900 });
       for (const route of [...sections.map(section => sectionRoute(locale, section)), ...released.items.filter(item => item.locale === locale).map(coreRoute)]) {
         await page.goto(route);
-        await page.getByLabel(locale === 'en' ? 'Theme' : 'Motyw', { exact: true }).selectOption(theme);
+        await selectTheme(page, theme);
         await expect(page.locator('html')).toHaveAttribute('lang', locale);
         await expect(page.locator('main h1')).toHaveCount(1);
         const ids = await page.locator('[id]').evaluateAll(nodes => nodes.map(node => node.id));
