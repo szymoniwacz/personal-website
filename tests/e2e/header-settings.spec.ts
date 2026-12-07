@@ -2,6 +2,9 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 import { selectTheme } from './header-helpers';
 
+// Firefox's DOM rectangle serialization can differ by a few millionths of a CSS pixel.
+const cssPixels = (value: number) => Number(value.toFixed(3));
+
 for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as const) for (const width of [1440, 390, 320]) {
   test(`UI-01/02 header menus ${locale} ${theme} ${width}`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
@@ -18,9 +21,9 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
     }
     const languageBounds = (await settings.locator('summary').nth(0).boundingBox())!;
     const themeBounds = (await settings.locator('summary').nth(1).boundingBox())!;
-    expect(languageBounds.x + languageBounds.width).toBeLessThanOrEqual(themeBounds.x);
+    expect(cssPixels(languageBounds.x + languageBounds.width - themeBounds.x)).toBeLessThanOrEqual(0);
     for (const link of await page.locator('#main-navigation > .nav-list > li > a, .more-disclosure summary').all()) {
-      expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+      expect(cssPixels((await link.boundingBox())!.height)).toBeGreaterThanOrEqual(44);
     }
     const before = await page.locator('main').boundingBox();
     for (const name of ['language', 'theme']) {
@@ -38,7 +41,7 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
         const bounds = (await row.boundingBox())!;
         expect(bounds.height).toBeCloseTo(targetHeight, 1);
         expect(bounds.width).toBeGreaterThanOrEqual(24);
-        expect(bounds.y).toBeGreaterThanOrEqual(previousBottom);
+        expect(cssPixels(bounds.y - previousBottom)).toBeGreaterThanOrEqual(0);
         previousBottom = bounds.y + bounds.height;
       }
       expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
@@ -61,7 +64,7 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark'] as cons
     await expect(page.locator('#more-links')).toBeHidden();
     await page.locator('.more-disclosure summary').click();
     const more = page.locator('#more-links');
-    for (const row of await more.locator('a').all()) expect((await row.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+    for (const row of await more.locator('a').all()) expect(cssPixels((await row.boundingBox())!.height)).toBeGreaterThanOrEqual(44);
     const bounds = await more.boundingBox();
     expect(bounds!.x).toBeGreaterThanOrEqual(0);
     expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(width);
@@ -94,10 +97,10 @@ test.describe('UI-03 coarse-pointer targets', () => {
         for (const selector of ['.language-disclosure', '.theme-control']) {
           const disclosure = page.locator(selector);
           const trigger = disclosure.locator('summary');
-          expect((await trigger.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+          expect(cssPixels((await trigger.boundingBox())!.height)).toBeGreaterThanOrEqual(44);
           await trigger.tap();
           for (const row of await disclosure.locator('.header-panel a, .header-panel button').all()) {
-            expect((await row.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+            expect(cssPixels((await row.boundingBox())!.height)).toBeGreaterThanOrEqual(44);
           }
           await page.keyboard.press('Escape');
         }
