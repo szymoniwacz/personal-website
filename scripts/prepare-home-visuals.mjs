@@ -26,4 +26,25 @@ assets.push({...full,path:'/visuals/pulselens-full.webp',sourceAsset:full.path,a
 await copyFile(root+'docs/design/r02/PROJECT-LICENSE.txt',root+'public/visuals/PROJECT-LICENSE.txt');
 const license=await readFile(root+'public/visuals/PROJECT-LICENSE.txt');
 assets.push({path:'/visuals/PROJECT-LICENSE.txt',sha256:createHash('sha256').update(license).digest('hex'),bytes:license.length,allowedRoutes:['/','/pl/'],kind:'license'});
-await writeFile(root+'src/content/home-visuals.json',JSON.stringify({assets},null,2)+'\n');
+
+
+// R04 reuses only reviewed R02 bytes on supporting routes. The historical
+// filename also owns the shared inventory; it is not a broad asset exemption.
+const projectRoutes = ['/projects/', '/pl/projects/'];
+for (const asset of assets) {
+ if (asset.group === 'pulselens') asset.allowedRoutes.push(...projectRoutes, '/projects/pulselens/', '/pl/projects/pulselens/');
+ if (asset.group === 'webmcp') asset.allowedRoutes.push(...projectRoutes.filter(p => p.startsWith('/pl/') === (asset.locale === 'pl')), ...(asset.locale === 'pl' ? ['/pl/projects/webmcp-tool-history/'] : ['/projects/webmcp-tool-history/']));
+ if (asset.kind === 'license') asset.allowedRoutes.push(...projectRoutes, '/projects/pulselens/', '/pl/projects/pulselens/', '/projects/ai-workflow-feedback/', '/pl/projects/ai-workflow-feedback/');
+}
+for (const a of inventory.assets.filter(a => ['feedback', 'storage', 'spree'].includes(a.group) && !a.path.endsWith('feedback-390-detail.webp'))) {
+ const name = a.path.split('/').pop();
+ await copyFile(root+a.path, root+'public/visuals/'+name);
+ const routes = a.allowedRoutes.filter(p => p !== '/' && p !== '/pl/');
+ const localized = a.locale === 'en' || a.locale === 'pl';
+ const allowedRoutes = routes.filter(p => !localized || p.startsWith('/pl/') === (a.locale === 'pl'));
+ if (a.group === 'spree') allowedRoutes.push(a.locale === 'pl' ? '/pl/experience/' : '/experience/');
+ if (a.group === 'feedback') allowedRoutes.push(...projectRoutes);
+ const caption = a.group === 'storage' ? {en: 'Original architecture diagram. Local demo; no queue, cross-database atomicity or production-scale guarantee.', pl: 'Oryginalny schemat architektury. Lokalne demo; bez gwarancji kolejek, atomowości między bazami i skali produkcyjnej.'} : a.caption;
+ assets.push({...a, caption, path:'/visuals/'+name, sourceAsset:a.path, allowedRoutes});
+}
+await writeFile(root+'src/content/home-visuals.json', JSON.stringify({assets},null,2)+'\n');

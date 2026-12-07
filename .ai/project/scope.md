@@ -174,3 +174,15 @@ EN/PL desktop/mobile verification. Signed PR and remote CI are authorized;
 human review/merge and R05 subjective acceptance remain required. Existing facts,
 source IDs, CV/contact/PDF, noindex/privacy and stage 14 gates remain binding.
 No auto-merge, deployment, new dependency or subsequent goal is authorized.
+
+## R04 supporting-page authority
+
+D-052 / local Goal #56 applies the merged R01–R03 specifications after verified
+main `c0eb26e` and actual passing R03 post-merge CI. [R04 implementation](../../docs/supporting-page-design.md)
+records factual EN/PL supporting-page layouts, reviewed visual reuse, exact
+publication policy and bounded rendered validation. Signed PR, independent review
+and remote CI are authorized; human review/merge and R05 subjective visual
+acceptance remain required. Existing content/source, CV/contact/PDF, preview,
+privacy and stage 14 boundaries persist. No later-goal execution, auto-merge,
+production configuration, deployment or new factual/asset claim is authorized.
+The unrelated `mise.toml` remains untouched.

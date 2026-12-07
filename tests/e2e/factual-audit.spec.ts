@@ -12,14 +12,14 @@ for (const locale of ['en', 'pl']) for (const theme of ['light', 'dark']) for (c
     }
     await page.goto(`${home}experience/`);
     const notice = await page.locator('main .notice').boundingBox();
-    const section = await page.locator('main .notice + section').boundingBox();
-    expect(section!.y - notice!.y - notice!.height).toBeGreaterThanOrEqual(31);
+    const section = await page.locator('main section[aria-labelledby="case-title"]').boundingBox();
+    expect(notice!.y - section!.y - section!.height).toBeGreaterThanOrEqual(31);
     await page.goto(`${home}projects/pulselens/`);
     const evidence = page.locator('#evidence-context');
     await expect(evidence.getByRole('heading', { level: 2 })).toHaveCount(1);
     await expect(evidence.getByRole('heading', { level: 3 })).toHaveCount(2);
-    const label = await page.locator('.core-detail > dl dt').first().boundingBox();
-    const value = await page.locator('.core-detail > dl dd').first().boundingBox();
+    const label = await page.locator('.core-detail .detail-facts > dl dt').first().boundingBox();
+    const value = await page.locator('.core-detail .detail-facts > dl dd').first().boundingBox();
     if (width >= 640) {
       expect(value!.x).toBeGreaterThan(label!.x + label!.width);
       expect(Math.abs(value!.y - label!.y)).toBeLessThan(1);

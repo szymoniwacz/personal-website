@@ -11,7 +11,7 @@ const pl = locale === 'pl';
 const localized = articles.filter(item => item.locale === locale);
 const englishOnly = pl ? articles.filter(item => item.locale === 'en' && !translatedArticle(item, articles)) : [];
 ---
-<div class="reading">
+<div class:list={{ reading: !!article, "writing-index": !article, "article-story": !!article }}>
   <p class="eyebrow">{pl ? 'Artykuły / Szymon Iwacz' : 'Writing / Szymon Iwacz'}</p>
   <h1>{article?.title ?? (pl ? 'Artykuły' : 'Writing')}</h1>
   <p class="meta">{pl ? 'Oryginalne teksty przygotowane przy wsparciu AI, przyjęte przez Szymona Iwacza. Odpowiedzialność redakcyjna: Szymon Iwacz.' : 'Original drafts prepared with AI assistance and adopted by Szymon Iwacz. Editorial responsibility: Szymon Iwacz.'}</p>
@@ -27,7 +27,7 @@ const englishOnly = pl ? articles.filter(item => item.locale === 'en' && !transl
   </article> : <>
     <p><a href={feedRoute(locale)}>{pl ? 'RSS po polsku' : 'English RSS'}</a></p>
     <h2>{pl ? 'Artykuły' : 'Articles'}</h2>
-    {localized.length ? <ul class="editorial-list" role="list">{localized.map(item => <li><h3><a href={articleRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.topics.join(', ')} · {pl ? 'Przegląd redakcyjny' : 'Editorial review'}: <time datetime={item.editorialDate}>{item.editorialDate}</time> · {pl ? 'Aktualizacja' : 'Updated'}: <time datetime={item.updated}>{item.updated}</time></p>{!translatedArticle(item, articles) && <p>{pl ? 'Brak wersji angielskiej.' : 'English only · Polish translation unavailable.'}</p>}</li>)}</ul> : <p>{pl ? 'Brak zatwierdzonych artykułów po polsku.' : 'No approved English articles.'}</p>}
+    {localized.length ? <ul class="editorial-list" role="list">{localized.map(item => <li><span class="mini-graphic" aria-hidden="true"><span></span><span></span><span></span></span><div><h3><a href={articleRoute(item)}>{item.title}</a></h3><p>{item.summary}</p><p>{item.topics.join(', ')} · {pl ? 'Przegląd redakcyjny' : 'Editorial review'}: <time datetime={item.editorialDate}>{item.editorialDate}</time> · {pl ? 'Aktualizacja' : 'Updated'}: <time datetime={item.updated}>{item.updated}</time></p>{!translatedArticle(item, articles) && <p>{pl ? 'Brak wersji angielskiej.' : 'English only · Polish translation unavailable.'}</p>}</div></li>)}</ul> : <p>{pl ? 'Brak zatwierdzonych artykułów po polsku.' : 'No approved English articles.'}</p>}
     {!!englishOnly.length && <section><h2>Artykuły tylko po angielsku</h2><ul>{englishOnly.map(item => <li><a href={articleRoute(item)} lang="en" hreflang="en">{item.title}</a> · Brak polskiego tłumaczenia.</li>)}</ul></section>}
   </>}
 </div>

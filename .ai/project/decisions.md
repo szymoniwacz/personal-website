@@ -356,3 +356,9 @@ recorded acceptance gates; this execution and its PR merge grant none.
 | ID | Decision | Authority / evidence and bounds |
 |---|---|---|
 | D-051 | Execute local Goal #55 after R02 #54 / PR #59 merged into main `891c0bf` with passing post-merge CI. Implement merged R01 composition and reviewed R02 assets, including the chart crop and original Feedback Inbox delivery graphic corrections in the issue. | Explicit local owner start, 2026-12-07; signed push, PR, trace comments and remote CI authorized. [R03 implementation](../../docs/homepage-design.md) records exact production assets, source/rights scope and rendered evidence. Human review/merge and R05 subjective visual acceptance remain required. No auto-merge, deployment, later-goal execution, new dependency or factual claim. Existing CV/contact, source/claim, preview/noindex and native/manual/empirical/operational gates remain binding; unrelated `mise.toml` untouched. |
+
+## R04 supporting-page implementation
+
+| ID | Decision | Authority / evidence and bounds |
+|---|---|---|
+| D-052 | Execute local Goal #56 after R03 #55 / PR #60 merged into main `c0eb26e` with passing actual post-merge CI. Apply merged R01–R03 to the supporting portfolio using exact reviewed assets, distinct project narratives, complete vertical chronology and readable secondary pages. | Explicit local owner start, 2026-12-07; signed push, PR, issue traces, independent review and remote CI authorized. [R04 evidence](../../docs/supporting-page-design.md) records layouts and the exact extended asset/route boundary. Existing factual corpus, source IDs, contact/CV/PDF, preview/noindex and native/manual/empirical gates persist. Human review/merge and R05 owner visual acceptance remain required. No auto-merge, deployment, production configuration, new dependency or later-goal execution. Unrelated `mise.toml` untouched. |
