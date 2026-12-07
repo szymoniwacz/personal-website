@@ -44,3 +44,21 @@ it('bounds supporting-page images to the reviewed route, locale and exact pictur
     if (group !== 'feedback') expect(() => assertPassiveHtml(reviewedHomeMarkup(picture, `/pl${path}`))).toThrow();
   }
 });
+
+it('keeps the complete seven-day crop on mobile and limits Feedback captures to detail pages', () => {
+  const chart = homeVisuals.filter(a => a.group === 'pulselens' && !a.detail);
+  expect(chart).toHaveLength(2);
+  expect(chart[0]!.sha256).toBe(chart[1]!.sha256);
+  expect(chart[1]!.width).toBe(660);
+  for (const asset of homeVisuals.filter(a => a.group === 'feedback')) {
+    expect(asset.allowedRoutes).not.toContain('/projects/');
+    expect(asset.allowedRoutes).not.toContain('/pl/projects/');
+  }
+});
+
+it('accepts native passive disclosures and table semantics without active attribute exceptions', () => {
+  expect(() => assertPassiveHtml('<details><summary>Values</summary><table><thead><tr><th scope="col">Day</th></tr></thead><tbody><tr><td>11-07</td></tr></tbody></table></details>')).not.toThrow();
+  for (const html of ['<details ontoggle="probe">', '<summary onclick="probe">', '<td background="https://unapproved.invalid/pixel">']) {
+    expect(() => assertPassiveHtml(html)).toThrow();
+  }
+});

@@ -195,7 +195,7 @@
         "/projects/pulselens/",
         "/pl/projects/pulselens/"
       ],
-      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only. Pixel-exact chart crop authorized in Goal #55.",
+      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only. Pixel-exact complete chart crop; mobile refinement authorized in Goal #57.",
       "review": {
         "accuracy": true,
         "rights": true,
@@ -208,8 +208,8 @@
         "pl": "Wykres dziennej aktywności z prawdziwego lokalnego demo PulseLens. Niebieskie słupki: zdarzenia; zielone: aktywni użytkownicy. Wyłącznie dane syntetyczne."
       },
       "caption": {
-        "en": "Authentic local demo · synthetic data, not achievement metrics. The mobile crop retains the source’s partial chart; the full-size view includes all seven days and exact values.",
-        "pl": "Prawdziwe lokalne demo · dane syntetyczne, nie miary osiągnięć. Kadr mobilny zachowuje częściowy wykres źródła; pełny widok zawiera siedem dni i dokładne wartości."
+        "en": "Authentic local demo · synthetic data, not achievement metrics. The complete seven-day chart is scaled on mobile; readable exact values and the full capture are available below.",
+        "pl": "Prawdziwe lokalne demo · dane syntetyczne, nie miary osiągnięć. Na telefonie skalowany jest pełny wykres siedmiu dni; poniżej dostępne są czytelne dokładne wartości i pełny zrzut."
       },
       "sourceAsset": "docs/design/r02/assets/pulselens-960-detail.webp",
       "crop": {
@@ -221,9 +221,9 @@
     },
     {
       "path": "/visuals/pulselens-chart-mobile.webp",
-      "sha256": "1dad03cba9a9435ebb14545f3e45fb69d748823997db22315e0b6c2e4e4c6caa",
-      "bytes": 5470,
-      "width": 366,
+      "sha256": "161cce81232b22055f7b2572824af9421ce7b41afe8626cb9ab6c930e7de5314",
+      "bytes": 6876,
+      "width": 660,
       "height": 365,
       "group": "pulselens",
       "kind": "authentic-synthetic-screenshot",
@@ -246,7 +246,7 @@
         "/projects/pulselens/",
         "/pl/projects/pulselens/"
       ],
-      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only. Pixel-exact chart crop authorized in Goal #55.",
+      "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only. Pixel-exact complete chart crop; mobile refinement authorized in Goal #57.",
       "review": {
         "accuracy": true,
         "rights": true,
@@ -259,14 +259,14 @@
         "pl": "Wykres dziennej aktywności z prawdziwego lokalnego demo PulseLens. Niebieskie słupki: zdarzenia; zielone: aktywni użytkownicy. Wyłącznie dane syntetyczne."
       },
       "caption": {
-        "en": "Authentic local demo · synthetic data, not achievement metrics. The mobile crop retains the source’s partial chart; the full-size view includes all seven days and exact values.",
-        "pl": "Prawdziwe lokalne demo · dane syntetyczne, nie miary osiągnięć. Kadr mobilny zachowuje częściowy wykres źródła; pełny widok zawiera siedem dni i dokładne wartości."
+        "en": "Authentic local demo · synthetic data, not achievement metrics. The complete seven-day chart is scaled on mobile; readable exact values and the full capture are available below.",
+        "pl": "Prawdziwe lokalne demo · dane syntetyczne, nie miary osiągnięć. Na telefonie skalowany jest pełny wykres siedmiu dni; poniżej dostępne są czytelne dokładne wartości i pełny zrzut."
       },
-      "sourceAsset": "docs/design/r02/assets/pulselens-390-detail.webp",
+      "sourceAsset": "docs/design/r02/assets/pulselens-960-detail.webp",
       "crop": {
-        "left": 12,
-        "top": 1239,
-        "width": 366,
+        "left": 20,
+        "top": 754,
+        "width": 660,
         "height": 365
       }
     },
@@ -351,9 +351,7 @@
       ],
       "allowedRoutes": [
         "/projects/ai-workflow-feedback/",
-        "/pl/projects/ai-workflow-feedback/",
-        "/projects/",
-        "/pl/projects/"
+        "/pl/projects/ai-workflow-feedback/"
       ],
       "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only.",
       "review": {
@@ -393,9 +391,7 @@
       ],
       "allowedRoutes": [
         "/projects/ai-workflow-feedback/",
-        "/pl/projects/ai-workflow-feedback/",
-        "/projects/",
-        "/pl/projects/"
+        "/pl/projects/ai-workflow-feedback/"
       ],
       "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only.",
       "review": {
@@ -435,9 +431,7 @@
       ],
       "allowedRoutes": [
         "/projects/ai-workflow-feedback/",
-        "/pl/projects/ai-workflow-feedback/",
-        "/projects/",
-        "/pl/projects/"
+        "/pl/projects/ai-workflow-feedback/"
       ],
       "rights": "Pinned public MIT app; copyright 2026 Szymon Iwacz. Notice in PROJECT-LICENSE.txt. Synthetic local data only.",
       "review": {

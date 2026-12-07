@@ -206,3 +206,12 @@ REQ-015/016 stay deferred P2. V06 changes documentation only; no provider/domain
 configuration, purchases, indexing, outreach, participant collection, deployment
 or merge. Corrections use reviewed signed forward commits/reverts; published
 history is append-only. Human review and merge of this PR remain required.
+
+## R05 rendered evidence update
+
+[Goal #57 rendered review](rendered-visual-acceptance.md) adds actual comparable
+before/after EN/PL light/dark desktop/tablet/mobile screenshots and scoped visual
+refinements after R04. Owner subjective visual acceptance remains **OPEN**; these
+artifacts and technical regression results do not close any native/manual,
+empirical, participant, field-CWV or operational/launch gate above. No deployment,
+indexing, production configuration or stage 14 acceptance is authorized.
